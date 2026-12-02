@@ -2,6 +2,16 @@
 
 Notable changes to SCAN 0.0. Versions follow `APP_VERSION` in `index.html`.
 
+## Unreleased
+
+### Changed
+
+- **Every number names its source.** In an opened row, each CVSS score links to its NVD
+  record, the KEV box to CISA's catalog, the EPSS line to FIRST's answer, and the CVE Program,
+  Red Hat, Ubuntu, Amazon Linux and GitHub sections to that CVE's page at each issuer.
+- The empty page drops its tagline and its introductory paragraph: the headline and the search
+  box come first.
+
 ## 0.4.0 · 2026-12-01
 
 ### Added
