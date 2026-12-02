@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qBZ3rmq7X2hXumqtUlhWTODwRXW9zw7Ao4EGsAtYufY=' 'sha256-WX2tWAlXREyJSzA2uL0SeEUnSphFcGHiqI+HbaOUaRc='; style-src 'sha256-7WXaTPs70MP8+xXCh7hwMEaLQesHuGbV4jaVWYn08y0='; font-src 'self'; img-src 'self' data:; connect-src 'self' https://services.nvd.nist.gov https://api.first.org https://cveawg.mitre.org https://raw.githubusercontent.com https://access.redhat.com https://explore.alas.aws.amazon.com https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-qBZ3rmq7X2hXumqtUlhWTODwRXW9zw7Ao4EGsAtYufY=' 'sha256-OJL0VCX8VqYGXXIH6VgYp1y6kmmq7WHHMfxreg6YCAA='; style-src 'sha256-26itjgvwXlpER376pKuerv3HXijBPjkWhG0wvSfq7SU='; font-src 'self'; img-src 'self' data:; connect-src 'self' https://services.nvd.nist.gov https://api.first.org https://cveawg.mitre.org https://raw.githubusercontent.com https://access.redhat.com https://explore.alas.aws.amazon.com https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>SCAN 0.0 · Passive vulnerability scanner (NVD, EPSS, KEV)</title>
 <meta name="description" content="Free CVE lookup that runs in your browser tab. Type a product and version and get every CVE the NVD files against it, with CVSS 4, EPSS and CISA KEV.">
 <link rel="canonical" href="https://scan0.offensiveadhd.com/">
@@ -121,12 +121,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,te
 
 /* ---------------- hero (the empty page) ---------------- */
 .hero{padding:44px 0 4px;text-align:center}
-.hero .eyebrow{display:inline-flex;align-items:center;gap:9px;font-family:var(--mono);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 14px;background:var(--panel)}
-.hero .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--acid);box-shadow:0 0 0 3px var(--acid-dim)}
 .hero h2{font-family:var(--display);font-weight:800;font-size:clamp(40px,7.2vw,88px);letter-spacing:.01em;text-transform:uppercase;margin:16px 0 10px;line-height:.92}
 .hero h2 b{color:var(--hazard);font-weight:800;display:block}
-.hero p{color:var(--muted);max-width:680px;margin:0 auto;font-size:15.5px;line-height:1.55}
-.hero p b{color:var(--text);font-weight:500}
 
 /* ---------------- search ---------------- */
 .search{padding:22px 0 8px}
@@ -308,6 +304,10 @@ html.reduced .det{animation:none}
 .det .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;grid-column:1 / -1;border-top:1px solid var(--line);padding-top:12px}
 .det .st{font-family:var(--mono);font-size:12px;color:var(--muted)}
 .det .st .kevt{color:var(--blood)}
+/* where a number came from: the issuer's own page for this exact record */
+.osrc{display:inline-flex;align-items:center;gap:3px;font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;white-space:nowrap}
+.osrc .ic{width:11px;height:11px}
+.det h5 .osrc{margin-left:8px}
 /* one score per CVSS version the record carries, each with its vector spelled out */
 .score{border:1px solid var(--line);border-radius:var(--r-sm);background:var(--panel);padding:8px 10px;margin:0 0 8px}
 .score .hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--mono);font-size:12px}
@@ -491,7 +491,7 @@ html.reduced .tourHi,html.reduced .tourCard{transition:none}
 }
 
 /* ---------------- small screens (last, so it wins) ---------------- */
-@media(max-width:600px){.wrap{width:calc(100% - 24px)}.brand .k{display:none}.brand .n{font-size:24px;margin-top:0}.brand .mark{width:32px;height:32px}.top .wrap{gap:8px;min-height:52px}.ib .t{display:none}.ib{padding:7px 8px}.hint{display:none}.search{padding-top:14px}.hero{padding-top:26px}.hero p{font-size:14px}.parse{grid-template-columns:1fr;gap:4px}.parse .k{margin-top:6px}.trace{display:none}.bar input.fq{min-width:0;flex:1}.selbar{left:12px;right:12px;transform:none;--tx:0}}
+@media(max-width:600px){.wrap{width:calc(100% - 24px)}.brand .k{display:none}.brand .n{font-size:24px;margin-top:0}.brand .mark{width:32px;height:32px}.top .wrap{gap:8px;min-height:52px}.ib .t{display:none}.ib{padding:7px 8px}.hint{display:none}.search{padding-top:14px}.hero{padding-top:26px}.parse{grid-template-columns:1fr;gap:4px}.parse .k{margin-top:6px}.trace{display:none}.bar input.fq{min-width:0;flex:1}.selbar{left:12px;right:12px;transform:none;--tx:0}}
 @media print{.top,.search .hint,.syntax,.bar,.selbar,.toasts,.tour,footer,.more,td.pick,th.pick{display:none!important}body{background:#fff;color:#000}.app::before{display:none}}
 </style>
 <script type="application/ld+json">
@@ -624,9 +624,7 @@ html.reduced .tourHi,html.reduced .tourCard{transition:none}
 
 <main class="wrap" id="main">
   <section class="hero" id="hero">
-    <span class="eyebrow"><i></i>Straight from the official sources</span>
     <h2>Type what's running. <b>Get what's known.</b></h2>
-    <p>A product and a version go in, and every CVE the NVD files against that exact version comes back with <b>CVSS&nbsp;3 and&nbsp;4</b>, <b>EPSS</b> and <b>CISA&nbsp;KEV</b>. Your browser asks the public APIs itself, which means the page has no backend to send your queries to.</p>
   </section>
 
   <section class="search">
@@ -1805,9 +1803,11 @@ function renderRows(){ const list=sorted(visible()); const tb=$('#tbody');
   renderSel(); renderJson();
 }
 const OUT={nvd:id=>C.endpoints.nvdCveUrl+encodeURIComponent(id),epss:id=>C.endpoints.epssUrl+encodeURIComponent(id),cve:id=>'https://www.cve.org/CVERecord?id='+encodeURIComponent(id),kev:id=>'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext='+encodeURIComponent(id),ghsa:id=>'https://github.com/advisories?query='+encodeURIComponent(id),euvd:id=>C.endpoints.euvdUrl+encodeURIComponent(id)};
+/* a link to the issuer's own page for this record, named by its host so the reader sees whose it is */
+const osrc=(href,host)=>'<a class="osrc" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer" title="The record at '+esc(host)+'">'+esc(host)+icon('out')+'</a>';
 const ext=(href,label)=>'<a class="fbtn" href="'+esc(href)+'" target="_blank" rel="noopener noreferrer">'+label+icon('out')+'</a>';
 const HOT={AV:'N',PR:'N',UI:'N',AC:'L',AT:'N'};
-function scoreHtml(s){ const parts=E.parseVector(s.vector); return '<div class="score"><div class="hd"><span class="sc '+(SEVS.includes(s.severity)?s.severity:'')+'"><b class="num">'+s.score.toFixed(1)+'</b><span class="lbl">'+esc(s.severity.toLowerCase())+'</span></span><span class="tag">CVSS '+esc(s.version)+'</span><span class="src">'+esc(s.source)+(s.primary?' · primary':'')+'</span></div>'+(s.vector?'<div class="vec">'+esc(s.vector)+'</div>':'')+(parts.length?'<div class="mx">'+parts.slice(0,14).map(p=>'<span'+(HOT[p.k]===p.v?' class="hot"':'')+' title="'+esc(p.k+':'+p.v)+'">'+esc(p.name)+' <b>'+esc(p.label)+'</b></span>').join('')+'</div>':'')+'</div>'; }
+function scoreHtml(s,id){ const parts=E.parseVector(s.vector); return '<div class="score"><div class="hd"><span class="sc '+(SEVS.includes(s.severity)?s.severity:'')+'"><b class="num">'+s.score.toFixed(1)+'</b><span class="lbl">'+esc(s.severity.toLowerCase())+'</span></span><span class="tag">CVSS '+esc(s.version)+'</span><span class="src">'+esc(s.source)+(s.primary?' · primary':'')+' · '+osrc(OUT.nvd(id),'nvd.nist.gov')+'</span></div>'+(s.vector?'<div class="vec">'+esc(s.vector)+'</div>':'')+(parts.length?'<div class="mx">'+parts.slice(0,14).map(p=>'<span'+(HOT[p.k]===p.v?' class="hot"':'')+' title="'+esc(p.k+':'+p.v)+'">'+esc(p.name)+' <b>'+esc(p.label)+'</b></span>').join('')+'</div>':'')+'</div>'; }
 function detailHtml(r){ const c=r.cve; const refs=r.refs.slice(0,10); const aff=E.affectedText(c), named=E.platformsOf(c);
   const why=r.verdict==='LOOKUP'?'<p class="why">'+esc(r.why)+'</p>':'<ul>'+(r.matched.length?r.matched.map(h=>'<li>'+esc(h.cm.criteria)+(h.res.bounds&&h.res.bounds.length?' <span class="why">'+esc(h.res.bounds.join(' · '))+'</span>':'')+(h.vulnerable?'':' <span class="tag">not vulnerable</span>')+(h.res.notes&&h.res.notes.length?' <span class="why">'+esc(h.res.notes.join(', '))+'</span>':'')+'</li>').join(''):'<li><span class="why">'+esc(r.why||'no matching configuration')+'</span></li>')+(r.why&&r.matched.length?'<li><span class="why">'+esc(r.why)+'</span></li>':'')+'</ul>';
   const refsHtml=(refs.length?'<h5>References</h5><ul class="refs">'+refs.map(x=>{ const u=E.safeUrl(x.url), label=esc(String(x.url).replace(/^https?:\/\//,'').slice(0,72)); return '<li>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+label+'</a>':'<span class="why">'+label+'</span>')+(x.tags||[]).filter(t=>/exploit|patch|vendor advisory|mitigation/i.test(t)).map(t=>'<span class="tag'+(/exploit/i.test(t)?' bl':'')+'">'+esc(t)+'</span>').join('')+'</li>'; }).join('')+'</ul>':'');
@@ -1815,22 +1815,22 @@ function detailHtml(r){ const c=r.cve; const refs=r.refs.slice(0,10); const aff=
   const left='<h5>Why</h5>'+why+list(r.verdict==='ELSEWHERE'?'Applies on another platform':'Only when running on',r.platforms,8)+list('Matches the platform you named',r.platformOk,6)+(r.verdict==='LOOKUP'||r.verdict==='ELSEWHERE'?list('Platforms the record names',named,8):'')
     +(aff.length?'<h5>CNA says affected</h5><ul>'+aff.slice(0,4).map(a=>'<li class="why">'+esc(a)+'</li>').join('')+'</ul>':'')
     +refsHtml+'<h5>Status</h5><p class="st">'+esc(r.status)+' · published '+esc(r.published)+' · modified '+esc(r.lastModified)+(r.cwe.length?' · '+esc(r.cwe.join(' ')):'')+'</p>';
-  const right='<h5>Scores</h5>'+(r.scores.length?r.scores.map(scoreHtml).join(''):'<p class="why">No CVSS score on the record.</p>')
-    +'<h5>Exploitation</h5>'+(r.kev?'<div class="kevbox"><b>CISA KEV</b> · added '+esc(r.kev.added)+(r.kev.due?' · due '+esc(r.kev.due):'')+(r.kev.name?'<p>'+esc(r.kev.name)+'</p>':'')+(r.kev.action?'<span class="why">'+esc(r.kev.action)+'</span>':'')+(r.kev.ransomware===undefined?'':'<span class="why">'+(r.kev.ransomware?'<b>Known ransomware use</b>':'No known ransomware use')+', per the CISA catalog</span>')+'</div>':'')
-    +'<p class="st">'+(r.epss!=null?'EPSS '+r.epss.toFixed(5)+(r.pct!=null?' · percentile '+Math.min(99.9,Math.floor(r.pct*1000)/10).toFixed(1):'')+(r.epssDate?' · '+esc(r.epssDate):''):'No EPSS score'+(S.epss?' yet.':'; it is switched off in Settings.'))+(r.kev?'':' · not in KEV')+'</p>'
-    +ROWSRC.map(x=>'<h5>'+x.title+'</h5><div class="gh" data-src="'+x.k+'">'+srcHtml(x,r)+'</div>').join('');
+  const right='<h5>Scores</h5>'+(r.scores.length?r.scores.map(s=>scoreHtml(s,r.id)).join(''):'<p class="why">No CVSS score on the record.</p>')
+    +'<h5>Exploitation</h5>'+(r.kev?'<div class="kevbox"><b>CISA KEV</b> · added '+esc(r.kev.added)+(r.kev.due?' · due '+esc(r.kev.due):'')+' · '+osrc(OUT.kev(r.id),'cisa.gov')+(r.kev.name?'<p>'+esc(r.kev.name)+'</p>':'')+(r.kev.action?'<span class="why">'+esc(r.kev.action)+'</span>':'')+(r.kev.ransomware===undefined?'':'<span class="why">'+(r.kev.ransomware?'<b>Known ransomware use</b>':'No known ransomware use')+', per the CISA catalog</span>')+'</div>':'')
+    +'<p class="st">'+(r.epss!=null?'EPSS '+r.epss.toFixed(5)+(r.pct!=null?' · percentile '+Math.min(99.9,Math.floor(r.pct*1000)/10).toFixed(1):'')+(r.epssDate?' · '+esc(r.epssDate):'')+' · '+osrc(OUT.epss(r.id),'api.first.org'):'No EPSS score'+(S.epss?' yet.':'; it is switched off in Settings.'))+(r.kev?'':' · not in KEV')+'</p>'
+    +ROWSRC.map(x=>'<h5>'+x.title+(x.url?osrc(x.url(r.id),x.host):'')+'</h5><div class="gh" data-src="'+x.k+'">'+srcHtml(x,r)+'</div>').join('');
   return '<div class="det"><div>'+left+'</div><div>'+right+'</div><div class="acts"><button class="fbtn pri" data-act="link">'+icon('link')+'Copy link</button><button class="fbtn" data-act="send">'+icon('send')+'Send</button>'+ext(OUT.nvd(r.id),'NVD')+ext(OUT.cve(r.id),'CVE.org')+ext(OUT.euvd(r.id),'EUVD')+ext(OUT.epss(r.id),'EPSS')+(r.kev?ext(OUT.kev(r.id),'KEV'):'')+ext(OUT.ghsa(r.id),'GitHub advisories')+'</div></div>'; }
 /* The second opinions of an opened row, official bodies first. Each is asked once, when the row
    opens, and kept on the row: r.src[k] is undefined until asked, the answer once it came (false
    or an empty list when the body files nothing under this id), null when it refused. */
 const ROWSRC=[
-  {k:'cveorg',title:'CVE Program and CISA',who:'the CVE Program',on:()=>S.cveorg,load:cveorgFor,html:cveorgBody},
+  {k:'cveorg',title:'CVE Program and CISA',host:'cve.org',url:id=>OUT.cve(id),who:'the CVE Program',on:()=>S.cveorg,load:cveorgFor,html:cveorgBody},
   {k:'index',title:'Official index',who:'the index',off:'Live only is on, so the index is not read.',on:()=>!liveOnly(),load:indexFor,html:indexBody},
-  {k:'redhat',title:'Red Hat',who:'Red Hat',on:()=>S.redhat,load:redhatFor,html:redhatBody},
-  {k:'ubuntu',title:'Ubuntu',who:'Ubuntu',on:()=>S.ubuntu,load:ubuntuFor,html:ubuntuBody},
-  {k:'amazon',title:'Amazon Linux',who:'Amazon Linux',on:()=>S.amazon,load:amazonFor,html:amazonBody},
+  {k:'redhat',title:'Red Hat',host:'access.redhat.com',url:id=>C.endpoints.redhatUrl+encodeURIComponent(id),who:'Red Hat',on:()=>S.redhat,load:redhatFor,html:redhatBody},
+  {k:'ubuntu',title:'Ubuntu',host:'ubuntu.com',url:id=>C.endpoints.ubuntuUrl+encodeURIComponent(id),who:'Ubuntu',on:()=>S.ubuntu,load:ubuntuFor,html:ubuntuBody},
+  {k:'amazon',title:'Amazon Linux',host:'explore.alas.aws.amazon.com',url:id=>C.endpoints.amazon+encodeURIComponent(id)+'.html',who:'Amazon Linux',on:()=>S.amazon,load:amazonFor,html:amazonBody},
   {k:'alma',title:'AlmaLinux',who:'Red Hat, then AlmaLinux',on:()=>S.alma&&S.redhat,load:almaFor,html:almaBody},
-  {k:'ghsa',title:'GitHub advisory',who:'GitHub',on:()=>S.ghsa,load:ghsaForCve,html:ghsaBody}
+  {k:'ghsa',title:'GitHub advisory',host:'github.com',url:id=>OUT.ghsa(id),who:'GitHub',on:()=>S.ghsa,load:ghsaForCve,html:ghsaBody}
 ];
 function srcHtml(x,r){ if(!x.on()) return '<p class="why">'+(x.off||'Switched off in Settings.')+'</p>'; const v=(r.src||{})[x.k];
   if(v===undefined) return '<p class="why">Asking '+x.who+'…</p>';
