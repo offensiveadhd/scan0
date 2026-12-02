@@ -1,0 +1,21 @@
+name: Missing or misnamed product
+description: A product the catalog does not know, or one it maps to the wrong NVD vendor and product.
+labels: [catalog]
+body:
+  - type: input
+    id: typed
+    attributes:
+      label: What you typed
+      placeholder: grafana 9.5.2
+    validations:
+      required: true
+  - type: input
+    id: cpe
+    attributes:
+      label: The NVD vendor and product it should map to
+      description: As the CPE dictionary spells it, if you know it. https://nvd.nist.gov/products/cpe/search
+      placeholder: a:grafana:grafana
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

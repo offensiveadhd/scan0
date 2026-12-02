@@ -1,0 +1,42 @@
+name: Wrong verdict
+description: A false positive, a false negative, or a version the comparator ordered wrongly.
+labels: [matching]
+body:
+  - type: markdown
+    attributes:
+      value: A wrong verdict becomes a test in `scripts/test-engine.js` before it is fixed, so the exact query matters more than anything else here.
+  - type: input
+    id: link
+    attributes:
+      label: The link, or the query as typed
+      description: Share ▸ Copy the link to this view. The link carries the query and the filters.
+      placeholder: https://scan0.offensiveadhd.com/#q=apache%20httpd%202.4.49
+    validations:
+      required: true
+  - type: input
+    id: cve
+    attributes:
+      label: The CVE
+      placeholder: CVE-2021-41773
+    validations:
+      required: true
+  - type: dropdown
+    id: got
+    attributes:
+      label: The verdict the page gave
+      options: [EXACT, RANGE, ANY, COND, MAYBE, PLATFORM, ELSEWHERE, NVD, LOCAL, UNANALYSED, not listed at all]
+    validations:
+      required: true
+  - type: input
+    id: want
+    attributes:
+      label: The verdict you expected
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: The vendor advisory, the range in the record, or the row's "Why" text from the page. The JSON export of the row is ideal.
+    validations:
+      required: true

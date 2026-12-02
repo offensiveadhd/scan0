@@ -1,0 +1,27 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - run: node scripts/csp.js --check index.html 404.html
+      - run: node scripts/check.js index.html
+      - run: node scripts/test-engine.js index.html
+      - run: node scripts/test-collect.js
+      - name: The single-file build still works
+        run: node scripts/build-artifact.js index.html "$RUNNER_TEMP/scan0.html" --full && node scripts/csp.js --check "$RUNNER_TEMP/scan0.html"

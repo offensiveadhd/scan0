@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "SCAN 0.0",
+  "short_name": "SCAN 0.0",
+  "description": "Passive vulnerability scanner. Free CVE data, fetched live in your tab.",
+  "lang": "en",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0D10",
+  "theme_color": "#0B0D10",
+  "categories": ["security", "developer", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Exploited this month", "short_name": "KEV, 30 days", "description": "CVEs published in the last 30 days that CISA lists as exploited", "url": "./#q=kev%3A1%20last%3A30d%20sort%3Aepss" },
+    { "name": "Critical this week", "short_name": "Critical, 7 days", "description": "CVEs published in the last 7 days with CVSS 9 or more", "url": "./#q=last%3A7d%20cvss%3E%3D9%20sort%3Aepss" }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": { "title": "share_title", "text": "share", "url": "share_url" }
+  }
+}

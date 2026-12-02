@@ -1,0 +1,57 @@
+# SCAN 0.0
+
+> Passive vulnerability scanner that runs in a browser tab. Free CVE data, fetched live: the visitor's browser asks the NVD what is filed against an exact product version, re-checks every CPE configuration locally, shows CVSS 4.0 beside 3.x, scores the hits with EPSS, flags CISA KEV, and shows the working. Static files only, so there is no backend, account or tracking, and the page makes no third-party request. Part of the Offensive ADHD lab.
+
+Use it at https://scan0.offensiveadhd.com/. A result is a link, and the link lives in the URL hash, which browsers do not send to the host.
+
+## Opening a result from another tool
+
+- `https://scan0.offensiveadhd.com/#q=apache%20httpd%202.4.49` runs a query exactly as typed.
+- `https://scan0.offensiveadhd.com/#cve=CVE-2021-44228,CVE-2021-41773` opens a fixed list of CVEs (up to 200; bare `2021-44228` is accepted). More than five uncached ids wait for a click before they are fetched.
+- `?cpe=cpe:2.3:…` and `?product=nginx&version=1.18.0` are accepted as well.
+- View parameters: `mode=thorough`, `kev=1`, `sev=7` (minimum CVSS), `epss=0.1` (minimum EPSS), `filter=` (free-text row filter), `sort=-epss` (column, minus for descending).
+- A query string (`?q=`) works too and is moved into the hash on load. Prefer the hash: the query string reaches the web host's logs.
+
+## What the box accepts
+
+- A product and version: `apache httpd 2.4.49`, `nginx/1.18.0`, `php 7.4.0 alpha1`, `openssh 9.3p1`, `windows 10 1809`.
+- A whole `Server:` header: `Server: Apache/2.4.41 (Ubuntu) PHP/7.4.3`. Each product is a target and the bracket is read as the platform.
+- Several products separated by `;` or `,`.
+- CVE ids, one or up to 200.
+- GitHub advisory ids: `GHSA-jfh8-c2jp-5v3q`, alone or in a list with CVE ids, up to 10. GitHub says which CVE each one is.
+- A CPE: `cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*`, `apache:http_server:2.4.49`, or `vendor:apache product:http_server version:2.4.49`.
+- A platform: `on windows`, `on ubuntu 22.04`, `os:"ubuntu 22.04"`. It settles records that apply only on a platform.
+- Filters: `cvss>=7`, `cvss:7..8.9`, `epss>=10%`, `sev:critical,high`, `kev:1`, `cwe:79`, `year:2021..2023`, `published>=2024-06`, `after:`, `before:`, `last:30d`, `has:exploit`, `has:patch`, `has:cvss4`, `has:ransomware`, `av:network`, `pr:none`, `ui:none`, `ac:low`, `verdict:exact,range`, `kw:word`, `"a phrase"`, `ref:github.com`, `sort:epss`, `top:20`. A minus in front inverts a filter.
+- Filters with no product search the NVD itself: `kev:1 last:30d`, `cwe:502 kev:1`, `"path traversal" last:14d`. The search needs a keyword, a CWE, `kev:1` or a publication window of up to 120 days.
+
+## The index and Live only
+
+Official programs that refuse requests from a web page (68 of them: governments and national CERTs such as ENISA's EUVD, CISA, NCSC-NL, BSI, CERT-FR, CERT/CC, CERT-EU, Canada's Cyber Centre, INCIBE-CERT, JVN iPedia, JPCERT/CC and HKCERT; vendors such as Microsoft, Apple, Android, Palo Alto Networks, Fortinet, Oracle, Siemens, ABB and Schneider Electric; distributions such as Debian, SUSE, Rocky, Oracle Linux, Azure Linux, Alpine, Arch, openEuler, Gentoo and FreeBSD; projects such as Go, curl, Kubernetes, Xen, Node.js, Python, RustSec, Packagist, Drupal and Jenkins) are read nightly by scripts/collect.js from each program's own feed into a static index on the repository's data branch. An opened row shows it under "Official index", marked as prebuilt with its build date. No aggregator is used, OSV.dev included: records in the OSV file format are read from their issuer's own address. `live=1` in a link, the /live/ address, or the Live only switch turns the index off, leaving only API calls to the issuers.
+
+## Verdicts
+
+EXACT, RANGE, ANY (provable); COND (needs a platform that was not named), MAYBE (the comparator will not guess); PLATFORM (named only as the thing the real bug runs on) and ELSEWHERE (applies on a platform other than the one named), both set aside by default; NVD and LOCAL (the NVD's matcher and the local one disagree); UNANALYSED (recent, no CPE data yet); LOOKUP (a CVE id or a search hit, no target to match). False positives are labelled, never deleted.
+
+## Output
+
+A sortable table with CVSS (4.0 first when the record has it, 3.x under it), EPSS with percentile, KEV, publication date, CWE and description. An opened row shows the matching criteria with its range, every CVSS score with its vector spelled out, the KEV entry with CISA's ransomware-use flag, references, links out, and the official second opinions on the CVE: CISA's SSVC assessment and the issuing CNA's record from the CVE Program, the fixes Red Hat, Ubuntu, Amazon Linux and AlmaLinux shipped for their own packages, and GitHub's advisory with the affected packages and the first fixed version. Export: JSON, CSV, Markdown, bare CVE ids. Share: a link to the view, a link to the rows as a list of CVEs, a Markdown link, a short text summary.
+
+Data, fetched directly by the browser: NVD CVE and CPE APIs at services.nvd.nist.gov, EPSS at api.first.org, CISA KEV fields as the NVD carries them, CISA's own KEV catalog from its repository at raw.githubusercontent.com, and, for the CVE of a row that is opened, the CVE Program record with CISA's Vulnrichment at cveawg.mitre.org, Red Hat's security data at access.redhat.com, Amazon Linux at explore.alas.aws.amazon.com, Ubuntu's and AlmaLinux's own advisory files from their repositories at raw.githubusercontent.com, and the GitHub Advisory Database at api.github.com, all without a key or token. Not affiliated with NIST, FIRST, CISA, MITRE, Red Hat, Canonical, AWS, AlmaLinux or GitHub.
+
+## Docs
+
+- [README](https://github.com/offensiveadhd/scan0#readme): inputs, the query syntax, verdicts, the version comparator, Fast and Thorough modes, the NVD budget, links, the JSON export shape
+- [SECURITY](https://github.com/offensiveadhd/scan0/blob/main/SECURITY.md): the threat model, the Content Security Policy, how to report a vulnerability
+- [CONTRIBUTING](https://github.com/offensiveadhd/scan0/blob/main/CONTRIBUTING.md): adding products, recording a false positive as a test first, the voice
+- [catalog.js](https://github.com/offensiveadhd/scan0/blob/main/catalog.js): typed product names mapped to every NVD vendor:product pair, and the platform families
+
+## Source
+
+- [Repository](https://github.com/offensiveadhd/scan0): MIT licensed, static, no build step
+- [Offensive ADHD](https://offensiveadhd.com/): the lab
+
+## Optional
+
+- [NVD API](https://nvd.nist.gov/developers/vulnerabilities): the source the scanner asks, 5 requests per 30 s without a key
+- [EPSS](https://www.first.org/epss/): the exploitation probability behind the EPSS column
+- [GitHub Advisory Database](https://github.com/advisories): the packages and fixed versions shown in an opened row, 60 requests an hour without a token

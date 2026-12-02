@@ -1,0 +1,4580 @@
+{
+ "tool": "SCAN 0.0",
+ "recorded": "2026-12-01T19:55:16.256Z",
+ "url": "https://scan0.offensiveadhd.com/",
+ "version": "v0.3.0 · catalog 2",
+ "viewport": {
+  "width": 1280,
+  "height": 860,
+  "deviceScaleFactor": 1.5
+ },
+ "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome (headless)/158.0.0.0 Safari/537.36",
+ "screens": [
+  {
+   "step": "1/4  what hits this version, on this platform",
+   "did": [
+    "type apache httpd 2.4.49 on windows",
+    "sort by EPSS"
+   ],
+   "at": 14.9,
+   "frame": "frames/01.webp",
+   "href": "https://scan0.offensiveadhd.com/#q=apache%20httpd%202.4.49%20on%20windows&sort=-epss",
+   "count": "90 of 90 shown",
+   "msg": "90 records · 88 provable · 2 need eyes · 3 in KEV · NVD 2026-12-01 19:55 · 97 unanalysed mentions skipped",
+   "verdicts": [
+    {
+     "v": "EXACT",
+     "label": "EXACT 3",
+     "on": true
+    },
+    {
+     "v": "RANGE",
+     "label": "RANGE 85",
+     "on": true
+    },
+    {
+     "v": "UNANALYSED",
+     "label": "UNANALYSED 2",
+     "on": true
+    }
+   ],
+   "export": {
+    "tool": "SCAN 0.0",
+    "version": "0.3.0",
+    "generated": "2026-12-01T19:55:31.106Z",
+    "query": "apache httpd 2.4.49 on windows",
+    "link": "https://scan0.offensiveadhd.com/#q=apache%20httpd%202.4.49%20on%20windows&sort=-epss",
+    "mode": "fast",
+    "targets": [
+     "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "filters": {
+     "hidden": [
+      "PLATFORM",
+      "ELSEWHERE"
+     ],
+     "kevOnly": false,
+     "minSeverity": 0,
+     "minEpss": 0,
+     "text": null,
+     "query": []
+    },
+    "counts": {
+     "EXACT": 3,
+     "RANGE": 85,
+     "UNANALYSED": 2
+    },
+    "sources": {
+     "nvd": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+     "epss": "https://api.first.org/data/v1/epss"
+    },
+    "rows": 90,
+    "results": [
+     {
+      "id": "CVE-2021-41773",
+      "verdict": "EXACT",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.99992,
+      "kev": "2021-11-03",
+      "published": "2021-10-05",
+      "cwe": [
+       "CWE-22"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-42013",
+      "verdict": "EXACT",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.99964,
+      "kev": "2021-11-03",
+      "published": "2021-10-07",
+      "cwe": [
+       "CWE-22"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38475",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.99957,
+      "kev": "2025-05-01",
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-44790",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.96527,
+      "kev": null,
+      "published": "2021-12-20",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-27316",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.88755,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-25690",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.83968,
+      "kev": null,
+      "published": "2023-03-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-44224",
+      "verdict": "RANGE",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "epss": 0.82295,
+      "kev": null,
+      "published": "2021-12-20",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22719",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.69803,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-665"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38472",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.6947,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-37436",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.52718,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-113",
+       "CWE-436"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-23943",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.50174,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-190",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22721",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.41861,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38476",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.41611,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-829"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-39573",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.35447,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-49975",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.31693,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-789",
+       "CWE-409"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22720",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.28189,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38473",
+      "verdict": "RANGE",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.25878,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-41524",
+      "verdict": "EXACT",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.2511,
+      "kev": null,
+      "published": "2021-10-05",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-26377",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.21079,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-106023",
+      "verdict": "UNANALYSED",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.07026,
+      "kev": null,
+      "published": "2026-11-11",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-29404",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.06554,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28615",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.06455,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-30556",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.05413,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-200"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28614",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.05114,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-190",
+       "CWE-200"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-53020",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.04947,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-401"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28330",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.03926,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-38709",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.03914,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-1284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2006-20001",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.03722,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31813",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.03543,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-348",
+       "CWE-345"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-45802",
+      "verdict": "RANGE",
+      "cvss": 5.9,
+      "severity": "MEDIUM",
+      "epss": 0.03168,
+      "kev": null,
+      "published": "2023-10-23",
+      "cwe": [
+       "CWE-404"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38477",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.03153,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-31122",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.0304,
+      "kev": null,
+      "published": "2023-10-23",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-24795",
+      "verdict": "RANGE",
+      "cvss": 6.3,
+      "severity": "MEDIUM",
+      "epss": 0.02874,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-113",
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38474",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02456,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-27522",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.02134,
+      "kev": null,
+      "published": "2023-03-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-36760",
+      "verdict": "RANGE",
+      "cvss": 9,
+      "severity": "CRITICAL",
+      "epss": 0.02003,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-40898",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01628,
+      "kev": null,
+      "published": "2024-07-18",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-58098",
+      "verdict": "RANGE",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "epss": 0.01522,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-201"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-28780",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01376,
+      "kev": null,
+      "published": "2026-05-05",
+      "cwe": [
+       "CWE-122",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-49630",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01348,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-617"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-43394",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01272,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34355",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01161,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122",
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-23048",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.01036,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42536",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01024,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122",
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-43204",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00909,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63292",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00883,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-121"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-59775",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00878,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-65082",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00863,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-150"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-42516",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00816,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-47252",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00792,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-150"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-24072",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00765,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-49812",
+      "verdict": "RANGE",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "epss": 0.00746,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-287"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44185",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00741,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-126",
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34356",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00708,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-66200",
+      "verdict": "RANGE",
+      "cvss": 5.4,
+      "severity": "MEDIUM",
+      "epss": 0.00695,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-288"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29167",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00688,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-57941",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00648,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56449",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00633,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29168",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00628,
+      "kev": null,
+      "published": "2026-05-05",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-93546",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00621,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29169",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00617,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-48005",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00587,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-306"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44186",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00583,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-835"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33006",
+      "verdict": "RANGE",
+      "cvss": 4.8,
+      "severity": "MEDIUM",
+      "epss": 0.00579,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-208"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63686",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00571,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42528",
+      "verdict": "RANGE",
+      "cvss": 4.3,
+      "severity": "MEDIUM",
+      "epss": 0.00563,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-789"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56154",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00556,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-79768",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.0055,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-55"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-43951",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00545,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42535",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.00538,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-668"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33007",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00534,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-59797",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00515,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44631",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00504,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-124"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34032",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00494,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-125",
+       "CWE-170"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-73637",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00484,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-58415",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00482,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-552"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29170",
+      "verdict": "RANGE",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.00481,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-79"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-55753",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00481,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-46729",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00468,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-109163",
+      "verdict": "UNANALYSED",
+      "cvss": 5.9,
+      "severity": "MEDIUM",
+      "epss": 0.00468,
+      "kev": null,
+      "published": "2026-11-11",
+      "cwe": [
+       "CWE-121"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-59685",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00465,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56153",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00465,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63045",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00457,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42356",
+      "verdict": "RANGE",
+      "cvss": 3.7,
+      "severity": "LOW",
+      "epss": 0.0045,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-430"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33523",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00443,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-443"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63718",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00434,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34059",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00401,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-126"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33857",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.004,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-73636",
+      "verdict": "RANGE",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.00397,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-294"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44119",
+      "verdict": "RANGE",
+      "cvss": 5.5,
+      "severity": "MEDIUM",
+      "epss": 0.00177,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     }
+    ]
+   }
+  },
+  {
+   "step": "2/4  why it matched",
+   "did": [
+    "open CVE-2021-41773"
+   ],
+   "at": 20.8,
+   "frame": "frames/02.webp",
+   "href": "https://scan0.offensiveadhd.com/#q=apache%20httpd%202.4.49%20on%20windows&sort=-epss",
+   "count": "90 of 90 shown",
+   "msg": "90 records · 88 provable · 2 need eyes · 3 in KEV · NVD 2026-12-01 19:55 · 97 unanalysed mentions skipped",
+   "verdicts": [
+    {
+     "v": "EXACT",
+     "label": "EXACT 3",
+     "on": true
+    },
+    {
+     "v": "RANGE",
+     "label": "RANGE 85",
+     "on": true
+    },
+    {
+     "v": "UNANALYSED",
+     "label": "UNANALYSED 2",
+     "on": true
+    }
+   ],
+   "export": {
+    "tool": "SCAN 0.0",
+    "version": "0.3.0",
+    "generated": "2026-12-01T19:55:37.029Z",
+    "query": "apache httpd 2.4.49 on windows",
+    "link": "https://scan0.offensiveadhd.com/#q=apache%20httpd%202.4.49%20on%20windows&sort=-epss",
+    "mode": "fast",
+    "targets": [
+     "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "filters": {
+     "hidden": [
+      "PLATFORM",
+      "ELSEWHERE"
+     ],
+     "kevOnly": false,
+     "minSeverity": 0,
+     "minEpss": 0,
+     "text": null,
+     "query": []
+    },
+    "counts": {
+     "EXACT": 3,
+     "RANGE": 85,
+     "UNANALYSED": 2
+    },
+    "sources": {
+     "nvd": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+     "epss": "https://api.first.org/data/v1/epss"
+    },
+    "rows": 90,
+    "results": [
+     {
+      "id": "CVE-2021-41773",
+      "verdict": "EXACT",
+      "flags": [],
+      "why": null,
+      "matched": [
+       {
+        "criteria": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*",
+        "vulnerable": true,
+        "range": [
+         "= 2.4.49"
+        ],
+        "matchCriteriaId": "B201CFB2-F626-4DD0-9F6A-DFE8F64203E2"
+       }
+      ],
+      "runningOn": [],
+      "cvss": {
+       "version": "3.1",
+       "score": 9.8,
+       "severity": "CRITICAL",
+       "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      },
+      "scores": [
+       {
+        "version": "3.1",
+        "score": 9.8,
+        "severity": "CRITICAL",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+        "source": "nvd@nist.gov",
+        "primary": true
+       },
+       {
+        "version": "3.1",
+        "score": 7.5,
+        "severity": "HIGH",
+        "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+        "source": "134c704f-9b21-4f2e-91b3-4a467353bcc0",
+        "primary": false
+       },
+       {
+        "version": "2.0",
+        "score": 4.3,
+        "severity": "MEDIUM",
+        "vector": "AV:N/AC:M/Au:N/C:P/I:N/A:N",
+        "source": "nvd@nist.gov",
+        "primary": true
+       }
+      ],
+      "epss": {
+       "score": 0.99992,
+       "percentile": 0.99985,
+       "date": "2026-12-01"
+      },
+      "kev": {
+       "added": "2021-11-03",
+       "due": "2021-11-17",
+       "name": "Apache HTTP Server Path Traversal Vulnerability",
+       "action": "Apply updates per vendor instructions."
+      },
+      "published": "2021-10-05",
+      "lastModified": "2026-06-17",
+      "status": "Analyzed",
+      "cwe": [
+       "CWE-22"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*",
+      "description": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path traversal attack to map URLs to files outside the directories configured by Alias-like directives. If files outside of these directories are not protected by the usual default configuration \"require all denied\", these requests can succeed. If CGI scripts are also enabled for these aliased pathes, this could allow for remote code execution. This issue is known to be exploited in the wild. This issue only affects Apache 2.4.49 and not earlier versions. The fix in Apache HTTP Server 2.4.50 was found to be incomplete, see CVE-2021-42013.",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773"
+     },
+     {
+      "id": "CVE-2021-42013",
+      "verdict": "EXACT",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.99964,
+      "kev": "2021-11-03",
+      "published": "2021-10-07",
+      "cwe": [
+       "CWE-22"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38475",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.99957,
+      "kev": "2025-05-01",
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-44790",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.96527,
+      "kev": null,
+      "published": "2021-12-20",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-27316",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.88755,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-25690",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.83968,
+      "kev": null,
+      "published": "2023-03-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-44224",
+      "verdict": "RANGE",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "epss": 0.82295,
+      "kev": null,
+      "published": "2021-12-20",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22719",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.69803,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-665"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38472",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.6947,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-37436",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.52718,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-113",
+       "CWE-436"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-23943",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.50174,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-190",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22721",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.41861,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38476",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.41611,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-829"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-39573",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.35447,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-49975",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.31693,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-789",
+       "CWE-409"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22720",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.28189,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38473",
+      "verdict": "RANGE",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.25878,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-41524",
+      "verdict": "EXACT",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.2511,
+      "kev": null,
+      "published": "2021-10-05",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-26377",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.21079,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-106023",
+      "verdict": "UNANALYSED",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.07026,
+      "kev": null,
+      "published": "2026-11-11",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-29404",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.06554,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28615",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.06455,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-30556",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.05413,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-200"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28614",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.05114,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-190",
+       "CWE-200"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-53020",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.04947,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-401"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28330",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.03926,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-38709",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.03914,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-1284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2006-20001",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.03722,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31813",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.03543,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-348",
+       "CWE-345"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-45802",
+      "verdict": "RANGE",
+      "cvss": 5.9,
+      "severity": "MEDIUM",
+      "epss": 0.03168,
+      "kev": null,
+      "published": "2023-10-23",
+      "cwe": [
+       "CWE-404"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38477",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.03153,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-31122",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.0304,
+      "kev": null,
+      "published": "2023-10-23",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-24795",
+      "verdict": "RANGE",
+      "cvss": 6.3,
+      "severity": "MEDIUM",
+      "epss": 0.02874,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-113",
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38474",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02456,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-27522",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.02134,
+      "kev": null,
+      "published": "2023-03-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-36760",
+      "verdict": "RANGE",
+      "cvss": 9,
+      "severity": "CRITICAL",
+      "epss": 0.02003,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-40898",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01628,
+      "kev": null,
+      "published": "2024-07-18",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-58098",
+      "verdict": "RANGE",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "epss": 0.01522,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-201"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-28780",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01376,
+      "kev": null,
+      "published": "2026-05-05",
+      "cwe": [
+       "CWE-122",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-49630",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01348,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-617"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-43394",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01272,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34355",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01161,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122",
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-23048",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.01036,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42536",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01024,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122",
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-43204",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00909,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63292",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00883,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-121"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-59775",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00878,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-65082",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00863,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-150"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-42516",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00816,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-47252",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00792,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-150"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-24072",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00765,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-49812",
+      "verdict": "RANGE",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "epss": 0.00746,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-287"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44185",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00741,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-126",
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34356",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00708,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-66200",
+      "verdict": "RANGE",
+      "cvss": 5.4,
+      "severity": "MEDIUM",
+      "epss": 0.00695,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-288"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29167",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00688,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-57941",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00648,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56449",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00633,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29168",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00628,
+      "kev": null,
+      "published": "2026-05-05",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-93546",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00621,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29169",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00617,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-48005",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00587,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-306"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44186",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00583,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-835"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33006",
+      "verdict": "RANGE",
+      "cvss": 4.8,
+      "severity": "MEDIUM",
+      "epss": 0.00579,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-208"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63686",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00571,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42528",
+      "verdict": "RANGE",
+      "cvss": 4.3,
+      "severity": "MEDIUM",
+      "epss": 0.00563,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-789"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56154",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00556,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-79768",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.0055,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-55"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-43951",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00545,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42535",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.00538,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-668"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33007",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00534,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-59797",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00515,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44631",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00504,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-124"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34032",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00494,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-125",
+       "CWE-170"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-73637",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00484,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-58415",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00482,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-552"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29170",
+      "verdict": "RANGE",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.00481,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-79"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-55753",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00481,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-46729",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00468,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-109163",
+      "verdict": "UNANALYSED",
+      "cvss": 5.9,
+      "severity": "MEDIUM",
+      "epss": 0.00468,
+      "kev": null,
+      "published": "2026-11-11",
+      "cwe": [
+       "CWE-121"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-59685",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00465,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56153",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00465,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63045",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00457,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42356",
+      "verdict": "RANGE",
+      "cvss": 3.7,
+      "severity": "LOW",
+      "epss": 0.0045,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-430"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33523",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00443,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-443"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63718",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00434,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34059",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00401,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-126"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33857",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.004,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-73636",
+      "verdict": "RANGE",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.00397,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-294"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44119",
+      "verdict": "RANGE",
+      "cvss": 5.5,
+      "severity": "MEDIUM",
+      "epss": 0.00177,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.49:*:*:*:*:*:*:*"
+     }
+    ]
+   }
+  },
+  {
+   "step": "3/4  a whole Server header",
+   "did": [
+    "paste a Server header"
+   ],
+   "at": 60.3,
+   "frame": "frames/03.webp",
+   "href": "https://scan0.offensiveadhd.com/#q=Server%3A%20Apache%2F2.4.41%20%28Ubuntu%29%20PHP%2F7.4.3&sort=-epss",
+   "count": "135 of 141 shown · 2 targets",
+   "msg": "141 records · 126 provable · 9 need eyes · 6 on another platform · 4 in KEV · NVD 2026-12-01 19:55 · 1075 unanalysed mentions skipped",
+   "verdicts": [
+    {
+     "v": "RANGE",
+     "label": "RANGE 125",
+     "on": true
+    },
+    {
+     "v": "ANY",
+     "label": "ANY 1",
+     "on": true
+    },
+    {
+     "v": "UNANALYSED",
+     "label": "UNANALYSED 9",
+     "on": true
+    },
+    {
+     "v": "ELSEWHERE",
+     "label": "ELSEWHERE 6",
+     "on": false
+    }
+   ],
+   "export": {
+    "tool": "SCAN 0.0",
+    "version": "0.3.0",
+    "generated": "2026-12-01T19:56:16.519Z",
+    "query": "Server: Apache/2.4.41 (Ubuntu) PHP/7.4.3",
+    "link": "https://scan0.offensiveadhd.com/#q=Server%3A%20Apache%2F2.4.41%20%28Ubuntu%29%20PHP%2F7.4.3&sort=-epss",
+    "mode": "fast",
+    "targets": [
+     "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*",
+     "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+    ],
+    "platforms": [
+     "ubuntu"
+    ],
+    "filters": {
+     "hidden": [
+      "PLATFORM",
+      "ELSEWHERE"
+     ],
+     "kevOnly": false,
+     "minSeverity": 0,
+     "minEpss": 0,
+     "text": null,
+     "query": []
+    },
+    "counts": {
+     "RANGE": 125,
+     "UNANALYSED": 9,
+     "ANY": 1
+    },
+    "sources": {
+     "nvd": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+     "epss": "https://api.first.org/data/v1/epss"
+    },
+    "rows": 135,
+    "results": [
+     {
+      "id": "CVE-2026-109619",
+      "verdict": "RANGE",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "epss": 0.99999,
+      "kev": "2026-10-26",
+      "published": "2026-10-21",
+      "cwe": [
+       "CWE-416",
+       "CWE-755",
+       "CWE-824",
+       "CWE-1325"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-109618",
+      "verdict": "RANGE",
+      "cvss": 9.2,
+      "severity": "CRITICAL",
+      "epss": 0.99999,
+      "kev": "2026-10-26",
+      "published": "2026-10-21",
+      "cwe": [
+       "CWE-416",
+       "CWE-755",
+       "CWE-824",
+       "CWE-1325"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-40438",
+      "verdict": "RANGE",
+      "cvss": 9,
+      "severity": "CRITICAL",
+      "epss": 0.99999,
+      "kev": "2021-12-01",
+      "published": "2021-09-16",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38475",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.99957,
+      "kev": "2025-05-01",
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-44790",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.96527,
+      "kev": null,
+      "published": "2021-12-20",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-11984",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.90439,
+      "kev": null,
+      "published": "2020-08-07",
+      "cwe": [
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-9490",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.88844,
+      "kev": null,
+      "published": "2020-08-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-27316",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.88755,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-25690",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.83968,
+      "kev": null,
+      "published": "2023-03-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-44224",
+      "verdict": "RANGE",
+      "cvss": 8.2,
+      "severity": "HIGH",
+      "epss": 0.82295,
+      "kev": null,
+      "published": "2021-12-20",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22719",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.69803,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-665"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38472",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.6947,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-26691",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.68289,
+      "kev": null,
+      "published": "2021-06-10",
+      "cwe": [
+       "CWE-122",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-26690",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.65067,
+      "kev": null,
+      "published": "2021-06-10",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-34798",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.64509,
+      "kev": null,
+      "published": "2021-09-16",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-36160",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.63721,
+      "kev": null,
+      "published": "2021-09-16",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2019-17567",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.59732,
+      "kev": null,
+      "published": "2021-06-10",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31626",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.58123,
+      "kev": null,
+      "published": "2022-06-16",
+      "cwe": [
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-1934",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.57433,
+      "kev": null,
+      "published": "2020-04-01",
+      "cwe": [
+       "CWE-908"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-11993",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.566,
+      "kev": null,
+      "published": "2020-08-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-1927",
+      "verdict": "RANGE",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.54991,
+      "kev": null,
+      "published": "2020-04-02",
+      "cwe": [
+       "CWE-601"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-35452",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.53471,
+      "kev": null,
+      "published": "2021-06-10",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-37436",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.52718,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-113",
+       "CWE-436"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-30641",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.51765,
+      "kev": null,
+      "published": "2021-06-10",
+      "cwe": [
+       "NVD-CWE-Other"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-23943",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.50174,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-190",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-13950",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.50023,
+      "kev": null,
+      "published": "2021-06-10",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31629",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.49569,
+      "kev": null,
+      "published": "2022-09-28",
+      "cwe": [
+       "CWE-20",
+       "CWE-1284"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-33193",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.46179,
+      "kev": null,
+      "published": "2021-08-16",
+      "cwe": [
+       "NVD-CWE-Other"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22721",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.41861,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38476",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.41611,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-829"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-39275",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.40697,
+      "kev": null,
+      "published": "2021-09-16",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-39573",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.35447,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-49975",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.31693,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-789",
+       "CWE-409"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-22720",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.28189,
+      "kev": null,
+      "published": "2022-03-14",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38473",
+      "verdict": "RANGE",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.25878,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-21707",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.25315,
+      "kev": null,
+      "published": "2021-11-29",
+      "cwe": [
+       "CWE-159"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-26377",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.21079,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2017-9120",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.07562,
+      "kev": null,
+      "published": "2018-08-02",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-37454",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.07413,
+      "kev": null,
+      "published": "2022-10-21",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2017-8923",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.07191,
+      "kev": null,
+      "published": "2017-05-12",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-106023",
+      "verdict": "UNANALYSED",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.07026,
+      "kev": null,
+      "published": "2026-11-11",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-29404",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.06554,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28615",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.06455,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2019-11048",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.06264,
+      "kev": null,
+      "published": "2020-05-20",
+      "cwe": [
+       "CWE-190",
+       "CWE-400"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-30556",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.05413,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-200"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-28614",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.05114,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-190",
+       "CWE-200"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7070",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.05029,
+      "kev": null,
+      "published": "2020-10-02",
+      "cwe": [
+       "CWE-20",
+       "CWE-565"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-53020",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.04947,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-401"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7065",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.04869,
+      "kev": null,
+      "published": "2020-04-01",
+      "cwe": [
+       "CWE-121",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7067",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.0443,
+      "kev": null,
+      "published": "2020-04-27",
+      "cwe": [
+       "CWE-125",
+       "CWE-196"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7064",
+      "verdict": "RANGE",
+      "cvss": 5.4,
+      "severity": "MEDIUM",
+      "epss": 0.04295,
+      "kev": null,
+      "published": "2020-04-01",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-38709",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.03914,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-1284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31625",
+      "verdict": "RANGE",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.0379,
+      "kev": null,
+      "published": "2022-06-16",
+      "cwe": [
+       "CWE-590",
+       "CWE-824",
+       "CWE-763"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2006-20001",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.03722,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31813",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.03543,
+      "kev": null,
+      "published": "2022-06-09",
+      "cwe": [
+       "CWE-348",
+       "CWE-345"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2007-3205",
+      "verdict": "ANY",
+      "cvss": 5,
+      "severity": "MEDIUM",
+      "epss": 0.03391,
+      "kev": null,
+      "published": "2007-06-13",
+      "cwe": [
+       "NVD-CWE-Other"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-21702",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.03191,
+      "kev": null,
+      "published": "2021-02-15",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-45802",
+      "verdict": "RANGE",
+      "cvss": 5.9,
+      "severity": "MEDIUM",
+      "epss": 0.03168,
+      "kev": null,
+      "published": "2023-10-23",
+      "cwe": [
+       "CWE-404"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38477",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.03153,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-31122",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.0304,
+      "kev": null,
+      "published": "2023-10-23",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-21708",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.03002,
+      "kev": null,
+      "published": "2022-02-27",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2017-9118",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.02954,
+      "kev": null,
+      "published": "2018-08-02",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7071",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.02937,
+      "kev": null,
+      "published": "2021-02-15",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-24795",
+      "verdict": "RANGE",
+      "cvss": 6.3,
+      "severity": "MEDIUM",
+      "epss": 0.02874,
+      "kev": null,
+      "published": "2024-04-04",
+      "cwe": [
+       "CWE-113",
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7066",
+      "verdict": "RANGE",
+      "cvss": 4.3,
+      "severity": "MEDIUM",
+      "epss": 0.02499,
+      "kev": null,
+      "published": "2020-04-01",
+      "cwe": [
+       "CWE-170"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-38474",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.02456,
+      "kev": null,
+      "published": "2024-07-01",
+      "cwe": [
+       "CWE-116"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2023-27522",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.02134,
+      "kev": null,
+      "published": "2023-03-07",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-21705",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.02091,
+      "kev": null,
+      "published": "2021-10-04",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-36760",
+      "verdict": "RANGE",
+      "cvss": 9,
+      "severity": "CRITICAL",
+      "epss": 0.02003,
+      "kev": null,
+      "published": "2023-01-17",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7069",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.01962,
+      "kev": null,
+      "published": "2020-10-02",
+      "cwe": [
+       "CWE-20",
+       "CWE-326"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-21704",
+      "verdict": "RANGE",
+      "cvss": 5.9,
+      "severity": "MEDIUM",
+      "epss": 0.01666,
+      "kev": null,
+      "published": "2021-10-04",
+      "cwe": [
+       "CWE-125",
+       "CWE-190",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2020-7068",
+      "verdict": "RANGE",
+      "cvss": 3.6,
+      "severity": "LOW",
+      "epss": 0.01596,
+      "kev": null,
+      "published": "2020-09-09",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-58098",
+      "verdict": "RANGE",
+      "cvss": 8.3,
+      "severity": "HIGH",
+      "epss": 0.01522,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-201"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31630",
+      "verdict": "RANGE",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "epss": 0.0152,
+      "kev": null,
+      "published": "2022-11-14",
+      "cwe": [
+       "CWE-131",
+       "CWE-190",
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2021-21703",
+      "verdict": "RANGE",
+      "cvss": 7,
+      "severity": "HIGH",
+      "epss": 0.01426,
+      "kev": null,
+      "published": "2021-10-25",
+      "cwe": [
+       "CWE-284",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-28780",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.01376,
+      "kev": null,
+      "published": "2026-05-05",
+      "cwe": [
+       "CWE-122",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-49630",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01348,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-617"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34355",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01161,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122",
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-136240",
+      "verdict": "UNANALYSED",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.01047,
+      "kev": null,
+      "published": "2026-11-26",
+      "cwe": [
+       "CWE-502"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-23048",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.01036,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42536",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.01024,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122",
+       "CWE-120"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-43204",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00909,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63292",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00883,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-121"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-59775",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00878,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-65082",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00863,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-150"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-42516",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00816,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2024-47252",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00792,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-150"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-24072",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00765,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-49812",
+      "verdict": "RANGE",
+      "cvss": 7.4,
+      "severity": "HIGH",
+      "epss": 0.00746,
+      "kev": null,
+      "published": "2025-07-10",
+      "cwe": [
+       "CWE-287"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44185",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00741,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-126",
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34356",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00708,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-122"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-66200",
+      "verdict": "RANGE",
+      "cvss": 5.4,
+      "severity": "MEDIUM",
+      "epss": 0.00695,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-288"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29167",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00688,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-109220",
+      "verdict": "UNANALYSED",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00651,
+      "kev": null,
+      "published": "2026-10-31",
+      "cwe": [
+       "CWE-502"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-57941",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00648,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-31628",
+      "verdict": "RANGE",
+      "cvss": 5.5,
+      "severity": "MEDIUM",
+      "epss": 0.00636,
+      "kev": null,
+      "published": "2022-09-28",
+      "cwe": [
+       "CWE-674",
+       "CWE-835"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56449",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00633,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29168",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00628,
+      "kev": null,
+      "published": "2026-05-05",
+      "cwe": [
+       "CWE-770"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-93546",
+      "verdict": "RANGE",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00621,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29169",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00617,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-48005",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00587,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-306"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44186",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00583,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-835"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33006",
+      "verdict": "RANGE",
+      "cvss": 4.8,
+      "severity": "MEDIUM",
+      "epss": 0.00579,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-208"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63686",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00571,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42528",
+      "verdict": "RANGE",
+      "cvss": 4.3,
+      "severity": "MEDIUM",
+      "epss": 0.00563,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-789"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56154",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00556,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-79768",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.0055,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-55"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-43951",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00545,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42535",
+      "verdict": "RANGE",
+      "cvss": 9.1,
+      "severity": "CRITICAL",
+      "epss": 0.00538,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-668"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33007",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00534,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-59797",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00515,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44631",
+      "verdict": "RANGE",
+      "cvss": 9.8,
+      "severity": "CRITICAL",
+      "epss": 0.00504,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-124"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34032",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00494,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-125",
+       "CWE-170"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-73637",
+      "verdict": "RANGE",
+      "cvss": 7.3,
+      "severity": "HIGH",
+      "epss": 0.00484,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-416"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-58415",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.00482,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-552"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-29170",
+      "verdict": "RANGE",
+      "cvss": 6.1,
+      "severity": "MEDIUM",
+      "epss": 0.00481,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-79"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2025-55753",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00481,
+      "kev": null,
+      "published": "2025-12-05",
+      "cwe": [
+       "CWE-190"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-46729",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00468,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-476"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-109163",
+      "verdict": "UNANALYSED",
+      "cvss": 5.9,
+      "severity": "MEDIUM",
+      "epss": 0.00468,
+      "kev": null,
+      "published": "2026-11-11",
+      "cwe": [
+       "CWE-121"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-59685",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00465,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-56153",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00465,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63045",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00457,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-284"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-42356",
+      "verdict": "RANGE",
+      "cvss": 3.7,
+      "severity": "LOW",
+      "epss": 0.0045,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-430"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33523",
+      "verdict": "RANGE",
+      "cvss": 6.5,
+      "severity": "MEDIUM",
+      "epss": 0.00443,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-443"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-63718",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00434,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-444"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-34059",
+      "verdict": "RANGE",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00401,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-126"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-33857",
+      "verdict": "RANGE",
+      "cvss": 5.3,
+      "severity": "MEDIUM",
+      "epss": 0.004,
+      "kev": null,
+      "published": "2026-05-04",
+      "cwe": [
+       "CWE-125"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-73636",
+      "verdict": "RANGE",
+      "cvss": 8.1,
+      "severity": "HIGH",
+      "epss": 0.00397,
+      "kev": null,
+      "published": "2026-10-01",
+      "cwe": [
+       "CWE-294"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-118089",
+      "verdict": "UNANALYSED",
+      "cvss": 7.2,
+      "severity": "HIGH",
+      "epss": 0.00379,
+      "kev": null,
+      "published": "2026-10-30",
+      "cwe": [
+       "CWE-502"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-94678",
+      "verdict": "UNANALYSED",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00372,
+      "kev": null,
+      "published": "2026-09-30",
+      "cwe": [
+       "CWE-502"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2022-4900",
+      "verdict": "RANGE",
+      "cvss": 5.5,
+      "severity": "MEDIUM",
+      "epss": 0.00367,
+      "kev": null,
+      "published": "2023-11-02",
+      "cwe": [
+       "CWE-119",
+       "CWE-787"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-96831",
+      "verdict": "UNANALYSED",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.00358,
+      "kev": null,
+      "published": "2026-09-30",
+      "cwe": [
+       "CWE-502"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-100370",
+      "verdict": "UNANALYSED",
+      "cvss": 4.7,
+      "severity": "MEDIUM",
+      "epss": 0.00274,
+      "kev": null,
+      "published": "2026-09-28",
+      "cwe": [
+       "CWE-20"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-82627",
+      "verdict": "UNANALYSED",
+      "cvss": 7.5,
+      "severity": "HIGH",
+      "epss": 0.00258,
+      "kev": null,
+      "published": "2026-10-08",
+      "cwe": [
+       "CWE-502"
+      ],
+      "target": "cpe:2.3:a:php:php:7.4.3:*:*:*:*:*:*:*"
+     },
+     {
+      "id": "CVE-2026-44119",
+      "verdict": "RANGE",
+      "cvss": 5.5,
+      "severity": "MEDIUM",
+      "epss": 0.00177,
+      "kev": null,
+      "published": "2026-06-08",
+      "cwe": [
+       "CWE-269"
+      ],
+      "target": "cpe:2.3:a:apache:http_server:2.4.41:*:*:*:*:*:*:*"
+     }
+    ]
+   }
+  },
+  {
+   "step": "4/4  search the NVD itself",
+   "did": [
+    "type kev:1 last:30d has:cvss4 sort:epss"
+   ],
+   "at": 69.2,
+   "frame": "frames/04.webp",
+   "href": "https://scan0.offensiveadhd.com/#q=kev%3A1%20last%3A30d%20has%3Acvss4%20sort%3Aepss",
+   "count": "8 of 31 shown",
+   "msg": "31 records · 31 in KEV · NVD 2026-12-01 19:56",
+   "verdicts": [
+    {
+     "v": "LOOKUP",
+     "label": "LOOKUP 31",
+     "on": true
+    }
+   ],
+   "export": {
+    "tool": "SCAN 0.0",
+    "version": "0.3.0",
+    "generated": "2026-12-01T19:56:25.406Z",
+    "query": "kev:1 last:30d has:cvss4 sort:epss",
+    "link": "https://scan0.offensiveadhd.com/#q=kev%3A1%20last%3A30d%20has%3Acvss4%20sort%3Aepss",
+    "mode": "fast",
+    "targets": [],
+    "platforms": [],
+    "filters": {
+     "hidden": [
+      "PLATFORM",
+      "ELSEWHERE"
+     ],
+     "kevOnly": false,
+     "minSeverity": 0,
+     "minEpss": 0,
+     "text": null,
+     "query": [
+      "kev:1",
+      "last:30d",
+      "has:cvss4"
+     ]
+    },
+    "counts": {
+     "LOOKUP": 8
+    },
+    "sources": {
+     "nvd": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+     "epss": "https://api.first.org/data/v1/epss"
+    },
+    "rows": 8,
+    "results": [
+     {
+      "id": "CVE-2026-116606",
+      "verdict": "LOOKUP",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "epss": 0.77091,
+      "kev": "2026-11-10",
+      "published": "2026-11-02",
+      "cwe": [
+       "CWE-288"
+      ],
+      "target": null
+     },
+     {
+      "id": "CVE-2026-129243",
+      "verdict": "LOOKUP",
+      "cvss": 8.8,
+      "severity": "HIGH",
+      "epss": 0.71195,
+      "kev": "2026-11-27",
+      "published": "2026-11-30",
+      "cwe": [
+       "CWE-863"
+      ],
+      "target": null
+     },
+     {
+      "id": "CVE-2026-111560",
+      "verdict": "LOOKUP",
+      "cvss": 8.6,
+      "severity": "HIGH",
+      "epss": 0.66465,
+      "kev": "2026-11-10",
+      "published": "2026-11-02",
+      "cwe": [
+       "CWE-78"
+      ],
+      "target": null
+     },
+     {
+      "id": "CVE-2026-115731",
+      "verdict": "LOOKUP",
+      "cvss": 9.4,
+      "severity": "CRITICAL",
+      "epss": 0.12579,
+      "kev": "2026-11-17",
+      "published": "2026-11-03",
+      "cwe": [
+       "CWE-94",
+       "CWE-502"
+      ],
+      "target": null
+     },
+     {
+      "id": "CVE-2026-131914",
+      "verdict": "LOOKUP",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "epss": 0.04238,
+      "kev": "2026-11-24",
+      "published": "2026-11-19",
+      "cwe": [
+       "CWE-502"
+      ],
+      "target": null
+     },
+     {
+      "id": "CVE-2026-134624",
+      "verdict": "LOOKUP",
+      "cvss": 9.3,
+      "severity": "CRITICAL",
+      "epss": 0.0186,
+      "kev": "2026-11-23",
+      "published": "2026-11-22",
+      "cwe": [
+       "CWE-918"
+      ],
+      "target": null
+     },
+     {
+      "id": "CVE-2026-125160",
+      "verdict": "LOOKUP",
+      "cvss": 6.3,
+      "severity": "MEDIUM",
+      "epss": 0.01119,
+      "kev": "2026-11-30",
+      "published": "2026-11-17",
+      "cwe": [
+       "CWE-209"
+      ],
+      "target": null
+     },
+     {
+      "id": "CVE-2026-132224",
+      "verdict": "LOOKUP",
+      "cvss": 7.1,
+      "severity": "HIGH",
+      "epss": 0.01055,
+      "kev": "2026-11-24",
+      "published": "2026-11-18",
+      "cwe": [
+       "CWE-642"
+      ],
+      "target": null
+     }
+    ]
+   }
+  }
+ ]
+}

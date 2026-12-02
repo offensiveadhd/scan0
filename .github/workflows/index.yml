@@ -1,0 +1,59 @@
+name: index
+# Builds the index of official programs that refuse requests from a web page, by reading each
+# program's own feed, and publishes it as the `data` branch: one commit, replaced each night,
+# so the repository's history does not grow. The page reads it unless "Live only" is on.
+# In a fork: enable Actions, run this once by hand, and point `endpoints.index` in catalog.js
+# at the fork's own `data` branch.
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+    inputs:
+      first:
+        description: 'Longer look-back windows, as on a first run'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: index
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+      WIDE: ${{ inputs.first && '--first' || '' }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 22
+      - name: The collector's own tests
+        run: node scripts/test-collect.js
+      - name: Yesterday's index, when there is one
+        run: |
+          remote="https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git ls-remote --exit-code --heads "$remote" data >/dev/null 2>&1; then
+            git clone --quiet --depth 1 --branch data "$remote" data
+            rm -rf data/.git
+          else
+            mkdir -p data
+            echo "WIDE=--first" >> "$GITHUB_ENV"
+          fi
+      - name: Read every official feed
+        run: node scripts/collect.js --out data $WIDE
+      - name: Publish as the data branch
+        run: |
+          test -s data/meta.json
+          cd data
+          printf '%s\n' '# SCAN 0.0 index' '' 'Built by `scripts/collect.js` from the feeds of official vulnerability programs.' 'Replaced on every run; do not edit. `meta.json` lists the sources and when each was read.' > README.md
+          git init --quiet --initial-branch=data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit --quiet -m "index $(date -u +%F)"
+          git push --quiet --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" data

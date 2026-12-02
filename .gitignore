@@ -1,0 +1,28 @@
+# Nothing to build. This is a single static file.
+# Keep the repo clean anyway.
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local scratch and per-machine agent folders
+.claude/
+.agents/
+scratch/
+tmp/
+*.tmp
+*.bak
+
+# Node, only if tooling ever lands here
+node_modules/
+dist/
+
+# The index the collector builds locally. The published one lives on the data branch.
+data/

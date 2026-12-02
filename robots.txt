@@ -1,0 +1,5 @@
+# SCAN 0.0 · one page, nothing to hide, nothing to crawl twice.
+User-agent: *
+Allow: /
+
+Sitemap: https://scan0.offensiveadhd.com/sitemap.xml

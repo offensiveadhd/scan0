@@ -1,0 +1,19 @@
+name: Idea or bug in the page
+description: Something the view, the query syntax, sharing or the export should do, or does wrongly.
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what you would like
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: A link that shows it
+      description: Share ▸ Copy the link to this view.
+  - type: input
+    id: where
+    attributes:
+      label: Browser and device
+      placeholder: Firefox 133 on Windows 11

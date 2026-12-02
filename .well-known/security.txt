@@ -1,0 +1,6 @@
+# SCAN 0.0 · https://scan0.offensiveadhd.com/
+Contact: https://github.com/offensiveadhd/scan0/security/advisories/new
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://scan0.offensiveadhd.com/.well-known/security.txt
+Policy: https://github.com/offensiveadhd/scan0/blob/main/SECURITY.md

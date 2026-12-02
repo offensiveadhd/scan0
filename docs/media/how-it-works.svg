@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-labelledby="wt wd">
+<title id="wt">How SCAN 0.0 works</title>
+<desc id="wd">Everything runs in your browser tab. You type a product and version, a Server header, CVE ids or a CPE. The parse splits product, version and update. The catalog maps about 250 products to every NVD vendor:product pair with zero requests, otherwise the NVD CPE dictionary is searched and ranked; the version is snapped to the dictionary spelling. It asks the NVD CVE API with cpeName and isVulnerable, paced at 5 requests per 30 seconds (50 with a key) and cached in IndexedDB. Then every configuration of every record is evaluated again locally with a documented version comparator and NISTIR 7696 tri-state matching. Verdicts: EXACT, RANGE and ANY are provable; COND, MAYBE and UNANALYSED need eyes; NVD and LOCAL mark a disagreement between the NVD matcher and the local one, kept, never dropped; PLATFORM is hidden behind a toggle. EPSS comes from FIRST, KEV and CVSS from the NVD record. The table shows the working and exports JSON, CSV, Markdown and a link; an opened row asks the official second opinions (CISA through the CVE Program, Red Hat, Ubuntu, Amazon Linux, AlmaLinux, GitHub) and reads the nightly index of the programs that refuse a browser. The page's Content Security Policy lets it connect to those hosts only; the host you are asking about is never contacted.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#D8DEE6}.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}.t{font-size:26px;font-weight:700;text-anchor:middle}.s{font-size:17.5px;fill:#8A94A2;text-anchor:middle}.k{font-size:15px;fill:#8A94A2;text-anchor:middle}.b{fill:#14181D;stroke:#2C333C;stroke-width:2}</style>
+<rect x="1" y="1" width="1278" height="638" rx="24" fill="#0B0D10" stroke="#ffffff" stroke-opacity=".1" stroke-width="2"/>
+<rect x="40" y="32" width="300" height="52" rx="12" fill="none" stroke="#2C333C" stroke-width="2" stroke-dasharray="5 6"/>
+<text class="m" x="190" y="55" font-size="16" text-anchor="middle" style="fill:#5A6068" text-decoration="line-through">the host you are asking about</text>
+<text x="190" y="75" font-size="14" text-anchor="middle" style="fill:#5A6068">never contacted</text>
+<rect x="440" y="32" width="290" height="52" rx="12" fill="#1A1F26" stroke="#2C333C" stroke-width="2"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#B8FF3C;#B8FF3C;#2C333C;#2C333C" keyTimes="0;0.25;0.255;0.3833;0.3883;1"/></rect>
+<text class="m" x="585" y="55" font-size="16" text-anchor="middle">services.nvd.nist.gov</text>
+<text x="585" y="75" font-size="14" text-anchor="middle" style="fill:#8A94A2">CVE API · CPE dictionary · KEV fields</text>
+<rect x="746" y="32" width="230" height="52" rx="12" fill="#1A1F26" stroke="#2C333C" stroke-width="2"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#B8FF3C;#B8FF3C;#2C333C;#2C333C" keyTimes="0;0.6667;0.6717;0.75;0.755;1"/></rect>
+<text class="m" x="861" y="55" font-size="16" text-anchor="middle">api.first.org</text>
+<text x="861" y="75" font-size="14" text-anchor="middle" style="fill:#8A94A2">EPSS, 100 ids per request</text>
+<rect x="992" y="32" width="264" height="52" rx="12" fill="#1A1F26" stroke="#2C333C" stroke-width="2"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#B8FF3C;#B8FF3C;#2C333C;#2C333C" keyTimes="0;0.775;0.78;0.9333;0.9383;1"/></rect>
+<text class="m" x="1124" y="55" font-size="16" text-anchor="middle">second opinions</text>
+<text x="1124" y="75" font-size="14" text-anchor="middle" style="fill:#8A94A2">CISA · vendors · distros · the index</text>
+<rect x="24" y="118" width="1232" height="442" rx="20" fill="none" stroke="#FF6B1A" stroke-opacity=".55" stroke-width="2" stroke-dasharray="8 8"/>
+<rect x="44" y="106" width="404" height="24" fill="#0B0D10"/>
+<text class="m" x="56" y="124" font-size="15" style="fill:#FF6B1A">your browser tab · one HTML file + catalog.js</text>
+<rect class="b" x="48" y="152" width="270" height="150" rx="16"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#FF6B1A;#FF6B1A;#2C333C;#2C333C" keyTimes="0;0.0167;0.0217;0.1167;0.1217;1"/></rect>
+<text class="t" x="183" y="198">Parse</text>
+<text class="s" x="183" y="232">name version, Server: header,</text>
+<text class="s" x="183" y="257">CVE ids, cpe:2.3, v:p:v</text>
+<text class="s" x="183" y="282">→ product · version · update</text>
+<path d="M318 227H350" fill="none" stroke="#4A525C" stroke-width="2.5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.1083;0.1133;0.1333;0.1383;1"/></path>
+<rect class="b" x="350" y="152" width="270" height="150" rx="16"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#FF6B1A;#FF6B1A;#2C333C;#2C333C" keyTimes="0;0.125;0.13;0.2417;0.2467;1"/></rect>
+<text class="t" x="485" y="198">Resolve</text>
+<text class="s" x="485" y="232">catalog.js: ~250 products,</text>
+<text class="s" x="485" y="257">0 requests; else the CPE</text>
+<text class="s" x="485" y="282">dictionary, ranked · snap</text>
+<path d="M620 227H652" fill="none" stroke="#4A525C" stroke-width="2.5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.2333;0.2383;0.2583;0.2633;1"/></path>
+<rect class="b" x="652" y="152" width="270" height="150" rx="16"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#FF6B1A;#FF6B1A;#2C333C;#2C333C" keyTimes="0;0.25;0.255;0.3833;0.3883;1"/></rect>
+<text class="t" x="787" y="198">Ask</text>
+<text class="s" x="787" y="232">NVD: cpeName + isVulnerable,</text>
+<text class="s" x="787" y="257">5 per 30 s (50 with a key),</text>
+<text class="s" x="787" y="282">queued · IndexedDB cache</text>
+<path d="M922 227H954" fill="none" stroke="#4A525C" stroke-width="2.5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.375;0.38;0.4;0.405;1"/></path>
+<rect class="b" x="954" y="152" width="278" height="150" rx="16"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#FF6B1A;#FF6B1A;#2C333C;#2C333C" keyTimes="0;0.3917;0.3967;0.5083;0.5133;1"/></rect>
+<text class="t" x="1093" y="198">Re-check</text>
+<text class="s" x="1093" y="232">every configuration, locally</text>
+<text class="s" x="1093" y="257">vcmp + NISTIR 7696</text>
+<text class="s" x="1093" y="282">tri-state; says why</text>
+<path d="M700 152V84" fill="none" stroke="#4A525C" stroke-width="2.5" stroke-dasharray="5 6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.25;0.255;0.3833;0.3883;1"/></path>
+<path d="M890 152V84" fill="none" stroke="#4A525C" stroke-width="2.5" stroke-dasharray="5 6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.6667;0.6717;0.75;0.755;1"/></path>
+<text class="k" x="1228" y="106" style="text-anchor:end;font-size:13.5px">CSP connect-src: the listed hosts, nothing else</text>
+<path d="M181 529V551H1244V84" fill="none" stroke="#4A525C" stroke-width="2.5" stroke-dasharray="5 6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.775;0.78;0.9333;0.9383;1"/></path>
+<path d="M1093 302V366" fill="none" stroke="#4A525C" stroke-width="2.5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.5;0.505;0.525;0.53;1"/></path>
+<rect class="b" x="648" y="366" width="584" height="176" rx="16"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#FF6B1A;#FF6B1A;#2C333C;#2C333C" keyTimes="0;0.5167;0.5217;0.6667;0.6717;1"/></rect>
+<text class="t" x="676" y="410" style="text-anchor:start">Verdicts</text>
+<text x="800" y="409" font-size="15" style="fill:#5A6068">labelled, never deleted</text>
+<text x="676" y="447" font-size="16" style="fill:#8A94A2">provable</text>
+<rect x="792" y="427" width="69" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#B8FF3C;#B8FF3C;#5A6068;#5A6068" keyTimes="0;0.5417;0.5467;0.825;0.83;1"/></rect><text class="m" x="826.5" y="447" font-size="15" font-weight="700" text-anchor="middle" style="fill:#B8FF3C">EXACT</text>
+<rect x="871" y="427" width="69" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#B8FF3C;#B8FF3C;#5A6068;#5A6068" keyTimes="0;0.5417;0.5467;0.825;0.83;1"/></rect><text class="m" x="905.5" y="447" font-size="15" font-weight="700" text-anchor="middle" style="fill:#B8FF3C">RANGE</text>
+<rect x="950" y="427" width="48.6" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#B8FF3C;#B8FF3C;#5A6068;#5A6068" keyTimes="0;0.5417;0.5467;0.825;0.83;1"/></rect><text class="m" x="974.3" y="447" font-size="15" font-weight="700" text-anchor="middle" style="fill:#B8FF3C">ANY</text>
+<text x="676" y="474" font-size="16" style="fill:#8A94A2">need eyes</text>
+<rect x="792" y="454" width="58.8" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#E8B34B;#E8B34B;#5A6068;#5A6068" keyTimes="0;0.575;0.58;0.825;0.83;1"/></rect><text class="m" x="821.4" y="474" font-size="15" font-weight="700" text-anchor="middle" style="fill:#E8B34B">COND</text>
+<rect x="860.8" y="454" width="69" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#E8B34B;#E8B34B;#5A6068;#5A6068" keyTimes="0;0.575;0.58;0.825;0.83;1"/></rect><text class="m" x="895.3" y="474" font-size="15" font-weight="700" text-anchor="middle" style="fill:#E8B34B">MAYBE</text>
+<rect x="939.8" y="454" width="120" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#E8B34B;#E8B34B;#5A6068;#5A6068" keyTimes="0;0.575;0.58;0.825;0.83;1"/></rect><text class="m" x="999.8" y="474" font-size="15" font-weight="700" text-anchor="middle" style="fill:#E8B34B">UNANALYSED</text>
+<text x="676" y="501" font-size="16" style="fill:#8A94A2">disagree</text>
+<rect x="792" y="481" width="48.6" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#FF6B1A;#FF6B1A;#5A6068;#5A6068" keyTimes="0;0.6083;0.6133;0.825;0.83;1"/></rect><text class="m" x="816.3" y="501" font-size="15" font-weight="700" text-anchor="middle" style="fill:#FF6B1A">NVD</text>
+<rect x="850.6" y="481" width="69" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#FF6B1A;#FF6B1A;#5A6068;#5A6068" keyTimes="0;0.6083;0.6133;0.825;0.83;1"/></rect><text class="m" x="885.1" y="501" font-size="15" font-weight="700" text-anchor="middle" style="fill:#FF6B1A">LOCAL</text>
+<text x="676" y="528" font-size="16" style="fill:#8A94A2">hidden</text>
+<rect x="792" y="508" width="99.6" height="28" rx="6" fill="#0B0D10" stroke="#5A6068" stroke-width="1.6"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#5A6068;#5A6068;#E5484D;#E5484D;#5A6068;#5A6068" keyTimes="0;0.6417;0.6467;0.825;0.83;1"/></rect><text class="m" x="841.8" y="528" font-size="15" font-weight="700" text-anchor="middle" style="fill:#E5484D" text-decoration="line-through">PLATFORM</text>
+<text x="1032" y="524" font-size="13.5" style="fill:#5A6068">a toggle shows PLATFORM</text>
+<path d="M648 454H616" fill="none" stroke="#4A525C" stroke-width="2.5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.6583;0.6633;0.6833;0.6883;1"/></path>
+<rect class="b" x="346" y="379" width="270" height="150" rx="16"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#FF6B1A;#FF6B1A;#2C333C;#2C333C" keyTimes="0;0.6667;0.6717;0.7667;0.7717;1"/></rect>
+<text class="t" x="481" y="425">Score</text>
+<text class="s" x="481" y="459">EPSS from FIRST,</text>
+<text class="s" x="481" y="484">KEV and CVSS from</text>
+<text class="s" x="481" y="509">the NVD record</text>
+<path d="M346 454H316" fill="none" stroke="#4A525C" stroke-width="2.5"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#4A525C;#4A525C;#FF6B1A;#FF6B1A;#4A525C;#4A525C" keyTimes="0;0.7583;0.7633;0.7833;0.7883;1"/></path>
+<rect class="b" x="46" y="379" width="270" height="150" rx="16"><animate attributeName="stroke" dur="12s" repeatCount="indefinite" values="#2C333C;#2C333C;#FF6B1A;#FF6B1A;#2C333C;#2C333C" keyTimes="0;0.775;0.78;0.9333;0.9383;1"/></rect>
+<text class="t" x="181" y="425">Show the working</text>
+<text class="s" x="181" y="459">sortable table, the match,</text>
+<text class="s" x="181" y="484">references, second opinions,</text>
+<text class="s" x="181" y="509">JSON, CSV, Markdown, a link</text>
+<text class="k" x="640" y="600" style="font-size:16px;fill:#5A6068">Every live request leaves your browser for the issuer itself. Programs that refuse a browser are read</text>
+<text class="k" x="640" y="624" style="font-size:16px;fill:#5A6068">nightly into an index, shown as prebuilt. Live only skips it.</text>
+</svg>

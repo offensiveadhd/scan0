@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.webp binary
+# the session picture embeds its screenshots as base64; a text diff of it says nothing
+docs/media/session.svg -diff
+*.woff2 binary
+*.png binary
+*.ico binary
