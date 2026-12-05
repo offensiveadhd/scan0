@@ -1,0 +1,13 @@
+{
+"CVE-2007-6203":[{"s":"suse","id":"CVE-2007-6203","u":"https://www.suse.com/security/cve/CVE-2007-6203.html","d":"2026-11-25","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2007-6208":[{"s":"freebsd","id":"a59afa47-c930","u":"https://vuxml.freebsd.org/freebsd/a59afa47-c930-11dc-810c-0016179b2dd5.html","d":"2008-02-12","t":"claws-mail -- insecure temporary file creation","f":[["claws-mail","3.1.0"]]}],
+"CVE-2007-6209":[{"s":"suse","id":"CVE-2007-6209","u":"https://www.suse.com/security/cve/CVE-2007-6209.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2007-6227":[{"s":"freebsd","id":"30f5ca1d-a90b","u":"https://vuxml.freebsd.org/freebsd/30f5ca1d-a90b-11dc-bf13-0211060005df.html","d":"2007-12-14","t":"qemu -- Translation Block Local Denial of Service Vulnerability","f":[["qemu","0.9.0_4"]]}],
+"CVE-2007-6239":[{"s":"freebsd","id":"6eb580d7-a29c","u":"https://vuxml.freebsd.org/freebsd/6eb580d7-a29c-11dc-8919-001c2514716c.html","d":"2007-12-07","t":"Squid -- Denial of Service Vulnerability","f":[["squid","2.6.16_1"]]}],
+"CVE-2007-6242":[{"s":"freebsd","id":"562cf6c4-b9f1","u":"https://vuxml.freebsd.org/freebsd/562cf6c4-b9f1-11dc-a302-000102cc8983.html","d":"2008-01-03","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r115"]]}],
+"CVE-2007-6243":[{"s":"freebsd","id":"562cf6c4-b9f1","u":"https://vuxml.freebsd.org/freebsd/562cf6c4-b9f1-11dc-a302-000102cc8983.html","d":"2008-01-03","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r115"]]},{"s":"freebsd","id":"78f456fd-9c87","u":"https://vuxml.freebsd.org/freebsd/78f456fd-9c87-11dd-a55e-00163e000016.html","d":"2008-10-17","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin",""]]}],
+"CVE-2007-6244":[{"s":"freebsd","id":"562cf6c4-b9f1","u":"https://vuxml.freebsd.org/freebsd/562cf6c4-b9f1-11dc-a302-000102cc8983.html","d":"2008-01-03","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r115"]]}],
+"CVE-2007-6245":[{"s":"freebsd","id":"562cf6c4-b9f1","u":"https://vuxml.freebsd.org/freebsd/562cf6c4-b9f1-11dc-a302-000102cc8983.html","d":"2008-01-03","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r115"]]}],
+"CVE-2007-6246":[{"s":"freebsd","id":"562cf6c4-b9f1","u":"https://vuxml.freebsd.org/freebsd/562cf6c4-b9f1-11dc-a302-000102cc8983.html","d":"2008-01-03","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r115"]]}],
+"CVE-2007-6299":[{"s":"freebsd","id":"fa708908-a8c7","u":"https://vuxml.freebsd.org/freebsd/fa708908-a8c7-11dc-b41d-000fb5066b20.html","d":"2007-12-12","t":"drupal -- SQL injection vulnerability","f":[["drupal5","5.4"],["drupal4","4.7.9"]]}]
+}

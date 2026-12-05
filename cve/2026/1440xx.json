@@ -1,0 +1,16 @@
+{
+"CVE-2026-144003":[{"s":"euvd","id":"EUVD-2026-144067","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144067","d":"2026-12-04","c":6.5}],
+"CVE-2026-144004":[{"s":"euvd","id":"EUVD-2026-144070","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144070","d":"2026-12-04","c":6.5}],
+"CVE-2026-144022":[{"s":"euvd","id":"EUVD-2026-144097","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144097","d":"2026-12-04","c":5.3}],
+"CVE-2026-144032":[{"s":"euvd","id":"EUVD-2026-144194","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144194","d":"2026-12-04","c":6.5}],
+"CVE-2026-144033":[{"s":"euvd","id":"EUVD-2026-144193","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144193","d":"2026-12-04","c":5.4}],
+"CVE-2026-144034":[{"s":"euvd","id":"EUVD-2026-144197","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144197","d":"2026-12-04","c":5.3}],
+"CVE-2026-144035":[{"s":"euvd","id":"EUVD-2026-145199","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145199","d":"2026-12-05","c":6.5}],
+"CVE-2026-144037":[{"s":"euvd","id":"EUVD-2026-144195","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144195","d":"2026-12-04","c":6.5}],
+"CVE-2026-144038":[{"s":"euvd","id":"EUVD-2026-144196","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144196","d":"2026-12-04","c":5.3}],
+"CVE-2026-144040":[{"s":"euvd","id":"EUVD-2026-144192","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144192","d":"2026-12-04","c":5.3}],
+"CVE-2026-144050":[{"s":"euvd","id":"EUVD-2026-145198","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145198","d":"2026-12-05","c":5.3}],
+"CVE-2026-144052":[{"s":"euvd","id":"EUVD-2026-145177","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145177","d":"2026-12-05","c":5.3}],
+"CVE-2026-144055":[{"s":"euvd","id":"EUVD-2026-145178","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145178","d":"2026-12-05","c":5.3}],
+"CVE-2026-144057":[{"s":"euvd","id":"EUVD-2026-145179","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145179","d":"2026-12-05","c":6.5}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2003-0686":[{"s":"freebsd","id":"2bcd2d24-24ca","u":"https://vuxml.freebsd.org/freebsd/2bcd2d24-24ca-11d8-82e5-0020ed76ef5a.html","d":"2003-10-25","t":"Buffer overflow in pam_smb password handling","f":[["pam_smb","1.9.9_3"]]}]
+}

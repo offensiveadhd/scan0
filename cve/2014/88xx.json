@@ -1,0 +1,6 @@
+{
+"CVE-2014-8866":[{"s":"xen","id":"XSA-111","u":"https://xenbits.xen.org/xsa/advisory-111.html","d":"2014-11-27","t":"Excessive checking in compatibility mode hypercall argument translation"}],
+"CVE-2014-8867":[{"s":"xen","id":"XSA-112","u":"https://xenbits.xen.org/xsa/advisory-112.html","d":"2014-11-27","t":"Insufficient bounding of \"REP MOVS\" to MMIO emulated inside the hypervisor"}],
+"CVE-2014-8878":[{"s":"mageia","id":"MGASA-2015-0315","u":"https://advisories.mageia.org/MGASA-2015-0315.html","d":"2015-08-17","t":"Updated kdepim package fixes security vulnerability","f":[["kdepim4","4.12.5-1.1.mga4"]]}],
+"CVE-2014-8891":[{"s":"suse","id":"CVE-2014-8891","u":"https://www.suse.com/security/cve/CVE-2014-8891.html","d":"2026-11-29","v":"moderate","f":[["SUSE Enterprise Storage 6","java-1_8_0-ibm-1.8.0_sr5.30-3.16.2"],["SUSE Enterprise Storage 7.1","java-1_8_0-ibm-1.8.0_sr6.25-3.50.1"],["SUSE Enterprise Storage 7","java-1_8_0-ibm-1.8.0_sr6.5-3.33.2"],["SUSE Linux Enterprise Desktop 11 SP3","java-1_6_0-ibm-1.6.0_sr16.3-0.4.1"],["SUSE Linux Enterprise Desktop 11 SP4","java-1_7_1-ibm-devel-1.7.1_sr3.0-1.1"],["SUSE Linux Enterprise Desktop 12 SP1","java-1_7_1-ibm-devel-1.7.1_sr3.10-14.1"]],"x":{"status":"partly fixed"}}]
+}

@@ -1,0 +1,10 @@
+{
+"CVE-2011-1675":[{"s":"suse","id":"CVE-2011-1675","u":"https://www.suse.com/security/cve/CVE-2011-1675.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2011-1678":[{"s":"echo","id":"ECHO-df75-4cfc-459b","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["samba","2:3.4.7~dfsg-2"]]}],
+"CVE-2011-1685":[{"s":"freebsd","id":"bf171509-68dd","u":"https://vuxml.freebsd.org/freebsd/bf171509-68dd-11e0-afe6-0003ba02bf30.html","d":"2011-04-17","t":"rt -- multiple vulnerabilities","f":[["rt36","3.6.11"],["rt38","3.8.10"]]}],
+"CVE-2011-1686":[{"s":"freebsd","id":"bf171509-68dd","u":"https://vuxml.freebsd.org/freebsd/bf171509-68dd-11e0-afe6-0003ba02bf30.html","d":"2011-04-17","t":"rt -- multiple vulnerabilities","f":[["rt36","3.6.11"],["rt38","3.8.10"]]}],
+"CVE-2011-1687":[{"s":"freebsd","id":"bf171509-68dd","u":"https://vuxml.freebsd.org/freebsd/bf171509-68dd-11e0-afe6-0003ba02bf30.html","d":"2011-04-17","t":"rt -- multiple vulnerabilities","f":[["rt36","3.6.11"],["rt38","3.8.10"]]}],
+"CVE-2011-1688":[{"s":"freebsd","id":"bf171509-68dd","u":"https://vuxml.freebsd.org/freebsd/bf171509-68dd-11e0-afe6-0003ba02bf30.html","d":"2011-04-17","t":"rt -- multiple vulnerabilities","f":[["rt36","3.6.11"],["rt38","3.8.10"]]}],
+"CVE-2011-1689":[{"s":"freebsd","id":"bf171509-68dd","u":"https://vuxml.freebsd.org/freebsd/bf171509-68dd-11e0-afe6-0003ba02bf30.html","d":"2011-04-17","t":"rt -- multiple vulnerabilities","f":[["rt36","3.6.11"],["rt38","3.8.10"]]}],
+"CVE-2011-1690":[{"s":"freebsd","id":"bf171509-68dd","u":"https://vuxml.freebsd.org/freebsd/bf171509-68dd-11e0-afe6-0003ba02bf30.html","d":"2011-04-17","t":"rt -- multiple vulnerabilities","f":[["rt36","3.6.11"],["rt38","3.8.10"]]}]
+}

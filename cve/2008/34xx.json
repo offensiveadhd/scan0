@@ -1,0 +1,4 @@
+{
+"CVE-2008-3432":[{"s":"freebsd","id":"f866d2af-bbba","u":"https://vuxml.freebsd.org/freebsd/f866d2af-bbba-11df-8a8d-0008743bf21a.html","d":"2010-09-09","t":"vim6 -- heap-based overflow while parsing shell metacharacters","f":[["vim6","6.3.62"]]}],
+"CVE-2008-3459":[{"s":"freebsd","id":"c61ca9cb-64c3","u":"https://vuxml.freebsd.org/freebsd/c61ca9cb-64c3-11dd-954d-006097bcc5f4.html","d":"2008-08-07","t":"openvpn-devel -- arbitrary code execution","f":[["openvpn-devel","2.1.r9"]]}]
+}

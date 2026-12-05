@@ -1,0 +1,8 @@
+{
+"CVE-2026-24905":[{"s":"go","id":"GO-2026-5211","u":"https://pkg.go.dev/vuln/GO-2026-5211","d":"2026-06-25","t":"Inspektor Gadget: Command Injection via malicious buildOptions manipulation in github.com/inspektor-gadget/inspektor-gadget","f":[["github.com/inspektor-gadget/inspektor-gadget","0.51.1"]]}],
+"CVE-2026-24906":[{"s":"packagist","id":"PKSA-44b4-zdw9-q1j5","u":"https://github.com/advisories/GHSA-6qmh-j78v-ffp7","d":"2026-04-14","t":"october/system: October CMS has Stored XSS in Backend Editor Markup Classes"}],
+"CVE-2026-24907":[{"s":"packagist","id":"PKSA-57nm-kh7g-ddrg","u":"https://github.com/advisories/GHSA-j4j5-9x6g-rgxc","d":"2026-04-14","t":"october/system: October CMS has Stored XSS in Event Log Mail Preview"}],
+"CVE-2026-24911":[{"s":"bsi","id":"WID-SEC-2026-2771","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2771","d":"2026-08-31","v":"high","t":"Intel PROSet Wireless WiFi Software: Mehrere Schwachstellen"}],
+"CVE-2026-24912":[{"s":"cisa-ics","id":"ICSA-26-062-07","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-062-07","d":"2026-03-03","t":"ePower epower.ie"}],
+"CVE-2026-24913":[{"s":"jvn","id":"JVNDB-2026-000052","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000052.html","d":"2026-04-08","v":"high","c":8.8,"t":"Multiple vulnerabilities in MATCHA series"}]
+}

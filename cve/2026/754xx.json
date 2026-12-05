@@ -1,0 +1,16 @@
+{
+"CVE-2026-75466":[{"s":"echo","id":"ECHO-aa1e-733e-c387","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["libjpeg-turbo","1:2.1.5-4+e1"]]}],
+"CVE-2026-75484":[{"s":"erlang","id":"EEF-CVE-2026-75484","u":"https://cna.erlef.org/cves/CVE-2026-75484.html","d":"2026-11-25","t":"HTTP/2 header field values containing CR, LF or NUL are passed to the application unvalidated in Bandit","f":[["bandit","1.12.5"],["package",""]]}],
+"CVE-2026-75487":[{"s":"euvd","id":"EUVD-2026-125269","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125269","d":"2026-11-18","c":8.6}],
+"CVE-2026-75488":[{"s":"euvd","id":"EUVD-2026-125268","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125268","d":"2026-11-17","c":8.2}],
+"CVE-2026-75489":[{"s":"euvd","id":"EUVD-2026-125267","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125267","d":"2026-11-17","c":6.1}],
+"CVE-2026-75490":[{"s":"euvd","id":"EUVD-2026-125266","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125266","d":"2026-11-17","c":7.7}],
+"CVE-2026-75491":[{"s":"euvd","id":"EUVD-2026-125265","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125265","d":"2026-11-18","c":9.2}],
+"CVE-2026-75492":[{"s":"euvd","id":"EUVD-2026-125264","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125264","d":"2026-11-17","c":8.7}],
+"CVE-2026-75493":[{"s":"euvd","id":"EUVD-2026-125263","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125263","d":"2026-11-17","c":8.2}],
+"CVE-2026-75494":[{"s":"euvd","id":"EUVD-2026-125262","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125262","d":"2026-11-17","c":8.3}],
+"CVE-2026-75495":[{"s":"euvd","id":"EUVD-2026-125261","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125261","d":"2026-11-18","c":9.2}],
+"CVE-2026-75496":[{"s":"cisa-va","id":"VA-26-237-01","d":"2026-08-25","t":"Webkul QloApps multiple vulnerabilities"}],
+"CVE-2026-75497":[{"s":"cisa-va","id":"VA-26-237-01","d":"2026-08-25","t":"Webkul QloApps multiple vulnerabilities"}],
+"CVE-2026-75498":[{"s":"cisa-va","id":"VA-26-237-01","d":"2026-08-25","t":"Webkul QloApps multiple vulnerabilities"}]
+}

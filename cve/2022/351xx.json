@@ -1,0 +1,4 @@
+{
+"CVE-2022-35133":[{"s":"mageia","id":"MGASA-2024-0074","u":"https://advisories.mageia.org/MGASA-2024-0074.html","d":"2024-03-20","t":"Updated cherrytree packages fix security vulnerability","f":[["cherrytree","1.0.4-1.mga9"]]}],
+"CVE-2022-35174":[{"s":"packagist","id":"PKSA-tczd-5jkx-4xcv","u":"https://github.com/advisories/GHSA-4m2g-668v-jwjx","d":"2022-08-19","t":"getkirby/starterkit: Cross site scripting in getkirby/starterkit"}]
+}

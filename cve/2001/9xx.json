@@ -1,0 +1,4 @@
+{
+"CVE-2001-0901":[{"s":"docker-dhi","id":"DHI-7zvo-3gtt-4jiu-3v4y","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-7zvo-3gtt-4jiu-3v4y.json","d":"2026-11-23","t":"Hypermail allows remote attackers to execute arbitrary commands on a server supporting SSI via an attachment with a…","f":[["hypermail",""]]}],
+"CVE-2001-0910":[{"s":"freebsd","id":"d177d9f9-e317","u":"https://vuxml.freebsd.org/freebsd/d177d9f9-e317-11d9-8088-00123f0f7307.html","d":"2005-07-08","t":"nwclient -- multiple vulnerabilities","f":[["nwclient",""]]}]
+}

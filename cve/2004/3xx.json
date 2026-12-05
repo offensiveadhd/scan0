@@ -1,0 +1,14 @@
+{
+"CVE-2004-0353":[{"s":"freebsd","id":"8471bb85-6fb0","u":"https://vuxml.freebsd.org/freebsd/8471bb85-6fb0-11d8-873f-0020ed76ef5a.html","d":"2004-03-29","t":"GNU Anubis buffer overflows and format string vulnerabilities","f":[["anubis",""]]}],
+"CVE-2004-0354":[{"s":"freebsd","id":"8471bb85-6fb0","u":"https://vuxml.freebsd.org/freebsd/8471bb85-6fb0-11d8-873f-0020ed76ef5a.html","d":"2004-03-29","t":"GNU Anubis buffer overflows and format string vulnerabilities","f":[["anubis",""]]}],
+"CVE-2004-0365":[{"s":"freebsd","id":"cdf18ed9-7f4a","u":"https://vuxml.freebsd.org/freebsd/cdf18ed9-7f4a-11d8-9645-0020ed76ef5a.html","d":"2004-07-11","t":"multiple vulnerabilities in ethereal","f":[["ethereal","0.10.3"]]}],
+"CVE-2004-0367":[{"s":"freebsd","id":"cdf18ed9-7f4a","u":"https://vuxml.freebsd.org/freebsd/cdf18ed9-7f4a-11d8-9645-0020ed76ef5a.html","d":"2004-07-11","t":"multiple vulnerabilities in ethereal","f":[["ethereal","0.10.3"]]}],
+"CVE-2004-0370":[{"s":"freebsd","id":"2c6acefd-8194","u":"https://vuxml.freebsd.org/freebsd/2c6acefd-8194-11d8-9645-0020ed76ef5a.html","d":"2004-05-05","t":"setsockopt(2) IPv6 sockets input validation error","f":[["FreeBSD","5.2.1_4"]]}],
+"CVE-2004-0371":[{"s":"freebsd","id":"bfb36941-84fa","u":"https://vuxml.freebsd.org/freebsd/bfb36941-84fa-11d8-a41f-0020ed76ef5a.html","d":"2004-05-05","t":"Incorrect cross-realm trust handling in Heimdal","f":[["heimdal","0.6.1"],["FreeBSD","5.2_6"]]}],
+"CVE-2004-0376":[{"s":"freebsd","id":"290d81b9-80f1","u":"https://vuxml.freebsd.org/freebsd/290d81b9-80f1-11d8-9645-0020ed76ef5a.html","d":"2004-04-05","t":"oftpd denial-of-service vulnerability (PORT command)","f":[["oftpd","0.3.7"]]}],
+"CVE-2004-0381":[{"s":"freebsd","id":"2e129846-8fbb","u":"https://vuxml.freebsd.org/freebsd/2e129846-8fbb-11d8-8b29-0020ed76ef5a.html","d":"2004-05-21","t":"MySQL insecure temporary file creation (mysqlbug)","f":[["mysql-client","4.0.20"]]}],
+"CVE-2004-0392":[{"s":"freebsd","id":"40fcf20f-8891","u":"https://vuxml.freebsd.org/freebsd/40fcf20f-8891-11d8-90d1-0020ed76ef5a.html","d":"2004-04-14","t":"racoon remote denial of service vulnerability (IKE Generic Payload Header)","f":[["racoon","20040407b"]]}],
+"CVE-2004-0396":[{"s":"freebsd","id":"f93be979-a992","u":"https://vuxml.freebsd.org/freebsd/f93be979-a992-11d8-aecc-000d610a3b12.html","d":"2004-05-19","t":"cvs pserver remote heap buffer overflow","f":[["FreeBSD","5.2_7"]]}],
+"CVE-2004-0397":[{"s":"freebsd","id":"5d36ef32-a9cf","u":"https://vuxml.freebsd.org/freebsd/5d36ef32-a9cf-11d8-9c6d-0020ed76ef5a.html","d":"2004-05-19","t":"subversion date parsing vulnerability","f":[["subversion","1.0.2_1"]]}],
+"CVE-2004-0398":[{"s":"freebsd","id":"8d075001-a9ce","u":"https://vuxml.freebsd.org/freebsd/8d075001-a9ce-11d8-9c6d-0020ed76ef5a.html","d":"2004-06-25","t":"neon date parsing vulnerability","f":[["neon","0.24.5_1"],["sitecopy",""]]}]
+}

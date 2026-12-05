@@ -1,0 +1,11 @@
+{
+"CVE-2007-5540":[{"s":"freebsd","id":"44224e08-8306","u":"https://vuxml.freebsd.org/freebsd/44224e08-8306-11dc-9283-0016179b2dd5.html","d":"2007-10-25","t":"opera -- multiple vulnerabilities","f":[["opera","9.24"]]}],
+"CVE-2007-5541":[{"s":"freebsd","id":"44224e08-8306","u":"https://vuxml.freebsd.org/freebsd/44224e08-8306-11dc-9283-0016179b2dd5.html","d":"2007-10-25","t":"opera -- multiple vulnerabilities","f":[["opera","9.24"]]}],
+"CVE-2007-5577":[{"s":"freebsd","id":"4872d9a7-4128","u":"https://vuxml.freebsd.org/freebsd/4872d9a7-4128-11dc-bdb0-0016179b2dd5.html","d":"2010-05-12","t":"joomla -- multiple vulnerabilities","f":[["joomla","1.0.13"]]}],
+"CVE-2007-5589":[{"s":"freebsd","id":"498a8731-7cfc","u":"https://vuxml.freebsd.org/freebsd/498a8731-7cfc-11dc-96e6-0012f06707f0.html","d":"2010-05-12","t":"phpmyadmin -- cross-site scripting vulnerability","f":[["phpMyAdmin","2.11.1.2"]]}],
+"CVE-2007-5593":[{"s":"freebsd","id":"9c00d446-8208","u":"https://vuxml.freebsd.org/freebsd/9c00d446-8208-11dc-9283-0016179b2dd5.html","d":"2007-10-24","t":"drupal --- multiple vulnerabilities","f":[["drupal4","4.7.8"],["drupal5","5.3"]]}],
+"CVE-2007-5594":[{"s":"freebsd","id":"9c00d446-8208","u":"https://vuxml.freebsd.org/freebsd/9c00d446-8208-11dc-9283-0016179b2dd5.html","d":"2007-10-24","t":"drupal --- multiple vulnerabilities","f":[["drupal4","4.7.8"],["drupal5","5.3"]]}],
+"CVE-2007-5595":[{"s":"freebsd","id":"9c00d446-8208","u":"https://vuxml.freebsd.org/freebsd/9c00d446-8208-11dc-9283-0016179b2dd5.html","d":"2007-10-24","t":"drupal --- multiple vulnerabilities","f":[["drupal4","4.7.8"],["drupal5","5.3"]]}],
+"CVE-2007-5596":[{"s":"freebsd","id":"9c00d446-8208","u":"https://vuxml.freebsd.org/freebsd/9c00d446-8208-11dc-9283-0016179b2dd5.html","d":"2007-10-24","t":"drupal --- multiple vulnerabilities","f":[["drupal4","4.7.8"],["drupal5","5.3"]]}],
+"CVE-2007-5597":[{"s":"freebsd","id":"9c00d446-8208","u":"https://vuxml.freebsd.org/freebsd/9c00d446-8208-11dc-9283-0016179b2dd5.html","d":"2007-10-24","t":"drupal --- multiple vulnerabilities","f":[["drupal4","4.7.8"],["drupal5","5.3"]]}]
+}

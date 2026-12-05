@@ -1,0 +1,5 @@
+{
+"CVE-2020-18971":[{"s":"arch","id":"AVG-1427","u":"https://security.archlinux.org/AVG-1427","v":"medium","f":[["podofo",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-18972":[{"s":"arch","id":"AVG-1427","u":"https://security.archlinux.org/AVG-1427","v":"medium","f":[["podofo",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-18974":[{"s":"arch","id":"AVG-2325","u":"https://security.archlinux.org/AVG-2325","v":"low","f":[["nasm",""]],"x":{"status":"Vulnerable"}},{"s":"julia","id":"JLSEC-2026-199","u":"https://github.com/JuliaLang/SecurityAdvisories.jl/blob/generated/osv/2026/JLSEC-2026-199.json","d":"2026-07-17","f":[["NASM_jll","2.16.1+0"]]}]
+}

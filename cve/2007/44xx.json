@@ -1,0 +1,5 @@
+{
+"CVE-2007-4460":[{"s":"freebsd","id":"15ec9123-7061","u":"https://vuxml.freebsd.org/freebsd/15ec9123-7061-11dc-b372-001921ab2fa4.html","d":"2007-10-01","t":"id3lib -- insecure temporary file creation","f":[["id3lib","3.8.3_4"]]}],
+"CVE-2007-4465":[{"s":"suse","id":"CVE-2007-4465","u":"https://www.suse.com/security/cve/CVE-2007-4465.html","d":"2026-11-26","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","apache2-2.2.12-1.51.52.1"],["SUSE Linux Enterprise Server 11 SP1","apache2-2.2.10-2.24.5"],["SUSE Linux Enterprise Server 11 SP2","apache2-2.2.12-1.28.1"],["SUSE Linux Enterprise Server 11 SP3","apache2-2.2.12-1.38.2"],["SUSE Linux Enterprise Server 11 SP4","apache2-2.2.12-1.51.52.1"],["SUSE Linux Enterprise Server 16.0","apache2-2.4.63-160000.2.2"]]}],
+"CVE-2007-4476":[{"s":"freebsd","id":"0809ce7d-f672","u":"https://vuxml.freebsd.org/freebsd/0809ce7d-f672-4924-9b3b-7c74bc279b83.html","d":"2009-01-15","t":"gtar -- GNU TAR safer_name_suffix Remote Denial of Service Vulnerability","f":[["gtar","1.19"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2003-0031":[{"s":"freebsd","id":"c4b7badf-24ca","u":"https://vuxml.freebsd.org/freebsd/c4b7badf-24ca-11d8-82e5-0020ed76ef5a.html","d":"2003-10-25","t":"Buffer overflows in libmcrypt","f":[["libmcrypt","2.5.6"]]}],
+"CVE-2003-0032":[{"s":"freebsd","id":"c4b7badf-24ca","u":"https://vuxml.freebsd.org/freebsd/c4b7badf-24ca-11d8-82e5-0020ed76ef5a.html","d":"2003-10-25","t":"Buffer overflows in libmcrypt","f":[["libmcrypt","2.5.6"]]}],
+"CVE-2003-0038":[{"s":"freebsd","id":"00263aa3-67a8","u":"https://vuxml.freebsd.org/freebsd/00263aa3-67a8-11d8-80e3-0020ed76ef5a.html","d":"2004-02-25","t":"mailman XSS in user options page","f":[["mailman","2.1.1"]]}]
+}

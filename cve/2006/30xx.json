@@ -1,0 +1,4 @@
+{
+"CVE-2006-3007":[{"s":"freebsd","id":"67dbe99f-0f09","u":"https://vuxml.freebsd.org/freebsd/67dbe99f-0f09-11db-94f8-00e029485e38.html","d":"2006-07-11","t":"shoutcast -- cross-site scripting, information exposure","f":[["shoutcast","1.9.7"]]}],
+"CVE-2006-3082":[{"s":"freebsd","id":"f900bda8-0472","u":"https://vuxml.freebsd.org/freebsd/f900bda8-0472-11db-bbf7-000c6ec775d9.html","d":"2006-06-25","t":"gnupg -- user id integer overflow vulnerability","f":[["gnupg","1.4.4"]]}]
+}

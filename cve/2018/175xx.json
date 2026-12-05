@@ -1,0 +1,9 @@
+{
+"CVE-2018-17536":[{"s":"freebsd","id":"065b3b72-c5ab","u":"https://vuxml.freebsd.org/freebsd/065b3b72-c5ab-11e8-9ae2-001b217b3468.html","d":"2018-10-01","t":"Gitlab -- multiple vulnerabilities","f":[["gitlab-ce","11.3.1"]]}],
+"CVE-2018-17537":[{"s":"freebsd","id":"065b3b72-c5ab","u":"https://vuxml.freebsd.org/freebsd/065b3b72-c5ab-11e8-9ae2-001b217b3468.html","d":"2018-10-01","t":"Gitlab -- multiple vulnerabilities","f":[["gitlab-ce","11.3.1"]]}],
+"CVE-2018-17540":[{"s":"alpine","id":"strongswan","u":"https://security.alpinelinux.org/vuln/CVE-2018-17540","f":[["3.20","5.7.1-r0"],["3.21","5.7.1-r0"],["3.22","5.7.1-r0"],["3.23","5.7.1-r0"],["3.24","5.7.1-r0"],["3.25","5.7.1-r0"],["edge","5.7.1-r0"]]},{"s":"cleanstart","id":"CLEANSTART-2024-IU00772","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2024/CLEANSTART-2024-IU00772.json","d":"2024-03-07","t":"gmp plugin in strongSwan before 5","f":[["strongswan","5.7.1-r0"]]}],
+"CVE-2018-17566":[{"s":"packagist","id":"PKSA-xjhx-vx6k-r2d7","u":"https://github.com/advisories/GHSA-75fm-52mm-q5rm","d":"2022-05-14","t":"topthink/framework: ThinkPHP SQL injection vulnerability"}],
+"CVE-2018-17580":[{"s":"mageia","id":"MGASA-2019-0094","u":"https://advisories.mageia.org/MGASA-2019-0094.html","d":"2019-02-20","t":"Updated tcpreplay packages fix security vulnerability","f":[["tcpreplay","4.3.1-1.mga6"]]}],
+"CVE-2018-17581":[{"s":"bsi","id":"WID-SEC-2022-0517","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0517","d":"2026-10-19","v":"medium","t":"Red Hat Enterprise Linux: Mehrere Schwachstellen"}],
+"CVE-2018-17582":[{"s":"mageia","id":"MGASA-2019-0094","u":"https://advisories.mageia.org/MGASA-2019-0094.html","d":"2019-02-20","t":"Updated tcpreplay packages fix security vulnerability","f":[["tcpreplay","4.3.1-1.mga6"]]}]
+}

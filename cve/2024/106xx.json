@@ -1,0 +1,4 @@
+{
+"CVE-2024-10603":[{"s":"azure-linux","id":"AZL-56195","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-56195.json","d":"2026-03-10","t":"CVE-2024-10603 affecting package podman 4.1.1-26","f":[["podman",""]]},{"s":"azure-linux","id":"AZL-56204","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-56204.json","d":"2025-10-22","t":"CVE-2024-10603 affecting package podman for versions less than 5.6.1-2","f":[["podman","5.6.1-2"]]}],
+"CVE-2024-10644":[{"s":"ncsc-nl","id":"NCSC-2025-0052","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0052","d":"2025-02-12","t":"Kwetsbaarheden verholpen in Ivanti Connect Secure en Ivanti Policy Secure"}]
+}

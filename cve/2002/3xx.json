@@ -1,0 +1,5 @@
+{
+"CVE-2002-0318":[{"s":"azure-linux","id":"AZL-112928","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-112928.json","d":"2026-11-16","t":"CVE-2002-0318 affecting package freeradius 3.2.10-1","f":[["freeradius",""]]},{"s":"azure-linux","id":"AZL-7230","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7230.json","d":"2026-03-10","t":"CVE-2002-0318 affecting package freeradius 3.2.3-2","f":[["freeradius",""]]}],
+"CVE-2002-0351":[{"s":"freebsd","id":"e55f948f-d729","u":"https://vuxml.freebsd.org/freebsd/e55f948f-d729-11e0-abd1-0017f22d6707.html","d":"2011-09-04","t":"security/cfs -- buffer overflow","f":[["cfs",""]]}],
+"CVE-2002-0391":[{"s":"bsi","id":"WID-SEC-2026-3877","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3877","d":"2026-10-16","v":"high","t":"HPE NonStop Server: Mehrere Schwachstellen"}]
+}

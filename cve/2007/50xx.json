@@ -1,0 +1,4 @@
+{
+"CVE-2007-5038":[{"s":"freebsd","id":"f8d3689e-6770","u":"https://vuxml.freebsd.org/freebsd/f8d3689e-6770-11dc-8be8-02e0185f8d72.html","d":"2010-05-12","t":"bugzilla -- \"createmailregexp\" security bypass vulnerability","f":[["bugzilla","3.0.2"]]}],
+"CVE-2007-5081":[{"s":"freebsd","id":"f762ccbb-baed","u":"https://vuxml.freebsd.org/freebsd/f762ccbb-baed-11dc-a302-000102cc8983.html","d":"2008-01-04","t":"linux-realplayer -- multiple vulnerabilities","f":[["linux-realplayer","10.0.9.809.20070726"]]}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2006-3311":[{"s":"freebsd","id":"7c75d48c-429b","u":"https://vuxml.freebsd.org/freebsd/7c75d48c-429b-11db-afae-000c6ec775d9.html","d":"2006-09-12","t":"linux-flashplugin7 -- arbitrary code execution vulnerabilities","f":[["linux-flashplugin","7.0r68"]]}],
+"CVE-2006-3336":[{"s":"freebsd","id":"a876df84-0fef","u":"https://vuxml.freebsd.org/freebsd/a876df84-0fef-11db-ac96-000c6ec775d9.html","d":"2006-07-10","t":"twiki -- multiple file extensions file upload vulnerability","f":[["twiki","4.0.4,1"]]}],
+"CVE-2006-3360":[{"s":"packagist","id":"PKSA-f45b-thm5-gggv","u":"https://github.com/advisories/GHSA-2wxv-3g4v-p76p","d":"2022-05-01","t":"phpsysinfo/phpsysinfo: phpSysInfo allows remote attackers to determine the existence of arbitrary files via a .. (dot dot) sequence"}],
+"CVE-2006-3376":[{"s":"arch","id":"AVG-16","u":"https://security.archlinux.org/AVG-16","v":"critical","f":[["libwmf","0.2.8.4-14"]]},{"s":"freebsd","id":"48aab1d0-4252","u":"https://vuxml.freebsd.org/freebsd/48aab1d0-4252-11de-b67a-0030843d3802.html","d":"2009-05-16","t":"libwmf -- integer overflow vulnerability","f":[["libwmf","0.2.8.4_3"]]}]
+}

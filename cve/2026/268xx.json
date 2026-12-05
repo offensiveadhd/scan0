@@ -1,0 +1,4 @@
+{
+"CVE-2026-26824":[{"s":"julia","id":"JLSEC-2026-1301","u":"https://github.com/JuliaLang/SecurityAdvisories.jl/blob/generated/osv/2026/JLSEC-2026-1301.json","d":"2026-12-01","f":[["libxls_jll","1.6.4+0"]]}],
+"CVE-2026-26825":[{"s":"julia","id":"JLSEC-2026-1594","u":"https://github.com/JuliaLang/SecurityAdvisories.jl/blob/generated/osv/2026/JLSEC-2026-1594.json","d":"2026-12-01","f":[["libxls_jll","1.6.4+0"]]}]
+}

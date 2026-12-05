@@ -1,0 +1,7 @@
+{
+"CVE-2013-5000":[{"s":"mageia","id":"MGASA-2013-0238","u":"https://advisories.mageia.org/MGASA-2013-0238.html","d":"2013-07-30","t":"Updated phpmyadmin packages fix security vulnerabilities","f":[["phpmyadmin","3.5.8.2-1.mga2"]]}],
+"CVE-2013-5002":[{"s":"mageia","id":"MGASA-2013-0238","u":"https://advisories.mageia.org/MGASA-2013-0238.html","d":"2013-07-30","t":"Updated phpmyadmin packages fix security vulnerabilities","f":[["phpmyadmin","3.5.8.2-1.mga2"]]},{"s":"packagist","id":"PKSA-qd2f-66qg-7kd5","u":"https://github.com/advisories/GHSA-p632-5w74-x8xx","d":"2022-05-17","t":"phpmyadmin/phpmyadmin: phpMyAdmin Cross-site scripting (XSS) vulnerability via pageNumber value"}],
+"CVE-2013-5003":[{"s":"mageia","id":"MGASA-2013-0238","u":"https://advisories.mageia.org/MGASA-2013-0238.html","d":"2013-07-30","t":"Updated phpmyadmin packages fix security vulnerabilities","f":[["phpmyadmin","3.5.8.2-1.mga2"]]}],
+"CVE-2013-5018":[{"s":"freebsd","id":"efa663eb-8754","u":"https://vuxml.freebsd.org/freebsd/efa663eb-8754-11e3-9a47-00163e1ed244.html","d":"2014-01-27","t":"strongswan -- multiple DoS vulnerabilities","f":[["strongswan","5.1.1"]]}],
+"CVE-2013-5093":[{"s":"freebsd","id":"e1f99d59-81aa","u":"https://vuxml.freebsd.org/freebsd/e1f99d59-81aa-4662-bf62-c1076f5016c8.html","d":"2014-04-30","t":"py-graphite-web -- Multiple vulnerabilities","f":[["py26-graphite-web","0.9.11"],["py27-graphite-web","0.9.11"],["py31-graphite-web","0.9.11"],["py32-graphite-web","0.9.11"]]}]
+}

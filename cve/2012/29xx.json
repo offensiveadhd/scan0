@@ -1,0 +1,8 @@
+{
+"CVE-2012-2934":[{"s":"xen","id":"XSA-9","u":"https://xenbits.xen.org/xsa/advisory-9.html","d":"2013-05-30","t":"PV guest host Denial of Service"}],
+"CVE-2012-2944":[{"s":"freebsd","id":"47f13540-c4cb","u":"https://vuxml.freebsd.org/freebsd/47f13540-c4cb-4971-8dc6-28d0dabfd9cd.html","d":"2012-05-30","t":"nut -- upsd can be remotely crashed","f":[["nut",""]]}],
+"CVE-2012-2947":[{"s":"freebsd","id":"359f615d-a9e1","u":"https://vuxml.freebsd.org/freebsd/359f615d-a9e1-11e1-8a66-14dae9ebcf89.html","d":"2012-05-29","t":"asterisk -- multiple vulnerabilities","f":[["asterisk16",""],["asterisk18","1.8.12.1"],["asterisk10","10.4.1"]]}],
+"CVE-2012-2948":[{"s":"freebsd","id":"359f615d-a9e1","u":"https://vuxml.freebsd.org/freebsd/359f615d-a9e1-11e1-8a66-14dae9ebcf89.html","d":"2012-05-29","t":"asterisk -- multiple vulnerabilities","f":[["asterisk16",""],["asterisk18","1.8.12.1"],["asterisk10","10.4.1"]]}],
+"CVE-2012-2978":[{"s":"freebsd","id":"ce82bfeb-d276","u":"https://vuxml.freebsd.org/freebsd/ce82bfeb-d276-11e1-92c6-14dae938ec40.html","d":"2012-07-21","t":"dns/nsd -- DoS vulnerability from non-standard DNS packet","f":[["nsd","3.2.11_2"]]}],
+"CVE-2012-2979":[{"s":"freebsd","id":"17f369dc-d7e7","u":"https://vuxml.freebsd.org/freebsd/17f369dc-d7e7-11e1-90a2-000c299b62e1.html","d":"2012-07-27","t":"nsd -- Denial of Service","f":[["nsd","3.2.13"]]}]
+}

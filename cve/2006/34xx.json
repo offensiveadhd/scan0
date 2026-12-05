@@ -1,0 +1,6 @@
+{
+"CVE-2006-3403":[{"s":"freebsd","id":"b168ddea-105a","u":"https://vuxml.freebsd.org/freebsd/b168ddea-105a-11db-ac96-000c6ec775d9.html","d":"2006-07-10","t":"samba -- memory exhaustion DoS in smbd","f":[["samba","3.0.23,1"]]}],
+"CVE-2006-3458":[{"s":"freebsd","id":"5f2a0c40-1322","u":"https://vuxml.freebsd.org/freebsd/5f2a0c40-1322-11db-bd23-000475abc56f.html","d":"2006-07-14","t":"zope -- information disclosure vulnerability","f":[["zope","2.7.9"]]}],
+"CVE-2006-3467":[{"s":"freebsd","id":"b975763f-5210","u":"https://vuxml.freebsd.org/freebsd/b975763f-5210-11db-8f1a-000a48049292.html","d":"2006-10-02","t":"freetype -- LWFN Files Buffer Overflow Vulnerability","f":[["freetype2","2.1.10_5"]]}],
+"CVE-2006-3469":[{"s":"freebsd","id":"fcb90eb0-2ace","u":"https://vuxml.freebsd.org/freebsd/fcb90eb0-2ace-11db-a6e2-000e0c2e438a.html","d":"2006-08-13","t":"mysql -- format string vulnerability","f":[["mysql-server","5.1.6"]]}]
+}

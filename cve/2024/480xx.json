@@ -1,0 +1,5 @@
+{
+"CVE-2024-48014":[{"s":"ncsc-nl","id":"NCSC-2025-0334","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0334","d":"2025-11-21","t":"Kwetsbaarheden verholpen in Oracle Fusion Middleware"},{"s":"oracle-cpu","id":"cpuoct2025","u":"https://www.oracle.com/security-alerts/cpuoct2025.html","d":"2025-10-21","t":"Oracle Critical Patch Update Advisory - October 2025"}],
+"CVE-2024-48057":[{"s":"go","id":"GO-2024-3253","u":"https://pkg.go.dev/vuln/GO-2024-3253","d":"2024-11-06","t":"LocalAI Cross-site Scripting vulnerability in github.com/mudler/LocalAI","f":[["github.com/mudler/LocalAI",""]]}],
+"CVE-2024-48063":[{"s":"echo","id":"ECHO-7b96-b37e-2be6","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["pytorch",""]]},{"s":"bitnami","id":"BIT-pytorch-2024-48063","u":"https://github.com/bitnami/vulndb/blob/main/data/pytorch/BIT-pytorch-2024-48063.json","d":"2026-09-08","v":"critical","f":[["pytorch","2.5.0"]]}]
+}

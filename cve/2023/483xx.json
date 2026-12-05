@@ -1,0 +1,18 @@
+{
+"CVE-2023-48312":[{"s":"go","id":"GO-2023-2351","u":"https://pkg.go.dev/vuln/GO-2023-2351","d":"2024-08-21","t":"Capsule Proxy Authentication bypass using an empty token in github.com/projectcapsule/capsule-proxy","f":[["github.com/projectcapsule/capsule-proxy","0.4.6"]]}],
+"CVE-2023-48340":[{"s":"android","id":"ASB-A-311290655","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48341":[{"s":"android","id":"ASB-A-311288752","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48342":[{"s":"android","id":"ASB-A-311288747","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48343":[{"s":"android","id":"ASB-A-311290653","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48344":[{"s":"android","id":"ASB-A-311282174","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48348":[{"s":"android","id":"ASB-A-311279656","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48349":[{"s":"android","id":"ASB-A-311279652","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48350":[{"s":"android","id":"ASB-A-311279655","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48351":[{"s":"android","id":"ASB-A-311273934","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48352":[{"s":"android","id":"ASB-A-311273933","u":"https://source.android.com/security/bulletin/2024-01-01","d":"2024-01-01","v":"high","f":[["Android","patch level 2024-01-05"]]}],
+"CVE-2023-48363":[{"s":"cisa-ics","id":"ICSA-24-046-12","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-046-12","d":"2024-09-10","t":"Siemens SIMATIC WinCC, OpenPCS"},{"s":"siemens","id":"SSA-753746","u":"https://cert-portal.siemens.com/productcert/html/ssa-753746.html","d":"2024-09-10","t":"SSA-753746: Denial of Service Vulnerabilities in SIMATIC WinCC Affecting Other SIMATIC Software Products"}],
+"CVE-2023-48364":[{"s":"cisa-ics","id":"ICSA-24-046-12","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-046-12","d":"2024-09-10","t":"Siemens SIMATIC WinCC, OpenPCS"},{"s":"siemens","id":"SSA-753746","u":"https://cert-portal.siemens.com/productcert/html/ssa-753746.html","d":"2024-09-10","t":"SSA-753746: Denial of Service Vulnerabilities in SIMATIC WinCC Affecting Other SIMATIC Software Products"}],
+"CVE-2023-48397":[{"s":"android","id":"PUB-A-293719047","u":"https://source.android.com/security/bulletin/2023-12-01","d":"2023-12-01","v":"moderate","f":[["Android","patch level 2023-12-05"]]}],
+"CVE-2023-48398":[{"s":"android","id":"PUB-A-286055426","u":"https://source.android.com/security/bulletin/2023-12-01","d":"2023-12-01","v":"moderate","f":[["Android","patch level 2023-12-05"]]}],
+"CVE-2023-48399":[{"s":"android","id":"PUB-A-300554928","u":"https://source.android.com/security/bulletin/2023-12-01","d":"2023-12-01","v":"moderate","f":[["Android","patch level 2023-12-05"]]}]
+}

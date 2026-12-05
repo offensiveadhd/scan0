@@ -1,0 +1,4 @@
+{
+"CVE-2006-1329":[{"s":"freebsd","id":"f4af098d-d921","u":"https://vuxml.freebsd.org/freebsd/f4af098d-d921-11da-ad4a-00123ffe8333.html","d":"2006-05-01","t":"jabberd -- SASL Negotiation Denial of Service Vulnerability","f":[["jabberd","2.0.11"]]}],
+"CVE-2006-1354":[{"s":"freebsd","id":"1a216dfd-f710","u":"https://vuxml.freebsd.org/freebsd/1a216dfd-f710-11da-9156-000e0c2e438a.html","d":"2006-06-08","t":"freeradius -- authentication bypass vulnerability","f":[["freeradius",""]]},{"s":"freebsd","id":"37a5c10f-bf56","u":"https://vuxml.freebsd.org/freebsd/37a5c10f-bf56-11da-b0e9-00123ffe8333.html","d":"2006-03-29","t":"freeradius -- EAP-MSCHAPv2 Authentication Bypass","f":[["freeradius","1.1.1"]]}]
+}

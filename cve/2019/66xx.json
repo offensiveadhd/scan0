@@ -1,0 +1,3 @@
+{
+"CVE-2019-6690":[{"s":"mageia","id":"MGASA-2019-0105","u":"https://advisories.mageia.org/MGASA-2019-0105.html","d":"2019-03-07","t":"Updated python-gnupg packages fix security vulnerability","f":[["python-gnupg","0.4.4-1.mga6"]]}]
+}

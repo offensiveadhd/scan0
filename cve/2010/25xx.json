@@ -1,0 +1,7 @@
+{
+"CVE-2010-2524":[{"s":"suse","id":"CVE-2010-2524","u":"https://www.suse.com/security/cve/CVE-2010-2524.html","d":"2026-11-22","v":"important","f":[["SUSE Linux Enterprise Server 11 SP1-TERADATA","btrfs-kmp-default-0_2.6.32.19_0.2-0.3.15"]]}],
+"CVE-2010-2534":[{"s":"freebsd","id":"b6069837-aadc","u":"https://vuxml.freebsd.org/freebsd/b6069837-aadc-11df-82df-0015f2db7bde.html","d":"2010-08-22","t":"OpenTTD -- Denial of service (server) via infinite loop","f":[["openttd","1.0.3"]]}],
+"CVE-2010-2542":[{"s":"freebsd","id":"827bc2b7-95ed","u":"https://vuxml.freebsd.org/freebsd/827bc2b7-95ed-11df-9160-00e0815b8da8.html","d":"2010-07-23","t":"git -- buffer overflow vulnerability","f":[["git","1.7.1.1_1"]]}],
+"CVE-2010-2574":[{"s":"packagist","id":"PKSA-zjxq-cctn-qfz3","u":"https://github.com/advisories/GHSA-74x7-mfvg-h2wf","d":"2022-05-14","t":"mantisbt/mantisbt: MantisBT Cross-site Scripting vulnerability"}],
+"CVE-2010-2596":[{"s":"arch","id":"AVG-85","u":"https://security.archlinux.org/AVG-85","v":"critical","f":[["libtiff","4.0.7-1"]]},{"s":"arch","id":"AVG-86","u":"https://security.archlinux.org/AVG-86","v":"critical","f":[["lib32-libtiff","4.0.7-1"]]}]
+}

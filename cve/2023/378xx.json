@@ -1,0 +1,4 @@
+{
+"CVE-2023-37896":[{"s":"go","id":"GO-2023-1998","u":"https://pkg.go.dev/vuln/GO-2023-1998","d":"2024-05-20","t":"Improper path sanitization in sandbox mode in github.com/projectdiscovery/nuclei/v2","f":[["github.com/projectdiscovery/nuclei/v2","2.9.9"]]}],
+"CVE-2023-37897":[{"s":"packagist","id":"PKSA-dtsr-c39p-kd8y","u":"https://github.com/advisories/GHSA-9436-3gmp-4f53","d":"2023-07-19","t":"getgrav/grav: grav Server-side Template Injection (SSTI) mitigation bypass"}]
+}

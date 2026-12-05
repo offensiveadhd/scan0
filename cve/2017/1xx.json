@@ -1,0 +1,9 @@
+{
+"CVE-2017-0143":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"},{"s":"cisa-ics","id":"ICSMA-20-170-01","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-20-170-01","d":"2020-06-23","t":"Baxter ExactaMix (Update A)"}],
+"CVE-2017-0144":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"},{"s":"sick","id":"SCA-2021-0002","d":"2021-08-04","t":"MEAC affected by Windows SMBv1 vulnerability"}],
+"CVE-2017-0145":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0146":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0147":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0148":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0199":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}]
+}

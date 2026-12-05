@@ -1,0 +1,6 @@
+{
+"CVE-2007-1659":[{"s":"freebsd","id":"bfd6eef4-8c94","u":"https://vuxml.freebsd.org/freebsd/bfd6eef4-8c94-11dc-8c55-001c2514716c.html","d":"2007-11-06","t":"pcre -- arbitrary code execution","f":[["pcre","7.3"]]}],
+"CVE-2007-1660":[{"s":"freebsd","id":"bfd6eef4-8c94","u":"https://vuxml.freebsd.org/freebsd/bfd6eef4-8c94-11dc-8c55-001c2514716c.html","d":"2007-11-06","t":"pcre -- arbitrary code execution","f":[["pcre","7.3"]]}],
+"CVE-2007-1661":[{"s":"freebsd","id":"bfd6eef4-8c94","u":"https://vuxml.freebsd.org/freebsd/bfd6eef4-8c94-11dc-8c55-001c2514716c.html","d":"2007-11-06","t":"pcre -- arbitrary code execution","f":[["pcre","7.3"]]}],
+"CVE-2007-1662":[{"s":"freebsd","id":"bfd6eef4-8c94","u":"https://vuxml.freebsd.org/freebsd/bfd6eef4-8c94-11dc-8c55-001c2514716c.html","d":"2007-11-06","t":"pcre -- arbitrary code execution","f":[["pcre","7.3"]]}]
+}

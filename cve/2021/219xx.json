@@ -1,0 +1,5 @@
+{
+"CVE-2021-21900":[{"s":"arch","id":"AVG-2576","u":"https://security.archlinux.org/AVG-2576","v":"medium","f":[["librecad",""]],"x":{"status":"Vulnerable"}},{"s":"mageia","id":"MGASA-2022-0151","u":"https://advisories.mageia.org/MGASA-2022-0151.html","d":"2022-04-24","t":"Updated libdxfrw packages fix security vulnerability","f":[["libdxfrw","1.0.1-1.1.mga8"]]}],
+"CVE-2021-21915":[{"s":"cisa-ics","id":"ICSA-21-348-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-348-01","d":"2021-12-14","t":"Advantech R-SeeNet"}],
+"CVE-2021-21916":[{"s":"cisa-ics","id":"ICSA-21-348-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-348-01","d":"2021-12-14","t":"Advantech R-SeeNet"}]
+}

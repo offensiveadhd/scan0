@@ -1,0 +1,6 @@
+{
+"CVE-2018-9918":[{"s":"mageia","id":"MGASA-2018-0232","u":"https://advisories.mageia.org/MGASA-2018-0232.html","d":"2018-05-12","t":"Updated qpdf packages fix security vulnerability","f":[["qpdf","7.1.1-1.1.mga5"]]}],
+"CVE-2018-9988":[{"s":"mageia","id":"MGASA-2018-0253","u":"https://advisories.mageia.org/MGASA-2018-0253.html","d":"2018-05-24","t":"Updated mbedtls packages fix security issues","f":[["bctoolbox","0.2.0-4.2.mga6"],["hiawatha","10.4-1.2.mga6"],["mbedtls","2.7.3-1.mga6"],["shadowsocks-libev","3.1.0-1.2.mga6"],["dolphin-emu","5.0-5.2.mga6.tainted"]]}],
+"CVE-2018-9989":[{"s":"mageia","id":"MGASA-2018-0253","u":"https://advisories.mageia.org/MGASA-2018-0253.html","d":"2018-05-24","t":"Updated mbedtls packages fix security issues","f":[["bctoolbox","0.2.0-4.2.mga6"],["hiawatha","10.4-1.2.mga6"],["mbedtls","2.7.3-1.mga6"],["shadowsocks-libev","3.1.0-1.2.mga6"],["dolphin-emu","5.0-5.2.mga6.tainted"]]}],
+"CVE-2018-9996":[{"s":"echo","id":"ECHO-536f-33fe-97ee","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["binutils","2.44"],["binutils-gold","2.44-2+e1"]]},{"s":"photon","id":"gdb","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","13.2-1.ph4"]]}]
+}

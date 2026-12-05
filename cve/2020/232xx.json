@@ -1,0 +1,5 @@
+{
+"CVE-2020-23234":[{"s":"packagist","id":"PKSA-qvkt-87b2-cwtc","u":"https://github.com/advisories/GHSA-v2f3-f8x4-m3w8","d":"2021-08-09","t":"lavalite/cms: Cross Site Scripting in LavaLite CMS"}],
+"CVE-2020-23263":[{"s":"packagist","id":"PKSA-v3fh-7yw2-qwpw","u":"https://github.com/advisories/GHSA-vp4x-94ff-2cmv","d":"2022-02-10","t":"forkcms/forkcms: Cross-site scripting in forkcms"}],
+"CVE-2020-23264":[{"s":"packagist","id":"PKSA-5pzb-z5cj-6h22","u":"https://github.com/advisories/GHSA-82xf-8h9p-c6qj","d":"2021-06-22","t":"forkcms/forkcms: Cross-Site Request Forgery in forkcms"}]
+}

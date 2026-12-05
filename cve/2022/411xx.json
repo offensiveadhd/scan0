@@ -1,0 +1,5 @@
+{
+"CVE-2022-41121":[{"s":"bitnami","id":"BIT-powershell-2022-41121","u":"https://github.com/bitnami/vulndb/blob/main/data/powershell/BIT-powershell-2022-41121.json","d":"2026-09-08","v":"high","t":"Windows Graphics Component Elevation of Privilege Vulnerability","f":[["powershell",""]]}],
+"CVE-2022-41131":[{"s":"bitnami","id":"BIT-airflow-2022-41131","u":"https://github.com/bitnami/vulndb/blob/main/data/airflow/BIT-airflow-2022-41131.json","d":"2026-09-08","v":"high","t":"Apache Airflow Hive Provider vulnerability (command injection via hive_cli connection)","f":[["airflow","2.3.0"]]}],
+"CVE-2022-41133":[{"s":"cisa-ics","id":"ICSA-22-298-06","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-298-06","d":"2023-02-16","t":"Delta Electronics DIAEnergie"}]
+}

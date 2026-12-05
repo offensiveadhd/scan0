@@ -1,0 +1,4 @@
+{
+"CVE-2019-16530":[{"s":"freebsd","id":"b2f9573a-008c","u":"https://vuxml.freebsd.org/freebsd/b2f9573a-008c-11ea-9801-10c37b4ac2ea.html","d":"2019-11-07","t":"nexus2-oss -- Multiple vulerabilities","f":[["nexus2-oss","2.14.15"]]}],
+"CVE-2019-16536":[{"s":"echo","id":"ECHO-b165-83cf-9a1b","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["clickhouse",""]]}]
+}

@@ -1,0 +1,9 @@
+{
+"CVE-2006-4806":[{"s":"freebsd","id":"92442c4b-6f4a","u":"https://vuxml.freebsd.org/freebsd/92442c4b-6f4a-11db-bd28-0012f06707f0.html","d":"2006-11-08","t":"Imlib2 -- multiple image file processing vulnerabilities","f":[["imlib2","20060926_1,1"]]}],
+"CVE-2006-4807":[{"s":"freebsd","id":"92442c4b-6f4a","u":"https://vuxml.freebsd.org/freebsd/92442c4b-6f4a-11db-bd28-0012f06707f0.html","d":"2006-11-08","t":"Imlib2 -- multiple image file processing vulnerabilities","f":[["imlib2","20060926_1,1"]]}],
+"CVE-2006-4808":[{"s":"freebsd","id":"92442c4b-6f4a","u":"https://vuxml.freebsd.org/freebsd/92442c4b-6f4a-11db-bd28-0012f06707f0.html","d":"2006-11-08","t":"Imlib2 -- multiple image file processing vulnerabilities","f":[["imlib2","20060926_1,1"]]}],
+"CVE-2006-4809":[{"s":"freebsd","id":"92442c4b-6f4a","u":"https://vuxml.freebsd.org/freebsd/92442c4b-6f4a-11db-bd28-0012f06707f0.html","d":"2006-11-08","t":"Imlib2 -- multiple image file processing vulnerabilities","f":[["imlib2","20060926_1,1"]]}],
+"CVE-2006-4811":[{"s":"freebsd","id":"d8fbf13a-6215","u":"https://vuxml.freebsd.org/freebsd/d8fbf13a-6215-11db-a59e-0211d85f11fb.html","d":"2006-10-22","t":"kdelibs -- integer overflow in khtml","f":[["kdelibs","3.5.4_4"],["qt","3.3.6_3"]]}],
+"CVE-2006-4812":[{"s":"freebsd","id":"e329550b-54f7","u":"https://vuxml.freebsd.org/freebsd/e329550b-54f7-11db-a5ae-00508d6a62df.html","d":"2013-04-01","t":"php -- _ecalloc Integer Overflow Vulnerability","f":[["php5","5.1.6_1"],["php5-cli","5.1.6_1"]]}],
+"CVE-2006-4819":[{"s":"freebsd","id":"4867ae85-608d","u":"https://vuxml.freebsd.org/freebsd/4867ae85-608d-11db-8faf-000c6ec775d9.html","d":"2006-10-20","t":"opera -- URL parsing heap overflow vulnerability","f":[["opera","9.02"]]}]
+}

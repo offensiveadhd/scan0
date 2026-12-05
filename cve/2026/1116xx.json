@@ -1,0 +1,3 @@
+{
+"CVE-2026-111600":[{"s":"euvd","id":"EUVD-2026-133843","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133843","d":"2026-11-30","c":5.4},{"s":"suse","id":"CVE-2026-111600","u":"https://www.suse.com/security/cve/CVE-2026-111600.html","d":"2026-11-25","v":"moderate","f":[["openSUSE Tumbleweed","buildstream-2.8.2-1.1"]]}]
+}

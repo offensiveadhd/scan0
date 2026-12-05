@@ -1,0 +1,12 @@
+{
+"CVE-2017-12061":[{"s":"packagist","id":"PKSA-jkwp-98ww-jt8z","u":"https://github.com/advisories/GHSA-98xr-mmq5-vc5h","d":"2022-05-13","t":"mantisbt/mantisbt: MantisBT XSS allows unsanitized input via admin/install.php"}],
+"CVE-2017-12062":[{"s":"packagist","id":"PKSA-qngb-ngzb-h8pd","u":"https://github.com/advisories/GHSA-w93w-rx52-24qh","d":"2022-05-17","t":"mantisbt/mantisbt: MantisBT vulnerable to XSS via unsanitized filter field in manage_user_page.php"}],
+"CVE-2017-12065":[{"s":"mageia","id":"MGASA-2017-0267","u":"https://advisories.mageia.org/MGASA-2017-0267.html","d":"2017-08-13","t":"Updated cacti packages fix security vulnerabilities","f":[["cacti","1.1.16-1.mga6"]]}],
+"CVE-2017-12066":[{"s":"mageia","id":"MGASA-2017-0267","u":"https://advisories.mageia.org/MGASA-2017-0267.html","d":"2017-08-13","t":"Updated cacti packages fix security vulnerabilities","f":[["cacti","1.1.16-1.mga6"]]}],
+"CVE-2017-12067":[{"s":"mageia","id":"MGASA-2017-0280","u":"https://advisories.mageia.org/MGASA-2017-0280.html","d":"2017-08-19","t":"Updated potrace packages fix security vulnerability","f":[["potrace","1.15-1.mga5"]]}],
+"CVE-2017-12069":[{"s":"cisa-ics","id":"ICSA-17-243-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-243-01","d":"2025-05-06","t":"Siemens OPC UA Protocol Stack Discovery Service (Update E)"},{"s":"siemens","id":"SSA-535640","u":"https://cert-portal.siemens.com/productcert/pdf/ssa-535640.pdf","d":"2022-04-12","t":"SSA-535640: Vulnerability in Industrial Products"}],
+"CVE-2017-12081":[{"s":"mageia","id":"MGASA-2018-0332","u":"https://advisories.mageia.org/MGASA-2018-0332.html","d":"2018-08-10","t":"Updated blender packages fix security vulnerabilities","f":[["blender","2.79b-1.1.mga6"],["yafaray","3.3.0-1.2.mga6"]]}],
+"CVE-2017-12082":[{"s":"mageia","id":"MGASA-2018-0332","u":"https://advisories.mageia.org/MGASA-2018-0332.html","d":"2018-08-10","t":"Updated blender packages fix security vulnerabilities","f":[["blender","2.79b-1.1.mga6"],["yafaray","3.3.0-1.2.mga6"]]}],
+"CVE-2017-12086":[{"s":"mageia","id":"MGASA-2018-0332","u":"https://advisories.mageia.org/MGASA-2018-0332.html","d":"2018-08-10","t":"Updated blender packages fix security vulnerabilities","f":[["blender","2.79b-1.1.mga6"],["yafaray","3.3.0-1.2.mga6"]]}],
+"CVE-2017-12099":[{"s":"mageia","id":"MGASA-2018-0332","u":"https://advisories.mageia.org/MGASA-2018-0332.html","d":"2018-08-10","t":"Updated blender packages fix security vulnerabilities","f":[["blender","2.79b-1.1.mga6"],["yafaray","3.3.0-1.2.mga6"]]}]
+}

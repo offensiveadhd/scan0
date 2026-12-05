@@ -1,0 +1,3 @@
+{
+"CVE-2006-5974":[{"s":"freebsd","id":"37e30313-9d8c","u":"https://vuxml.freebsd.org/freebsd/37e30313-9d8c-11db-858b-0060084a00e5.html","d":"2007-01-06","t":"fetchmail -- crashes when refusing a message bound for an MDA","f":[["fetchmail","6.3.6"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2008-0165":[{"s":"freebsd","id":"8d2c0ce1-08b6","u":"https://vuxml.freebsd.org/freebsd/8d2c0ce1-08b6-11dd-94b4-0016d325a0ed.html","d":"2010-05-12","t":"ikiwiki -- cross site request forging","f":[["ikiwiki","2.42"]]}],
+"CVE-2008-0169":[{"s":"freebsd","id":"09066828-2ef1","u":"https://vuxml.freebsd.org/freebsd/09066828-2ef1-11dd-a0d8-0016d325a0ed.html","d":"2010-05-12","t":"ikiwiki -- empty password security hole","f":[["ikiwiki","2.47_1"]]}]
+}

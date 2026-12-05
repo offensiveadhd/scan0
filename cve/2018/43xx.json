@@ -1,0 +1,4 @@
+{
+"CVE-2018-4300":[{"s":"photon","id":"cups","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","2.2.7-2.ph4"]]},{"s":"photon","id":"cups-devel","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","2.2.7-2.ph4"]]}],
+"CVE-2018-4372":[{"s":"alpine","id":"webkit2gtk","u":"https://security.alpinelinux.org/vuln/CVE-2018-4372","f":[["3.20","2.22.4-r0"]]},{"s":"cleanstart","id":"CLEANSTART-2024-KD29864","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2024/CLEANSTART-2024-KD29864.json","d":"2024-04-09","t":"Multiple memory corruption issues were addressed with improved memory handling","f":[["webkit2gtk","2.22.4-r0"]]}]
+}

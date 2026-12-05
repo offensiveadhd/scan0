@@ -1,0 +1,9 @@
+{
+"CVE-2021-48021":[{"s":"euvd","id":"EUVD-2021-34907","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-34907","d":"2026-11-21","c":8.8}],
+"CVE-2021-48022":[{"s":"euvd","id":"EUVD-2021-34906","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-34906","d":"2026-11-19","c":8.7}],
+"CVE-2021-48023":[{"s":"euvd","id":"EUVD-2021-34905","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-34905","d":"2026-11-18","c":9.3}],
+"CVE-2021-48025":[{"s":"euvd","id":"EUVD-2021-34904","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-34904","d":"2026-11-18","c":9.3}],
+"CVE-2021-48026":[{"s":"euvd","id":"EUVD-2021-34903","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-34903","d":"2026-11-21","c":6.9}],
+"CVE-2021-48027":[{"s":"euvd","id":"EUVD-2021-34902","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-34902","d":"2026-11-19","c":5.3}],
+"CVE-2021-48028":[{"s":"euvd","id":"EUVD-2021-34901","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2021-34901","d":"2026-11-18","c":5.3}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2020-23489":[{"s":"packagist","id":"PKSA-z1jq-qzpj-5hjc","u":"https://github.com/advisories/GHSA-2mgx-226x-8pwv","d":"2022-05-24","t":"wwbn/avideo: AVideo vulnerable to Improper Privilege Management"}]
+}

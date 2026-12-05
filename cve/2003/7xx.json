@@ -1,0 +1,8 @@
+{
+"CVE-2003-0720":[{"s":"freebsd","id":"39bd57e6-5d83","u":"https://vuxml.freebsd.org/freebsd/39bd57e6-5d83-11d8-80e3-0020ed76ef5a.html","d":"2004-02-12","t":"pine remotely exploitable vulnerabilities","f":[["pine","4.58"]]}],
+"CVE-2003-0721":[{"s":"freebsd","id":"39bd57e6-5d83","u":"https://vuxml.freebsd.org/freebsd/39bd57e6-5d83-11d8-80e3-0020ed76ef5a.html","d":"2004-02-12","t":"pine remotely exploitable vulnerabilities","f":[["pine","4.58"]]}],
+"CVE-2003-0744":[{"s":"freebsd","id":"7b0208ff-3f65","u":"https://vuxml.freebsd.org/freebsd/7b0208ff-3f65-4e16-8d4d-48fd9851f085.html","d":"2005-05-13","t":"leafnode fetchnews denial-of-service triggered by missing header","f":[["leafnode",""]]}],
+"CVE-2003-0781":[{"s":"freebsd","id":"3e9be8c4-8192","u":"https://vuxml.freebsd.org/freebsd/3e9be8c4-8192-11d8-9645-0020ed76ef5a.html","d":"2004-06-27","t":"ecartis buffer overflows and input validation bugs","f":[["ecartis","1.0.0.s20030814,1"]]}],
+"CVE-2003-0782":[{"s":"freebsd","id":"3e9be8c4-8192","u":"https://vuxml.freebsd.org/freebsd/3e9be8c4-8192-11d8-9645-0020ed76ef5a.html","d":"2004-06-27","t":"ecartis buffer overflows and input validation bugs","f":[["ecartis","1.0.0.s20030814,1"]]}],
+"CVE-2003-0792":[{"s":"freebsd","id":"ac4b9d18-67a9","u":"https://vuxml.freebsd.org/freebsd/ac4b9d18-67a9-11d8-80e3-0020ed76ef5a.html","d":"2012-09-04","t":"fetchmail -- denial-of-service vulnerability","f":[["fetchmail","6.2.5"]]}]
+}

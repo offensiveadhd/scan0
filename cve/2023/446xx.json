@@ -1,0 +1,3 @@
+{
+"CVE-2023-44689":[{"s":"jvn","id":"JVNDB-2023-000098","u":"https://jvndb.jvn.jp/en/contents/2023/JVNDB-2023-000098.html","d":"2024-05-17","v":"medium","c":4.3,"t":"e-Gov Client Application fails to restrict custom URL schemes properly"}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2020-22330":[{"s":"packagist","id":"PKSA-t461-23wc-x914","u":"https://github.com/advisories/GHSA-jj94-j4r3-5gr4","d":"2022-05-24","t":"intelliants/subrion: Subrion Cross-Site Scripting (XSS) vulnerability"}],
+"CVE-2020-22345":[{"s":"packagist","id":"PKSA-kgpp-zx3j-yr8n","u":"https://github.com/advisories/GHSA-2q95-593f-g7h7","d":"2021-09-02","t":"centreon/centreon: OS Command Injection in Centreon"}],
+"CVE-2020-22392":[{"s":"packagist","id":"PKSA-kysk-nzf4-sxcw","u":"https://github.com/advisories/GHSA-hxj6-v58r-cqv3","d":"2021-09-01","t":"intelliants/subrion: Cross Site Scripting in Subrion CMS"}]
+}

@@ -1,0 +1,13 @@
+{
+"CVE-2022-38817":[{"s":"go","id":"GO-2022-1033","u":"https://pkg.go.dev/vuln/GO-2022-1033","d":"2024-08-21","t":"Dapr Dashboard vulnerable to Incorrect Access Control in github.com/dapr/dashboard","f":[["github.com/dapr/dashboard",""]]}],
+"CVE-2022-38850":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38851":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38855":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38858":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38860":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38861":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38863":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38864":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38865":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}],
+"CVE-2022-38866":[{"s":"mageia","id":"MGASA-2024-0062","u":"https://advisories.mageia.org/MGASA-2024-0062.html","d":"2024-03-15","t":"Updated mplayer packages fix security vulnerabilities","f":[["mplayer","1.5-12.1.mga9"]]}]
+}

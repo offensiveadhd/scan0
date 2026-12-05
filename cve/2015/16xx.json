@@ -1,0 +1,8 @@
+{
+"CVE-2015-1601":[{"s":"cisa-ics","id":"ICSA-15-050-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-15-050-01a","d":"2025-06-06","t":"Siemens SIMATIC STEP 7 TIA Portal Vulnerabilities (Update A)"}],
+"CVE-2015-1602":[{"s":"cisa-ics","id":"ICSA-15-050-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-15-050-01a","d":"2025-06-06","t":"Siemens SIMATIC STEP 7 TIA Portal Vulnerabilities (Update A)"}],
+"CVE-2015-1606":[{"s":"mageia","id":"MGASA-2015-0359","u":"https://advisories.mageia.org/MGASA-2015-0359.html","d":"2015-09-13","t":"Updated gnupg packages fix security vulnerabilities","f":[["gnupg","1.4.16-1.3.mga4"],["gnupg2","2.0.22-3.2.mga4"]]}],
+"CVE-2015-1607":[{"s":"mageia","id":"MGASA-2015-0359","u":"https://advisories.mageia.org/MGASA-2015-0359.html","d":"2015-09-13","t":"Updated gnupg packages fix security vulnerabilities","f":[["gnupg","1.4.16-1.3.mga4"],["gnupg2","2.0.22-3.2.mga4"]]}],
+"CVE-2015-1609":[{"s":"mageia","id":"MGASA-2015-0130","u":"https://advisories.mageia.org/MGASA-2015-0130.html","d":"2015-04-03","t":"Updated mongodb packages fix security vulnerabilities","f":[["mongodb","2.4.6-2.2.mga4"]]}],
+"CVE-2015-1635":[{"s":"cisa-ics","id":"ICSMA-17-215-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-17-215-02","d":"2017-08-03","t":"ICSMA-17-215-02_Siemens Molecular Imaging Vulnerabilities"}]
+}

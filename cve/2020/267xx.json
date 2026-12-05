@@ -1,0 +1,4 @@
+{
+"CVE-2020-26759":[{"s":"bitnami","id":"BIT-clickhouse-2020-26759","u":"https://github.com/bitnami/vulndb/blob/main/data/clickhouse/BIT-clickhouse-2020-26759.json","d":"2026-09-08","v":"critical","f":[["clickhouse","0.1.5"]]}],
+"CVE-2020-26797":[{"s":"arch","id":"AVG-1706","u":"https://security.archlinux.org/AVG-1706","v":"medium","f":[["libmediainfo","20.09-2"]]}]
+}

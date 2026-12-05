@@ -1,0 +1,20 @@
+{
+"CVE-2026-103754":[{"s":"echo","id":"ECHO-2659-0ba9-3fc9","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["ansible-runner",""]]}],
+"CVE-2026-103756":[{"s":"euvd","id":"EUVD-2026-133832","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133832","d":"2026-12-01","c":5.4}],
+"CVE-2026-103757":[{"s":"bsi","id":"WID-SEC-2026-3435","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3435","d":"2026-10-02","v":"medium","t":"Budibase: Schwachstelle ermöglicht Offenlegung von Informationen"}],
+"CVE-2026-103769":[{"s":"euvd","id":"EUVD-2026-125406","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125406","d":"2026-11-13","c":7.2}],
+"CVE-2026-103779":[{"s":"ncsc-nl","id":"NCSC-2026-0460","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2026-0460","d":"2026-10-30","t":"Kwetsbaarheden verholpen in Dell PowerProtect Data Domain"},{"s":"bsi","id":"WID-SEC-2026-4218","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4218","d":"2026-10-29","v":"high","t":"Dell PowerProtect Data Domain OS: Mehrere Schwachstellen"}],
+"CVE-2026-103780":[{"s":"ncsc-nl","id":"NCSC-2026-0460","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2026-0460","d":"2026-10-30","t":"Kwetsbaarheden verholpen in Dell PowerProtect Data Domain"},{"s":"bsi","id":"WID-SEC-2026-4218","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4218","d":"2026-10-29","v":"high","t":"Dell PowerProtect Data Domain OS: Mehrere Schwachstellen"}],
+"CVE-2026-103782":[{"s":"euvd","id":"EUVD-2026-133149","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133149","d":"2026-11-23","c":9.9}],
+"CVE-2026-103783":[{"s":"euvd","id":"EUVD-2026-133230","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133230","d":"2026-11-23","c":8.2}],
+"CVE-2026-103784":[{"s":"euvd","id":"EUVD-2026-133227","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133227","d":"2026-11-25","c":5.9}],
+"CVE-2026-103785":[{"s":"euvd","id":"EUVD-2026-133226","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133226","d":"2026-11-24","c":3.7}],
+"CVE-2026-103786":[{"s":"euvd","id":"EUVD-2026-133224","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133224","d":"2026-11-23","c":7.5}],
+"CVE-2026-103787":[{"s":"euvd","id":"EUVD-2026-133223","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133223","d":"2026-11-23","c":4.3}],
+"CVE-2026-103788":[{"s":"euvd","id":"EUVD-2026-133291","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133291","d":"2026-11-25","c":9.6}],
+"CVE-2026-103789":[{"s":"euvd","id":"EUVD-2026-133290","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133290","d":"2026-11-23","c":7.5}],
+"CVE-2026-103790":[{"s":"euvd","id":"EUVD-2026-133289","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133289","d":"2026-11-24","c":5.3}],
+"CVE-2026-103791":[{"s":"euvd","id":"EUVD-2026-133288","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133288","d":"2026-11-23","c":7.6}],
+"CVE-2026-103792":[{"s":"ncsc-nl","id":"NCSC-2026-0460","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2026-0460","d":"2026-10-30","t":"Kwetsbaarheden verholpen in Dell PowerProtect Data Domain"},{"s":"bsi","id":"WID-SEC-2026-4218","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4218","d":"2026-10-29","v":"high","t":"Dell PowerProtect Data Domain OS: Mehrere Schwachstellen"}],
+"CVE-2026-103799":[{"s":"ncsc-nl","id":"NCSC-2026-0460","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2026-0460","d":"2026-10-30","t":"Kwetsbaarheden verholpen in Dell PowerProtect Data Domain"},{"s":"bsi","id":"WID-SEC-2026-4218","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4218","d":"2026-10-29","v":"high","t":"Dell PowerProtect Data Domain OS: Mehrere Schwachstellen"}]
+}

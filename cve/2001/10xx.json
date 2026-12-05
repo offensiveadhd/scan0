@@ -1,0 +1,3 @@
+{
+"CVE-2001-1083":[{"s":"freebsd","id":"5e92e8a2-5d7b","u":"https://vuxml.freebsd.org/freebsd/5e92e8a2-5d7b-11d8-80e3-0020ed76ef5a.html","d":"2004-02-12","t":"icecast 1.x multiple vulnerabilities","f":[["icecast","1.3.12"]]}]
+}

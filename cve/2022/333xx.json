@@ -1,0 +1,13 @@
+{
+"CVE-2022-33301":[{"s":"android","id":"PUB-A-250649259","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"moderate","f":[["platform/vendor/qcom/opensource/agm","patch level 2023-04-05"]]}],
+"CVE-2022-33303":[{"s":"android","id":"PUB-A-261492548","u":"https://source.android.com/security/bulletin/2023-06-01","d":"2023-06-01","v":"moderate","f":[[":linux_kernel:Qualcomm","patch level 2023-06-05"]]}],
+"CVE-2022-33311":[{"s":"jvn","id":"JVNDB-2022-000054","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000054.html","d":"2024-06-14","v":"medium","c":5.3,"t":"Multiple vulnerabilities in Cybozu Office"}],
+"CVE-2022-33315":[{"s":"cisa-ics","id":"ICSA-22-202-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-202-04","d":"2026-02-24","t":"ICONICS Suite and Mitsubishi Electric MC Works64 Products (Update C)"}],
+"CVE-2022-33316":[{"s":"cisa-ics","id":"ICSA-22-202-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-202-04","d":"2026-02-24","t":"ICONICS Suite and Mitsubishi Electric MC Works64 Products (Update C)"}],
+"CVE-2022-33317":[{"s":"cisa-ics","id":"ICSA-22-202-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-202-04","d":"2026-02-24","t":"ICONICS Suite and Mitsubishi Electric MC Works64 Products (Update C)"}],
+"CVE-2022-33318":[{"s":"cisa-ics","id":"ICSA-22-202-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-202-04","d":"2026-02-24","t":"ICONICS Suite and Mitsubishi Electric MC Works64 Products (Update C)"}],
+"CVE-2022-33319":[{"s":"cisa-ics","id":"ICSA-22-202-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-202-04","d":"2026-02-24","t":"ICONICS Suite and Mitsubishi Electric MC Works64 Products (Update C)"}],
+"CVE-2022-33320":[{"s":"cisa-ics","id":"ICSA-22-202-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-202-04","d":"2026-02-24","t":"ICONICS Suite and Mitsubishi Electric MC Works64 Products (Update C)"}],
+"CVE-2022-33323":[{"s":"cisa-ics","id":"ICSA-23-026-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-026-05","d":"2023-01-26","t":"Mitsubishi Electric MELFA SD/SQ series and F-series Robot Controllers"}],
+"CVE-2022-33324":[{"s":"cisa-ics","id":"ICSA-22-356-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-356-03","d":"2024-09-05","t":"Mitsubishi Electric MELSEC iQ-R, iQ-L Series and MELIPC Series (Update E)"}]
+}

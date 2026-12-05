@@ -1,0 +1,5 @@
+{
+"CVE-2016-1371":[{"s":"mageia","id":"MGASA-2016-0402","u":"https://advisories.mageia.org/MGASA-2016-0402.html","d":"2016-11-27","t":"Updated clamav packages fix security vulnerability","f":[["clamav","0.99.2-1.mga5"]]}],
+"CVE-2016-1372":[{"s":"mageia","id":"MGASA-2016-0402","u":"https://advisories.mageia.org/MGASA-2016-0402.html","d":"2016-11-27","t":"Updated clamav packages fix security vulnerability","f":[["clamav","0.99.2-1.mga5"]]}],
+"CVE-2016-1399":[{"s":"cisa-ics","id":"ICSA-16-175-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-16-175-01","d":"2025-06-09","t":"Rockwell Automation Allen-Bradley Stratix 5400 and 5410 Packet Corruption Vulnerability"}]
+}

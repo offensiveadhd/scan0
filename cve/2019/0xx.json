@@ -1,0 +1,3 @@
+{
+"CVE-2019-0053":[{"s":"arch","id":"AVG-1003","u":"https://security.archlinux.org/AVG-1003","v":"high","f":[["inetutils","2.0-1"]]},{"s":"freebsd","id":"39f6cbff-b30a","u":"https://vuxml.freebsd.org/freebsd/39f6cbff-b30a-11e9-a87f-a4badb2f4699.html","d":"2019-07-30","t":"FreeBSD -- telnet(1) client multiple vulnerabilities","f":[["FreeBSD","12.0_8"]]}]
+}

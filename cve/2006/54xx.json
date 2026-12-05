@@ -1,0 +1,7 @@
+{
+"CVE-2006-5449":[{"s":"freebsd","id":"18a14baa-5ee5","u":"https://vuxml.freebsd.org/freebsd/18a14baa-5ee5-11db-ae08-0008743bf21a.html","d":"2010-05-12","t":"ingo -- local arbitrary shell command execution","f":[["ingo","1.1.2"]]}],
+"CVE-2006-5453":[{"s":"freebsd","id":"6d68618a-7199","u":"https://vuxml.freebsd.org/freebsd/6d68618a-7199-11db-a2ad-000c6ec775d9.html","d":"2006-11-11","t":"bugzilla -- multiple vulnerabilities","f":[["bugzilla","2.22.1"]]}],
+"CVE-2006-5454":[{"s":"freebsd","id":"6d68618a-7199","u":"https://vuxml.freebsd.org/freebsd/6d68618a-7199-11db-a2ad-000c6ec775d9.html","d":"2006-11-11","t":"bugzilla -- multiple vulnerabilities","f":[["bugzilla","2.22.1"]]}],
+"CVE-2006-5455":[{"s":"freebsd","id":"6d68618a-7199","u":"https://vuxml.freebsd.org/freebsd/6d68618a-7199-11db-a2ad-000c6ec775d9.html","d":"2006-11-11","t":"bugzilla -- multiple vulnerabilities","f":[["bugzilla","2.22.1"]]}],
+"CVE-2006-5467":[{"s":"freebsd","id":"ab8dbe98-6be4","u":"https://vuxml.freebsd.org/freebsd/ab8dbe98-6be4-11db-ae91-0012f06707f0.html","d":"2006-12-15","t":"ruby -- cgi.rb library Denial of Service","f":[["ruby","1.8.5_4,1"],["ruby_static",""]]}]
+}

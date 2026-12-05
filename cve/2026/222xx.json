@@ -1,0 +1,15 @@
+{
+"CVE-2026-22230":[{"s":"cisa-va","id":"VA-26-008-01","d":"2026-01-08","t":"OPEXUS eCASE"}],
+"CVE-2026-22231":[{"s":"cisa-va","id":"VA-26-008-01","d":"2026-01-08","t":"OPEXUS eCASE"}],
+"CVE-2026-22232":[{"s":"cisa-va","id":"VA-26-008-01","d":"2026-01-08","t":"OPEXUS eCASE"}],
+"CVE-2026-22233":[{"s":"cisa-va","id":"VA-26-008-01","d":"2026-01-08","t":"OPEXUS eCASE"}],
+"CVE-2026-22234":[{"s":"cisa-va","id":"VA-26-008-02","d":"2026-01-07","t":"OPEXUS eComplaint and eCasePortal IDOR"}],
+"CVE-2026-22235":[{"s":"cisa-va","id":"VA-26-008-02","d":"2026-01-07","t":"OPEXUS eComplaint and eCasePortal IDOR"}],
+"CVE-2026-22242":[{"s":"packagist","id":"PKSA-x7h5-362r-pw3g","u":"https://github.com/advisories/GHSA-ch7p-mpv4-4vg4","d":"2026-01-07","t":"coreshop/core-shop: CoreShop Vulnerable to SQL Injection via Admin Reports"}],
+"CVE-2026-22243":[{"s":"packagist","id":"PKSA-jdcn-qrct-7cv7","u":"https://github.com/advisories/GHSA-rvxj-7f72-mhrx","d":"2026-01-28","t":"egroupware/egroupware: EGroupware has SQL Injection in Nextmatch Filter Processing"}],
+"CVE-2026-22245":[{"s":"bitnami","id":"BIT-mastodon-2026-22245","u":"https://github.com/bitnami/vulndb/blob/main/data/mastodon/BIT-mastodon-2026-22245.json","d":"2026-09-08","v":"high","t":"Mastodon has SSRF Protection bypass","f":[["mastodon","4.5.4"]]}],
+"CVE-2026-22246":[{"s":"bitnami","id":"BIT-mastodon-2026-22246","u":"https://github.com/bitnami/vulndb/blob/main/data/mastodon/BIT-mastodon-2026-22246.json","d":"2026-09-08","v":"medium","t":"Local Mastodon users can enumerate and access severed relationships of every other local user","f":[["mastodon","4.5.4"]]}],
+"CVE-2026-22252":[{"s":"chainguard","id":"librechat","u":"https://images.chainguard.dev/security/CVE-2026-22252","f":[["chainguard","0.8.01-r5"]]}],
+"CVE-2026-22253":[{"s":"go","id":"GO-2026-4290","u":"https://pkg.go.dev/vuln/GO-2026-4290","d":"2026-01-12","t":"Soft Serve is missing an authorization check in LFS lock deletion in github.com/charmbracelet/soft-serve","f":[["github.com/charmbracelet/soft-serve","0.11.2"]]}],
+"CVE-2026-22254":[{"s":"packagist","id":"PKSA-dsmp-sffr-jt46","u":"https://github.com/advisories/GHSA-m7gw-rffq-rxjm","d":"2026-02-04","t":"winter/wn-cms-module: Winter CMS has Stored Cross-site Scripting (XSS) in Asset Manager"}]
+}

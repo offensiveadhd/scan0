@@ -1,0 +1,5 @@
+{
+"CVE-2006-3548":[{"s":"freebsd","id":"e94cb43d-0c4a","u":"https://vuxml.freebsd.org/freebsd/e94cb43d-0c4a-11db-9016-0050bf27ba24.html","d":"2010-05-12","t":"horde -- various problems in dereferrer","f":[["horde","3.1.2"]]}],
+"CVE-2006-3587":[{"s":"freebsd","id":"7c75d48c-429b","u":"https://vuxml.freebsd.org/freebsd/7c75d48c-429b-11db-afae-000c6ec775d9.html","d":"2006-09-12","t":"linux-flashplugin7 -- arbitrary code execution vulnerabilities","f":[["linux-flashplugin","7.0r68"]]}],
+"CVE-2006-3588":[{"s":"freebsd","id":"7c75d48c-429b","u":"https://vuxml.freebsd.org/freebsd/7c75d48c-429b-11db-afae-000c6ec775d9.html","d":"2006-09-12","t":"linux-flashplugin7 -- arbitrary code execution vulnerabilities","f":[["linux-flashplugin","7.0r68"]]}]
+}

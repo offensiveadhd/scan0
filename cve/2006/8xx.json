@@ -1,0 +1,8 @@
+{
+"CVE-2006-0855":[{"s":"freebsd","id":"d9307a41-c4d7","u":"https://vuxml.freebsd.org/freebsd/d9307a41-c4d7-11da-b2fb-000e0c2e438a.html","d":"2006-04-06","t":"zoo -- stack based buffer overflow","f":[["zoo","2.10.1_2"]]}],
+"CVE-2006-0868":[{"s":"packagist","id":"PKSA-ddwq-q9hs-3rng","u":"https://github.com/advisories/GHSA-76rh-xv36-9mrc","d":"2022-05-01","t":"pear/auth: PEAR::Auth potential authentication bypass vulnerability"}],
+"CVE-2006-0871":[{"s":"freebsd","id":"f70d09cb-0c46","u":"https://vuxml.freebsd.org/freebsd/f70d09cb-0c46-11db-aac7-000c6ec775d9.html","d":"2006-10-05","t":"mambo -- SQL injection vulnerabilities","f":[["mambo","4.5.4"]]}],
+"CVE-2006-0872":[{"s":"freebsd","id":"77cceaef-e9a4","u":"https://vuxml.freebsd.org/freebsd/77cceaef-e9a4-11da-b9f4-00123ffe8333.html","d":"2006-05-22","t":"coppermine -- File Inclusion Vulnerabilities","f":[["coppermine","1.4.4"]]}],
+"CVE-2006-0873":[{"s":"freebsd","id":"77cceaef-e9a4","u":"https://vuxml.freebsd.org/freebsd/77cceaef-e9a4-11da-b9f4-00123ffe8333.html","d":"2006-05-22","t":"coppermine -- File Inclusion Vulnerabilities","f":[["coppermine","1.4.4"]]}],
+"CVE-2006-0883":[{"s":"freebsd","id":"6a308e8e-b1b4","u":"https://vuxml.freebsd.org/freebsd/6a308e8e-b1b4-11da-b2fb-000e0c2e438a.html","d":"2016-08-09","t":"openssh -- remote denial of service","f":[["FreeBSD","5.4_12"]]}]
+}

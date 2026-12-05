@@ -1,0 +1,5 @@
+{
+"CVE-2025-40600":[{"s":"ncsc-nl","id":"NCSC-2025-0239","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0239","d":"2025-07-31","t":"Kwetsbaarheid verholpen in SonicWall SonicOS"}],
+"CVE-2025-40604":[{"s":"ncsc-nl","id":"NCSC-2025-0376","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0376","d":"2025-11-21","t":"Kwetsbaarheden verholpen in SonicWall Email Security appliances"}],
+"CVE-2025-40605":[{"s":"ncsc-nl","id":"NCSC-2025-0376","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0376","d":"2025-11-21","t":"Kwetsbaarheden verholpen in SonicWall Email Security appliances"}]
+}

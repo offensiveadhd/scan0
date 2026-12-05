@@ -1,0 +1,4 @@
+{
+"CVE-2002-2443":[{"s":"mageia","id":"MGASA-2013-0161","u":"https://advisories.mageia.org/MGASA-2013-0161.html","d":"2013-06-18","t":"Updated krb5 packages fix security vulnerability","f":[["krb5","1.9.2-2.6.mga2"]]},{"s":"freebsd","id":"e3f64457-cccd","u":"https://vuxml.freebsd.org/freebsd/e3f64457-cccd-11e2-af76-206a8a720317.html","d":"2013-06-03","t":"krb5 -- UDP ping-pong vulnerability in the kpasswd (password changing) service. [CVE-2002-2443]","f":[["krb5",""]]}],
+"CVE-2002-2446":[{"s":"cisa-ics","id":"ICSMA-18-037-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-037-02","d":"2018-03-13","t":"GE Medical Devices Vulnerability"}]
+}

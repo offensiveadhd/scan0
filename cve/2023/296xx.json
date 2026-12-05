@@ -1,0 +1,4 @@
+{
+"CVE-2023-29659":[{"s":"gentoo","id":"GLSA-202611-04","u":"https://security.gentoo.org/glsa/202611-04","d":"2026-11-11","t":"GLSA 202611-04: libheif: Multiple Vulnerabilities"}],
+"CVE-2023-29689":[{"s":"packagist","id":"PKSA-n93d-mzdv-41k4","u":"https://github.com/advisories/GHSA-w7vm-4v3j-vgpw","d":"2023-08-04","t":"pyrocms/pyrocms: PyroCMS remote code execution vulnerability"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2008-3032":[{"s":"packagist","id":"PKSA-b3y9-vr52-s78g","u":"https://github.com/advisories/GHSA-pm5m-9h5r-xcrg","d":"2022-05-01","t":"mehrwert/phpmyadmin: phpMyAdmin extension for TYPO3 has Cross-site Scripting vulnerability"}],
+"CVE-2008-3076":[{"s":"freebsd","id":"0e1e3789-d87f","u":"https://vuxml.freebsd.org/freebsd/0e1e3789-d87f-11dd-8ecd-00163e000016.html","d":"2009-01-02","t":"vim -- multiple vulnerabilities in the netrw module","f":[["vim","7.2"]]}]
+}

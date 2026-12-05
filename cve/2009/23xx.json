@@ -1,0 +1,6 @@
+{
+"CVE-2009-2347":[{"s":"freebsd","id":"8816bf3a-7929","u":"https://vuxml.freebsd.org/freebsd/8816bf3a-7929-11df-bcce-0018f3e2eb82.html","d":"2010-06-16","t":"tiff -- Multiple integer overflows","f":[["tiff","3.9.4"],["linux-tiff","3.9.4"]]}],
+"CVE-2009-2372":[{"s":"freebsd","id":"be927298-6f97","u":"https://vuxml.freebsd.org/freebsd/be927298-6f97-11de-b444-001372fd0af2.html","d":"2010-05-02","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.19"],["drupal6","6.13"]]}],
+"CVE-2009-2373":[{"s":"freebsd","id":"be927298-6f97","u":"https://vuxml.freebsd.org/freebsd/be927298-6f97-11de-b444-001372fd0af2.html","d":"2010-05-02","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.19"],["drupal6","6.13"]]}],
+"CVE-2009-2374":[{"s":"freebsd","id":"be927298-6f97","u":"https://vuxml.freebsd.org/freebsd/be927298-6f97-11de-b444-001372fd0af2.html","d":"2010-05-02","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.19"],["drupal6","6.13"]]}]
+}

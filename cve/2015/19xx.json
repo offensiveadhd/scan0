@@ -1,0 +1,4 @@
+{
+"CVE-2015-1931":[{"s":"suse","id":"CVE-2015-1931","u":"https://www.suse.com/security/cve/CVE-2015-1931.html","d":"2026-11-28","v":"moderate","f":[["SUSE Enterprise Storage 6","java-1_8_0-ibm-1.8.0_sr5.30-3.16.2"],["SUSE Enterprise Storage 7.1","java-1_8_0-ibm-1.8.0_sr6.25-3.50.1"],["SUSE Enterprise Storage 7","java-1_8_0-ibm-1.8.0_sr6.5-3.33.2"],["SUSE Linux Enterprise Desktop 11 SP3","java-1_6_0-ibm-1.6.0_sr16.7-10.1"],["SUSE Linux Enterprise Desktop 11 SP4","java-1_7_1-ibm-devel-1.7.1_sr3.10-3.1"],["SUSE Linux Enterprise Desktop 12 SP1","java-1_7_1-ibm-devel-1.7.1_sr3.10-14.1"]],"x":{"status":"partly fixed"}}],
+"CVE-2015-1990":[{"s":"mageia","id":"MGASA-2015-0344","u":"https://advisories.mageia.org/MGASA-2015-0344.html","d":"2015-09-08","t":"Updated webmin packages fix CVE-2015-1990","f":[["webmin","1.760-1.mga4"]]}]
+}

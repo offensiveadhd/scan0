@@ -1,0 +1,5 @@
+{
+"CVE-2018-2052":[{"s":"mageia","id":"MGASA-2019-0154","u":"https://advisories.mageia.org/MGASA-2019-0154.html","d":"2019-05-07","t":"Updated libsolv packages fix security vulnerability","f":[["libsolv","0.6.30-1.1.mga6"]]}],
+"CVE-2018-2053":[{"s":"mageia","id":"MGASA-2019-0154","u":"https://advisories.mageia.org/MGASA-2019-0154.html","d":"2019-05-07","t":"Updated libsolv packages fix security vulnerability","f":[["libsolv","0.6.30-1.1.mga6"]]}],
+"CVE-2018-2054":[{"s":"mageia","id":"MGASA-2019-0154","u":"https://advisories.mageia.org/MGASA-2019-0154.html","d":"2019-05-07","t":"Updated libsolv packages fix security vulnerability","f":[["libsolv","0.6.30-1.1.mga6"]]}]
+}

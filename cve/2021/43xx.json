@@ -1,0 +1,5 @@
+{
+"CVE-2021-4303":[{"s":"packagist","id":"PKSA-t4ks-fs5b-8xjd","u":"https://github.com/advisories/GHSA-64wv-c7jw-jw2q","d":"2023-01-05","t":"xataface/xataface: Xataface vulnerable to Cross-site Scripting"}],
+"CVE-2021-4308":[{"s":"packagist","id":"PKSA-tmr9-nf65-jsf7","u":"https://github.com/advisories/GHSA-mjgw-f2c4-f8qj","d":"2023-01-08","t":"webpa/webpa: WebPA SQL Injection vulnerability"}],
+"CVE-2021-4321":[{"s":"ncsc-nl","id":"NCSC-2024-0239","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0239","d":"2024-06-07","t":"Kwetsbaarheden verholpen in Solarwinds Platform"}]
+}

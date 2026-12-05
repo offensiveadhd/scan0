@@ -1,0 +1,6 @@
+{
+"CVE-2020-20693":[{"s":"packagist","id":"PKSA-pv6z-q8nf-12w1","u":"https://github.com/advisories/GHSA-hwqc-pgjw-vjqp","d":"2021-09-30","t":"gilacms/gila: Cross-Site Request Forgery in GilaCMS"}],
+"CVE-2020-20695":[{"s":"packagist","id":"PKSA-q1nt-3ztg-b9rv","u":"https://github.com/advisories/GHSA-6675-wwqr-jhmf","d":"2021-09-30","t":"gilacms/gila: Cross-site Scripting in GilaCMS"}],
+"CVE-2020-20696":[{"s":"packagist","id":"PKSA-3g22-nj85-skfv","u":"https://github.com/advisories/GHSA-h7mq-27r7-w972","d":"2021-09-30","t":"gilacms/gila: Cross-site Scripting in GilaCMS"}],
+"CVE-2020-20697":[{"s":"packagist","id":"PKSA-7n9d-m61f-983g","u":"https://github.com/advisories/GHSA-7xqx-xwg9-jx34","d":"2023-06-20","t":"khodakhah/nodcms: NodCMS Cross Site Scripting vulnerability"}]
+}

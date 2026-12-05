@@ -1,0 +1,5 @@
+{
+"CVE-2007-5424":[{"s":"suse","id":"CVE-2007-5424","u":"https://www.suse.com/security/cve/CVE-2007-5424.html","d":"2026-11-27","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-5476":[{"s":"freebsd","id":"562cf6c4-b9f1","u":"https://vuxml.freebsd.org/freebsd/562cf6c4-b9f1-11dc-a302-000102cc8983.html","d":"2008-01-03","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r115"]]}],
+"CVE-2007-5497":[{"s":"freebsd","id":"299e3f81-aee7","u":"https://vuxml.freebsd.org/freebsd/299e3f81-aee7-11dc-b781-0016179b2dd5.html","d":"2007-12-20","t":"e2fsprogs -- heap buffer overflow","f":[["e2fsprogs","1.40.3"]]}]
+}

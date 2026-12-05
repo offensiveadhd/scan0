@@ -1,0 +1,3 @@
+{
+"CVE-2006-3913":[{"s":"freebsd","id":"2d9ad236-4d26","u":"https://vuxml.freebsd.org/freebsd/2d9ad236-4d26-11db-b48d-00508d6a62df.html","d":"2006-09-26","t":"freeciv -- Denial of Service Vulnerabilities","f":[["freeciv","2.0.8_2"]]}]
+}

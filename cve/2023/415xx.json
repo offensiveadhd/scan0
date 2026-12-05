@@ -1,0 +1,4 @@
+{
+"CVE-2023-41564":[{"s":"packagist","id":"PKSA-dkf9-ctj9-6715","u":"https://github.com/advisories/GHSA-38vf-35cg-m73w","d":"2023-09-09","t":"cockpit-hq/cockpit: Cockpit CMS arbitrary file upload vulnerability"}],
+"CVE-2023-41592":[{"s":"packagist","id":"PKSA-ym1d-r8k8-pycv","u":"https://github.com/advisories/GHSA-hvpq-7vcc-5hj5","d":"2023-09-15","t":"froala/wysiwyg-editor: Froala Editor Cross-site Scripting vulnerability"}]
+}

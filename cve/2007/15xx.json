@@ -1,0 +1,5 @@
+{
+"CVE-2007-1536":[{"s":"freebsd","id":"8e01ab5b-0949","u":"https://vuxml.freebsd.org/freebsd/8e01ab5b-0949-11dc-8163-000e0c2e438a.html","d":"2016-08-09","t":"FreeBSD -- heap overflow in file(1)","f":[["file","4.21"],["FreeBSD","6.2_5"]]}],
+"CVE-2007-1558":[{"s":"freebsd","id":"c389d06d-ee57","u":"https://vuxml.freebsd.org/freebsd/c389d06d-ee57-11db-bd51-0016179b2dd5.html","d":"2007-04-19","t":"claws-mail -- APOP vulnerability","f":[["claws-mail","2.9.0"]]},{"s":"freebsd","id":"f1c4d133-e6d3","u":"https://vuxml.freebsd.org/freebsd/f1c4d133-e6d3-11db-99ea-0060084a00e5.html","d":"2007-04-09","t":"fetchmail -- insecure APOP authentication","f":[["fetchmail","6.3.8"]]}],
+"CVE-2007-1560":[{"s":"freebsd","id":"c27bc173-d7aa","u":"https://vuxml.freebsd.org/freebsd/c27bc173-d7aa-11db-b141-0016179b2dd5.html","d":"2010-05-12","t":"Squid -- TRACE method handling denial of service","f":[["squid","2.6.12"]]}]
+}

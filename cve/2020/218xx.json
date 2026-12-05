@@ -1,0 +1,4 @@
+{
+"CVE-2020-21808":[{"s":"packagist","id":"PKSA-xs5f-vwmg-j124","u":"https://github.com/advisories/GHSA-84gf-rw24-pfqg","d":"2022-05-24","t":"nukeviet/nukeviet: NukeViet SQL Injection vulnerability via topicsid parameter"}],
+"CVE-2020-21809":[{"s":"packagist","id":"PKSA-2rnz-cg96-x3qg","u":"https://github.com/advisories/GHSA-m8jx-mxf9-2rpw","d":"2022-05-24","t":"nukeviet/nukeviet: NukeViet SQL Injection vulnerability"}]
+}

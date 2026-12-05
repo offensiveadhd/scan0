@@ -1,0 +1,7 @@
+{
+"CVE-2016-15005":[{"s":"go","id":"GO-2020-0045","u":"https://pkg.go.dev/vuln/GO-2020-0045","d":"2024-05-20","t":"Cryptographically weak random number generation in github.com/dinever/golf","f":[["github.com/dinever/golf","0.3.0"]]}],
+"CVE-2016-15015":[{"s":"packagist","id":"PKSA-ns9c-fdtm-d37z","u":"https://github.com/advisories/GHSA-vg5x-6q66-rvgx","d":"2023-01-08","t":"barzahlen/barzahlen-php: Barzahlen Payment Module PHP SDK vulnerable to Observable Timing Discrepancy"}],
+"CVE-2016-15020":[{"s":"packagist","id":"PKSA-c356-pwqd-pr2d","u":"https://github.com/advisories/GHSA-8hcf-2m4v-f2rq","d":"2023-01-16","t":"liftkit/database: SQL Injection in liftkit/database"}],
+"CVE-2016-15022":[{"s":"packagist","id":"PKSA-nst6-5cyv-5brp","u":"https://github.com/advisories/GHSA-6hv3-9fqx-8pg5","d":"2023-01-29","t":"mos/cimage: CImage Cross-site Scripting vulnerability"}],
+"CVE-2016-15036":[{"s":"go","id":"GO-2023-2422","u":"https://pkg.go.dev/vuln/GO-2023-2422","d":"2024-08-21","t":"Deis Workflow Manager race condition vulnerability in github.com/deis/workflow-manager","f":[["github.com/deis/workflow-manager","2.3.3+incompatible"]]}]
+}

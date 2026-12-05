@@ -1,0 +1,10 @@
+{
+"CVE-2006-0300":[{"s":"freebsd","id":"6107efb9-aae3","u":"https://vuxml.freebsd.org/freebsd/6107efb9-aae3-11da-aea1-000854d03344.html","d":"2006-03-03","t":"gtar -- invalid headers buffer overflow","f":[["gtar","1.15.1_2"]]}],
+"CVE-2006-0301":[{"s":"freebsd","id":"432bf98d-9e25","u":"https://vuxml.freebsd.org/freebsd/432bf98d-9e25-11da-b410-000e0c2e438a.html","d":"2006-02-15","t":"kpdf -- heap based buffer overflow","f":[["kdegraphics","3.5.1_1"]]}],
+"CVE-2006-0321":[{"s":"freebsd","id":"f11d3b22-88c6","u":"https://vuxml.freebsd.org/freebsd/f11d3b22-88c6-11da-a7b2-0060084a00e5.html","d":"2006-01-23","t":"fetchmail -- crash when bouncing a message","f":[["fetchmail","6.3.2"]]}],
+"CVE-2006-0323":[{"s":"freebsd","id":"25858c37-bdab","u":"https://vuxml.freebsd.org/freebsd/25858c37-bdab-11da-b7d4-00123ffe8333.html","d":"2006-03-27","t":"linux-realplayer -- buffer overrun","f":[["linux-realplayer","10.0.7.785.20060201"]]}],
+"CVE-2006-0377":[{"s":"freebsd","id":"af9018b6-a4f5","u":"https://vuxml.freebsd.org/freebsd/af9018b6-a4f5-11da-bb41-0011433a9404.html","d":"2006-02-24","t":"squirrelmail -- multiple vulnerabilities","f":[["squirrelmail","1.4.6"]]}],
+"CVE-2006-0379":[{"s":"freebsd","id":"7a4f2aca-9d40","u":"https://vuxml.freebsd.org/freebsd/7a4f2aca-9d40-11da-8c1d-000e0c2e438a.html","d":"2016-08-09","t":"FreeBSD -- Local kernel memory disclosure","f":[["FreeBSD","6.0_4"]]}],
+"CVE-2006-0380":[{"s":"freebsd","id":"7a4f2aca-9d40","u":"https://vuxml.freebsd.org/freebsd/7a4f2aca-9d40-11da-8c1d-000e0c2e438a.html","d":"2016-08-09","t":"FreeBSD -- Local kernel memory disclosure","f":[["FreeBSD","6.0_4"]]}],
+"CVE-2006-0381":[{"s":"freebsd","id":"52ba7713-9d42","u":"https://vuxml.freebsd.org/freebsd/52ba7713-9d42-11da-8c1d-000e0c2e438a.html","d":"2016-08-09","t":"pf -- IP fragment handling panic","f":[["FreeBSD","6.0_4"]]}]
+}

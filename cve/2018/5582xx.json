@@ -1,0 +1,3 @@
+{
+"CVE-2018-558213":[{"s":"freebsd","id":"1f8d5806-ac51","u":"https://vuxml.freebsd.org/freebsd/1f8d5806-ac51-11e8-9cb6-10c37b4ac2ea.html","d":"2018-08-31","t":"grafana -- LDAP and OAuth login vulnerability","f":[["grafana5","5.2.3"],["grafana4","4.6.4"],["grafana3",""],["grafana2",""]]}]
+}

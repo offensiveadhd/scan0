@@ -1,0 +1,8 @@
+{
+"CVE-2021-36564":[{"s":"packagist","id":"PKSA-4nmg-mnm5-bhxt","u":"https://github.com/advisories/GHSA-33gc-6cw9-w3g4","d":"2021-12-10","t":"topthink/framework: Deserialization of Untrusted Data in topthink/framework"}],
+"CVE-2021-36567":[{"s":"packagist","id":"PKSA-hjvd-97t3-2cwk","u":"https://github.com/advisories/GHSA-qrvj-274h-hfcg","d":"2021-12-07","t":"topthink/framework: Deserialization of Untrusted Data in topthink/framework"}],
+"CVE-2021-36568":[{"s":"packagist","id":"PKSA-svbd-jdv9-tzjd","u":"https://github.com/advisories/GHSA-fm6m-fg23-67jq","d":"2022-09-14","t":"moodle/moodle: Moodle Cross-site Scripting vulnerability"},{"s":"bitnami","id":"BIT-moodle-2021-36568","u":"https://github.com/bitnami/vulndb/blob/main/data/moodle/BIT-moodle-2021-36568.json","d":"2026-09-08","v":"medium","f":[["moodle","3.11.1"]]}],
+"CVE-2021-36572":[{"s":"packagist","id":"PKSA-dwyb-9wt2-9rpb","u":"https://github.com/advisories/GHSA-m54v-gv8p-9pqp","d":"2022-12-15","t":"feehi/feehicms: FeehiCMS Cross Site Scripting vulnerability"}],
+"CVE-2021-36573":[{"s":"packagist","id":"PKSA-hq11-984b-2d93","u":"https://github.com/advisories/GHSA-67mh-hw8v-x8v9","d":"2022-12-15","t":"feehi/feehicms: FeehiCMS Unrestricted Upload vulnerability"}],
+"CVE-2021-36584":[{"s":"arch","id":"AVG-1823","u":"https://security.archlinux.org/AVG-1823","v":"medium","f":[["gpac",""]],"x":{"status":"Vulnerable"}}]
+}

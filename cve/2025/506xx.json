@@ -1,0 +1,4 @@
+{
+"CVE-2025-50681":[{"s":"docker-dhi","id":"DHI-exzm-hzpo-kmg5-tmxd","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-exzm-hzpo-kmg5-tmxd.json","d":"2026-11-25","t":"igmpproxy 0.4 before commit 2b30c36 allows remote attackers to cause a denial of service (application crash) via a…","f":[["igmpproxy",""]]}],
+"CVE-2025-50688":[{"s":"cleanstart","id":"CLEANSTART-2026-JK26072","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-JK26072.json","d":"2026-10-09","t":"Security fix for CVE-2025-50688 applied in: nvidia-container-toolkit 1.19.0-r3","f":[["nvidia-container-toolkit","1.19.0-r3"]]}]
+}

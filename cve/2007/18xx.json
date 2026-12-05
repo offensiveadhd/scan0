@@ -1,0 +1,8 @@
+{
+"CVE-2007-1825":[{"s":"suse","id":"CVE-2007-1825","u":"https://www.suse.com/security/cve/CVE-2007-1825.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}],
+"CVE-2007-1835":[{"s":"suse","id":"CVE-2007-1835","u":"https://www.suse.com/security/cve/CVE-2007-1835.html","d":"2026-11-25","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-1860":[{"s":"freebsd","id":"d9405748-1342","u":"https://vuxml.freebsd.org/freebsd/d9405748-1342-11dc-a35c-001485ab073e.html","d":"2007-10-31","t":"mod_jk -- information disclosure","f":[["mod_jk","1.2.23,1"],["mod_jk-ap2","1.2.23"]]}],
+"CVE-2007-1863":[{"s":"freebsd","id":"c115271d-602b","u":"https://vuxml.freebsd.org/freebsd/c115271d-602b-11dc-898c-001921ab2fa4.html","d":"2007-09-11","t":"apache -- multiple vulnerabilities","f":[["apache","2.2.6"]]}],
+"CVE-2007-1869":[{"s":"freebsd","id":"d2b48d30-ea97","u":"https://vuxml.freebsd.org/freebsd/d2b48d30-ea97-11db-a802-000fea2763ce.html","d":"2007-04-14","t":"lighttpd -- Remote DOS in CRLF parsing","f":[["lighttpd","1.4.13_2"]]}],
+"CVE-2007-1870":[{"s":"freebsd","id":"5678da43-ea99","u":"https://vuxml.freebsd.org/freebsd/5678da43-ea99-11db-a802-000fea2763ce.html","d":"2007-04-14","t":"lighttpd -- DOS when access files with mtime 0","f":[["lighttpd","1.4.15"]]}]
+}

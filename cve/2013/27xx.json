@@ -1,0 +1,21 @@
+{
+"CVE-2013-2728":[{"s":"freebsd","id":"a0c65049-bddd","u":"https://vuxml.freebsd.org/freebsd/a0c65049-bddd-11e2-a0f6-001060e06fd4.html","d":"2013-05-16","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-f10-flashplugin","11.2r202.285"]]}],
+"CVE-2013-2765":[{"s":"mageia","id":"MGASA-2013-0179","u":"https://advisories.mageia.org/MGASA-2013-0179.html","d":"2013-06-26","t":"apache-mod_security new security issue CVE-2013-2765","f":[["apache-mod_security","2.6.3-3.5.mga2"]]},{"s":"freebsd","id":"9dfb63b8-8f36","u":"https://vuxml.freebsd.org/freebsd/9dfb63b8-8f36-11e2-b34d-000c2957946c.html","d":"2013-06-03","t":"www/mod_security -- NULL pointer dereference DoS","f":[["mod_security","2.7.3"]]}],
+"CVE-2013-2780":[{"s":"cisa-ics","id":"ICSA-14-079-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-14-079-01","d":"2025-06-09","t":"Siemens SIMATIC S7-1200 Improper Input Validation Vulnerabilities"}],
+"CVE-2013-2781":[{"s":"cisa-ics","id":"ICSA-13-142-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-142-01","d":"2025-06-06","t":"3S CODESYS Gateway Use After Free"}],
+"CVE-2013-2782":[{"s":"cisa-ics","id":"ICSA-13-234-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-234-01","d":"2025-06-06","t":"Schneider Electric Trio J-Series Radio Encryption"}],
+"CVE-2013-2783":[{"s":"cisa-ics","id":"ICSA-13-161-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-161-01","d":"2025-06-06","t":"IOServer DNP3 Improper Input Validation"}],
+"CVE-2013-2784":[{"s":"cisa-ics","id":"ICSA-13-189-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-189-02","d":"2025-06-06","t":"Triangle Research Nano 10 PLC Denial of Service"}],
+"CVE-2013-2785":[{"s":"cisa-ics","id":"ICSA-13-170-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-170-01","d":"2025-06-06","t":"GE Proficy HMI/SCADA CIMPLICITY WebView Improper Input Validation"}],
+"CVE-2013-2786":[{"s":"cisa-ics","id":"ICSA-13-184-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-184-01","d":"2025-06-06","t":"Alstom Grid S1 Agile Improper Authorization"}],
+"CVE-2013-2787":[{"s":"cisa-ics","id":"ICSA-13-282-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-282-01a","d":"2025-06-06","t":"Alstom e-Terracontrol DNP3 Master Improper Input Validation (Update A)"}],
+"CVE-2013-2788":[{"s":"cisa-ics","id":"ICSA-13-252-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-252-01","d":"2025-06-06","t":"SUBNET Solutions Inc. SubSTATION Server DNP3 Outstation Improper Input Validation"}],
+"CVE-2013-2789":[{"s":"cisa-ics","id":"ICSA-13-226-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-226-01","d":"2025-06-06","t":"Kepware Technologies Improper Input Validation Vulnerability"}],
+"CVE-2013-2790":[{"s":"cisa-ics","id":"ICSA-13-213-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-213-03","d":"2025-06-06","t":"IOServer Master Station Improper Input Validation"}],
+"CVE-2013-2791":[{"s":"cisa-ics","id":"ICSA-13-213-04A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-213-04a","d":"2025-06-06","t":"MatrikonOPC SCADA DNP3 Master Station Improper Input Validation"}],
+"CVE-2013-2792":[{"s":"cisa-ics","id":"ICSA-13-219-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-219-01","d":"2025-06-12","t":"Schweitzer Engineering Laboratories Improper Input Validation"}],
+"CVE-2013-2793":[{"s":"cisa-ics","id":"ICSA-13-240-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-240-01","d":"2025-06-06","t":"Triangle MicroWorks Improper Input Validation"}],
+"CVE-2013-2794":[{"s":"cisa-ics","id":"ICSA-13-240-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-240-01","d":"2025-06-06","t":"Triangle MicroWorks Improper Input Validation"}],
+"CVE-2013-2796":[{"s":"cisa-ics","id":"ICSA-13-217-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-217-02","d":"2025-06-06","t":"Schneider Electric Vijeo Citect, CitectSCADA, PowerLogic SCADA Vulnerability"}],
+"CVE-2013-2798":[{"s":"cisa-ics","id":"ICSA-13-219-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-219-01","d":"2025-06-12","t":"Schweitzer Engineering Laboratories Improper Input Validation"}]
+}

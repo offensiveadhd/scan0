@@ -1,0 +1,7 @@
+{
+"CVE-2009-3274":[{"s":"freebsd","id":"c87aa2d2-c3c4","u":"https://vuxml.freebsd.org/freebsd/c87aa2d2-c3c4-11de-ab08-000f20797ede.html","d":"2009-12-14","t":"mozilla -- multiple vulnerabilities","f":[["firefox","3.5.4,1"],["linux-firefox","3.0.15"],["seamonkey","2.0"]]}],
+"CVE-2009-3286":[{"s":"suse","id":"CVE-2009-3286","u":"https://www.suse.com/security/cve/CVE-2009-3286.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Server 11","ext4dev-kmp-default-0_2.6.27.39_0.3-7.1.22"],["SUSE Linux Enterprise Server for SAP Applications 11","ext4dev-kmp-default-0_2.6.27.39_0.3-7.1.22"]]}],
+"CVE-2009-3291":[{"s":"freebsd","id":"437a68cf-b752","u":"https://vuxml.freebsd.org/freebsd/437a68cf-b752-11de-b6eb-00e0815b8da8.html","d":"2009-10-12","t":"php5 -- Multiple security issues","f":[["php5","5.2.11"]]}],
+"CVE-2009-3292":[{"s":"freebsd","id":"437a68cf-b752","u":"https://vuxml.freebsd.org/freebsd/437a68cf-b752-11de-b6eb-00e0815b8da8.html","d":"2009-10-12","t":"php5 -- Multiple security issues","f":[["php5","5.2.11"]]}],
+"CVE-2009-3293":[{"s":"freebsd","id":"437a68cf-b752","u":"https://vuxml.freebsd.org/freebsd/437a68cf-b752-11de-b6eb-00e0815b8da8.html","d":"2009-10-12","t":"php5 -- Multiple security issues","f":[["php5","5.2.11"]]}]
+}

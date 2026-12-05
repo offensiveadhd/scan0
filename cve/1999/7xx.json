@@ -1,0 +1,3 @@
+{
+"CVE-1999-0710":[{"s":"freebsd","id":"a395397c-c7c8","u":"https://vuxml.freebsd.org/freebsd/a395397c-c7c8-11d9-9e1e-c296ac722cb3.html","d":"2005-05-19","t":"squid -- possible abuse of cachemgr.cgi","f":[["squid","2.5.10"]]}]
+}

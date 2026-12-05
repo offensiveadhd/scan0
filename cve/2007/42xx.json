@@ -1,0 +1,4 @@
+{
+"CVE-2007-4224":[{"s":"freebsd","id":"14ad2a28-66d2","u":"https://vuxml.freebsd.org/freebsd/14ad2a28-66d2-11dc-b25f-02e0185f8d72.html","d":"2007-09-19","t":"konquerer -- address bar spoofing","f":[["kdebase","3.5.7_3"],["kdelibs","3.5.7_2"]]}],
+"CVE-2007-4225":[{"s":"freebsd","id":"14ad2a28-66d2","u":"https://vuxml.freebsd.org/freebsd/14ad2a28-66d2-11dc-b25f-02e0185f8d72.html","d":"2007-09-19","t":"konquerer -- address bar spoofing","f":[["kdebase","3.5.7_3"],["kdelibs","3.5.7_2"]]}]
+}

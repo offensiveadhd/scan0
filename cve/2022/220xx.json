@@ -1,0 +1,16 @@
+{
+"CVE-2022-22057":[{"s":"android","id":"ASB-A-218337595","u":"https://source.android.com/security/bulletin/2022-05-01","d":"2022-05-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2022-05-05"]]}],
+"CVE-2022-22058":[{"s":"android","id":"ASB-A-209075540","u":"https://source.android.com/security/bulletin/2022-07-01","d":"2022-07-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2022-07-05"]]}],
+"CVE-2022-22064":[{"s":"android","id":"ASB-A-218338071","u":"https://source.android.com/security/bulletin/2022-05-01","d":"2022-05-01","v":"high","f":[["platform/vendor/qcom-opensource/wlan/prima","patch level 2022-05-05"],["platform/vendor/qcom-opensource/wlan/qcacld-2.0","patch level 2022-05-05"],["platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2022-05-05"]]}],
+"CVE-2022-22065":[{"s":"android","id":"ASB-A-218337597","u":"https://source.android.com/security/bulletin/2022-05-01","d":"2022-05-01","v":"high","f":[["platform/vendor/qcom-opensource/wlan/prima","patch level 2022-05-05"],["platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2022-05-05"]]}],
+"CVE-2022-22068":[{"s":"android","id":"ASB-A-218337596","u":"https://source.android.com/security/bulletin/2022-05-01","d":"2022-05-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2022-05-05"]]}],
+"CVE-2022-22072":[{"s":"android","id":"ASB-A-218339149","u":"https://source.android.com/security/bulletin/2022-05-01","d":"2022-05-01","v":"high","f":[["platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2022-05-05"]]}],
+"CVE-2022-22075":[{"s":"android","id":"ASB-A-193434313","u":"https://source.android.com/security/bulletin/2023-03-01","d":"2023-03-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2023-03-05"],["device/qcom/sepolicy_vndr","patch level 2023-03-05"]]}],
+"CVE-2022-22077":[{"s":"android","id":"ASB-A-238108281","u":"https://source.android.com/security/bulletin/2022-10-01","d":"2022-10-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2022-10-05"]]}],
+"CVE-2022-22078":[{"s":"android","id":"PUB-A-228096042","u":"https://source.android.com/security/bulletin/2022-10-01","d":"2022-10-01","v":"moderate","f":[["abl/tianocore/edk2","patch level 2022-10-05"]]}],
+"CVE-2022-22079":[{"s":"android","id":"PUB-A-238117921","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"moderate","f":[["kernel/lk","patch level 2023-01-05"]]}],
+"CVE-2022-22080":[{"s":"android","id":"ASB-A-231156274","u":"https://source.android.com/security/bulletin/2022-08-01","d":"2022-08-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2022-08-05"]]}],
+"CVE-2022-22088":[{"s":"android","id":"ASB-A-231156521","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"critical","f":[["platform/system/bt","patch level 2023-01-05"]]}],
+"CVE-2022-22095":[{"s":"android","id":"ASB-A-223210037","u":"https://source.android.com/security/bulletin/2022-09-01","d":"2022-09-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2022-09-05"]]}],
+"CVE-2022-22096":[{"s":"android","id":"ASB-A-213371834","u":"https://source.android.com/security/bulletin/2022-07-01","d":"2022-07-01","v":"critical","f":[["platform/vendor/qcom-opensource/system/bt","patch level 2022-07-05"]]}]
+}

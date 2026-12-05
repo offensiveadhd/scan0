@@ -1,0 +1,4 @@
+{
+"CVE-2010-0828":[{"s":"freebsd","id":"4c017345-1d89","u":"https://vuxml.freebsd.org/freebsd/4c017345-1d89-11e0-bbee-0014a5e3cda6.html","d":"2011-01-11","t":"MoinMoin -- cross-site scripting vulnerabilities","f":[["moinmoin","1.9.3"]]}],
+"CVE-2010-0830":[{"s":"suse","id":"CVE-2010-0830","u":"https://www.suse.com/security/cve/CVE-2010-0830.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Server 11 SP1-TERADATA","glibc-2.11.1-0.18.2"]]}]
+}

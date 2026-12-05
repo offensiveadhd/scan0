@@ -1,0 +1,6 @@
+{
+"CVE-2025-67109":[{"s":"sick","id":"SCA-2026-0004","d":"2026-02-13","t":"Eclipse Cyclone DDS Vulnerabilities have no impact on SICK picoScan150 & SICK picoScan120 products"}],
+"CVE-2025-67130":[{"s":"cleanstart","id":"CLEANSTART-2026-YQ49308","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-YQ49308.json","d":"2026-10-09","t":"Security fix for CVE-2025-67130 applied in: logstash-fips 9.2.4-r2","f":[["logstash-fips","9.2.4-r2"]]}],
+"CVE-2025-67164":[{"s":"packagist","id":"PKSA-jj4g-dt34-dwmv","u":"https://github.com/advisories/GHSA-m4f2-xpfq-h97v","d":"2025-12-17","t":"pagekit/pagekit: Pagekit CMS is vulnerable to OS Command Injection via Storage component"}],
+"CVE-2025-67165":[{"s":"packagist","id":"PKSA-76gv-drgs-7ygt","u":"https://github.com/advisories/GHSA-w3j8-9p3j-3wjx","d":"2025-12-17","t":"pagekit/pagekit: Pagekit CMS has an Insecure Direct Object Reference (IDOR) in its User Role component"}]
+}

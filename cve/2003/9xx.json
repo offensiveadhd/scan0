@@ -1,0 +1,13 @@
+{
+"CVE-2003-0914":[{"s":"freebsd","id":"f04cc5cb-2d0b","u":"https://vuxml.freebsd.org/freebsd/f04cc5cb-2d0b-11d8-beaf-000a95c4d922.html","d":"2004-05-05","t":"bind8 negative cache poison attack","f":[["bind","8.3.7"],["FreeBSD","5.1_11"]]}],
+"CVE-2003-0962":[{"s":"freebsd","id":"5729b8ed-5d75","u":"https://vuxml.freebsd.org/freebsd/5729b8ed-5d75-11d8-80e3-0020ed76ef5a.html","d":"2004-02-12","t":"rsync buffer overflow in server mode","f":[["rsync","2.5.7"]]}],
+"CVE-2003-0963":[{"s":"freebsd","id":"d7af61c8-2cc0","u":"https://vuxml.freebsd.org/freebsd/d7af61c8-2cc0-11d8-9355-0020ed76ef5a.html","d":"2003-12-12","t":"lftp HTML parsing vulnerability","f":[["lftp",""]]}],
+"CVE-2003-0965":[{"s":"freebsd","id":"3cb88bb2-67a6","u":"https://vuxml.freebsd.org/freebsd/3cb88bb2-67a6-11d8-80e3-0020ed76ef5a.html","d":"2004-02-25","t":"mailman XSS in admin script","f":[["mailman","2.1.4"]]}],
+"CVE-2003-0971":[{"s":"freebsd","id":"81313647-2d03","u":"https://vuxml.freebsd.org/freebsd/81313647-2d03-11d8-9355-0020ed76ef5a.html","d":"2003-12-12","t":"ElGamal sign+encrypt keys created by GnuPG can be compromised","f":[["gnupg","1.2.3_4"]]}],
+"CVE-2003-0973":[{"s":"freebsd","id":"1a448eb7-6988","u":"https://vuxml.freebsd.org/freebsd/1a448eb7-6988-11d8-873f-0020ed76ef5a.html","d":"2004-03-11","t":"mod_python denial-of-service vulnerability in parse_qs","f":[["mod_python","2.7.10"]]}],
+"CVE-2003-0988":[{"s":"freebsd","id":"da6f265b-8f3d","u":"https://vuxml.freebsd.org/freebsd/da6f265b-8f3d-11d8-8b29-0020ed76ef5a.html","d":"2004-04-15","t":"kdepim exploitable buffer overflow in VCF reader","f":[["kdepim","3.1.4_1"]]}],
+"CVE-2003-0989":[{"s":"freebsd","id":"96ba2dae-4ab0","u":"https://vuxml.freebsd.org/freebsd/96ba2dae-4ab0-11d8-96f2-0020ed76ef5a.html","d":"2004-01-19","t":"L2TP, ISAKMP, and RADIUS parsing vulnerabilities in tcpdump","f":[["tcpdump","3.8.1_351"],["FreeBSD","5.2.1"]]}],
+"CVE-2003-0991":[{"s":"freebsd","id":"b0e76877-67a8","u":"https://vuxml.freebsd.org/freebsd/b0e76877-67a8-11d8-80e3-0020ed76ef5a.html","d":"2004-02-25","t":"mailman denial-of-service vulnerability in MailCommandHandler","f":[["mailman","2.1"]]}],
+"CVE-2003-0992":[{"s":"freebsd","id":"429249d2-67a7","u":"https://vuxml.freebsd.org/freebsd/429249d2-67a7-11d8-80e3-0020ed76ef5a.html","d":"2004-02-25","t":"mailman XSS in create script","f":[["mailman","2.1.3"]]}],
+"CVE-2003-0993":[{"s":"freebsd","id":"09d418db-70fd","u":"https://vuxml.freebsd.org/freebsd/09d418db-70fd-11d8-873f-0020ed76ef5a.html","d":"2004-03-12","t":"Apache 1.3 IP address access control failure on some 64-bit platforms","f":[["apache","1.3.29_2"],["apache+mod_ssl","1.3.29+2.8.16_1"],["apache+ssl","1.3.29.1.53_1"],["ru-apache","1.3.29+30.19_1"]]}]
+}

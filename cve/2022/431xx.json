@@ -1,0 +1,5 @@
+{
+"CVE-2022-43120":[{"s":"packagist","id":"PKSA-b1g4-jmk5-w854","u":"https://github.com/advisories/GHSA-3wmg-28v9-8hf6","d":"2022-11-09","t":"intelliants/subrion: Subrion CMS is vulnerable to Cross-Site Scripting (XSS)"}],
+"CVE-2022-43121":[{"s":"packagist","id":"PKSA-4fgz-rb6w-kzrx","u":"https://github.com/advisories/GHSA-jrvr-gmqv-hgrh","d":"2022-11-09","t":"intelliants/subrion: Subrion CMS is vulnerable to Cross-Site Scripting (XSS)"}],
+"CVE-2022-43138":[{"s":"packagist","id":"PKSA-v57c-2m1y-xvmj","u":"https://github.com/advisories/GHSA-gh7m-j673-wm97","d":"2022-11-17","t":"dolibarr/dolibarr: Dolibarr vulnerable to privilege escalation"}]
+}

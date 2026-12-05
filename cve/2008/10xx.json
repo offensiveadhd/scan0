@@ -1,0 +1,4 @@
+{
+"CVE-2008-1080":[{"s":"freebsd","id":"30c560ff-e0df","u":"https://vuxml.freebsd.org/freebsd/30c560ff-e0df-11dc-891a-02061b08fc24.html","d":"2010-05-12","t":"opera -- multiple vulnerabilities","f":[["opera","9.26"]]}],
+"CVE-2008-1081":[{"s":"freebsd","id":"30c560ff-e0df","u":"https://vuxml.freebsd.org/freebsd/30c560ff-e0df-11dc-891a-02061b08fc24.html","d":"2010-05-12","t":"opera -- multiple vulnerabilities","f":[["opera","9.26"]]}]
+}

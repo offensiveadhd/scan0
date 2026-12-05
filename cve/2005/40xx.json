@@ -1,0 +1,4 @@
+{
+"CVE-2005-4065":[{"s":"freebsd","id":"b0d61f73-0e11","u":"https://vuxml.freebsd.org/freebsd/b0d61f73-0e11-11db-a47b-000c2957fdf1.html","d":"2010-05-12","t":"trac -- reStructuredText breach of privacy and denial of service vulnerability","f":[["trac","0.9.6"]]}],
+"CVE-2005-4077":[{"s":"freebsd","id":"9b4facec-6761","u":"https://vuxml.freebsd.org/freebsd/9b4facec-6761-11da-99f6-00123ffe8333.html","d":"2006-01-01","t":"curl -- URL buffer overflow vulnerability","f":[["curl","7.15.1"]]},{"s":"curl","id":"CURL-CVE-2005-4077","u":"https://curl.se/docs/CVE-2005-4077.html","d":"2026-10-24","v":"high","t":"URL Buffer Overflow","f":[["package","7.15.1"]]}]
+}

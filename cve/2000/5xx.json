@@ -1,0 +1,5 @@
+{
+"CVE-2000-0546":[{"s":"root","id":"ROOT-OS-ALPINE-318-CVE-2000-0546","u":"https://www.root.io/","d":"2026-09-29","v":"medium","t":"CVE-2000-0546 in krb5 - Patched by Root","f":[["krb5","1.20.2-r10078"],["rootio-krb5","1.20.2-r10078"]]}],
+"CVE-2000-0547":[{"s":"root","id":"ROOT-OS-ALPINE-318-CVE-2000-0547","u":"https://www.root.io/","d":"2026-09-29","v":"medium","t":"CVE-2000-0547 in krb5 - Patched by Root","f":[["krb5","1.20.2-r10078"],["rootio-krb5","1.20.2-r10078"]]}],
+"CVE-2000-0548":[{"s":"root","id":"ROOT-OS-ALPINE-318-CVE-2000-0548","u":"https://www.root.io/","d":"2026-09-29","v":"medium","t":"CVE-2000-0548 in krb5 - Patched by Root","f":[["krb5","1.20.2-r10078"],["rootio-krb5","1.20.2-r10078"]]}]
+}

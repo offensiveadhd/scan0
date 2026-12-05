@@ -1,0 +1,9 @@
+{
+"CVE-2013-6111":[{"s":"freebsd","id":"4e23644c-cb93","u":"https://vuxml.freebsd.org/freebsd/4e23644c-cb93-4f83-9e20-5bc07ad9b39f.html","d":"2013-10-28","t":"mod_pagespeed -- critical cross-site scripting (XSS) vulnerability","f":[["mod_pagespeed","1.2.24.2,1"]]}],
+"CVE-2013-6127":[{"s":"cisa-ics","id":"ICSA-13-295-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-295-01","d":"2025-06-06","t":"WellinTech KingView ActiveX Vulnerabilities"}],
+"CVE-2013-6128":[{"s":"cisa-ics","id":"ICSA-13-295-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-295-01","d":"2025-06-06","t":"WellinTech KingView ActiveX Vulnerabilities"}],
+"CVE-2013-6142":[{"s":"cisa-ics","id":"ICSA-14-014-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-14-014-01","d":"2025-06-06","t":"Schneider Electric ClearSCADA Uncontrolled Resource Consumption Vulnerability"}],
+"CVE-2013-6143":[{"s":"cisa-ics","id":"ICSA-14-006-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-14-006-01","d":"2025-06-06","t":"Schneider Electric Telvent SAGE RTU DNP3 Improper Input Validation Vulnerability"}],
+"CVE-2013-6169":[{"s":"mageia","id":"MGASA-2014-0057","u":"https://advisories.mageia.org/MGASA-2014-0057.html","d":"2014-02-12","t":"Updated ejabberd package fixes security vulnerabilities","f":[["ejabberd","2.1.13-1.mga3"]]}],
+"CVE-2013-6172":[{"s":"mageia","id":"MGASA-2013-0325","u":"https://advisories.mageia.org/MGASA-2013-0325.html","d":"2013-11-18","t":"Updated roundcubemail package fixes security vulnerability","f":[["roundcubemail","0.7.4-1.3.mga2"]]}]
+}

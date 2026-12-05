@@ -1,0 +1,20 @@
+{
+"CVE-2026-131902":[{"s":"euvd","id":"EUVD-2026-133982","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133982","d":"2026-11-25","c":5.9},{"s":"erlang","id":"EEF-CVE-2026-131902","u":"https://cna.erlef.org/cves/CVE-2026-131902.html","d":"2026-11-25","t":"XML injection via unescaped VersionId in ExAws.S3.delete_multiple_objects/3","f":[["ex_aws_s3","2.6.0"],["package",""]]}],
+"CVE-2026-131906":[{"s":"euvd","id":"EUVD-2026-139647","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139647","d":"2026-11-30","c":6.9},{"s":"erlang","id":"EEF-CVE-2026-131906","u":"https://cna.erlef.org/cves/CVE-2026-131906.html","d":"2026-11-30","t":"Cubic-time nested block quote rendering in MDEx to_slack enables CPU denial of service","f":[["mdex","0.15.0"],["package",""]]}],
+"CVE-2026-131914":[{"s":"euvd","id":"EUVD-2026-129432","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-129432","d":"2026-11-25","c":9.3,"x":{"exploited":"2026-11-24"}},{"s":"bsi","id":"WID-SEC-2026-4735","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4735","d":"2026-11-23","v":"critical","t":"Microsoft ASP.NET Idunno.AntiCsrf: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit den Rechten des Dienstes"}],
+"CVE-2026-131916":[{"s":"euvd","id":"EUVD-2026-136131","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136131","d":"2026-12-03","c":5.1},{"s":"jvn","id":"JVNDB-2026-000178","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000178.html","d":"2026-11-25","v":"medium","c":4.1,"t":"GENAI Web vulnerable to server-side request forgery"}],
+"CVE-2026-131920":[{"s":"euvd","id":"EUVD-2026-128458","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128458","d":"2026-12-01","c":6.9}],
+"CVE-2026-131922":[{"s":"euvd","id":"EUVD-2026-128461","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128461","d":"2026-11-18","c":4.3}],
+"CVE-2026-131924":[{"s":"euvd","id":"EUVD-2026-137936","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137936","d":"2026-12-01","c":6.1}],
+"CVE-2026-131959":[{"s":"euvd","id":"EUVD-2026-128466","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128466","d":"2026-11-18","c":7.8},{"s":"bsi","id":"WID-SEC-2026-4652","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4652","d":"2026-11-18","v":"high","t":"GNU Emacs: Schwachstelle ermöglicht Codeausführung"}],
+"CVE-2026-131965":[{"s":"euvd","id":"EUVD-2026-140859","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-140859","d":"2026-12-02","c":9.8}],
+"CVE-2026-131971":[{"s":"euvd","id":"EUVD-2026-132008","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132008","d":"2026-11-25","c":5.3}],
+"CVE-2026-131975":[{"s":"euvd","id":"EUVD-2026-132009","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132009","d":"2026-11-25","c":6.4}],
+"CVE-2026-131976":[{"s":"euvd","id":"EUVD-2026-132010","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132010","d":"2026-11-25","c":6.8}],
+"CVE-2026-131977":[{"s":"euvd","id":"EUVD-2026-131943","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131943","d":"2026-11-25","c":6.8}],
+"CVE-2026-131978":[{"s":"euvd","id":"EUVD-2026-131944","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131944","d":"2026-11-25","c":6.8}],
+"CVE-2026-131979":[{"s":"euvd","id":"EUVD-2026-131945","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131945","d":"2026-11-25","c":6.8}],
+"CVE-2026-131983":[{"s":"euvd","id":"EUVD-2026-131946","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131946","d":"2026-11-25","c":5.3}],
+"CVE-2026-131984":[{"s":"euvd","id":"EUVD-2026-131947","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131947","d":"2026-12-01","c":3.8}],
+"CVE-2026-131985":[{"s":"euvd","id":"EUVD-2026-131948","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131948","d":"2026-12-01","c":4.3}]
+}

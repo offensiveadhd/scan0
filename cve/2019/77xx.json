@@ -1,0 +1,6 @@
+{
+"CVE-2019-7725":[{"s":"packagist","id":"PKSA-s8s2-w8kz-1q2x","u":"https://github.com/advisories/GHSA-32wr-8wxm-852c","d":"2021-06-22","t":"nukeviet/nukeviet: Deserialization of Untrusted Data in NukeViet"}],
+"CVE-2019-7726":[{"s":"packagist","id":"PKSA-4y42-f172-jt38","u":"https://github.com/advisories/GHSA-q4qv-fmwc-qxpx","d":"2021-06-22","t":"nukeviet/nukeviet: SQL Injection in NukeViet"}],
+"CVE-2019-7733":[{"s":"arch","id":"AVG-870","u":"https://security.archlinux.org/AVG-870","v":"critical","f":[["live-media","2019.05.12-1"]]}],
+"CVE-2019-7743":[{"s":"packagist","id":"PKSA-n1kv-wxxh-qzxg","u":"https://github.com/advisories/GHSA-5m3w-rvvh-8fx6","d":"2022-05-13","t":"joomla/joomla-cms: Joomla! Object Injection Vulnerability"}]
+}

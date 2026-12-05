@@ -1,0 +1,6 @@
+{
+"CVE-2005-1046":[{"s":"freebsd","id":"06404241-b306","u":"https://vuxml.freebsd.org/freebsd/06404241-b306-11d9-a788-0001020eed82.html","d":"2005-04-22","t":"kdelibs -- kimgio input validation errors","f":[["kdelibs","3.4.0_2"]]}],
+"CVE-2005-1064":[{"s":"freebsd","id":"8c5ad0cf-ba37","u":"https://vuxml.freebsd.org/freebsd/8c5ad0cf-ba37-11d9-837d-000e0c2e438a.html","d":"2005-05-01","t":"rsnapshot -- local privilege escalation","f":[["rsnapshot","1.1.7"]]}],
+"CVE-2005-1080":[{"s":"mageia","id":"MGASA-2015-0158","u":"https://advisories.mageia.org/MGASA-2015-0158.html","d":"2015-04-15","t":"Updated java-1.7.0-openjdk packages fix security vulnerabilities","f":[["java-1.7.0-openjdk","1.7.0.79-2.5.5.1.mga4"]]},{"s":"freebsd","id":"18e5428f-ae7c","u":"https://vuxml.freebsd.org/freebsd/18e5428f-ae7c-11d9-837d-000e0c2e438a.html","d":"2006-09-12","t":"jdk -- jar directory traversal vulnerability","f":[["jdk",""],["linux-ibm-jdk",""],["linux-sun-jdk",""],["linux-blackdown-jdk",""]]}],
+"CVE-2005-1099":[{"s":"freebsd","id":"6c2d4f29-af3e","u":"https://vuxml.freebsd.org/freebsd/6c2d4f29-af3e-11d9-837d-000e0c2e438a.html","d":"2005-04-19","t":"gld -- format string and buffer overflow vulnerabilities","f":[["gld","1.5"]]}]
+}

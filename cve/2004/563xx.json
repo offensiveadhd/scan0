@@ -1,0 +1,3 @@
+{
+"CVE-2004-56337":[{"s":"mageia","id":"MGASA-2025-0105","u":"https://advisories.mageia.org/MGASA-2025-0105.html","d":"2026-03-25","t":"Updated tomcat packages fix security vulnerabilities","f":[["tomcat","9.0.102-1.mga9"]]}]
+}

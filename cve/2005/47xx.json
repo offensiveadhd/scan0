@@ -1,0 +1,4 @@
+{
+"CVE-2005-4744":[{"s":"freebsd","id":"ec2f2ff5-f710","u":"https://vuxml.freebsd.org/freebsd/ec2f2ff5-f710-11da-9156-000e0c2e438a.html","d":"2006-06-08","t":"freeradius -- multiple vulnerabilities","f":[["freeradius",""]]}],
+"CVE-2005-4745":[{"s":"freebsd","id":"c110eda2-e995","u":"https://vuxml.freebsd.org/freebsd/c110eda2-e995-11db-a944-0012f06707f0.html","d":"2010-05-12","t":"freeradius -- EAP-TTLS Tunnel Memory Leak Remote DOS Vulnerability","f":[["freeradius",""]]}]
+}

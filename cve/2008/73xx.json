@@ -1,0 +1,4 @@
+{
+"CVE-2008-7315":[{"s":"freebsd","id":"00dadbf0-6f61","u":"https://vuxml.freebsd.org/freebsd/00dadbf0-6f61-11e5-a2a1-002590263bf5.html","d":"2015-10-10","t":"p5-UI-Dialog -- shell command execution vulnerability","f":[["p5-UI-Dialog","1.09_2"]]}],
+"CVE-2008-7316":[{"s":"suse","id":"CVE-2008-7316","u":"https://www.suse.com/security/cve/CVE-2008-7316.html","d":"2026-11-22","v":"low","x":{"status":"not affected"}}]
+}

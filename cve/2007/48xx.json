@@ -1,0 +1,6 @@
+{
+"CVE-2007-4828":[{"s":"freebsd","id":"c9c14242-6843","u":"https://vuxml.freebsd.org/freebsd/c9c14242-6843-11dc-82b6-02e0185f8d72.html","d":"2007-10-10","t":"mediawiki -- cross site scripting vulnerability","f":[["mediawiki","1.10.2"]]}],
+"CVE-2007-4879":[{"s":"freebsd","id":"12b336c6-fe36","u":"https://vuxml.freebsd.org/freebsd/12b336c6-fe36-11dc-b09c-001c2514716c.html","d":"2009-12-12","t":"mozilla -- multiple vulnerabilities","f":[["firefox","2.0.0.13,1"],["linux-firefox","2.0.0.13"],["seamonkey","1.1.9"],["flock","1.1.1"]]}],
+"CVE-2007-4887":[{"s":"freebsd","id":"392b5b1d-9471","u":"https://vuxml.freebsd.org/freebsd/392b5b1d-9471-11dc-9db7-001c2514716c.html","d":"2007-11-16","t":"php -- multiple security vulnerabilities","f":[["php5","5.2.5"]]}],
+"CVE-2007-4894":[{"s":"freebsd","id":"63347ee7-6841","u":"https://vuxml.freebsd.org/freebsd/63347ee7-6841-11dc-82b6-02e0185f8d72.html","d":"2007-09-21","t":"wordpress -- remote sql injection vulnerability","f":[["wordpress","2.2.3,1"],["de-wordpress","2.2.3"],["wordpress-mu","1.2.4,2"]]}]
+}

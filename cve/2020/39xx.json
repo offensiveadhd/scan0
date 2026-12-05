@@ -1,0 +1,4 @@
+{
+"CVE-2020-3909":[{"s":"oracle-cpu","id":"cpuoct2020","u":"https://www.oracle.com/security-alerts/cpuoct2020.html","d":"2020-10-20","t":"Oracle Critical Patch Update Advisory - October 2020"}],
+"CVE-2020-3996":[{"s":"chainguard","id":"velero-plugin-for-alicloud","u":"https://images.chainguard.dev/security/CVE-2020-3996","f":[["chainguard","1.0.0-r2"]]},{"s":"chainguard","id":"velero-plugin-for-alicloud-fips","u":"https://images.chainguard.dev/security/CVE-2020-3996","f":[["chainguard","1.0.0-r2"]]}]
+}

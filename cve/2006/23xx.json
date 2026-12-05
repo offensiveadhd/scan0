@@ -1,0 +1,4 @@
+{
+"CVE-2006-2313":[{"s":"freebsd","id":"17f53c1d-2ae9","u":"https://vuxml.freebsd.org/freebsd/17f53c1d-2ae9-11db-a6e2-000e0c2e438a.html","d":"2006-08-13","t":"postgresql -- encoding based SQL injection","f":[["postgresql","7.3.15"]]}],
+"CVE-2006-2314":[{"s":"freebsd","id":"17f53c1d-2ae9","u":"https://vuxml.freebsd.org/freebsd/17f53c1d-2ae9-11db-a6e2-000e0c2e438a.html","d":"2006-08-13","t":"postgresql -- encoding based SQL injection","f":[["postgresql","7.3.15"]]}]
+}

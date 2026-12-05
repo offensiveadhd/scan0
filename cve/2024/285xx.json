@@ -1,0 +1,4 @@
+{
+"CVE-2024-28564":[{"s":"azure-linux","id":"AZL-43852","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-43852.json","d":"2026-03-10","t":"CVE-2024-28564 affecting package OpenEXR 2.3.0-6","f":[["OpenEXR",""]]},{"s":"azure-linux","id":"AZL-45264","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-45264.json","d":"2026-12-04","t":"CVE-2024-28564 affecting package OpenEXR 2.3.0-6","f":[["OpenEXR",""]]}],
+"CVE-2024-28593":[{"s":"packagist","id":"PKSA-dkf4-gr8b-q7z7","u":"https://github.com/advisories/GHSA-f6mh-79vh-2hv7","d":"2024-03-22","t":"moodle/moodle: Cross-site Scripting in Moodle Chat"},{"s":"bitnami","id":"BIT-moodle-2024-28593","u":"https://github.com/bitnami/vulndb/blob/main/data/moodle/BIT-moodle-2024-28593.json","d":"2026-09-08","v":"medium","f":[["moodle","4.3.4"]]}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2006-6481":[{"s":"freebsd","id":"eb5124a4-8a20","u":"https://vuxml.freebsd.org/freebsd/eb5124a4-8a20-11db-b033-00123ffe8333.html","d":"2013-06-19","t":"clamav -- Multipart Nestings Denial of Service","f":[["clamav","0.88.7"],["clamav-devel",""]]}]
+}

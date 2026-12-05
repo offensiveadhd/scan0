@@ -1,0 +1,9 @@
+{
+"CVE-2005-2531":[{"s":"freebsd","id":"a51ad838-2077","u":"https://vuxml.freebsd.org/freebsd/a51ad838-2077-48b2-a136-e888a7db5f8d.html","d":"2005-08-19","t":"openvpn -- denial of service: client certificate validation can disconnect unrelated clients","f":[["openvpn","2.0.1"]]}],
+"CVE-2005-2532":[{"s":"freebsd","id":"d1c39c8e-05ab","u":"https://vuxml.freebsd.org/freebsd/d1c39c8e-05ab-4739-870f-765490fa2052.html","d":"2005-08-19","t":"openvpn -- denial of service: undecryptable packet from authorized client can disconnect unrelated clients","f":[["openvpn","2.0.1"]]}],
+"CVE-2005-2533":[{"s":"freebsd","id":"1986449a-8b74","u":"https://vuxml.freebsd.org/freebsd/1986449a-8b74-40fa-b7cc-0d8def8aad65.html","d":"2005-08-19","t":"openvpn -- denial of service: malicious authenticated \"tap\" client can deplete server virtual memory","f":[["openvpn","2.0.1"]]}],
+"CVE-2005-2534":[{"s":"freebsd","id":"5ad3e437-e527","u":"https://vuxml.freebsd.org/freebsd/5ad3e437-e527-4514-b9ed-280b2ca1a8c9.html","d":"2005-08-19","t":"openvpn -- multiple TCP clients connecting with the same certificate at the same time can crash the server","f":[["openvpn","2.0.1"]]}],
+"CVE-2005-2541":[{"s":"stackable","id":"STACKSA_2024_0089_0001","d":"2024-11-25","t":"Stackable Security Advisory for: CVE-2005-2541, CVE-2017-6519"}],
+"CVE-2005-2549":[{"s":"freebsd","id":"e5afdf63-1746","u":"https://vuxml.freebsd.org/freebsd/e5afdf63-1746-11da-978e-0001020eed82.html","d":"2006-03-24","t":"evolution -- remote format string vulnerabilities","f":[["evolution","2.2.3_1"]]}],
+"CVE-2005-2550":[{"s":"freebsd","id":"e5afdf63-1746","u":"https://vuxml.freebsd.org/freebsd/e5afdf63-1746-11da-978e-0001020eed82.html","d":"2006-03-24","t":"evolution -- remote format string vulnerabilities","f":[["evolution","2.2.3_1"]]}]
+}

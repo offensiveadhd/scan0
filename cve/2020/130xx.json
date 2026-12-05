@@ -1,0 +1,3 @@
+{
+"CVE-2020-13094":[{"s":"packagist","id":"PKSA-jr5s-c522-x3zt","u":"https://github.com/advisories/GHSA-cxvr-r92m-q9hw","d":"2020-05-21","t":"dolibarr/dolibarr: XSS in Dolibarr"}]
+}

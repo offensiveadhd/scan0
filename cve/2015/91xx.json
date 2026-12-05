@@ -1,0 +1,4 @@
+{
+"CVE-2015-9100":[{"s":"alpine","id":"lame","u":"https://security.alpinelinux.org/vuln/CVE-2015-9100","f":[["3.20","3.99.5-r6"],["3.21","3.99.5-r6"],["3.22","3.99.5-r6"],["3.23","3.99.5-r6"],["3.24","3.99.5-r6"],["3.25","3.99.5-r6"],["edge","3.99.5-r6"]]},{"s":"arch","id":"AVG-330","u":"https://security.archlinux.org/AVG-330","v":"high","f":[["lame","3.100-1"]]},{"s":"cleanstart","id":"CLEANSTART-2025-NE39989","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2025/CLEANSTART-2025-NE39989.json","d":"2025-12-18","t":"fill_buffer_resample function in util","f":[["lame","3.99.5-r6"]]}],
+"CVE-2015-9101":[{"s":"arch","id":"AVG-330","u":"https://security.archlinux.org/AVG-330","v":"high","f":[["lame","3.100-1"]]},{"s":"suse","id":"CVE-2015-9101","u":"https://www.suse.com/security/cve/CVE-2015-9101.html","d":"2026-11-22","v":"moderate","f":[["SUSE Package Hub 12 SP2","lame-3.100-6.1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2023-47537":[{"s":"cisa-ics","id":"ICSA-24-074-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-074-05","d":"2026-01-14","t":"Siemens RUGGEDCOM APE1808"},{"s":"siemens","id":"SSA-832273","u":"https://cert-portal.siemens.com/productcert/html/ssa-832273.html","d":"2026-01-13","t":"SSA-832273: Multiple Vulnerabilities in Fortigate NGFW Before V7.4.3 on RUGGEDCOM APE1808 Devices"}],
+"CVE-2023-47565":[{"s":"cisa-ics","id":"ICSA-23-355-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-355-02","d":"2023-12-21","t":"QNAP VioStor NVR"}]
+}

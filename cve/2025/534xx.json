@@ -1,0 +1,12 @@
+{
+"CVE-2025-53415":[{"s":"cisa-ics","id":"ICSA-25-191-07","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-191-07","d":"2025-07-10","t":"Delta Electronics DTM Soft"}],
+"CVE-2025-53416":[{"s":"cisa-ics","id":"ICSA-25-210-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-210-03","d":"2025-07-29","t":"Delta Electronics DTN Soft"}],
+"CVE-2025-53417":[{"s":"cisa-ics","id":"ICSA-25-219-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-219-01","d":"2025-08-07","t":"Delta Electronics DIAView"}],
+"CVE-2025-53418":[{"s":"cisa-ics","id":"ICSA-25-240-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-240-05","d":"2025-08-28","t":"Delta Electronics COMMGR"}],
+"CVE-2025-53419":[{"s":"cisa-ics","id":"ICSA-25-240-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-240-05","d":"2025-08-28","t":"Delta Electronics COMMGR"}],
+"CVE-2025-53471":[{"s":"cisa-ics","id":"ICSA-25-189-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-189-01","d":"2025-07-08","t":"Emerson ValveLink Products"}],
+"CVE-2025-53472":[{"s":"jvn","id":"JVNDB-2025-009576","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-009576.html","d":"2026-11-18","v":"high","c":7.2,"t":"Multiple vulnerabilities in ELECOM wireless LAN routers"}],
+"CVE-2025-53473":[{"s":"jvn","id":"JVNDB-2025-000047","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-000047.html","d":"2025-07-07","v":"critical","c":9.8,"t":"Multiple vulnerabilities in Nimesa Backup and Recovery"}],
+"CVE-2025-53474":[{"s":"ncsc-nl","id":"NCSC-2025-0319","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0319","d":"2026-03-27","t":"Kwetsbaarheden verholpen in F5 Networks BIG-IP, F5OS en NGINX App Protect WAF"}],
+"CVE-2025-53475":[{"s":"cisa-ics","id":"ICSA-25-191-08","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-191-08","d":"2025-07-10","t":"Advantech iView"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2024-46528":[{"s":"go","id":"GO-2024-3248","u":"https://pkg.go.dev/vuln/GO-2024-3248","d":"2024-12-12","t":"KubeSphere IDOR vulnerability in github.com/kubesphere/kubesphere","f":[["github.com/kubesphere/kubesphere",""]]}],
+"CVE-2024-46544":[{"s":"bsi","id":"WID-SEC-2024-2205","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-2205","d":"2026-07-24","v":"medium","t":"Apache Tomcat Connectors: Schwachstelle ermöglicht Denial of Service"},{"s":"tuxcare","id":"CLSA-2026-1779204030","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_os/almalinux9.2esu/CLSA-2026-1779204030.json","d":"2026-12-02","t":"mod_jk: Fix of CVE-2024-46544","f":[["mod_jk","1.2.48-23.el9.tuxcare.els2"]]},{"s":"mageia","id":"MGASA-2024-0315","u":"https://advisories.mageia.org/MGASA-2024-0315.html","d":"2024-09-27","t":"Updated apache-mod_jk packages fix security vulnerability","f":[["apache-mod_jk","1.2.50-1.mga9"]]}]
+}

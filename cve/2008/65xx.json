@@ -1,0 +1,8 @@
+{
+"CVE-2008-6507":[{"s":"packagist","id":"PKSA-g7wy-dr87-knsd","u":"https://github.com/advisories/GHSA-jw8f-q84g-r3vm","d":"2022-05-17","t":"phpbb/phpbb: phpBB vulnerable to sensitive information disclosure"}],
+"CVE-2008-6508":[{"s":"freebsd","id":"937adf01-b64a","u":"https://vuxml.freebsd.org/freebsd/937adf01-b64a-11dd-a55e-00163e000016.html","d":"2010-05-02","t":"openfire -- multiple vulnerabilities","f":[["openfire","3.6.1"]]}],
+"CVE-2008-6509":[{"s":"freebsd","id":"937adf01-b64a","u":"https://vuxml.freebsd.org/freebsd/937adf01-b64a-11dd-a55e-00163e000016.html","d":"2010-05-02","t":"openfire -- multiple vulnerabilities","f":[["openfire","3.6.1"]]}],
+"CVE-2008-6510":[{"s":"freebsd","id":"937adf01-b64a","u":"https://vuxml.freebsd.org/freebsd/937adf01-b64a-11dd-a55e-00163e000016.html","d":"2010-05-02","t":"openfire -- multiple vulnerabilities","f":[["openfire","3.6.1"]]}],
+"CVE-2008-6511":[{"s":"freebsd","id":"937adf01-b64a","u":"https://vuxml.freebsd.org/freebsd/937adf01-b64a-11dd-a55e-00163e000016.html","d":"2010-05-02","t":"openfire -- multiple vulnerabilities","f":[["openfire","3.6.1"]]}],
+"CVE-2008-6533":[{"s":"freebsd","id":"609c790e-ce0a","u":"https://vuxml.freebsd.org/freebsd/609c790e-ce0a-11dd-a721-0030843d3802.html","d":"2010-05-02","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.14"],["drupal6","6.8"]]}]
+}

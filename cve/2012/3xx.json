@@ -1,0 +1,5 @@
+{
+"CVE-2012-0309":[{"s":"cisa-ics","id":"ICSA-12-016-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-016-01","d":"2025-06-09","t":"Cogent DataHub XSS and CRLF"}],
+"CVE-2012-0310":[{"s":"cisa-ics","id":"ICSA-12-016-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-016-01","d":"2025-06-09","t":"Cogent DataHub XSS and CRLF"}],
+"CVE-2012-0327":[{"s":"freebsd","id":"0e0385d1-9ed5","u":"https://vuxml.freebsd.org/freebsd/0e0385d1-9ed5-11e5-8f5c-002590263bf5.html","d":"2015-12-10","t":"redmine -- multiple vulnerabilities","f":[["redmine","1.3.2"]]}]
+}

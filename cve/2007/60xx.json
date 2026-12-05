@@ -1,0 +1,7 @@
+{
+"CVE-2007-6015":[{"s":"freebsd","id":"ffcbd42d-a8c5","u":"https://vuxml.freebsd.org/freebsd/ffcbd42d-a8c5-11dc-bec2-02e0185f8d72.html","d":"2008-09-26","t":"samba -- buffer overflow vulnerability","f":[["samba","3.0.28"]]}],
+"CVE-2007-6036":[{"s":"freebsd","id":"821afaa2-9e9a","u":"https://vuxml.freebsd.org/freebsd/821afaa2-9e9a-11dc-a7e3-0016360406fa.html","d":"2007-12-09","t":"liveMedia -- DoS vulnerability","f":[["liveMedia","2007.11.18,1"]]}],
+"CVE-2007-6059":[{"s":"suse","id":"CVE-2007-6059","u":"https://www.suse.com/security/cve/CVE-2007-6059.html","d":"2026-11-27","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-6067":[{"s":"freebsd","id":"51436b4c-1250","u":"https://vuxml.freebsd.org/freebsd/51436b4c-1250-11dd-bab7-0016179b2dd5.html","d":"2008-04-24","t":"postgresql -- multiple vulnerabilities","f":[["postgresql","7.3.21"]]}],
+"CVE-2007-6077":[{"s":"freebsd","id":"30acb8ae-9d46","u":"https://vuxml.freebsd.org/freebsd/30acb8ae-9d46-11dc-9114-001c2514716c.html","d":"2007-11-27","t":"rubygem-rails -- session-fixation vulnerability","f":[["rubygem-rails","1.2.6"]]}]
+}

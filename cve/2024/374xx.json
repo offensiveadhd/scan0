@@ -1,0 +1,6 @@
+{
+"CVE-2024-37400":[{"s":"ncsc-nl","id":"NCSC-2024-0442","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0442","d":"2024-11-13","t":"Kwetsbaarheden verholpen in Ivanti Connect Secure en Policy Secure"}],
+"CVE-2024-37401":[{"s":"ncsc-nl","id":"NCSC-2024-0484","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0484","d":"2025-01-08","t":"Kwetsbaarheden verholpen in Ivanti Connect Secure en Policy Secure"}],
+"CVE-2024-37404":[{"s":"ncsc-nl","id":"NCSC-2024-0398","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0398","d":"2024-10-11","t":"Kwetsbaarheden verholpen in Ivanti Connect Secure en Policy Secure"}],
+"CVE-2024-37407":[{"s":"wolfi","id":"libarchive","u":"https://images.chainguard.dev/security/CVE-2024-37407","f":[["wolfi","3.7.4-r0"]]},{"s":"chainguard","id":"libarchive","u":"https://images.chainguard.dev/security/CVE-2024-37407","f":[["chainguard","3.7.4-r0"]]},{"s":"azure-linux","id":"AZL-42471","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-42471.json","d":"2024-10-25","t":"CVE-2024-37407 affecting package libarchive for versions less than 3.7.1-2","f":[["libarchive","3.7.1-2"]]}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2012-4001":[{"s":"freebsd","id":"178ba4ea-fd40","u":"https://vuxml.freebsd.org/freebsd/178ba4ea-fd40-11e1-b2ae-001fd0af1a4c.html","d":"2012-09-12","t":"mod_pagespeed -- multiple vulnerabilities","f":[["mod_pagespeed","0.10.22.6"]]}],
+"CVE-2012-4027":[{"s":"cisa-ics","id":"ICSA-12-228-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-228-01a","d":"2025-06-18","t":"Tridium Niagara Vulnerabilities"}],
+"CVE-2012-4048":[{"s":"freebsd","id":"4cdfe875-e8d6","u":"https://vuxml.freebsd.org/freebsd/4cdfe875-e8d6-11e1-bea0-002354ed89bc.html","d":"2012-08-18","t":"Wireshark -- Multiple vulnerabilities","f":[["wireshark","1.8.2"],["wireshark-lite","1.8.2"],["tshark","1.8.2"],["tshark-lite","1.8.2"]]}],
+"CVE-2012-4049":[{"s":"freebsd","id":"4cdfe875-e8d6","u":"https://vuxml.freebsd.org/freebsd/4cdfe875-e8d6-11e1-bea0-002354ed89bc.html","d":"2012-08-18","t":"Wireshark -- Multiple vulnerabilities","f":[["wireshark","1.8.2"],["wireshark-lite","1.8.2"],["tshark","1.8.2"],["tshark-lite","1.8.2"]]}]
+}

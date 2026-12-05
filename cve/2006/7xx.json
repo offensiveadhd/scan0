@@ -1,0 +1,7 @@
+{
+"CVE-2006-0705":[{"s":"freebsd","id":"594ad3c5-a39b","u":"https://vuxml.freebsd.org/freebsd/594ad3c5-a39b-11da-926c-0800209adf0e.html","d":"2006-03-06","t":"SSH.COM SFTP server -- format string vulnerability","f":[["ssh2","3.2.9.1_5"]]}],
+"CVE-2006-0743":[{"s":"cisa-ics","id":"ICSA-24-226-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-226-02","d":"2024-08-13","t":"Rockwell Automation AADvance Standalone OPC-DA Server"}],
+"CVE-2006-0745":[{"s":"freebsd","id":"61534682-b8f4","u":"https://vuxml.freebsd.org/freebsd/61534682-b8f4-11da-8e62-000e0c33c2dc.html","d":"2006-03-21","t":"xorg-server -- privilege escalation","f":[["xorg-server",""]]}],
+"CVE-2006-0747":[{"s":"freebsd","id":"b975763f-5210","u":"https://vuxml.freebsd.org/freebsd/b975763f-5210-11db-8f1a-000a48049292.html","d":"2006-10-02","t":"freetype -- LWFN Files Buffer Overflow Vulnerability","f":[["freetype2","2.1.10_5"]]}],
+"CVE-2006-0749":[{"s":"freebsd","id":"84630f4a-cd8c","u":"https://vuxml.freebsd.org/freebsd/84630f4a-cd8c-11da-b7b9-000c6ec775d9.html","d":"2006-04-27","t":"mozilla -- multiple vulnerabilities","f":[["firefox","1.0.8,1"],["linux-firefox","1.5.0.2"],["mozilla","1.7.13,2"],["linux-mozilla","1.7.13"]]}]
+}

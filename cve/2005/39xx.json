@@ -1,0 +1,5 @@
+{
+"CVE-2005-3912":[{"s":"freebsd","id":"bb33981a-7ac6","u":"https://vuxml.freebsd.org/freebsd/bb33981a-7ac6-11da-bf72-00123f589060.html","d":"2006-02-15","t":"perl, webmin, usermin -- perl format string integer wrap vulnerability","f":[["perl","5.6.2"],["webmin","1.250"],["usermin","1.180"]]}],
+"CVE-2005-3962":[{"s":"freebsd","id":"bb33981a-7ac6","u":"https://vuxml.freebsd.org/freebsd/bb33981a-7ac6-11da-bf72-00123f589060.html","d":"2006-02-15","t":"perl, webmin, usermin -- perl format string integer wrap vulnerability","f":[["perl","5.6.2"],["webmin","1.250"],["usermin","1.180"]]}],
+"CVE-2005-3980":[{"s":"freebsd","id":"b0d61f73-0e11","u":"https://vuxml.freebsd.org/freebsd/b0d61f73-0e11-11db-a47b-000c2957fdf1.html","d":"2010-05-12","t":"trac -- reStructuredText breach of privacy and denial of service vulnerability","f":[["trac","0.9.6"]]}]
+}

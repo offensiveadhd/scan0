@@ -1,0 +1,3 @@
+{
+"CVE-2009-4803":[{"s":"packagist","id":"PKSA-3nfb-w4m3-5nft","u":"https://github.com/advisories/GHSA-mp9g-4rg9-8rcm","d":"2022-05-02","t":"svewap/a21glossary: Accessibility Glossary (a21glossary) SQL injection vulnerability"},{"s":"packagist","id":"PKSA-ffmh-bxqn-114f","u":"https://github.com/advisories/GHSA-mp9g-4rg9-8rcm","d":"2022-05-02","t":"wapplersystems/a21glossary: Accessibility Glossary (a21glossary) SQL injection vulnerability"}]
+}

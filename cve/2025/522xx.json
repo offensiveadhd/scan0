@@ -1,0 +1,4 @@
+{
+"CVE-2025-52277":[{"s":"packagist","id":"PKSA-p685-n9d8-yqs1","u":"https://github.com/advisories/GHSA-29cj-cxw4-v4j2","d":"2025-09-09","t":"yeswiki/yeswiki: YesWiki Cross Site Scripting vulnerability"}],
+"CVE-2025-52290":[{"s":"bsi","id":"WID-SEC-2026-4034","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4034","d":"2026-10-20","v":"high","t":"FFmpeg: Schwachstelle ermöglicht Denial of Service","x":{"noPatch":true}},{"s":"echo","id":"ECHO-c4d0-8952-7bea","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["ffmpeg",""]]}]
+}

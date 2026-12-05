@@ -1,0 +1,6 @@
+{
+"CVE-2010-1807":[{"s":"freebsd","id":"e5090d2a-dbbe","u":"https://vuxml.freebsd.org/freebsd/e5090d2a-dbbe-11df-82f8-0015f2db7bde.html","d":"2010-10-19","t":"Webkit-gtk2 -- Multiple Vulnabilities","f":[["webkit-gtk2","1.2.5"]]}],
+"CVE-2010-1812":[{"s":"freebsd","id":"e5090d2a-dbbe","u":"https://vuxml.freebsd.org/freebsd/e5090d2a-dbbe-11df-82f8-0015f2db7bde.html","d":"2010-10-19","t":"Webkit-gtk2 -- Multiple Vulnabilities","f":[["webkit-gtk2","1.2.5"]]}],
+"CVE-2010-1814":[{"s":"freebsd","id":"e5090d2a-dbbe","u":"https://vuxml.freebsd.org/freebsd/e5090d2a-dbbe-11df-82f8-0015f2db7bde.html","d":"2010-10-19","t":"Webkit-gtk2 -- Multiple Vulnabilities","f":[["webkit-gtk2","1.2.5"]]}],
+"CVE-2010-1815":[{"s":"freebsd","id":"e5090d2a-dbbe","u":"https://vuxml.freebsd.org/freebsd/e5090d2a-dbbe-11df-82f8-0015f2db7bde.html","d":"2010-10-19","t":"Webkit-gtk2 -- Multiple Vulnabilities","f":[["webkit-gtk2","1.2.5"]]}]
+}

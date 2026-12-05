@@ -1,0 +1,12 @@
+{
+"CVE-2010-0205":[{"s":"freebsd","id":"4fb5d2cd-4c77","u":"https://vuxml.freebsd.org/freebsd/4fb5d2cd-4c77-11df-83fb-0015587e2cc1.html","d":"2010-04-20","t":"png -- libpng decompression denial of service","f":[["png","1.4.1"]]}],
+"CVE-2010-0209":[{"s":"freebsd","id":"e19e74a4-a712","u":"https://vuxml.freebsd.org/freebsd/e19e74a4-a712-11df-b234-001b2134ef46.html","d":"2010-08-13","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r280"],["linux-f8-flashplugin","10.1r82"]]}],
+"CVE-2010-0230":[{"s":"suse","id":"CVE-2010-0230","u":"https://www.suse.com/security/cve/CVE-2010-0230.html","d":"2026-11-26","v":"moderate","x":{"status":"under review"}}],
+"CVE-2010-0277":[{"s":"freebsd","id":"a2c4d3d5-4c7b","u":"https://vuxml.freebsd.org/freebsd/a2c4d3d5-4c7b-11df-83fb-0015587e2cc1.html","d":"2010-04-20","t":"pidgin -- multiple remote denial of service vulnerabilities","f":[["pidgin","2.6.6"],["libpurple","2.6.6"]]}],
+"CVE-2010-0283":[{"s":"freebsd","id":"9ac0f9c4-492b","u":"https://vuxml.freebsd.org/freebsd/9ac0f9c4-492b-11df-83fb-0015587e2cc1.html","d":"2013-06-16","t":"krb5 -- multiple denial of service vulnerabilities","f":[["krb5",""]]}],
+"CVE-2010-0287":[{"s":"freebsd","id":"848539dc-0458","u":"https://vuxml.freebsd.org/freebsd/848539dc-0458-11df-8dd7-002170daae37.html","d":"2010-05-02","t":"dokuwiki -- multiple vulnerabilities","f":[["dokuwiki","20091225_2"]]}],
+"CVE-2010-0288":[{"s":"freebsd","id":"848539dc-0458","u":"https://vuxml.freebsd.org/freebsd/848539dc-0458-11df-8dd7-002170daae37.html","d":"2010-05-02","t":"dokuwiki -- multiple vulnerabilities","f":[["dokuwiki","20091225_2"]]}],
+"CVE-2010-0289":[{"s":"freebsd","id":"848539dc-0458","u":"https://vuxml.freebsd.org/freebsd/848539dc-0458-11df-8dd7-002170daae37.html","d":"2010-05-02","t":"dokuwiki -- multiple vulnerabilities","f":[["dokuwiki","20091225_2"]]}],
+"CVE-2010-0295":[{"s":"freebsd","id":"1a3bd81f-1b25","u":"https://vuxml.freebsd.org/freebsd/1a3bd81f-1b25-11df-bd1a-002170daae37.html","d":"2010-02-16","t":"lighttpd -- denial of service vulnerability","f":[["lighttpd","1.4.26"]]}],
+"CVE-2010-0298":[{"s":"azure-linux","id":"AZL-6514","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-6514.json","d":"2024-06-27","t":"CVE-2010-0298 affecting package kernel for versions less than 5.10.78.1-1","f":[["kernel","5.10.78.1-1"]]}]
+}

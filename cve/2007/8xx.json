@@ -1,0 +1,5 @@
+{
+"CVE-2007-0800":[{"s":"freebsd","id":"12bd6ecf-c430","u":"https://vuxml.freebsd.org/freebsd/12bd6ecf-c430-11db-95c5-000c6ec775d9.html","d":"2007-04-19","t":"mozilla -- multiple vulnerabilities","f":[["firefox","1.5.0.10,1"],["linux-firefox","1.5.0.10"],["lightning","0.3.1"],["seamonkey","1.0.8"]]}],
+"CVE-2007-0855":[{"s":"freebsd","id":"94234e00-be8a","u":"https://vuxml.freebsd.org/freebsd/94234e00-be8a-11db-b2ec-000c6ec775d9.html","d":"2007-02-17","t":"rar -- password prompt buffer overflow vulnerability","f":[["rar","3.70.b1,1"],["unrar","3.70.b1,4"]]}],
+"CVE-2007-0857":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2006-0553":[{"s":"freebsd","id":"0b2b4b4d-a07c","u":"https://vuxml.freebsd.org/freebsd/0b2b4b4d-a07c-11da-be0a-000c6ec775d9.html","d":"2006-08-13","t":"postgresql81-server -- SET ROLE privilege escalation","f":[["postgresql-server","8.1.3"]]}],
+"CVE-2006-0579":[{"s":"freebsd","id":"104beb63-af4d","u":"https://vuxml.freebsd.org/freebsd/104beb63-af4d-11da-8414-0013d4a4a40e.html","d":"2006-03-09","t":"mplayer -- heap overflow in the ASF demuxer","f":[["mplayer","0.99.7_11"]]}],
+"CVE-2006-0582":[{"s":"freebsd","id":"b62c80c2-b81a","u":"https://vuxml.freebsd.org/freebsd/b62c80c2-b81a-11da-bec5-00123ffe8333.html","d":"2006-03-20","t":"heimdal -- Multiple vulnerabilities","f":[["heimdal","0.6.6"]]}]
+}

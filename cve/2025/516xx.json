@@ -1,0 +1,4 @@
+{
+"CVE-2025-51602":[{"s":"bsi","id":"WID-SEC-2026-0049","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0049","d":"2026-12-01","v":"medium","t":"VLC: Schwachstelle ermöglicht Denial of Service"}],
+"CVE-2025-51667":[{"s":"go","id":"GO-2025-3916","u":"https://pkg.go.dev/vuln/GO-2025-3916","d":"2025-09-08","t":"simple-admin-core SQL Injection vulnerability in github.com/suyuan32/simple-admin-core","f":[["github.com/suyuan32/simple-admin-core","1.6.8"]]}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2006-2742":[{"s":"freebsd","id":"40a0185f-ec32","u":"https://vuxml.freebsd.org/freebsd/40a0185f-ec32-11da-be02-000c6ec775d9.html","d":"2006-06-05","t":"drupal -- multiple vulnerabilities","f":[["drupal","4.6.7"]]}],
+"CVE-2006-2743":[{"s":"freebsd","id":"40a0185f-ec32","u":"https://vuxml.freebsd.org/freebsd/40a0185f-ec32-11da-be02-000c6ec775d9.html","d":"2006-06-05","t":"drupal -- multiple vulnerabilities","f":[["drupal","4.6.7"]]}],
+"CVE-2006-2758":[{"s":"suse","id":"CVE-2006-2758","u":"https://www.suse.com/security/cve/CVE-2006-2758.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2006-2762":[{"s":"freebsd","id":"09c92f3a-fd49","u":"https://vuxml.freebsd.org/freebsd/09c92f3a-fd49-11da-995c-605724cdf281.html","d":"2006-06-17","t":"WebCalendar -- information disclosure vulnerability","f":[["WebCalendar","1.0.4"]]}]
+}

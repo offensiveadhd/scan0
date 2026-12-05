@@ -1,0 +1,3 @@
+{
+"CVE-2021-27799":[{"s":"arch","id":"AVG-1625","u":"https://security.archlinux.org/AVG-1625","v":"medium","f":[["zint","2.9.1-2"]]}]
+}

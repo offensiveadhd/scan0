@@ -1,0 +1,16 @@
+{
+"CVE-2022-25912":[{"s":"root","id":"ROOT-APP-NPM-CVE-2022-25912","u":"https://www.root.io/","d":"2026-11-11","v":"high","t":"CVE-2022-25912 in simple-git - Patched by Root","f":[["simple-git","2.48.0-aikido.3"],["@rootio/simple-git","2.48.0-root.io.3"]]}],
+"CVE-2022-25915":[{"s":"jvn","id":"JVNDB-2021-000108","u":"https://jvndb.jvn.jp/en/contents/2021/JVNDB-2021-000108.html","d":"2022-03-29","v":"high","c":8,"t":"Multiple vulnerabilities in multiple ELECOM LAN routers"}],
+"CVE-2022-25922":[{"s":"cisa-ics","id":"ICSA-22-063-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-063-01","d":"2022-03-04","t":"Trailer Power Line Communications (PLC) J2497"}],
+"CVE-2022-25927":[{"s":"bsi","id":"WID-SEC-2026-1229","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1229","d":"2026-08-03","v":"high","t":"Atlassian Bamboo, Bitbucket, Confluence, Jira: Mehrere Schwachstellen"},{"s":"tuxcare","id":"CLSA-2026-1782781179","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1782781179.json","d":"2026-10-15","t":"TuxCare security update for ua-parser-js (1 CVE)","f":[["ua-parser-js","0.7.31-tuxcare.1"]]}],
+"CVE-2022-25942":[{"s":"echo","id":"ECHO-eb17-7ac4-74c0","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["hdf5","1.10.10+repack-1"]]}],
+"CVE-2022-25943":[{"s":"jvn","id":"JVNDB-2022-001387","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-001387.html","d":"2024-06-21","v":"high","c":7.8,"t":"Installer of WPS Office for Windows misconfigures the ACL for the installation directory"}],
+"CVE-2022-25949":[{"s":"jvn","id":"JVNDB-2022-000021","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000021.html","d":"2022-03-16","v":"high","c":8.8,"t":"Multiple vulnerabilities in KINGSOFT \"WPS Office\" and \"KINGSOFT Internet Security\""}],
+"CVE-2022-25959":[{"s":"cisa-ics","id":"ICSA-22-088-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-088-02","d":"2022-03-29","t":"Omron CX-Position"}],
+"CVE-2022-25969":[{"s":"jvn","id":"JVNDB-2022-000021","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000021.html","d":"2022-03-16","v":"high","c":8.8,"t":"Multiple vulnerabilities in KINGSOFT \"WPS Office\" and \"KINGSOFT Internet Security\""}],
+"CVE-2022-25972":[{"s":"echo","id":"ECHO-1e97-b296-d554","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["hdf5","1.10.10+repack-1"]]}],
+"CVE-2022-25978":[{"s":"go","id":"GO-2023-1566","u":"https://pkg.go.dev/vuln/GO-2023-1566","d":"2024-05-20","t":"Cross site scripting in github.com/usememos/memos","f":[["github.com/usememos/memos","0.10.4-0.20230211093429-b11d2130a084"]]}],
+"CVE-2022-25980":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}],
+"CVE-2022-25986":[{"s":"jvn","id":"JVNDB-2022-000054","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000054.html","d":"2024-06-14","v":"medium","c":5.3,"t":"Multiple vulnerabilities in Cybozu Office"}],
+"CVE-2022-25987":[{"s":"oracle-cpu","id":"cpujul2024","u":"https://www.oracle.com/security-alerts/cpujul2024.html","d":"2024-07-16","t":"Oracle Critical Patch Update Advisory - July 2024"}]
+}

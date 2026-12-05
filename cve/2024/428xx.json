@@ -1,0 +1,3 @@
+{
+"CVE-2024-42861":[{"s":"azure-linux","id":"AZL-49731","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-49731.json","d":"2026-03-10","t":"CVE-2024-42861 affecting package linuxptp for versions less than 3.1.1-1","f":[["linuxptp","3.1.1-1"]]},{"s":"azure-linux","id":"AZL-49740","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-49740.json","d":"2026-12-04","t":"CVE-2024-42861 affecting package linuxptp for versions less than 3.1.1-1","f":[["linuxptp","3.1.1-1"]]}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2004-2541":[{"s":"freebsd","id":"72d8df84-ea6d","u":"https://vuxml.freebsd.org/freebsd/72d8df84-ea6d-11da-8a53-00123ffe8333.html","d":"2006-05-23","t":"cscope -- buffer overflow vulnerabilities","f":[["cscope","15.5_2"]]}]
+}

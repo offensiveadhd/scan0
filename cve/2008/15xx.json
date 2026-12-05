@@ -1,0 +1,7 @@
+{
+"CVE-2008-1502":[{"s":"packagist","id":"PKSA-h71h-qpqv-34w9","u":"https://github.com/advisories/GHSA-v759-3wr5-p294","d":"2022-05-01","t":"moodle/moodle: Moodle vulnerable to Cross-site scripting"}],
+"CVE-2008-1530":[{"s":"freebsd","id":"30394651-13e1","u":"https://vuxml.freebsd.org/freebsd/30394651-13e1-11dd-bab7-0016179b2dd5.html","d":"2008-04-29","t":"gnupg -- memory corruption vulnerability","f":[["gnupg","1.4.9"]]}],
+"CVE-2008-1531":[{"s":"freebsd","id":"1ac77649-0908","u":"https://vuxml.freebsd.org/freebsd/1ac77649-0908-11dd-974d-000fea2763ce.html","d":"2008-04-13","t":"lighttpd -- OpenSSL Error Queue Denial of Service Vulnerability","f":[["lighttpd","1.4.19_1"]]}],
+"CVE-2008-1567":[{"s":"freebsd","id":"6eb1dc51-1244","u":"https://vuxml.freebsd.org/freebsd/6eb1dc51-1244-11dd-bab7-0016179b2dd5.html","d":"2008-09-17","t":"phpmyadmin -- Username/Password Session File Information Disclosure","f":[["phpMyAdmin","2.11.5.1"]]}],
+"CVE-2008-1586":[{"s":"suse","id":"CVE-2008-1586","u":"https://www.suse.com/security/cve/CVE-2008-1586.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","libtiff-devel-3.8.2-141.154.1"],["SUSE Linux Enterprise Server 11 SP1","libtiff3-3.8.2-141.8.1"],["SUSE Linux Enterprise Server 11 SP2","libtiff3-3.8.2-141.142.1"],["SUSE Linux Enterprise Server 11 SP3","libtiff3-3.8.2-141.152.1"],["SUSE Linux Enterprise Server 11 SP4","libtiff-devel-3.8.2-141.154.1"],["SUSE Linux Enterprise Server 16.0","libtiff-devel-4.7.0-160000.2.2"]]}]
+}

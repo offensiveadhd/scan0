@@ -1,0 +1,4 @@
+{
+"CVE-2012-2214":[{"s":"freebsd","id":"64f8b72d-9c4e","u":"https://vuxml.freebsd.org/freebsd/64f8b72d-9c4e-11e1-9c94-000bcdf0a03b.html","d":"2012-05-12","t":"libpurple -- Invalid memory dereference in the XMPP protocol plug-in by processing serie of specially-crafted file transfer requests","f":[["libpurple","2.10.4"]]}],
+"CVE-2012-2274":[{"s":"freebsd","id":"0d3547ab-9b69","u":"https://vuxml.freebsd.org/freebsd/0d3547ab-9b69-11e1-bdb1-525401003090.html","d":"2012-05-14","t":"PivotX -- 'ajaxhelper.php' Cross Site Scripting Vulnerability","f":[["pivotx",""]]}]
+}

@@ -1,0 +1,8 @@
+{
+"CVE-2006-4018":[{"s":"freebsd","id":"342d2e48-26db","u":"https://vuxml.freebsd.org/freebsd/342d2e48-26db-11db-9275-000475abc56f.html","d":"2006-08-08","t":"clamav -- heap overflow vulnerability","f":[["clamav","0.88.4"],["clamav-devel","20060808"]]}],
+"CVE-2006-4019":[{"s":"freebsd","id":"21b7c550-2a22","u":"https://vuxml.freebsd.org/freebsd/21b7c550-2a22-11db-a6e2-000e0c2e438a.html","d":"2006-08-12","t":"squirrelmail -- random variable overwrite vulnerability","f":[["ja-squirrelmail","1.4.8,2"],["squirrelmail","1.4.8"]]}],
+"CVE-2006-4067":[{"s":"packagist","id":"PKSA-y13m-5dm6-fpsk","u":"https://github.com/advisories/GHSA-vc29-mvwv-wpcq","d":"2022-05-01","t":"cakephp/cakephp: Cross-site scripting (XSS) vulnerability in CakePHP"}],
+"CVE-2006-4089":[{"s":"freebsd","id":"9855ac8e-2aec","u":"https://vuxml.freebsd.org/freebsd/9855ac8e-2aec-11db-a6e2-000e0c2e438a.html","d":"2010-05-12","t":"alsaplayer -- multiple vulnerabilities","f":[["alsaplayer",""]]}],
+"CVE-2006-4095":[{"s":"freebsd","id":"ef3306fc-8f9b","u":"https://vuxml.freebsd.org/freebsd/ef3306fc-8f9b-11db-ab33-000e0c2e438a.html","d":"2016-08-09","t":"bind9 -- Denial of Service in named(8)","f":[["FreeBSD","6.1_6"],["bind9","9.3.2.1"]]}],
+"CVE-2006-4096":[{"s":"freebsd","id":"ef3306fc-8f9b","u":"https://vuxml.freebsd.org/freebsd/ef3306fc-8f9b-11db-ab33-000e0c2e438a.html","d":"2016-08-09","t":"bind9 -- Denial of Service in named(8)","f":[["FreeBSD","6.1_6"],["bind9","9.3.2.1"]]}]
+}

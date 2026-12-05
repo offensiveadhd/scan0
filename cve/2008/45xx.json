@@ -1,0 +1,9 @@
+{
+"CVE-2008-4503":[{"s":"freebsd","id":"78f456fd-9c87","u":"https://vuxml.freebsd.org/freebsd/78f456fd-9c87-11dd-a55e-00163e000016.html","d":"2008-10-17","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin",""]]}],
+"CVE-2008-4524":[{"s":"packagist","id":"PKSA-hw5b-w469-7ryx","u":"https://github.com/advisories/GHSA-qrw3-mq8r-cq7q","d":"2022-05-02","t":"adaptcms/adaptcms: AdaptCMS SQL Injection vulnerability"}],
+"CVE-2008-4539":[{"s":"freebsd","id":"07bb3bd2-a920","u":"https://vuxml.freebsd.org/freebsd/07bb3bd2-a920-11dd-8503-0211060005df.html","d":"2008-11-02","t":"qemu -- Heap overflow in Cirrus emulation","f":[["qemu","0.9.1_10"]]}],
+"CVE-2008-4546":[{"s":"freebsd","id":"144e524a-77eb","u":"https://vuxml.freebsd.org/freebsd/144e524a-77eb-11df-ae06-001b2134ef46.html","d":"2010-06-14","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r277"],["linux-f8-flashplugin","10.1r53"]]}],
+"CVE-2008-4577":[{"s":"freebsd","id":"75c24c1d-b688","u":"https://vuxml.freebsd.org/freebsd/75c24c1d-b688-11dd-88fd-001c2514716c.html","d":"2008-11-19","t":"dovecot -- ACL plugin bypass vulnerabilities","f":[["dovecot","1.1.4"]]}],
+"CVE-2008-4578":[{"s":"freebsd","id":"75c24c1d-b688","u":"https://vuxml.freebsd.org/freebsd/75c24c1d-b688-11dd-88fd-001c2514716c.html","d":"2008-11-19","t":"dovecot -- ACL plugin bypass vulnerabilities","f":[["dovecot","1.1.4"]]}],
+"CVE-2008-4582":[{"s":"freebsd","id":"f29fea8f-b19f","u":"https://vuxml.freebsd.org/freebsd/f29fea8f-b19f-11dd-a55e-00163e000016.html","d":"2008-11-23","t":"mozilla -- multiple vulnerabilities","f":[["firefox","2.0.0.18,1"],["linux-firefox","2.0.0.18"],["seamonkey","1.1.13"],["thunderbird","2.0.0.18"]]}]
+}

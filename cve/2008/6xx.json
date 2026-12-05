@@ -1,0 +1,6 @@
+{
+"CVE-2008-0629":[{"s":"freebsd","id":"de4d4110-ebce","u":"https://vuxml.freebsd.org/freebsd/de4d4110-ebce-11dc-ae14-0016179b2dd5.html","d":"2008-03-06","t":"mplayer -- multiple vulnerabilities","f":[["mplayer","0.99.11_2"]]}],
+"CVE-2008-0630":[{"s":"freebsd","id":"de4d4110-ebce","u":"https://vuxml.freebsd.org/freebsd/de4d4110-ebce-11dc-ae14-0016179b2dd5.html","d":"2008-03-06","t":"mplayer -- multiple vulnerabilities","f":[["mplayer","0.99.11_2"]]}],
+"CVE-2008-0658":[{"s":"freebsd","id":"e5d29309-e0db","u":"https://vuxml.freebsd.org/freebsd/e5d29309-e0db-11dc-97b2-001c2514716c.html","d":"2008-02-22","t":"openldap -- modrdn Denial of Service vulnerability","f":[["openldap-server","2.3.41"]]}],
+"CVE-2008-0674":[{"s":"freebsd","id":"f9e96930-e6df","u":"https://vuxml.freebsd.org/freebsd/f9e96930-e6df-11dc-8c6a-00304881ac9a.html","d":"2008-02-29","t":"pcre -- buffer overflow vulnerability","f":[["pcre","7.6"]]}]
+}

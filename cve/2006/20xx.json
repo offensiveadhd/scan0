@@ -1,0 +1,3 @@
+{
+"CVE-2006-2016":[{"s":"freebsd","id":"6d78202e-e2f9","u":"https://vuxml.freebsd.org/freebsd/6d78202e-e2f9-11da-8674-00123ffe8333.html","d":"2006-05-14","t":"phpldapadmin -- Cross-Site Scripting and Script Insertion vulnerabilities","f":[["phpldapadmin098","0.9.8.3"]]}]
+}

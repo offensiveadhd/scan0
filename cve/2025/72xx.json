@@ -1,0 +1,12 @@
+{
+"CVE-2025-7223":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7224":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7225":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7226":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7227":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7228":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7229":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7230":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7231":[{"s":"cisa-ics","id":"ICSA-25-238-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-238-01","d":"2025-08-26","t":"INVT VT-Designer and HMITool"}],
+"CVE-2025-7259":[{"s":"bitnami","id":"BIT-mongodb-2025-7259","u":"https://github.com/bitnami/vulndb/blob/main/data/mongodb/BIT-mongodb-2025-7259.json","d":"2026-09-08","v":"medium","t":"Certain Queries with Duplicate _id Fields May Cause MongoDB Server to Crash","f":[["mongodb","8.2.0"]]}]
+}

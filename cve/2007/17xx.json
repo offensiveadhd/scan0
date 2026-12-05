@@ -1,0 +1,6 @@
+{
+"CVE-2007-1701":[{"s":"suse","id":"CVE-2007-1701","u":"https://www.suse.com/security/cve/CVE-2007-1701.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2007-1719":[{"s":"freebsd","id":"84d3fbb2-e607","u":"https://vuxml.freebsd.org/freebsd/84d3fbb2-e607-11db-8a32-000c76189c4c.html","d":"2007-04-08","t":"mcweject -- exploitable buffer overflow","f":[["mcweject",""]]}],
+"CVE-2007-1742":[{"s":"suse","id":"CVE-2007-1742","u":"https://www.suse.com/security/cve/CVE-2007-1742.html","d":"2026-11-22","v":"low","x":{"status":"not affected"}}],
+"CVE-2007-1788":[{"s":"freebsd","id":"209f0d75-4b5c","u":"https://vuxml.freebsd.org/freebsd/209f0d75-4b5c-11dc-a6cd-000fb5066b20.html","d":"2007-09-19","t":"flyspray -- authentication bypass","f":[["flyspray","0.9.9.2"]]}]
+}

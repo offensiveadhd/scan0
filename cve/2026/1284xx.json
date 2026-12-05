@@ -1,0 +1,4 @@
+{
+"CVE-2026-128420":[{"s":"euvd","id":"EUVD-2026-133837","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133837","d":"2026-12-01","c":2}],
+"CVE-2026-128424":[{"s":"euvd","id":"EUVD-2026-124855","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-124855","d":"2026-11-13","c":5.3}]
+}

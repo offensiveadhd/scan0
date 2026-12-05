@@ -1,0 +1,3 @@
+{
+"CVE-2010-13616":[{"s":"mageia","id":"MGASA-2019-0239","u":"https://advisories.mageia.org/MGASA-2019-0239.html","d":"2026-03-24","t":"Updated sdl2 packages fix security vulnerabilities","f":[["sdl2","2.0.10-1.mga6"],["mingw-SDL2","2.0.10-1.mga6"]]}]
+}

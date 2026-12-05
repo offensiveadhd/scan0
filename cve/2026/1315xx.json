@@ -1,0 +1,16 @@
+{
+"CVE-2026-131575":[{"s":"euvd","id":"EUVD-2026-128884","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128884","d":"2026-11-19","c":7.5},{"s":"bsi","id":"WID-SEC-2026-4664","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4664","d":"2026-11-19","v":"high","t":"Tanium Endpoint Management: Mehrere Schwachstellen"}],
+"CVE-2026-131577":[{"s":"euvd","id":"EUVD-2026-132016","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132016","d":"2026-11-23","c":4.3}],
+"CVE-2026-131578":[{"s":"euvd","id":"EUVD-2026-136962","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136962","d":"2026-12-01","c":6.4}],
+"CVE-2026-131579":[{"s":"euvd","id":"EUVD-2026-139918","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139918","d":"2026-12-01","c":7.5}],
+"CVE-2026-131580":[{"s":"euvd","id":"EUVD-2026-131115","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131115","d":"2026-11-20","c":4.4}],
+"CVE-2026-131581":[{"s":"euvd","id":"EUVD-2026-131107","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131107","d":"2026-11-20","c":4.3}],
+"CVE-2026-131582":[{"s":"euvd","id":"EUVD-2026-131121","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131121","d":"2026-11-20","c":7.2}],
+"CVE-2026-131583":[{"s":"euvd","id":"EUVD-2026-141140","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141140","d":"2026-12-02","c":4.3}],
+"CVE-2026-131584":[{"s":"euvd","id":"EUVD-2026-128868","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128868","d":"2026-11-19","c":5.9},{"s":"bsi","id":"WID-SEC-2026-4664","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4664","d":"2026-11-19","v":"high","t":"Tanium Endpoint Management: Mehrere Schwachstellen"}],
+"CVE-2026-131585":[{"s":"euvd","id":"EUVD-2026-142023","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-142023","d":"2026-12-03","c":8.1},{"s":"bsi","id":"WID-SEC-2026-4890","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4890","d":"2026-12-03","v":"high","t":"IBM AIX und IBM VIOS: Mehrere Schwachstellen"},{"s":"cert-fr","id":"CERTFR-2026-AVI-1680","u":"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/","d":"2026-12-04","t":"Multiples vulnérabilités dans les produits IBM"}],
+"CVE-2026-131587":[{"s":"euvd","id":"EUVD-2026-131114","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-131114","d":"2026-11-20","c":4.3}],
+"CVE-2026-131589":[{"s":"euvd","id":"EUVD-2026-136152","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136152","d":"2026-12-01","c":7.2}],
+"CVE-2026-131590":[{"s":"euvd","id":"EUVD-2026-136491","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-136491","d":"2026-11-27","c":7.1}],
+"CVE-2026-131591":[{"s":"euvd","id":"EUVD-2026-141338","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141338","d":"2026-12-02","c":7.2}]
+}

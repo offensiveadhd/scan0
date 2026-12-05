@@ -1,0 +1,10 @@
+{
+"CVE-2024-58401":[{"s":"euvd","id":"EUVD-2024-55858","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55858","d":"2026-11-18","c":5.1}],
+"CVE-2024-58402":[{"s":"euvd","id":"EUVD-2024-55857","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55857","d":"2026-11-21","c":8.8}],
+"CVE-2024-58403":[{"s":"euvd","id":"EUVD-2024-55856","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55856","d":"2026-11-19","c":8.7}],
+"CVE-2024-58404":[{"s":"euvd","id":"EUVD-2024-55850","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55850","d":"2026-11-17","c":8.3}],
+"CVE-2024-58405":[{"s":"euvd","id":"EUVD-2024-55849","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55849","d":"2026-11-13","c":8.8}],
+"CVE-2024-58406":[{"s":"euvd","id":"EUVD-2024-55851","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55851","d":"2026-11-13","c":8.7}],
+"CVE-2024-58407":[{"s":"euvd","id":"EUVD-2024-55853","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55853","d":"2026-11-16","c":6.9},{"s":"msrc","id":"CVE-2024-58407","u":"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-58407","d":"2026-12-05","v":"moderate","c":6.1,"t":"Microsoft jxrlib through 1.1 Global Buffer Over-read via DecodeSignificantRun","f":[["azl4 jxrlib 1.1-37.azl4 on Azure Linux 4.0","0:1.4.7-7.azl4"]]}],
+"CVE-2024-58408":[{"s":"euvd","id":"EUVD-2024-55852","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2024-55852","d":"2026-11-16","c":6.9},{"s":"msrc","id":"CVE-2024-58408","u":"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-58408","d":"2026-12-05","v":"moderate","c":6.1,"t":"Microsoft jxrlib through 1.1 Global Buffer Over-Read via initLookupTables","f":[["azl4 jxrlib 1.1-37.azl4 on Azure Linux 4.0","0:1.4.7-7.azl4"]]}]
+}

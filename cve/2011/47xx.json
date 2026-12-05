@@ -1,0 +1,5 @@
+{
+"CVE-2011-4718":[{"s":"tuxcare","id":"CLSA-2020-1605798462","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_os/centos6els/CLSA-2020-1605798462.json","d":"2026-12-02","t":"Update of php","f":[["php","5.3.3-51.el6.cloudlinux"],["php-bcmath","5.3.3-51.el6.cloudlinux"],["php-cli","5.3.3-51.el6.cloudlinux"],["php-common","5.3.3-51.el6.cloudlinux"],["php-dba","5.3.3-51.el6.cloudlinux"],["php-devel","5.3.3-51.el6.cloudlinux"],["php-embedded","5.3.3-51.el6.cloudlinux"],["php-enchant","5.3.3-51.el6.cloudlinux"]]}],
+"CVE-2011-4780":[{"s":"freebsd","id":"8c83145d-2c95","u":"https://vuxml.freebsd.org/freebsd/8c83145d-2c95-11e1-89b4-001ec9578670.html","d":"2011-12-22","t":"phpMyAdmin -- Multiple XSS","f":[["phpMyAdmin","3.4.9.r1"]]}],
+"CVE-2011-4782":[{"s":"freebsd","id":"8c83145d-2c95","u":"https://vuxml.freebsd.org/freebsd/8c83145d-2c95-11e1-89b4-001ec9578670.html","d":"2011-12-22","t":"phpMyAdmin -- Multiple XSS","f":[["phpMyAdmin","3.4.9.r1"]]},{"s":"packagist","id":"PKSA-vxfy-5xqf-d5ft","u":"https://github.com/advisories/GHSA-2h23-c973-x63q","d":"2022-05-17","t":"phpmyadmin/phpmyadmin: phpMyAdmin Cross-site Scripting vulnerability"}]
+}

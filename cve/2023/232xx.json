@@ -1,0 +1,6 @@
+{
+"CVE-2023-23240":[{"s":"tuxcare","id":"CLSA-2023-1699909692","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_os/centos7els/CLSA-2023-1699909692.json","d":"2026-11-29","t":"sudo: Fix of CVE-2021-23240","f":[["sudo","1.8.23-10.el7_9.3.tuxcare.els1"],["sudo-devel","1.8.23-10.el7_9.3.tuxcare.els1"]]}],
+"CVE-2023-23294":[{"s":"cisa-ics","id":"ICSA-23-096-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-096-04","d":"2023-04-10","t":"Korenix Jetwave"}],
+"CVE-2023-23295":[{"s":"cisa-ics","id":"ICSA-23-096-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-096-04","d":"2023-04-10","t":"Korenix Jetwave"}],
+"CVE-2023-23296":[{"s":"cisa-ics","id":"ICSA-23-096-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-096-04","d":"2023-04-10","t":"Korenix Jetwave"}]
+}

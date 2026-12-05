@@ -1,0 +1,3 @@
+{
+"CVE-2008-0928":[{"s":"freebsd","id":"9cfbca7f-efb7","u":"https://vuxml.freebsd.org/freebsd/9cfbca7f-efb7-11dc-be01-0211060005df.html","d":"2008-03-11","t":"qemu -- unchecked block read/write vulnerability","f":[["qemu","0.9.1_2"]]}]
+}

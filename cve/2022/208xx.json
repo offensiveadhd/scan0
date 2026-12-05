@@ -1,0 +1,3 @@
+{
+"CVE-2022-20803":[{"s":"arch","id":"AVG-2722","u":"https://security.archlinux.org/AVG-2722","v":"high","f":[["clamav","0.105.0-1"]]},{"s":"freebsd","id":"b2407db1-d79f","u":"https://vuxml.freebsd.org/freebsd/b2407db1-d79f-11ec-a15f-589cfc0f81b0.html","d":"2022-05-19","t":"clamav -- Multiple vulnerabilities","f":[["clamav","0.104.3,1"],["clamav-lts","0.103.6,1"]]}]
+}

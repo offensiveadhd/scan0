@@ -1,0 +1,5 @@
+{
+"CVE-2008-0780":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}],
+"CVE-2008-0781":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}],
+"CVE-2008-0782":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}]
+}

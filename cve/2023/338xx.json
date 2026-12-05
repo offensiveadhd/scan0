@@ -1,0 +1,6 @@
+{
+"CVE-2023-33868":[{"s":"cisa-ics","id":"ICSA-23-187-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-187-01","d":"2023-07-06","t":"PiiGAB M-Bus"}],
+"CVE-2023-33869":[{"s":"cisa-ics","id":"ICSA-23-171-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-171-01","d":"2023-07-13","t":"Enphase Envoy"}],
+"CVE-2023-33871":[{"s":"cisa-ics","id":"ICSA-23-199-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-199-03","d":"2023-07-18","t":"Iagona ScrutisWeb"}],
+"CVE-2023-33873":[{"s":"cisa-ics","id":"ICSA-23-318-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-318-01","d":"2023-11-14","t":"AVEVA Operations Control Logger"}]
+}

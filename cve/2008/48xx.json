@@ -1,0 +1,4 @@
+{
+"CVE-2008-4829":[{"s":"freebsd","id":"4d4caee0-b939","u":"https://vuxml.freebsd.org/freebsd/4d4caee0-b939-11dd-a578-0030843d3802.html","d":"2008-11-23","t":"streamripper -- multiple buffer overflows","f":[["streamripper","1.64.0"]]}],
+"CVE-2008-4864":[{"s":"suse","id":"CVE-2008-4864","u":"https://www.suse.com/security/cve/CVE-2008-4864.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}},{"s":"azure-linux","id":"AZL-109581","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-109581.json","d":"2026-10-27","t":"CVE-2008-4864 affecting package python-py 1.11.0-1","f":[["python-py",""]]},{"s":"python-psf","id":"PSF-2008-9","u":"https://github.com/psf/advisory-database/blob/main/advisories/python/PSF-2008-9.json","d":"2018-10-11","t":"Multiple integer overflows (Apple)","f":[["package",""]]}]
+}

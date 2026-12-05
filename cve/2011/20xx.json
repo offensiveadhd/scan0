@@ -1,0 +1,8 @@
+{
+"CVE-2011-2054":[{"s":"freebsd","id":"30cb4522-b94d","u":"https://vuxml.freebsd.org/freebsd/30cb4522-b94d-11e0-8182-485d60cb5385.html","d":"2011-07-28","t":"libsoup -- unintentionally allow access to entire local filesystem","f":[["libsoup","2.32.2_3"]]}],
+"CVE-2011-2082":[{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-2083":[{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-2084":[{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-2085":[{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-2089":[{"s":"cisa-ics","id":"ICSA-11-131-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-131-01","d":"2025-06-09","t":"ICONICS GENESIS32 and BizViz ActiveX Stack Overflow"}]
+}

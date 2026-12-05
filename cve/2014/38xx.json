@@ -1,0 +1,10 @@
+{
+"CVE-2014-3800":[{"s":"mageia","id":"MGASA-2017-0179","u":"https://advisories.mageia.org/MGASA-2017-0179.html","d":"2017-06-19","t":"Updated kodi packages fix security vulnerability","f":[["kodi","14.0-2.2.mga5"]]}],
+"CVE-2014-3801":[{"s":"suse","id":"CVE-2014-3801","u":"https://www.suse.com/security/cve/CVE-2014-3801.html","d":"2026-11-22","v":"moderate","f":[["SUSE OpenStack Cloud 3.0","openstack-heat-2013.2.4.dev3.g6f91215-0.11.2"],["SUSE OpenStack Cloud 6","openstack-heat-5.0.2~a0~dev9-1.4"]]}],
+"CVE-2014-3856":[{"s":"mageia","id":"MGASA-2014-0404","u":"https://advisories.mageia.org/MGASA-2014-0404.html","d":"2014-10-09","t":"Updated fish package fixes multiple security vulnerabilities","f":[["fish","2.1.1-1.mga4"]]},{"s":"freebsd","id":"6c083cf8-4830","u":"https://vuxml.freebsd.org/freebsd/6c083cf8-4830-11e4-ae2c-c80aa9043978.html","d":"2014-09-29","t":"fish -- local privilege escalation and remote code execution","f":[["fish","2.1.1"]]}],
+"CVE-2014-3864":[{"s":"mageia","id":"MGASA-2014-0289","u":"https://advisories.mageia.org/MGASA-2014-0289.html","d":"2014-07-08","t":"Updated dpkg packages fixes security vulnerabilities","f":[["dpkg","1.16.15-1.1.mga3"]]}],
+"CVE-2014-3865":[{"s":"mageia","id":"MGASA-2014-0289","u":"https://advisories.mageia.org/MGASA-2014-0289.html","d":"2014-07-08","t":"Updated dpkg packages fixes security vulnerabilities","f":[["dpkg","1.16.15-1.1.mga3"]]}],
+"CVE-2014-3873":[{"s":"freebsd","id":"6e04048b-6007","u":"https://vuxml.freebsd.org/freebsd/6e04048b-6007-11e6-a6c3-14dae9d210b8.html","d":"2016-08-11","t":"FreeBSD -- ktrace kernel memory disclosure","f":[["FreeBSD-kernel","9.2_7"]]}],
+"CVE-2014-3879":[{"s":"freebsd","id":"6e8f9003-6007","u":"https://vuxml.freebsd.org/freebsd/6e8f9003-6007-11e6-a6c3-14dae9d210b8.html","d":"2016-08-11","t":"FreeBSD -- Incorrect error handling in PAM policy parser","f":[["FreeBSD","9.2_7"]]}],
+"CVE-2014-3888":[{"s":"cisa-ics","id":"ICSA-14-189-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-14-189-01","d":"2025-06-09","t":"Yokogawa Centum Buffer Overflow Vulnerability"}]
+}

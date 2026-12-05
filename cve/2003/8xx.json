@@ -1,0 +1,6 @@
+{
+"CVE-2003-0826":[{"s":"freebsd","id":"72cdf2ab-5b87","u":"https://vuxml.freebsd.org/freebsd/72cdf2ab-5b87-11dc-812d-0011098b2f36.html","d":"2008-01-07","t":"lsh -- multiple vulnerabilities","f":[["lsh","2.0.1"]]}],
+"CVE-2003-0831":[{"s":"freebsd","id":"cf0fb426-3f96","u":"https://vuxml.freebsd.org/freebsd/cf0fb426-3f96-11d8-b096-0020ed76ef5a.html","d":"2004-01-05","t":"ProFTPD ASCII translation bug resulting in remote root compromise","f":[["proftpd","1.2.8_1"]]}],
+"CVE-2003-0858":[{"s":"freebsd","id":"cad045c0-81a5","u":"https://vuxml.freebsd.org/freebsd/cad045c0-81a5-11d8-9645-0020ed76ef5a.html","d":"2004-03-29","t":"zebra/quagga denial of service vulnerability","f":[["zebra","0.93b_7"],["quagga","0.96.4"]]}],
+"CVE-2003-0865":[{"s":"freebsd","id":"9fccad5a-7096","u":"https://vuxml.freebsd.org/freebsd/9fccad5a-7096-11d8-873f-0020ed76ef5a.html","d":"2004-03-07","t":"mpg123 vulnerabilities","f":[["mpg123",""]]}]
+}

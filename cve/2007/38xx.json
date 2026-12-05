@@ -1,0 +1,5 @@
+{
+"CVE-2007-3806":[{"s":"freebsd","id":"71d903fc-602d","u":"https://vuxml.freebsd.org/freebsd/71d903fc-602d-11dc-898c-001921ab2fa4.html","d":"2008-01-14","t":"php -- multiple vulnerabilities","f":[["php5","5.2.4"],["php4","4.4.8"]]}],
+"CVE-2007-3820":[{"s":"freebsd","id":"14ad2a28-66d2","u":"https://vuxml.freebsd.org/freebsd/14ad2a28-66d2-11dc-b25f-02e0185f8d72.html","d":"2007-09-19","t":"konquerer -- address bar spoofing","f":[["kdebase","3.5.7_3"],["kdelibs","3.5.7_2"]]}],
+"CVE-2007-3847":[{"s":"freebsd","id":"c115271d-602b","u":"https://vuxml.freebsd.org/freebsd/c115271d-602b-11dc-898c-001921ab2fa4.html","d":"2007-09-11","t":"apache -- multiple vulnerabilities","f":[["apache","2.2.6"]]}]
+}

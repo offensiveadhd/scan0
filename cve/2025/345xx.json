@@ -1,0 +1,10 @@
+{
+"CVE-2025-34512":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34513":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34517":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34518":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34520":[{"s":"ncsc-nl","id":"NCSC-2025-0271","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0271","d":"2025-08-28","t":"Kwetsbaarheden verholpen in Arcserve Unified Data Protection"}],
+"CVE-2025-34521":[{"s":"ncsc-nl","id":"NCSC-2025-0271","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0271","d":"2025-08-28","t":"Kwetsbaarheden verholpen in Arcserve Unified Data Protection"}],
+"CVE-2025-34522":[{"s":"ncsc-nl","id":"NCSC-2025-0271","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0271","d":"2025-08-28","t":"Kwetsbaarheden verholpen in Arcserve Unified Data Protection"}],
+"CVE-2025-34523":[{"s":"ncsc-nl","id":"NCSC-2025-0271","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0271","d":"2025-08-28","t":"Kwetsbaarheden verholpen in Arcserve Unified Data Protection"}]
+}

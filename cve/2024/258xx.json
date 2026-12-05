@@ -1,0 +1,9 @@
+{
+"CVE-2024-25830":[{"s":"jvn","id":"JVNDB-2024-003187","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-003187.html","d":"2024-05-17","v":"high","c":8.8,"t":"Multiple vulnerabilities in Field Logic DataCube"}],
+"CVE-2024-25831":[{"s":"jvn","id":"JVNDB-2024-003187","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-003187.html","d":"2024-05-17","v":"high","c":8.8,"t":"Multiple vulnerabilities in Field Logic DataCube"}],
+"CVE-2024-25832":[{"s":"jvn","id":"JVNDB-2024-003187","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-003187.html","d":"2024-05-17","v":"high","c":8.8,"t":"Multiple vulnerabilities in Field Logic DataCube"}],
+"CVE-2024-25833":[{"s":"jvn","id":"JVNDB-2024-003187","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-003187.html","d":"2024-05-17","v":"high","c":8.8,"t":"Multiple vulnerabilities in Field Logic DataCube"}],
+"CVE-2024-25874":[{"s":"packagist","id":"PKSA-2h77-s9fb-3z93","u":"https://github.com/advisories/GHSA-38m8-5gfc-663g","d":"2024-02-22","t":"enhavo/enhavo-app: Enhavo Cross-site Scripting vulnerability"}],
+"CVE-2024-25875":[{"s":"packagist","id":"PKSA-n4vs-tmvb-jpxy","u":"https://github.com/advisories/GHSA-c579-hhw5-cr3p","d":"2024-02-22","t":"enhavo/enhavo-app: Enhavo Cross-site Scripting vulnerability"}],
+"CVE-2024-25876":[{"s":"packagist","id":"PKSA-3gyc-rqp3-fg2z","u":"https://github.com/advisories/GHSA-pcm8-qqrp-w6qf","d":"2024-02-22","t":"enhavo/enhavo-app: Enhavo Cross-site Scripting vulnerability"}]
+}

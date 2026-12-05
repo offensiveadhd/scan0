@@ -1,0 +1,3 @@
+{
+"CVE-2005-4875":[{"s":"packagist","id":"PKSA-dwnw-6bhc-p83w","u":"https://github.com/advisories/GHSA-xj84-6q8f-qg2r","d":"2022-05-01","t":"typo3/cms: TYPO3 Reveals Sensitive Information via Direct Request to `misc/phpcheck/`"}]
+}

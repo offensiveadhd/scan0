@@ -1,0 +1,8 @@
+{
+"CVE-2005-3046":[{"s":"freebsd","id":"c6b9aee8-3071","u":"https://vuxml.freebsd.org/freebsd/c6b9aee8-3071-11da-af18-000ae4641456.html","d":"2005-09-29","t":"phpmyfaq -- SQL injection, takeover, path disclosure, remote code execution","f":[["phpmyfaq","1.5.2"]]}],
+"CVE-2005-3047":[{"s":"freebsd","id":"c6b9aee8-3071","u":"https://vuxml.freebsd.org/freebsd/c6b9aee8-3071-11da-af18-000ae4641456.html","d":"2005-09-29","t":"phpmyfaq -- SQL injection, takeover, path disclosure, remote code execution","f":[["phpmyfaq","1.5.2"]]}],
+"CVE-2005-3048":[{"s":"freebsd","id":"c6b9aee8-3071","u":"https://vuxml.freebsd.org/freebsd/c6b9aee8-3071-11da-af18-000ae4641456.html","d":"2005-09-29","t":"phpmyfaq -- SQL injection, takeover, path disclosure, remote code execution","f":[["phpmyfaq","1.5.2"]]}],
+"CVE-2005-3049":[{"s":"freebsd","id":"c6b9aee8-3071","u":"https://vuxml.freebsd.org/freebsd/c6b9aee8-3071-11da-af18-000ae4641456.html","d":"2005-09-29","t":"phpmyfaq -- SQL injection, takeover, path disclosure, remote code execution","f":[["phpmyfaq","1.5.2"]]}],
+"CVE-2005-3050":[{"s":"freebsd","id":"c6b9aee8-3071","u":"https://vuxml.freebsd.org/freebsd/c6b9aee8-3071-11da-af18-000ae4641456.html","d":"2005-09-29","t":"phpmyfaq -- SQL injection, takeover, path disclosure, remote code execution","f":[["phpmyfaq","1.5.2"]]}],
+"CVE-2005-3088":[{"s":"freebsd","id":"baf74e0b-497a","u":"https://vuxml.freebsd.org/freebsd/baf74e0b-497a-11da-a4f4-0060084a00e5.html","d":"2005-10-30","t":"fetchmail -- fetchmailconf local password exposure","f":[["fetchmail","6.2.5.2_1"]]}]
+}

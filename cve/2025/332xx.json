@@ -1,0 +1,7 @@
+{
+"CVE-2025-33217":[{"s":"bsi","id":"WID-SEC-2026-0235","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0235","d":"2026-08-24","v":"medium","t":"Nvidia Treiber: Mehrere Schwachstellen"}],
+"CVE-2025-33218":[{"s":"bsi","id":"WID-SEC-2026-0235","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0235","d":"2026-08-24","v":"medium","t":"Nvidia Treiber: Mehrere Schwachstellen"}],
+"CVE-2025-33219":[{"s":"bsi","id":"WID-SEC-2026-0235","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0235","d":"2026-08-24","v":"medium","t":"Nvidia Treiber: Mehrere Schwachstellen"},{"s":"debian","id":"nvidia-graphics-drivers","u":"https://security-tracker.debian.org/tracker/CVE-2025-33219","f":[["forky",""]]}],
+"CVE-2025-33220":[{"s":"bsi","id":"WID-SEC-2026-0235","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0235","d":"2026-08-24","v":"medium","t":"Nvidia Treiber: Mehrere Schwachstellen"}],
+"CVE-2025-33237":[{"s":"bsi","id":"WID-SEC-2026-0235","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0235","d":"2026-08-24","v":"medium","t":"Nvidia Treiber: Mehrere Schwachstellen"}]
+}

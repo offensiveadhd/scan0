@@ -1,0 +1,6 @@
+{
+"CVE-2008-7224":[{"s":"freebsd","id":"2544f543-c178","u":"https://vuxml.freebsd.org/freebsd/2544f543-c178-11de-b175-001cc0377035.html","d":"2009-10-25","t":"elinks -- buffer overflow vulnerability","f":[["elinks","0.11.4"]]}],
+"CVE-2008-7247":[{"s":"suse","id":"CVE-2008-7247","u":"https://www.suse.com/security/cve/CVE-2008-7247.html","d":"2026-11-22","v":"moderate","f":[["SUSE CaaS Platform 4.0","libmariadbd104-devel-10.4.30-150100.3.5.10"],["SUSE Enterprise Storage 6","libmysqld-devel-10.2.22-3.14.1"],["SUSE Linux Enterprise Desktop 11 SP4","libmysql55client_r18-32bit-5.5.43-0.7.3"],["SUSE Linux Enterprise Desktop 12 SP1","libmysqlclient-devel-10.0.21-1.17"],["SUSE Linux Enterprise Desktop 12 SP2","libmysqlclient-devel-10.0.27-12.1"],["SUSE Linux Enterprise Desktop 12 SP3","libmysqlclient-devel-10.0.30-28.1"]]}],
+"CVE-2008-7252":[{"s":"packagist","id":"PKSA-vvtr-znb6-rqfm","u":"https://github.com/advisories/GHSA-9645-6g72-2pv8","d":"2022-05-17","t":"phpmyadmin/phpmyadmin: phpMyAdmin unsafely handles temporary files"}],
+"CVE-2008-7256":[{"s":"suse","id":"CVE-2008-7256","u":"https://www.suse.com/security/cve/CVE-2008-7256.html","d":"2026-11-25","v":"moderate","x":{"status":"not affected"}}]
+}

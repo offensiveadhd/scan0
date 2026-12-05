@@ -1,0 +1,5 @@
+{
+"CVE-2021-42833":[{"s":"cisa-ics","id":"ICSA-21-350-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-350-01","d":"2021-12-16","t":"Xylem AquaView"}],
+"CVE-2021-42835":[{"s":"freebsd","id":"98f78c7a-a08e","u":"https://vuxml.freebsd.org/freebsd/98f78c7a-a08e-11ed-946e-002b67dfc673.html","d":"2023-01-30","t":"Plex Media Server -- security vulnerability","f":[["plexmediaserver","1.25.0"]]}],
+"CVE-2021-42836":[{"s":"photon","id":"telegraf","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 5.0","1.27.1-1.ph5"]]},{"s":"go","id":"GO-2021-0265","u":"https://pkg.go.dev/vuln/GO-2021-0265","d":"2024-05-20","t":"Denial of service via maliciously crafted path in github.com/tidwall/gjson","f":[["github.com/tidwall/gjson","1.9.3"]]}]
+}

@@ -1,0 +1,20 @@
+{
+"CVE-2018-4200":[{"s":"mageia","id":"MGASA-2018-0258","u":"https://advisories.mageia.org/MGASA-2018-0258.html","d":"2018-05-29","t":"Updated webkit2 packages fix security vulnerabilities","f":[["webkit2","2.20.2-1.mga6"]]}],
+"CVE-2018-4218":[{"s":"mageia","id":"MGASA-2018-0302","u":"https://advisories.mageia.org/MGASA-2018-0302.html","d":"2018-07-01","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.3-1.mga6"]]}],
+"CVE-2018-4222":[{"s":"mageia","id":"MGASA-2018-0302","u":"https://advisories.mageia.org/MGASA-2018-0302.html","d":"2018-07-01","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.3-1.mga6"]]}],
+"CVE-2018-4232":[{"s":"mageia","id":"MGASA-2018-0302","u":"https://advisories.mageia.org/MGASA-2018-0302.html","d":"2018-07-01","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.3-1.mga6"]]}],
+"CVE-2018-4233":[{"s":"mageia","id":"MGASA-2018-0302","u":"https://advisories.mageia.org/MGASA-2018-0302.html","d":"2018-07-01","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.3-1.mga6"]]}],
+"CVE-2018-4246":[{"s":"mageia","id":"MGASA-2018-0302","u":"https://advisories.mageia.org/MGASA-2018-0302.html","d":"2018-07-01","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.3-1.mga6"]]}],
+"CVE-2018-4261":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4262":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4263":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4264":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4265":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4266":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4267":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4270":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4272":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4273":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4278":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}],
+"CVE-2018-4284":[{"s":"mageia","id":"MGASA-2018-0382","u":"https://advisories.mageia.org/MGASA-2018-0382.html","d":"2018-09-21","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.20.5-1.mga6"]]}]
+}

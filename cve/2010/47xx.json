@@ -1,0 +1,8 @@
+{
+"CVE-2010-4709":[{"s":"cisa-ics","id":"ICSA-10-322-02A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-10-322-02a","d":"2025-06-17","t":"Automated Solutions OPC Vulnerability"}],
+"CVE-2010-4730":[{"s":"cisa-ics","id":"ICSA-10-316-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-10-316-01a","d":"2025-06-05","t":"Intellicom NetBiter WebSCADA Vulnerabilities"}],
+"CVE-2010-4731":[{"s":"cisa-ics","id":"ICSA-10-316-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-10-316-01a","d":"2025-06-05","t":"Intellicom NetBiter WebSCADA Vulnerabilities"}],
+"CVE-2010-4732":[{"s":"cisa-ics","id":"ICSA-10-316-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-10-316-01a","d":"2025-06-05","t":"Intellicom NetBiter WebSCADA Vulnerabilities"}],
+"CVE-2010-4733":[{"s":"cisa-ics","id":"ICSA-10-316-01A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-10-316-01a","d":"2025-06-05","t":"Intellicom NetBiter WebSCADA Vulnerabilities"}],
+"CVE-2010-4756":[{"s":"azure-linux","id":"AZL-38437","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-38437.json","d":"2026-12-04","t":"CVE-2010-4756 affecting package orangefs 2.9.8-3","f":[["orangefs",""]]},{"s":"docker-dhi","id":"DHI-ck5k-lc3x-jo47-cotu","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-ck5k-lc3x-jo47-cotu.json","d":"2026-12-05","t":"The glob implementation in the GNU C Library (aka glibc or libc6) allows remote authenticated users to cause a denial…","f":[["adc",""],["adminer",""],["amazon-efs-utils-3-fips",""],["amazon-efs-utils-3",""],["apigee-microgateway",""],["apisix-3",""],["apollo-mcp-server",""],["arangodb",""]]}]
+}

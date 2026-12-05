@@ -1,0 +1,13 @@
+{
+"CVE-2015-7002":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7012":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7013":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7014":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7048":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7082":[{"s":"photon","id":"git","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 5.0","2.43.7-1.ph5"]]},{"s":"photon","id":"git-extras","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 5.0","2.43.7-1.ph5"]]},{"s":"photon","id":"git-lang","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 5.0","2.43.7-1.ph5"]]}],
+"CVE-2015-7095":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7096":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7097":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7098":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}],
+"CVE-2015-7099":[{"s":"mageia","id":"MGASA-2016-0116","u":"https://advisories.mageia.org/MGASA-2016-0116.html","d":"2016-03-25","t":"Updated webkit2 packages fix security vulnerability","f":[["webkit2","2.10.9-1.mga5"]]}]
+}

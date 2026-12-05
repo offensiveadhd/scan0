@@ -1,0 +1,9 @@
+{
+"CVE-2026-117466":[{"s":"bsi","id":"WID-SEC-2026-4164","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4164","d":"2026-10-28","v":"high","t":"Octopus Deploy: Mehrere Schwachstellen"}],
+"CVE-2026-117477":[{"s":"euvd","id":"EUVD-2026-120519","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-120519","d":"2026-11-12","c":5.1},{"s":"jvn","id":"JVNDB-2026-042610","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-042610.html","d":"2026-11-13","v":"medium","c":6.1,"t":"KUSANAGI vulnerable to HTTP header injection"}],
+"CVE-2026-117487":[{"s":"euvd","id":"EUVD-2026-125858","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125858","d":"2026-11-16","c":5.3}],
+"CVE-2026-117489":[{"s":"euvd","id":"EUVD-2026-128440","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128440","d":"2026-11-18","c":4.3}],
+"CVE-2026-117490":[{"s":"euvd","id":"EUVD-2026-125859","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-125859","d":"2026-11-16","c":2.7}],
+"CVE-2026-117491":[{"s":"euvd","id":"EUVD-2026-128441","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128441","d":"2026-11-18","c":4.9}],
+"CVE-2026-117492":[{"s":"euvd","id":"EUVD-2026-128442","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-128442","d":"2026-11-18","c":6.8}]
+}

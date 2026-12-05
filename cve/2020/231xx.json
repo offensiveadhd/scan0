@@ -1,0 +1,5 @@
+{
+"CVE-2020-23109":[{"s":"arch","id":"AVG-2520","u":"https://security.archlinux.org/AVG-2520","v":"medium","f":[["libheif",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-23136":[{"s":"packagist","id":"PKSA-2jkn-fn9n-5326","u":"https://github.com/advisories/GHSA-g7r3-jwhw-2wfv","d":"2022-05-24","t":"microweber/microweber: Microweber Insufficient Session Expiry"}],
+"CVE-2020-23171":[{"s":"arch","id":"AVG-2275","u":"https://security.archlinux.org/AVG-2275","v":"high","f":[["nim",""]],"x":{"status":"Vulnerable"}}]
+}

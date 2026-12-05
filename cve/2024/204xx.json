@@ -1,0 +1,14 @@
+{
+"CVE-2024-20401":[{"s":"ncsc-nl","id":"NCSC-2024-0311","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0311","d":"2024-07-18","t":"Kwetsbaarheden verholpen in Cisco Secure Email Gateway"}],
+"CVE-2024-20402":[{"s":"ncsc-nl","id":"NCSC-2024-0424","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0424","d":"2024-10-24","t":"Kwetsbaarheden verholpen in Cisco Adaptive Security Appliance en Firepower Threat Defense"}],
+"CVE-2024-20406":[{"s":"ncsc-nl","id":"NCSC-2024-0371","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0371","d":"2024-09-13","t":"Kwetsbaarheden verholpen in Cisco IOS XR"}],
+"CVE-2024-20418":[{"s":"ncsc-nl","id":"NCSC-2024-0430","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0430","d":"2024-11-07","t":"Kwetsbaarheid verholpen in Cisco Catalyst Access points"}],
+"CVE-2024-20419":[{"s":"ncsc-nl","id":"NCSC-2024-0315","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0315","d":"2024-07-19","t":"Kwetsbaarheid verholpen in Cisco Smart Software Manager On-Prem"}],
+"CVE-2024-20426":[{"s":"ncsc-nl","id":"NCSC-2024-0424","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0424","d":"2024-10-24","t":"Kwetsbaarheden verholpen in Cisco Adaptive Security Appliance en Firepower Threat Defense"}],
+"CVE-2024-20429":[{"s":"ncsc-nl","id":"NCSC-2024-0311","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0311","d":"2024-07-18","t":"Kwetsbaarheden verholpen in Cisco Secure Email Gateway"}],
+"CVE-2024-20450":[{"s":"ncsc-nl","id":"NCSC-2024-0327","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0327","d":"2024-08-08","t":"Kwetsbaarheden verholpen in Cisco Small Business IP Phones"}],
+"CVE-2024-20451":[{"s":"ncsc-nl","id":"NCSC-2024-0327","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0327","d":"2024-08-08","t":"Kwetsbaarheden verholpen in Cisco Small Business IP Phones"}],
+"CVE-2024-20454":[{"s":"ncsc-nl","id":"NCSC-2024-0327","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0327","d":"2024-08-08","t":"Kwetsbaarheden verholpen in Cisco Small Business IP Phones"}],
+"CVE-2024-20494":[{"s":"ncsc-nl","id":"NCSC-2024-0424","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0424","d":"2024-10-24","t":"Kwetsbaarheden verholpen in Cisco Adaptive Security Appliance en Firepower Threat Defense"}],
+"CVE-2024-20495":[{"s":"ncsc-nl","id":"NCSC-2024-0424","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0424","d":"2024-10-24","t":"Kwetsbaarheden verholpen in Cisco Adaptive Security Appliance en Firepower Threat Defense"}]
+}

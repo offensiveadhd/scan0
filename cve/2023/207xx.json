@@ -1,0 +1,7 @@
+{
+"CVE-2023-20702":[{"s":"android","id":"ASB-A-298879043","u":"https://source.android.com/security/bulletin/2023-11-01","d":"2023-11-01","v":"high","f":[["Android","patch level 2023-11-05"]]}],
+"CVE-2023-20726":[{"s":"android","id":"ASB-A-271785764","u":"https://source.android.com/security/bulletin/2023-05-01","d":"2023-05-01","v":"high","f":[["Android","patch level 2023-05-05"]]}],
+"CVE-2023-20754":[{"s":"android","id":"ASB-A-280380543","u":"https://source.android.com/security/bulletin/2023-07-01","d":"2023-07-01","v":"high","f":[["Android","patch level 2023-07-05"]]}],
+"CVE-2023-20755":[{"s":"android","id":"ASB-A-280374982","u":"https://source.android.com/security/bulletin/2023-07-01","d":"2023-07-01","v":"high","f":[["Android","patch level 2023-07-05"]]}],
+"CVE-2023-20780":[{"s":"android","id":"ASB-A-285686353","u":"https://source.android.com/security/bulletin/2023-08-01","d":"2023-08-01","v":"high","f":[["Android","patch level 2023-08-05"]]}]
+}

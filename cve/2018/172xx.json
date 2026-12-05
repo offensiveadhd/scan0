@@ -1,0 +1,4 @@
+{
+"CVE-2018-17281":[{"s":"freebsd","id":"77f67b46-bd75","u":"https://vuxml.freebsd.org/freebsd/77f67b46-bd75-11e8-81b6-001999f8d30b.html","d":"2018-09-21","t":"asterisk -- Remote crash vulnerability in HTTP websocket upgrade","f":[["asterisk13","13.23.1"],["asterisk15","15.6.1"]]}],
+"CVE-2018-17282":[{"s":"bsi","id":"WID-SEC-2022-0517","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-0517","d":"2026-10-19","v":"medium","t":"Red Hat Enterprise Linux: Mehrere Schwachstellen"}]
+}

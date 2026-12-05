@@ -1,0 +1,3 @@
+{
+"CVE-2024-23597":[{"s":"jvn","id":"JVNDB-2024-000901","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-000901.html","d":"2024-04-23","v":"medium","c":4.3,"t":"TvRock vulnerable to cross-site request forgery"}]
+}

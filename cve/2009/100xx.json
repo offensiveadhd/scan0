@@ -1,0 +1,3 @@
+{
+"CVE-2009-10007":[{"s":"mageia","id":"MGASA-2026-0351","u":"https://advisories.mageia.org/MGASA-2026-0351.html","d":"2026-09-01","t":"Updated perl-Catalyst-Plugin-Authentication packages fix a security vulnerability","f":[["perl-Catalyst-Plugin-Authentication","0.100.280-1.mga10"]]}]
+}

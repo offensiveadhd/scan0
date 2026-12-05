@@ -1,0 +1,7 @@
+{
+"CVE-2021-26813":[{"s":"arch","id":"AVG-1637","u":"https://security.archlinux.org/AVG-1637","v":"low","f":[["python-markdown2","2.4.0-1"]]},{"s":"freebsd","id":"c9b3324f-8e03","u":"https://vuxml.freebsd.org/freebsd/c9b3324f-8e03-4ae3-89ce-8098cdc5bfa9.html","d":"2023-08-31","t":"py-markdown2 -- regular expression denial of service vulnerability","f":[["py37-markdown2","2.4.0"]]}],
+"CVE-2021-26825":[{"s":"arch","id":"AVG-1544","u":"https://security.archlinux.org/AVG-1544","v":"medium","f":[["godot","3.2.3-2"]]}],
+"CVE-2021-26826":[{"s":"arch","id":"AVG-1544","u":"https://security.archlinux.org/AVG-1544","v":"medium","f":[["godot","3.2.3-2"]]}],
+"CVE-2021-26830":[{"s":"packagist","id":"PKSA-q8d1-1bp6-gjp2","u":"https://github.com/advisories/GHSA-w4f3-7f7c-x652","d":"2022-03-18","t":"tribalsystems/zenario: SQL Injection in tribalsystems/zenario"}],
+"CVE-2021-26845":[{"s":"cisa-ics","id":"ICSA-21-077-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-077-02","d":"2021-03-18","t":"Hitachi ABB Power Grids eSOMS"}]
+}

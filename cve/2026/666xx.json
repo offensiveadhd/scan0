@@ -1,0 +1,5 @@
+{
+"CVE-2026-66666":[{"s":"bsi","id":"WID-SEC-2026-3769","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3769","d":"2026-10-30","v":"medium","t":"WordPress: Mehrere Schwachstellen"}],
+"CVE-2026-66669":[{"s":"euvd","id":"EUVD-2026-119013","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-119013","d":"2026-11-07","c":8.8}],
+"CVE-2026-66675":[{"s":"euvd","id":"EUVD-2026-119918","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-119918","d":"2026-11-09","c":6.5}]
+}

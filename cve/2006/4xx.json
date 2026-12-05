@@ -1,0 +1,5 @@
+{
+"CVE-2006-0414":[{"s":"freebsd","id":"d38e1810-9ef7","u":"https://vuxml.freebsd.org/freebsd/d38e1810-9ef7-11da-b410-000e0c2e438a.html","d":"2006-02-16","t":"tor -- malicious tor server can locate a hidden service","f":[["tor","0.1.0.12"]]}],
+"CVE-2006-0433":[{"s":"freebsd","id":"dfb71c00-9d44","u":"https://vuxml.freebsd.org/freebsd/dfb71c00-9d44-11da-8c1d-000e0c2e438a.html","d":"2016-08-09","t":"FreeBSD -- Infinite loop in SACK handling","f":[["FreeBSD","5.4_11"]]}],
+"CVE-2006-0455":[{"s":"freebsd","id":"63fe4189-9f97","u":"https://vuxml.freebsd.org/freebsd/63fe4189-9f97-11da-ac32-0001020eed82.html","d":"2006-02-17","t":"gnupg -- false positive signature verification","f":[["gnupg","1.4.2.1"]]}]
+}

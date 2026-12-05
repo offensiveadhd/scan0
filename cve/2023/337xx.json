@@ -1,0 +1,4 @@
+{
+"CVE-2023-33733":[{"s":"openeuler","id":"OESA-2023-1456","u":"https://www.openeuler.org/en/security/security-bulletins/detail/?id=openEuler-SA-2023-1456","d":"2026-08-06","v":"high","t":"python-reportlab security update","f":[["python-reportlab","3.6.10-2.oe1"]]}],
+"CVE-2023-33736":[{"s":"packagist","id":"PKSA-1b2w-knm8-9nnm","u":"https://github.com/advisories/GHSA-p74v-mwvg-8ghp","d":"2023-05-31","t":"dcat/laravel-admin: Dcat-Admin vulnerable to Stored Cross-site Scripting"}]
+}

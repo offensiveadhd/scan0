@@ -1,0 +1,12 @@
+{
+"CVE-2005-2102":[{"s":"freebsd","id":"09db2844-0b21","u":"https://vuxml.freebsd.org/freebsd/09db2844-0b21-11da-bc08-0001020eed82.html","d":"2005-08-12","t":"gaim -- AIM/ICQ non-UTF-8 filename crash","f":[["gaim","1.4.0_1"]]}],
+"CVE-2005-2103":[{"s":"freebsd","id":"6d1761d2-0b23","u":"https://vuxml.freebsd.org/freebsd/6d1761d2-0b23-11da-bc08-0001020eed82.html","d":"2005-08-12","t":"gaim -- AIM/ICQ away message buffer overflow","f":[["gaim","1.4.0_1"]]}],
+"CVE-2005-2106":[{"s":"freebsd","id":"f241641e-f5ea","u":"https://vuxml.freebsd.org/freebsd/f241641e-f5ea-11d9-a6db-000d608ed240.html","d":"2005-07-16","t":"drupal -- PHP code execution vulnerabilities","f":[["drupal","4.6.2"]]}],
+"CVE-2005-2107":[{"s":"freebsd","id":"dca0a345-ed81","u":"https://vuxml.freebsd.org/freebsd/dca0a345-ed81-11d9-8310-0001020eed82.html","d":"2005-07-05","t":"wordpress -- multiple vulnerabilities","f":[["wordpress","1.5.1.3,1"]]}],
+"CVE-2005-2108":[{"s":"freebsd","id":"dca0a345-ed81","u":"https://vuxml.freebsd.org/freebsd/dca0a345-ed81-11d9-8310-0001020eed82.html","d":"2005-07-05","t":"wordpress -- multiple vulnerabilities","f":[["wordpress","1.5.1.3,1"]]}],
+"CVE-2005-2109":[{"s":"freebsd","id":"dca0a345-ed81","u":"https://vuxml.freebsd.org/freebsd/dca0a345-ed81-11d9-8310-0001020eed82.html","d":"2005-07-05","t":"wordpress -- multiple vulnerabilities","f":[["wordpress","1.5.1.3,1"]]}],
+"CVE-2005-2110":[{"s":"freebsd","id":"dca0a345-ed81","u":"https://vuxml.freebsd.org/freebsd/dca0a345-ed81-11d9-8310-0001020eed82.html","d":"2005-07-05","t":"wordpress -- multiple vulnerabilities","f":[["wordpress","1.5.1.3,1"]]}],
+"CVE-2005-2173":[{"s":"freebsd","id":"6e33f4ab-efed","u":"https://vuxml.freebsd.org/freebsd/6e33f4ab-efed-11d9-8310-0001020eed82.html","d":"2005-07-18","t":"bugzilla -- multiple vulnerabilities","f":[["bugzilla","2.18.2"]]}],
+"CVE-2005-2174":[{"s":"freebsd","id":"6e33f4ab-efed","u":"https://vuxml.freebsd.org/freebsd/6e33f4ab-efed-11d9-8310-0001020eed82.html","d":"2005-07-18","t":"bugzilla -- multiple vulnerabilities","f":[["bugzilla","2.18.2"]]}],
+"CVE-2005-2177":[{"s":"freebsd","id":"b2a1a3b5-ed95","u":"https://vuxml.freebsd.org/freebsd/b2a1a3b5-ed95-11d9-8310-0001020eed82.html","d":"2005-10-26","t":"net-snmp -- remote DoS vulnerability","f":[["net-snmp","5.2.1.2"]]}]
+}

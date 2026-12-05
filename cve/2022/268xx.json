@@ -1,0 +1,11 @@
+{
+"CVE-2022-26834":[{"s":"jvn","id":"JVNDB-2022-000036","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000036.html","d":"2024-06-18","v":"high","c":7.8,"t":"Multiple vulnerabilities in Rakuten Casa"}],
+"CVE-2022-26836":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}],
+"CVE-2022-26838":[{"s":"jvn","id":"JVNDB-2021-000088","u":"https://jvndb.jvn.jp/en/contents/2021/JVNDB-2021-000088.html","d":"2024-04-08","v":"medium","c":6.3,"t":"Multiple vulnerabilities in Cybozu Remote Service"}],
+"CVE-2022-26839":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}],
+"CVE-2022-26850":[{"s":"bitnami","id":"BIT-nifi-2022-26850","u":"https://github.com/bitnami/vulndb/blob/main/data/nifi/BIT-nifi-2022-26850.json","d":"2026-09-08","v":"medium","t":"Insufficiently protected credentials","f":[["nifi","1.16.0"]]}],
+"CVE-2022-26871":[{"s":"jvn","id":"JVNDB-2022-001494","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-001494.html","d":"2026-11-18","v":"high","c":8.6,"t":"Trend Micro Apex Central and Trend Micro Apex Central as a Service vulnerable to improper check for file contents"}],
+"CVE-2022-26873":[{"s":"cert-cc","id":"VU#411271","u":"https://kb.cert.org/vuls/id/411271","d":"2022-04-29","t":"Qt allows for privilege escalation due to hard-coding of qt_prfxpath value"}],
+"CVE-2022-26878":[{"s":"azure-linux","id":"AZL-9066","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-9066.json","d":"2024-10-11","t":"CVE-2022-26878 affecting package kernel for versions less than 5.15.32.1-2","f":[["kernel","5.15.32.1-2"]]}],
+"CVE-2022-26887":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}]
+}

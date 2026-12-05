@@ -1,0 +1,4 @@
+{
+"CVE-2005-4305":[{"s":"freebsd","id":"b0d61f73-0e11","u":"https://vuxml.freebsd.org/freebsd/b0d61f73-0e11-11db-a47b-000c2957fdf1.html","d":"2010-05-12","t":"trac -- reStructuredText breach of privacy and denial of service vulnerability","f":[["trac","0.9.6"]]}],
+"CVE-2005-4348":[{"s":"freebsd","id":"f7eb0b23-7099","u":"https://vuxml.freebsd.org/freebsd/f7eb0b23-7099-11da-a15c-0060084a00e5.html","d":"2005-12-19","t":"fetchmail -- null pointer dereference in multidrop mode with headerless email","f":[["fetchmail","6.3.1"]]}]
+}

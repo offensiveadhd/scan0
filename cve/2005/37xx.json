@@ -1,0 +1,4 @@
+{
+"CVE-2005-3750":[{"s":"freebsd","id":"dfc1daa8-61de","u":"https://vuxml.freebsd.org/freebsd/dfc1daa8-61de-11da-b64c-0001020eed82.html","d":"2005-11-30","t":"opera -- command line URL shell command injection","f":[["linux-opera","8.51"]]}],
+"CVE-2005-3759":[{"s":"freebsd","id":"873a6542-5b8d","u":"https://vuxml.freebsd.org/freebsd/873a6542-5b8d-11da-b96e-000fb586ba73.html","d":"2005-11-26","t":"horde -- Cross site scripting vulnerabilities in MIME viewers","f":[["horde","3.0.7"]]}]
+}

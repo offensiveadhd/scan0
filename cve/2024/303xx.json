@@ -1,0 +1,8 @@
+{
+"CVE-2024-30300":[{"s":"ncsc-nl","id":"NCSC-2024-0254","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0254","d":"2024-06-13","t":"Kwetsbaarheden verholpen in Adobe FrameMaker Publishing Server"}],
+"CVE-2024-30310":[{"s":"ncsc-nl","id":"NCSC-2024-0223","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0223","d":"2024-05-16","t":"Kwetsbaarheden verholpen in Adobe Acrobat Reader"}],
+"CVE-2024-30311":[{"s":"ncsc-nl","id":"NCSC-2024-0223","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0223","d":"2024-05-16","t":"Kwetsbaarheden verholpen in Adobe Acrobat Reader"}],
+"CVE-2024-30312":[{"s":"ncsc-nl","id":"NCSC-2024-0223","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0223","d":"2024-05-16","t":"Kwetsbaarheden verholpen in Adobe Acrobat Reader"}],
+"CVE-2024-30314":[{"s":"ncsc-nl","id":"NCSC-2024-0224","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0224","d":"2024-05-16","t":"Kwetsbaarheid verholpen in Adobe Dreamweaver"}],
+"CVE-2024-30321":[{"s":"cisa-ics","id":"ICSA-24-193-16","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-193-16","d":"2024-11-12","t":"Siemens SIMATIC WinCC"},{"s":"ncsc-nl","id":"NCSC-2024-0282","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0282","d":"2024-07-09","t":"Kwetsbaarheden verholpen in Siemens Producten"},{"s":"siemens","id":"SSA-883918","u":"https://cert-portal.siemens.com/productcert/html/ssa-883918.html","d":"2024-11-12","t":"SSA-883918: Information Disclosure Vulnerability in SIMATIC WinCC"}]
+}

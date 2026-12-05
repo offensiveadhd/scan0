@@ -1,0 +1,4 @@
+{
+"CVE-2023-25221":[{"s":"mageia","id":"MGASA-2023-0093","u":"https://advisories.mageia.org/MGASA-2023-0093.html","d":"2023-03-18","t":"Updated libde265 packages fix security vulnerability","f":[["libde265","1.0.11-1.mga8"]]}],
+"CVE-2023-25240":[{"s":"packagist","id":"PKSA-94yk-czxg-b999","u":"https://github.com/advisories/GHSA-r2vq-p658-p274","d":"2023-02-13","t":"pimcore/pimcore: SameSite Attribute vulnerability in pimCore"}]
+}

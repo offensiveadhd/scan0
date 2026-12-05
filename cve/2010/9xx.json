@@ -1,0 +1,6 @@
+{
+"CVE-2010-0926":[{"s":"echo","id":"ECHO-bc72-4fe3-f30f","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["samba","2:3.4.6~dfsg-1"]]}],
+"CVE-2010-0928":[{"s":"docker-dhi","id":"DHI-m5xn-zwbj-2cbk-k4lh","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-m5xn-zwbj-2cbk-k4lh.json","d":"2026-12-04","t":"OpenSSL 0.9.8i on the Gaisler Research LEON3 SoC on the Xilinx Virtex-II Pro FPGA uses a Fixed Width Exponentiation…","f":[["openssl",""]]}],
+"CVE-2010-0996":[{"s":"freebsd","id":"a4746a86-4c89","u":"https://vuxml.freebsd.org/freebsd/a4746a86-4c89-11df-83fb-0015587e2cc1.html","d":"2010-04-20","t":"e107 -- code execution and XSS vulnerabilities","f":[["e107","0.7.20"]]}],
+"CVE-2010-0997":[{"s":"freebsd","id":"a4746a86-4c89","u":"https://vuxml.freebsd.org/freebsd/a4746a86-4c89-11df-83fb-0015587e2cc1.html","d":"2010-04-20","t":"e107 -- code execution and XSS vulnerabilities","f":[["e107","0.7.20"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2010-4805":[{"s":"suse","id":"CVE-2010-4805","u":"https://www.suse.com/security/cve/CVE-2010-4805.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}],
+"CVE-2010-4879":[{"s":"packagist","id":"PKSA-pw9z-cywx-mmj2","u":"https://github.com/dompdf/dompdf/releases/tag/v0.6.2","d":"2014-03-10","t":"dompdf/dompdf: PHP remote file inclusion vulnerability in dompdf.php"}]
+}

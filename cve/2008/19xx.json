@@ -1,0 +1,4 @@
+{
+"CVE-2008-1924":[{"s":"freebsd","id":"fe971a0f-1246","u":"https://vuxml.freebsd.org/freebsd/fe971a0f-1246-11dd-bab7-0016179b2dd5.html","d":"2008-09-17","t":"phpmyadmin -- Shared Host Information Disclosure","f":[["phpMyAdmin","2.11.5.2"]]}],
+"CVE-2008-1937":[{"s":"freebsd","id":"c4ba95b2-39ce","u":"https://vuxml.freebsd.org/freebsd/c4ba95b2-39ce-11dd-98c9-00163e000016.html","d":"2008-06-15","t":"moinmoin -- superuser privilege escalation","f":[["moinmoin","1.6.3"]]}]
+}

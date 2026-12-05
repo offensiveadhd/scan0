@@ -1,0 +1,10 @@
+{
+"CVE-2008-3218":[{"s":"freebsd","id":"ecedde1c-5128","u":"https://vuxml.freebsd.org/freebsd/ecedde1c-5128-11dd-a4e1-0030843d3802.html","d":"2010-05-12","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.8"],["drupal6","6.3"]]},{"s":"packagist","id":"PKSA-dr1v-7fcz-92g4","u":"https://github.com/advisories/GHSA-6cj8-c359-p7q9","d":"2022-05-01","t":"drupal/drupal: Drupal vulnerable to Cross-site Scripting"}],
+"CVE-2008-3221":[{"s":"freebsd","id":"ecedde1c-5128","u":"https://vuxml.freebsd.org/freebsd/ecedde1c-5128-11dd-a4e1-0030843d3802.html","d":"2010-05-12","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.8"],["drupal6","6.3"]]}],
+"CVE-2008-3226":[{"s":"packagist","id":"PKSA-n1v7-qqx7-rtrk","u":"https://github.com/advisories/GHSA-8xqm-3qm5-qhfv","d":"2022-05-01","t":"joomla/joomla-platform: Joomla! allows attackers to access cached pages"}],
+"CVE-2008-3227":[{"s":"packagist","id":"PKSA-jj1v-h1tz-3m92","u":"https://github.com/advisories/GHSA-gm5q-2cx5-wr2j","d":"2022-05-01","t":"joomla/framework: Joomla! Open Redirect vulnerability"}],
+"CVE-2008-3228":[{"s":"packagist","id":"PKSA-7678-npyd-8q7d","u":"https://github.com/advisories/GHSA-mxr8-pcpg-m23j","d":"2022-05-01","t":"joomla/joomla-platform: Joomla! doesn't configure .htaccess to apply certain security checks that \"block common exploits\" to SEF URLs"}],
+"CVE-2008-3231":[{"s":"freebsd","id":"06eac338-9ddf","u":"https://vuxml.freebsd.org/freebsd/06eac338-9ddf-11dd-813f-000e35248ad7.html","d":"2008-10-19","t":"libxine -- denial of service vulnerability","f":[["libxine","1.1.15"]]}],
+"CVE-2008-3234":[{"s":"docker-dhi","id":"DHI-7tyj-orta-fnj6-k2cq","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-7tyj-orta-fnj6-k2cq.json","d":"2026-11-23","t":"sshd in OpenSSH 4 on Debian GNU/Linux, and the 20070303 OpenSSH snapshot, allows remote authenticated users to obtain…","f":[["openssh",""]]}],
+"CVE-2008-3281":[{"s":"freebsd","id":"d71da236-9a94","u":"https://vuxml.freebsd.org/freebsd/d71da236-9a94-11dd-8f42-001c2514716c.html","d":"2008-10-20","t":"libxml2 -- two vulnerabilities","f":[["libxml2","2.6.32_1"]]}]
+}

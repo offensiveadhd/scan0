@@ -1,0 +1,5 @@
+{
+"CVE-2026-51081":[{"s":"bsi","id":"WID-SEC-2026-1266","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1266","d":"2026-07-22","v":"medium","t":"Proxmox Virtual Environment: Mehrere Schwachstellen"}],
+"CVE-2026-51082":[{"s":"bsi","id":"WID-SEC-2026-1266","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1266","d":"2026-07-22","v":"medium","t":"Proxmox Virtual Environment: Mehrere Schwachstellen"}],
+"CVE-2026-51083":[{"s":"bsi","id":"WID-SEC-2026-1266","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1266","d":"2026-07-22","v":"medium","t":"Proxmox Virtual Environment: Mehrere Schwachstellen"}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2021-11191":[{"s":"freebsd","id":"b81ad6d6-8633","u":"https://vuxml.freebsd.org/freebsd/b81ad6d6-8633-11eb-99c5-e09467587c17.html","d":"2021-03-16","t":"chromium -- multiple vulnerabilities","f":[["chromium","89.0.4389.90"]]}],
+"CVE-2021-11192":[{"s":"freebsd","id":"b81ad6d6-8633","u":"https://vuxml.freebsd.org/freebsd/b81ad6d6-8633-11eb-99c5-e09467587c17.html","d":"2021-03-16","t":"chromium -- multiple vulnerabilities","f":[["chromium","89.0.4389.90"]]}],
+"CVE-2021-11193":[{"s":"freebsd","id":"b81ad6d6-8633","u":"https://vuxml.freebsd.org/freebsd/b81ad6d6-8633-11eb-99c5-e09467587c17.html","d":"2021-03-16","t":"chromium -- multiple vulnerabilities","f":[["chromium","89.0.4389.90"]]}]
+}

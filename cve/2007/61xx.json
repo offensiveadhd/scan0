@@ -1,0 +1,13 @@
+{
+"CVE-2007-6100":[{"s":"freebsd","id":"15485ae8-9848","u":"https://vuxml.freebsd.org/freebsd/15485ae8-9848-11dc-9e48-0016179b2dd5.html","d":"2010-05-12","t":"phpmyadmin -- Cross Site Scripting","f":[["phpmyadmin","2.11.2.2"]]}],
+"CVE-2007-6109":[{"s":"azure-linux","id":"AZL-34672","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-34672.json","d":"2026-12-04","t":"CVE-2007-6109 affecting package emacs for versions less than 29.1-1","f":[["emacs","29.1-1"]]}],
+"CVE-2007-6112":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6113":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6114":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6115":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6117":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6118":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6120":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6121":[{"s":"freebsd","id":"8a835235-ae84","u":"https://vuxml.freebsd.org/freebsd/8a835235-ae84-11dc-a5f9-001a4d49522b.html","d":"2007-12-22","t":"wireshark -- multiple vulnerabilities","f":[["wireshark","0.99.7"]]}],
+"CVE-2007-6122":[{"s":"freebsd","id":"e5a9de5f-c6bc","u":"https://vuxml.freebsd.org/freebsd/e5a9de5f-c6bc-11dc-b9f1-00a0cce0781e.html","d":"2008-01-19","t":"IRC Services-- Denial of Service Vulnerability","f":[["ircservices","5.0.63"]]}]
+}

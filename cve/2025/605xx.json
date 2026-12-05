@@ -1,0 +1,4 @@
+{
+"CVE-2025-60538":[{"s":"go","id":"GO-2026-4308","u":"https://pkg.go.dev/vuln/GO-2026-4308","d":"2026-01-13","t":"Shiori is vulnerable to authentication bypass via a brute force attack in github.com/go-shiori/shiori","f":[["github.com/go-shiori/shiori",""]]}],
+"CVE-2025-60542":[{"s":"chainguard","id":"redisinsight","u":"https://images.chainguard.dev/security/CVE-2025-60542","f":[["chainguard","2.70.1-r3"]]}]
+}

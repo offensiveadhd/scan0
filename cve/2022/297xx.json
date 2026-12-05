@@ -1,0 +1,4 @@
+{
+"CVE-2022-29711":[{"s":"packagist","id":"PKSA-j3gp-gk9d-13dm","u":"https://github.com/advisories/GHSA-2gqg-2rg7-gh33","d":"2022-06-03","t":"librenms/librenms: Cross site scripting in librenms"}],
+"CVE-2022-29712":[{"s":"packagist","id":"PKSA-67mt-hm2j-y21r","u":"https://github.com/advisories/GHSA-23f2-vgr6-fwv7","d":"2022-06-03","t":"librenms/librenms: Command injection in librenms"}]
+}

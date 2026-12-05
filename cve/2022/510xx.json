@@ -1,0 +1,12 @@
+{
+"CVE-2022-51020":[{"s":"cleanstart","id":"CLEANSTART-2026-FF12334","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-FF12334.json","d":"2026-12-04","t":"Flower before 2","f":[["airflow-3","3.2.2-r10"]]},{"s":"cleanstart","id":"CLEANSTART-2026-IO04189","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-IO04189.json","d":"2026-12-02","t":"Flower before 2","f":[["airflow-3","3.3.2-r4"]]},{"s":"cleanstart","id":"CLEANSTART-2026-LW15907","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-LW15907.json","d":"2026-11-17","t":"Flower before 2","f":[["airflow-2","2.10.3-r4"]]},{"s":"cleanstart","id":"CLEANSTART-2026-ST31289","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-ST31289.json","d":"2026-11-25","t":"Flower before 2","f":[["airflow-3","3.0.6-r12"]]}],
+"CVE-2022-51027":[{"s":"euvd","id":"EUVD-2022-56089","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56089","d":"2026-11-18","c":9.3}],
+"CVE-2022-51028":[{"s":"euvd","id":"EUVD-2022-56088","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56088","d":"2026-11-21","c":8.8}],
+"CVE-2022-51029":[{"s":"euvd","id":"EUVD-2022-56087","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56087","d":"2026-11-19","c":8.7}],
+"CVE-2022-51030":[{"s":"euvd","id":"EUVD-2022-56086","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56086","d":"2026-11-18","c":8.7}],
+"CVE-2022-51031":[{"s":"euvd","id":"EUVD-2022-56085","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56085","d":"2026-11-18","c":5.1}],
+"CVE-2022-51032":[{"s":"euvd","id":"EUVD-2022-56084","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56084","d":"2026-11-21","c":5.1}],
+"CVE-2022-51033":[{"s":"euvd","id":"EUVD-2022-56083","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56083","d":"2026-11-19","c":5.1}],
+"CVE-2022-51034":[{"s":"euvd","id":"EUVD-2022-56082","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56082","d":"2026-11-18","c":8.8}],
+"CVE-2022-51035":[{"s":"euvd","id":"EUVD-2022-56081","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56081","d":"2026-11-18","c":5.1}]
+}

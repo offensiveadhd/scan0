@@ -1,0 +1,3 @@
+{
+"CVE-2020-36947":[{"s":"packagist","id":"PKSA-hvh6-kn1x-g814","u":"https://github.com/advisories/GHSA-qp2j-v5jg-hg68","d":"2026-01-27","t":"librenms/librenms: LibreNMS contains an authenticated SQL Injection vulnerability"}]
+}

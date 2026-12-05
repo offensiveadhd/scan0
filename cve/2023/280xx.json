@@ -1,0 +1,7 @@
+{
+"CVE-2023-28001":[{"s":"cisa-ics","id":"ICSA-24-074-11","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-074-11","d":"2026-01-14","t":"Siemens RUGGEDCOM APE1808 with Fortigate NGFW Devices"},{"s":"siemens","id":"SSA-366067","u":"https://cert-portal.siemens.com/productcert/html/ssa-366067.html","d":"2026-01-13","t":"SSA-366067: Multiple Vulnerabilities in Fortigate NGFW Before V7.4.1 on RUGGEDCOM APE1808 Devices"}],
+"CVE-2023-28002":[{"s":"cisa-ics","id":"ICSA-24-074-11","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-074-11","d":"2026-01-14","t":"Siemens RUGGEDCOM APE1808 with Fortigate NGFW Devices"},{"s":"siemens","id":"SSA-366067","u":"https://cert-portal.siemens.com/productcert/html/ssa-366067.html","d":"2026-01-13","t":"SSA-366067: Multiple Vulnerabilities in Fortigate NGFW Before V7.4.1 on RUGGEDCOM APE1808 Devices"}],
+"CVE-2023-28003":[{"s":"schneider","id":"SEVD-2023-073-01","u":"https://download.schneider-electric.com/files?p_Doc_Ref=SEVD-2023-073-01&p_enDocType=Security+and+Safety+Notice&p_File_Name=SEVD-2023-073-01.pdf","d":"2024-09-10","t":"EcoStruxure™ Power Monitoring Expert"}],
+"CVE-2023-28004":[{"s":"schneider","id":"SEVD-2023-073-02","u":"https://www.se.com/us/en/download/document/7EN52-0390/","d":"2023-03-14","t":"PowerLogic™ HDPM6000"}],
+"CVE-2023-28005":[{"s":"bsi","id":"WID-SEC-2023-2031","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-2031","d":"2026-10-12","v":"high","t":"Xerox FreeFlow Print Server: Mehrere Schwachstellen"}]
+}

@@ -1,0 +1,12 @@
+{
+"CVE-2008-3823":[{"s":"freebsd","id":"7d239578-7ff2","u":"https://vuxml.freebsd.org/freebsd/7d239578-7ff2-11dd-8de5-0030843d3802.html","d":"2008-10-03","t":"horde -- multiple vulnerabilities","f":[["horde-base","3.2.2"]]}],
+"CVE-2008-3824":[{"s":"freebsd","id":"7d239578-7ff2","u":"https://vuxml.freebsd.org/freebsd/7d239578-7ff2-11dd-8de5-0030843d3802.html","d":"2008-10-03","t":"horde -- multiple vulnerabilities","f":[["horde-base","3.2.2"]]}],
+"CVE-2008-3827":[{"s":"freebsd","id":"724e6f93-8f2a","u":"https://vuxml.freebsd.org/freebsd/724e6f93-8f2a-11dd-821f-001cc0377035.html","d":"2008-10-02","t":"mplayer -- multiple integer overflows","f":[["mplayer","0.99.11_7"]]}],
+"CVE-2008-3835":[{"s":"freebsd","id":"2273879e-8a2f","u":"https://vuxml.freebsd.org/freebsd/2273879e-8a2f-11dd-a6fe-0030843d3802.html","d":"2009-12-12","t":"mozilla -- multiple vulnerabilities","f":[["firefox","2.0.0.17,1"],["linux-firefox","2.0.0.17"],["seamonkey","1.1.12"],["thunderbird","2.0.0.17"]]}],
+"CVE-2008-3836":[{"s":"freebsd","id":"2273879e-8a2f","u":"https://vuxml.freebsd.org/freebsd/2273879e-8a2f-11dd-a6fe-0030843d3802.html","d":"2009-12-12","t":"mozilla -- multiple vulnerabilities","f":[["firefox","2.0.0.17,1"],["linux-firefox","2.0.0.17"],["seamonkey","1.1.12"],["thunderbird","2.0.0.17"]]}],
+"CVE-2008-3837":[{"s":"freebsd","id":"2273879e-8a2f","u":"https://vuxml.freebsd.org/freebsd/2273879e-8a2f-11dd-a6fe-0030843d3802.html","d":"2009-12-12","t":"mozilla -- multiple vulnerabilities","f":[["firefox","2.0.0.17,1"],["linux-firefox","2.0.0.17"],["seamonkey","1.1.12"],["thunderbird","2.0.0.17"]]}],
+"CVE-2008-3844":[{"s":"sick","id":"SCA-2025-0009","d":"2025-08-01","t":"Vulnerabilities affecting SICK TDC-E210GC"},{"s":"sick","id":"SCA-2025-0011","d":"2025-10-02","t":"Vulnerabilities affecting Endress+Hauser SSG-E210GC"}],
+"CVE-2008-3863":[{"s":"freebsd","id":"a1126054-b57c","u":"https://vuxml.freebsd.org/freebsd/a1126054-b57c-11dd-8892-0017319806e7.html","d":"2008-11-18","t":"enscript -- arbitrary code execution vulnerability","f":[["enscript-a4","1.6.4_2"]]}],
+"CVE-2008-3873":[{"s":"freebsd","id":"78f456fd-9c87","u":"https://vuxml.freebsd.org/freebsd/78f456fd-9c87-11dd-a55e-00163e000016.html","d":"2008-10-17","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin",""]]}],
+"CVE-2008-3890":[{"s":"freebsd","id":"6d4e4759-7b67","u":"https://vuxml.freebsd.org/freebsd/6d4e4759-7b67-11dd-80ba-000bcdf0a03b.html","d":"2016-08-09","t":"FreeBSD -- amd64 swapgs local privilege escalation","f":[["FreeBSD","6.3_4"]]}]
+}

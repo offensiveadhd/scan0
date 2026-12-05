@@ -1,0 +1,8 @@
+{
+"CVE-2008-2939":[{"s":"freebsd","id":"f1892066-0e74","u":"https://vuxml.freebsd.org/freebsd/f1892066-0e74-11de-92de-000bcdc1757a.html","d":"2009-03-11","t":"apache -- Cross-site scripting vulnerability","f":[["apache","2.2.9_2"]]}],
+"CVE-2008-2940":[{"s":"freebsd","id":"37940643-be1b","u":"https://vuxml.freebsd.org/freebsd/37940643-be1b-11dd-a578-0030843d3802.html","d":"2008-11-29","t":"hplip -- hpssd Denial of Service","f":[["hplip","2.8.2_3"]]}],
+"CVE-2008-2941":[{"s":"freebsd","id":"37940643-be1b","u":"https://vuxml.freebsd.org/freebsd/37940643-be1b-11dd-a578-0030843d3802.html","d":"2008-11-29","t":"hplip -- hpssd Denial of Service","f":[["hplip","2.8.2_3"]]}],
+"CVE-2008-2942":[{"s":"suse","id":"CVE-2008-2942","u":"https://www.suse.com/security/cve/CVE-2008-2942.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","mercurial-2.3.2-0.9.2"],["SUSE Linux Enterprise Server 11 SP4","mercurial-2.3.2-0.9.2"],["SUSE Linux Enterprise Server 16.0","mercurial-7.0.1-160000.2.2"],["SUSE Linux Enterprise Server 16.1","mercurial-7.2-160100.2.2"],["SUSE Linux Enterprise Server for SAP Applications 11 SP4","mercurial-2.3.2-0.9.2"],["SUSE Linux Enterprise Server for SAP applications 16.0","mercurial-7.0.1-160000.2.2"]]}],
+"CVE-2008-2950":[{"s":"freebsd","id":"bc20510f-4dd4","u":"https://vuxml.freebsd.org/freebsd/bc20510f-4dd4-11dd-93e7-0211d880e350.html","d":"2008-07-09","t":"poppler -- uninitialized pointer","f":[["poppler","0.8.4_2"]]}],
+"CVE-2008-2960":[{"s":"freebsd","id":"e285a1f4-4568","u":"https://vuxml.freebsd.org/freebsd/e285a1f4-4568-11dd-ae96-0030843d3802.html","d":"2010-05-12","t":"phpmyadmin -- Cross Site Scripting Vulnerabilities","f":[["phpMyAdmin","2.11.7"]]}]
+}

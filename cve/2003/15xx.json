@@ -1,0 +1,5 @@
+{
+"CVE-2003-1562":[{"s":"cisa-ics","id":"ICSA-22-349-21","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-349-21","d":"2022-12-13","t":"Siemens SCALANCE X-200RNA Switch Devices"},{"s":"siemens","id":"SSA-412672","u":"https://cert-portal.siemens.com/productcert/pdf/ssa-412672.pdf","d":"2022-12-13","t":"SSA-412672: Multiple OpenSSL and OpenSSH Vulnerabilities in SCALANCE X-200RNA Switch Devices before V3.2.7"}],
+"CVE-2003-1580":[{"s":"echo","id":"ECHO-19a7-8d2c-488f","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["apache2",""]]}],
+"CVE-2003-1581":[{"s":"echo","id":"ECHO-2734-798d-a68b","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["apache2",""]]}]
+}

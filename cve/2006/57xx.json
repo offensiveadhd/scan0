@@ -1,0 +1,5 @@
+{
+"CVE-2006-5734":[{"s":"packagist","id":"PKSA-fj53-yfyr-yhvw","u":"https://github.com/advisories/GHSA-8jc3-5p29-qgjx","d":"2024-02-02","t":"phpmailer/phpmailer: PHPMailer Local file inclusion"}],
+"CVE-2006-5752":[{"s":"freebsd","id":"c115271d-602b","u":"https://vuxml.freebsd.org/freebsd/c115271d-602b-11dc-898c-001921ab2fa4.html","d":"2007-09-11","t":"apache -- multiple vulnerabilities","f":[["apache","2.2.6"]]}],
+"CVE-2006-5755":[{"s":"suse","id":"CVE-2006-5755","u":"https://www.suse.com/security/cve/CVE-2006-5755.html","d":"2026-11-26","v":"moderate","x":{"status":"under review"}}]
+}

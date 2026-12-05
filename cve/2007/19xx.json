@@ -1,0 +1,6 @@
+{
+"CVE-2007-1942":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}],
+"CVE-2007-1943":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}],
+"CVE-2007-1946":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}],
+"CVE-2007-1948":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}]
+}

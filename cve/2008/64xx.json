@@ -1,0 +1,3 @@
+{
+"CVE-2008-6495":[{"s":"jvn","id":"JVNDB-2021-000909","u":"https://jvndb.jvn.jp/en/contents/2021/JVNDB-2021-000909.html","d":"2021-04-22","v":"medium","c":6.1,"t":"yappa-ng vulnerable to cross-site scripting"}]
+}

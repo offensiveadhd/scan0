@@ -1,0 +1,3 @@
+{
+"CVE-2024-27628":[{"s":"mageia","id":"MGASA-2024-0380","u":"https://advisories.mageia.org/MGASA-2024-0380.html","d":"2024-11-27","t":"Updated dcmtk packages fix security vulnerability","f":[["dcmtk","3.6.7-4.2.mga9"]]}]
+}

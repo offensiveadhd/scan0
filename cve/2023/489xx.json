@@ -1,0 +1,3 @@
+{
+"CVE-2023-48966":[{"s":"packagist","id":"PKSA-v7jp-ch4q-h2qt","u":"https://github.com/advisories/GHSA-7gq9-p94f-g5v9","d":"2023-12-04","t":"zoujingli/thinkadmin: ThinkAdmin arbitrary file upload vulnerability"}]
+}

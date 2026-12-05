@@ -1,0 +1,21 @@
+{
+"CVE-2026-67100":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-67101":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-67102":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-67103":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-67104":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-67105":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-67106":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-67108":[{"s":"euvd","id":"EUVD-2026-141407","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141407","d":"2026-12-02","c":6.5},{"s":"bsi","id":"WID-SEC-2026-4960","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4960","d":"2026-12-03","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-67168":[{"s":"euvd","id":"EUVD-2026-142793","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-142793","d":"2026-12-03","c":4.6}],
+"CVE-2026-67169":[{"s":"euvd","id":"EUVD-2026-142794","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-142794","d":"2026-12-03","c":4.3}],
+"CVE-2026-67170":[{"s":"euvd","id":"EUVD-2026-142795","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-142795","d":"2026-12-03","c":4.3}],
+"CVE-2026-67171":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-67172":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-67175":[{"s":"euvd","id":"EUVD-2026-123031","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123031","d":"2026-11-17","c":5.1}],
+"CVE-2026-67176":[{"s":"euvd","id":"EUVD-2026-123032","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123032","d":"2026-11-17","c":5.1}],
+"CVE-2026-67177":[{"s":"euvd","id":"EUVD-2026-123033","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123033","d":"2026-11-17","c":5.1}],
+"CVE-2026-67179":[{"s":"cisa-va","id":"VA-26-223-01","d":"2026-08-11","t":"Genkit improper host header validation"}],
+"CVE-2026-67180":[{"s":"cisa-va","id":"VA-26-223-02","d":"2026-08-11","t":"Google Turbinia arbitrary command execution"}],
+"CVE-2026-67189":[{"s":"bsi","id":"WID-SEC-2026-2836","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2836","d":"2026-10-15","v":"high","t":"Netgate pfSense: Mehrere Schwachstellen"}]
+}

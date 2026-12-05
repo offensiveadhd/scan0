@@ -1,0 +1,4 @@
+{
+"CVE-2007-6716":[{"s":"suse","id":"CVE-2007-6716","u":"https://www.suse.com/security/cve/CVE-2007-6716.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2007-6757":[{"s":"cisa-ics","id":"ICSMA-18-037-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-037-02","d":"2018-03-13","t":"GE Medical Devices Vulnerability"}]
+}

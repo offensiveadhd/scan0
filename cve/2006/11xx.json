@@ -1,0 +1,3 @@
+{
+"CVE-2006-1173":[{"s":"freebsd","id":"c611be81-fbc2","u":"https://vuxml.freebsd.org/freebsd/c611be81-fbc2-11da-9156-000e0c2e438a.html","d":"2006-06-14","t":"sendmail -- Incorrect multipart message handling","f":[["FreeBSD","4.11_19"]]}]
+}

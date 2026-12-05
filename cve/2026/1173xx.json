@@ -1,0 +1,5 @@
+{
+"CVE-2026-117341":[{"s":"bsi","id":"WID-SEC-2026-4164","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4164","d":"2026-10-28","v":"high","t":"Octopus Deploy: Mehrere Schwachstellen"}],
+"CVE-2026-117350":[{"s":"euvd","id":"EUVD-2026-114088","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-114088","d":"2026-11-06","c":6.5}],
+"CVE-2026-117373":[{"s":"euvd","id":"EUVD-2026-123659","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-123659","d":"2026-11-17","c":6.5}]
+}

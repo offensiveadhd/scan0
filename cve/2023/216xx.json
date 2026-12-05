@@ -1,0 +1,15 @@
+{
+"CVE-2023-21641":[{"s":"android","id":"PUB-A-264422251","u":"https://source.android.com/security/bulletin/2023-07-01","d":"2023-07-01","v":"moderate","f":[["platform/frameworks/native","patch level 2023-07-05"]]}],
+"CVE-2023-21649":[{"s":"android","id":"PUB-A-268066858","u":"https://source.android.com/security/bulletin/2023-08-01","d":"2023-08-01","v":"moderate","f":[["Android","patch level 2023-08-05"]]}],
+"CVE-2023-21654":[{"s":"android","id":"PUB-A-240605080","u":"https://source.android.com/security/bulletin/2023-10-01","d":"2023-10-01","v":"moderate","f":[["Android","patch level 2023-10-05"]]}],
+"CVE-2023-21655":[{"s":"android","id":"PUB-A-253296923","u":"https://source.android.com/security/bulletin/2023-10-01","d":"2023-10-01","v":"moderate","f":[["Android","patch level 2023-10-05"]]}],
+"CVE-2023-21656":[{"s":"android","id":"ASB-A-271879673","u":"https://source.android.com/security/bulletin/2023-06-01","d":"2023-06-01","v":"high","f":[["platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2023-06-05"]]}],
+"CVE-2023-21657":[{"s":"android","id":"ASB-A-271880369","u":"https://source.android.com/security/bulletin/2023-06-01","d":"2023-06-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2023-06-05"]]}],
+"CVE-2023-21663":[{"s":"android","id":"PUB-A-253297595","u":"https://source.android.com/security/bulletin/2023-10-01","d":"2023-10-01","v":"moderate","f":[["Android","patch level 2023-10-05"]]}],
+"CVE-2023-21665":[{"s":"android","id":"ASB-A-271879598","u":"https://source.android.com/security/bulletin/2023-05-01","d":"2023-05-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2023-05-05"]]}],
+"CVE-2023-21666":[{"s":"android","id":"ASB-A-271879644","u":"https://source.android.com/security/bulletin/2023-05-01","d":"2023-05-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2023-05-05"]]}],
+"CVE-2023-21667":[{"s":"android","id":"PUB-A-271904738","u":"https://source.android.com/security/bulletin/2023-10-01","d":"2023-10-01","v":"moderate","f":[["Android","patch level 2023-10-05"]]}],
+"CVE-2023-21669":[{"s":"android","id":"ASB-A-271892276","u":"https://source.android.com/security/bulletin/2023-06-01","d":"2023-06-01","v":"high","f":[["platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2023-06-05"]]}],
+"CVE-2023-21670":[{"s":"android","id":"ASB-A-276750663","u":"https://source.android.com/security/bulletin/2023-06-01","d":"2023-06-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2023-06-05"],["platform/vendor/qcom/opensource/graphics-kernel","patch level 2023-06-05"]]}],
+"CVE-2023-21672":[{"s":"android","id":"ASB-A-276751075","u":"https://source.android.com/security/bulletin/2023-07-01","d":"2023-07-01","v":"high","f":[["platform/vendor/qcom/opensource/agm","patch level 2023-07-05"]]}]
+}

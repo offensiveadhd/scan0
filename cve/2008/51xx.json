@@ -1,0 +1,10 @@
+{
+"CVE-2008-5101":[{"s":"freebsd","id":"2bc960c4-e665","u":"https://vuxml.freebsd.org/freebsd/2bc960c4-e665-11dd-afcd-00e0815b8da8.html","d":"2009-01-19","t":"optipng -- arbitrary code execution via crafted BMP image","f":[["optipng","0.6.2"]]}],
+"CVE-2008-5110":[{"s":"freebsd","id":"75f2382e-b586","u":"https://vuxml.freebsd.org/freebsd/75f2382e-b586-11dd-95f9-00e0815b8da8.html","d":"2009-07-01","t":"syslog-ng2 -- startup directory leakage in the chroot environment","f":[["syslog-ng2","2.0.9_2"],["syslog-ng",""]]}],
+"CVE-2008-5135":[{"s":"bellsoft","id":"BELL-CVE-2008-5135","u":"https://docs.bell-sw.com/security/cves/CVE-2008-5135","d":"2024-01-25","f":[["os-prober",""]]}],
+"CVE-2008-5153":[{"s":"packagist","id":"PKSA-yn74-38zw-4s6q","u":"https://github.com/advisories/GHSA-x7r4-26m9-hmgq","d":"2022-05-17","t":"moodle/moodle: Moodle vulnerable to symlink attack"}],
+"CVE-2008-5161":[{"s":"freebsd","id":"0b58454e-8ff3","u":"https://vuxml.freebsd.org/freebsd/0b58454e-8ff3-11f1-b35c-4c526214c986.html","d":"2026-08-04","t":"erlang -- SSH plaintext recovery attack against CBC ciphers","f":[["erlang","28.5.0.5,4"],["erlang-runtime27","27.3.4.16"],["erlang-runtime28","28.5.0.5"],["erlang-runtime29","29.0.5"]]}],
+"CVE-2008-5162":[{"s":"freebsd","id":"5796858d-db0b","u":"https://vuxml.freebsd.org/freebsd/5796858d-db0b-11dd-aa56-000bcdf0a03b.html","d":"2016-08-09","t":"FreeBSD -- arc4random(9) predictable sequence vulnerability","f":[["FreeBSD","6.3_6"]]}],
+"CVE-2008-5178":[{"s":"freebsd","id":"225bc349-ce10","u":"https://vuxml.freebsd.org/freebsd/225bc349-ce10-11dd-a721-0030843d3802.html","d":"2008-12-19","t":"opera -- multiple vulnerabilities","f":[["opera","9.63"]]}],
+"CVE-2008-5187":[{"s":"freebsd","id":"910486d5-ba4d","u":"https://vuxml.freebsd.org/freebsd/910486d5-ba4d-11dd-8f23-0019666436c2.html","d":"2008-11-24","t":"imlib2 -- XPM processing buffer overflow vulnerability","f":[["imlib2","1.4.1.000_1,2"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2021-25817":[{"s":"packagist","id":"PKSA-pkf7-4y19-7jgw","u":"https://www.silverstripe.org/download/security-releases/cve-2021-25817","d":"2021-06-07","t":"silverstripe/framework: CVE-2021-25817 XXE: Vulnerability in CSSContentParser"}],
+"CVE-2021-25834":[{"s":"go","id":"GO-2022-0813","u":"https://pkg.go.dev/vuln/GO-2022-0813","d":"2024-08-21","t":"Authentication bypass by capture-replay in github.com/cosmos/ethermint","f":[["github.com/cosmos/ethermint","0.4.1"]]}],
+"CVE-2021-25835":[{"s":"go","id":"GO-2022-0889","u":"https://pkg.go.dev/vuln/GO-2022-0889","d":"2024-08-21","t":"Authentication bypass by capture-replay in github.com/cosmos/ethermint","f":[["github.com/cosmos/ethermint","0.4.1"]]}]
+}

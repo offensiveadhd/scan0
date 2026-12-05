@@ -1,0 +1,4 @@
+{
+"CVE-2020-35239":[{"s":"packagist","id":"PKSA-r2cj-nv22-p8zs","u":"https://github.com/advisories/GHSA-9pgx-pf36-w46r","d":"2022-05-24","t":"cakephp/cakephp: CakePHP allows method override parameters to bypass CSRF checks"}],
+"CVE-2020-35296":[{"s":"packagist","id":"PKSA-c2q3-bhvj-nwpw","u":"https://github.com/advisories/GHSA-cxv7-6jgf-7gwf","d":"2022-05-24","t":"zoujingli/thinkadmin: ThinkAdmin Admin Panel Access using Default Credentials"}]
+}

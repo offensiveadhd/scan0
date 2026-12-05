@@ -1,0 +1,4 @@
+{
+"CVE-2011-1833":[{"s":"suse","id":"CVE-2011-1833","u":"https://www.suse.com/security/cve/CVE-2011-1833.html","d":"2026-11-22","v":"moderate","f":[["SUSE Enterprise Storage 6","ecryptfs-utils-111-2.31"],["SUSE Enterprise Storage 7.1","ecryptfs-utils-111-2.31"],["SUSE Enterprise Storage 7","ecryptfs-utils-111-2.31"],["SUSE Linux Enterprise Desktop 12 SP1","ecryptfs-utils-103-5.35"],["SUSE Linux Enterprise Desktop 12 SP2","ecryptfs-utils-103-7.1"],["SUSE Linux Enterprise Desktop 12 SP3","ecryptfs-utils-103-7.1"]]}],
+"CVE-2011-1898":[{"s":"xen","id":"XSA-3","u":"https://xenbits.xen.org/xsa/advisory-3.html","d":"2011-05-12","t":"VT-d (PCI passthrough) MSI trap injection"}]
+}

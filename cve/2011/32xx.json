@@ -1,0 +1,7 @@
+{
+"CVE-2011-3202":[{"s":"freebsd","id":"b8ae4659-a0da","u":"https://vuxml.freebsd.org/freebsd/b8ae4659-a0da-11e1-a294-bcaec565249c.html","d":"2014-04-30","t":"libxml2 -- An off-by-one out-of-bounds write by XPointer","f":[["libxml2","2.7.8_3"],["linux-f10-libxml2","2.7.8_3"]]}],
+"CVE-2011-3207":[{"s":"freebsd","id":"2ecb7b20-d97e","u":"https://vuxml.freebsd.org/freebsd/2ecb7b20-d97e-11e0-b2e2-00215c6a37bb.html","d":"2014-04-10","t":"OpenSSL -- multiple vulnerabilities","f":[["openssl","1.0.0_6"],["linux-f10-openssl","0.9.8r"]]}],
+"CVE-2011-3210":[{"s":"freebsd","id":"2ecb7b20-d97e","u":"https://vuxml.freebsd.org/freebsd/2ecb7b20-d97e-11e0-b2e2-00215c6a37bb.html","d":"2014-04-10","t":"OpenSSL -- multiple vulnerabilities","f":[["openssl","1.0.0_6"],["linux-f10-openssl","0.9.8r"]]}],
+"CVE-2011-3232":[{"s":"freebsd","id":"1fade8a3-e9e8","u":"https://vuxml.freebsd.org/freebsd/1fade8a3-e9e8-11e0-9580-4061862b8c22.html","d":"2011-09-28","t":"Mozilla -- multiple vulnerabilities","f":[["firefox","7.0,1"],["libxul","1.9.2.23"],["linux-firefox","7.0,1"],["linux-seamonkey","2.4"]]}],
+"CVE-2011-3256":[{"s":"freebsd","id":"54075e39-04ac","u":"https://vuxml.freebsd.org/freebsd/54075e39-04ac-11e1-a94e-bcaec565249c.html","d":"2011-11-01","t":"freetype -- Some type 1 fonts handling vulnerabilities","f":[["freetype2","2.4.7"]]}]
+}

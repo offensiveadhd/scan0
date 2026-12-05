@@ -1,0 +1,6 @@
+{
+"CVE-2018-3977":[{"s":"mageia","id":"MGASA-2018-0454","u":"https://advisories.mageia.org/MGASA-2018-0454.html","d":"2018-11-17","t":"Updated sdl2/mingw-SDL2 packages fix security vulnerabilities","f":[["sdl2","2.0.9-1.mga6"],["sdl2_image","2.0.4-1.mga6"],["sdl2_mixer","2.0.4-1.mga6"],["mingw-SDL2","2.0.9-1.mga6"],["mingw-SDL2_image","2.0.4-1.mga6"],["mingw-SDL2_mixer","2.0.4-1.mga6"]]},{"s":"mageia","id":"MGASA-2019-0363","u":"https://advisories.mageia.org/MGASA-2019-0363.html","d":"2019-12-06","t":"Updated SDL_image packages fix security vulnerabilities","f":[["SDL_image","1.2.12-12.1.mga7"]]}],
+"CVE-2018-3989":[{"s":"cisa-ics","id":"ICSA-19-043-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-043-03","d":"2019-05-14","t":"WIBU SYSTEMS AG WibuKey Digital Rights Management (Update D)"}],
+"CVE-2018-3990":[{"s":"cisa-ics","id":"ICSA-19-043-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-043-03","d":"2019-05-14","t":"WIBU SYSTEMS AG WibuKey Digital Rights Management (Update D)"}],
+"CVE-2018-3991":[{"s":"cisa-ics","id":"ICSA-19-043-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-043-03","d":"2019-05-14","t":"WIBU SYSTEMS AG WibuKey Digital Rights Management (Update D)"}]
+}

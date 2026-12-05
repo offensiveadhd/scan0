@@ -1,0 +1,7 @@
+{
+"CVE-2013-6919":[{"s":"packagist","id":"PKSA-f6vp-bgv1-xv3m","u":"https://github.com/advisories/GHSA-3747-gjc9-vvg6","d":"2022-05-17","t":"james-heinrich/phpthumb: phpThumb is vulnerable to Server-Side Request Forgery (SSRF)"}],
+"CVE-2013-6920":[{"s":"cisa-ics","id":"ICSA-13-338-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-338-01","d":"2025-06-06","t":"Siemens SINAMICS S/G Authentication Bypass Vulnerability"}],
+"CVE-2013-6925":[{"s":"cisa-ics","id":"ICSA-13-340-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-340-01","d":"2025-06-06","t":"RuggedCom ROS Multiple Vulnerabilities"}],
+"CVE-2013-6926":[{"s":"cisa-ics","id":"ICSA-13-340-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-340-01","d":"2025-06-06","t":"RuggedCom ROS Multiple Vulnerabilities"}],
+"CVE-2013-6954":[{"s":"mageia","id":"MGASA-2014-0075","u":"https://advisories.mageia.org/MGASA-2014-0075.html","d":"2014-02-16","t":"Updated libpng and libpng12 packages fix security vulnerability","f":[["libpng","1.5.13-2.1.mga3"],["libpng12","1.2.50-3.1.mga3"]]},{"s":"mageia","id":"MGASA-2014-0076","u":"https://advisories.mageia.org/MGASA-2014-0076.html","d":"2014-02-16","t":"Updated libpng12 package fixes security vulnerability","f":[["libpng12","1.2.50-4.1.mga4"]]}]
+}

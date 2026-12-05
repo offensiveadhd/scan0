@@ -1,0 +1,15 @@
+{
+"CVE-2026-145483":[{"s":"euvd","id":"EUVD-2026-144997","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144997","d":"2026-12-04","c":6.8}],
+"CVE-2026-145484":[{"s":"euvd","id":"EUVD-2026-144996","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144996","d":"2026-12-04","c":6.8}],
+"CVE-2026-145485":[{"s":"euvd","id":"EUVD-2026-144995","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144995","d":"2026-12-04","c":6.8}],
+"CVE-2026-145486":[{"s":"euvd","id":"EUVD-2026-144994","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144994","d":"2026-12-04","c":6.8}],
+"CVE-2026-145487":[{"s":"euvd","id":"EUVD-2026-144993","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144993","d":"2026-12-04","c":6.8}],
+"CVE-2026-145488":[{"s":"euvd","id":"EUVD-2026-144992","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-144992","d":"2026-12-04","c":7.1}],
+"CVE-2026-145489":[{"s":"euvd","id":"EUVD-2026-145101","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145101","d":"2026-12-05","c":7.1}],
+"CVE-2026-145490":[{"s":"euvd","id":"EUVD-2026-145100","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145100","d":"2026-12-05","c":5.3}],
+"CVE-2026-145491":[{"s":"euvd","id":"EUVD-2026-145099","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145099","d":"2026-12-05","c":2.3}],
+"CVE-2026-145492":[{"s":"euvd","id":"EUVD-2026-145098","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145098","d":"2026-12-05","c":6.3}],
+"CVE-2026-145493":[{"s":"euvd","id":"EUVD-2026-145097","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145097","d":"2026-12-05","c":6.3}],
+"CVE-2026-145494":[{"s":"euvd","id":"EUVD-2026-145096","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145096","d":"2026-12-05","c":6.3}],
+"CVE-2026-145495":[{"s":"euvd","id":"EUVD-2026-145095","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145095","d":"2026-12-05","c":6}]
+}

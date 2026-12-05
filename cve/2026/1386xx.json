@@ -1,0 +1,10 @@
+{
+"CVE-2026-138600":[{"s":"euvd","id":"EUVD-2026-137953","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137953","d":"2026-11-30","c":8.1}],
+"CVE-2026-138650":[{"s":"euvd","id":"EUVD-2026-138009","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-138009","d":"2026-12-01","c":8.7}],
+"CVE-2026-138651":[{"s":"euvd","id":"EUVD-2026-138010","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-138010","d":"2026-12-01","c":8.7}],
+"CVE-2026-138668":[{"s":"euvd","id":"EUVD-2026-139560","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139560","d":"2026-12-01","c":5.1}],
+"CVE-2026-138669":[{"s":"euvd","id":"EUVD-2026-139565","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139565","d":"2026-12-03","c":5.3}],
+"CVE-2026-138670":[{"s":"euvd","id":"EUVD-2026-139615","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139615","d":"2026-12-01","c":9.3}],
+"CVE-2026-138678":[{"s":"euvd","id":"EUVD-2026-138114","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-138114","d":"2026-12-04","c":5.3}],
+"CVE-2026-138697":[{"s":"euvd","id":"EUVD-2026-141658","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141658","d":"2026-12-02","c":9.3},{"s":"incibe","id":"multiples-vulnerabilidades-en-endpoint-security-de-watchguar","u":"https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-endpoint-security-de-watchguard","d":"2026-12-03","t":"Múltiples vulnerabilidades en Endpoint Security de WatchGuard"}]
+}

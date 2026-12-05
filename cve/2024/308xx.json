@@ -1,0 +1,4 @@
+{
+"CVE-2024-30850":[{"s":"go","id":"GO-2024-2822","u":"https://pkg.go.dev/vuln/GO-2024-2822","d":"2024-05-20","t":"Arbitrary code execution in github.com/tiagorlampert/CHAOS","f":[["github.com/tiagorlampert/CHAOS","0.0.0-20220716132853-b47438d36e3a"]]}],
+"CVE-2024-30896":[{"s":"azure-linux","id":"AZL-53438","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-53438.json","d":"2026-12-04","t":"CVE-2024-30896 affecting package influxdb 2.7.5-24","f":[["influxdb",""]]},{"s":"azure-linux","id":"AZL-53622","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-53622.json","d":"2026-03-10","t":"CVE-2024-30896 affecting package influxdb 2.6.1-30","f":[["influxdb",""]]}]
+}

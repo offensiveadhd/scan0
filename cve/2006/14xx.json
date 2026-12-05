@@ -1,0 +1,4 @@
+{
+"CVE-2006-1491":[{"s":"freebsd","id":"2db97aa6-be81","u":"https://vuxml.freebsd.org/freebsd/2db97aa6-be81-11da-9b82-0050bf27ba24.html","d":"2006-03-30","t":"horde -- remote code execution vulnerability in the help viewer","f":[["horde","3.1.1"]]}],
+"CVE-2006-1498":[{"s":"freebsd","id":"74b7403c-c4d5","u":"https://vuxml.freebsd.org/freebsd/74b7403c-c4d5-11da-b2fb-000e0c2e438a.html","d":"2006-04-05","t":"mediawiki -- cross site scripting vulnerability","f":[["mediawiki","1.4.14"]]}]
+}

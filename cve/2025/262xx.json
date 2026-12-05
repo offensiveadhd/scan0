@@ -1,0 +1,4 @@
+{
+"CVE-2025-26240":[{"s":"tuxcare","id":"CLSA-2026-1772496734","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/pypi/CLSA-2026-1772496734.json","d":"2026-11-17","t":"TuxCare security update for pdfkit (1 CVE)","f":[["pdfkit","0.6.1.post1+tuxcare"]]}],
+"CVE-2025-26260":[{"s":"go","id":"GO-2025-3515","u":"https://pkg.go.dev/vuln/GO-2025-3515","d":"2025-03-13","t":"CVE-2025-26260 in github.com/plentico/plenti","f":[["github.com/plentico/plenti",""]]}]
+}

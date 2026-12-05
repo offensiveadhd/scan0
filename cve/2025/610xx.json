@@ -1,0 +1,4 @@
+{
+"CVE-2025-61021":[{"s":"bsi","id":"WID-SEC-2026-3306","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3306","d":"2026-11-18","v":"high","t":"Red Hat Enterprise Linux (postgis, virtuoso-opensource): Mehrere Schwachstellen"}],
+"CVE-2025-61099":[{"s":"azure-linux","id":"AZL-69619","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-69619.json","d":"2026-03-10","t":"CVE-2025-61099 affecting package frr for versions less than 8.5.5-5","f":[["frr","8.5.5-5"]]},{"s":"azure-linux","id":"AZL-69622","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-69622.json","d":"2026-12-04","t":"CVE-2025-61099 affecting package frr for versions less than 9.1.1-5","f":[["frr","9.1.1-5"]]},{"s":"photon","id":"frr","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 5.0","10.5.0-1.ph5"],["Photon OS 4.0","10.5.0-1.ph4"]]}]
+}

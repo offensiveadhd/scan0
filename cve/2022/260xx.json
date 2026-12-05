@@ -1,0 +1,16 @@
+{
+"CVE-2022-26013":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}],
+"CVE-2022-26019":[{"s":"jvn","id":"JVNDB-2022-000020","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000020.html","d":"2024-06-21","v":"high","c":9,"t":"Multiple vulnerabilities in pfSense"}],
+"CVE-2022-26022":[{"s":"cisa-ics","id":"ICSA-22-088-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-088-02","d":"2022-03-29","t":"Omron CX-Position"}],
+"CVE-2022-26034":[{"s":"cisa-ics","id":"ICSA-22-123-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-123-01","d":"2022-05-03","t":"Yokogawa CENTUM and ProSafe-RS"}],
+"CVE-2022-26041":[{"s":"jvn","id":"JVNDB-2022-000031","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000031.html","d":"2024-06-18","v":"high","c":7.2,"t":"GENEREX RCCMD vulnerable to directory traversal"}],
+"CVE-2022-26051":[{"s":"jvn","id":"JVNDB-2022-000035","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000035.html","d":"2024-06-17","v":"medium","c":5.3,"t":"Multiple vulnerabilities in Cybozu Garoon"}],
+"CVE-2022-26054":[{"s":"jvn","id":"JVNDB-2022-000035","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000035.html","d":"2024-06-17","v":"medium","c":5.3,"t":"Multiple vulnerabilities in Cybozu Garoon"}],
+"CVE-2022-26057":[{"s":"cisa-ics","id":"ICSA-22-202-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-202-01","d":"2022-07-21","t":"ABB Drive Composer, Automation Builder, Mint Workbench"}],
+"CVE-2022-26059":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}],
+"CVE-2022-26061":[{"s":"echo","id":"ECHO-5d66-f0a7-a36c","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["hdf5","1.10.10+repack-1"]]}],
+"CVE-2022-26065":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}],
+"CVE-2022-26069":[{"s":"cisa-ics","id":"ICSA-22-081-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-081-01","d":"2022-04-28","t":"Delta Electronics DIAEnergie (Update C)"}],
+"CVE-2022-26080":[{"s":"cisa-ics","id":"ICSA-23-082-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-082-05","d":"2023-03-31","t":"ABB Pulsar Plus Controller"}],
+"CVE-2022-26081":[{"s":"jvn","id":"JVNDB-2022-000021","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000021.html","d":"2022-03-16","v":"high","c":8.8,"t":"Multiple vulnerabilities in KINGSOFT \"WPS Office\" and \"KINGSOFT Internet Security\""}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2023-49316":[{"s":"packagist","id":"PKSA-vpz8-6fv7-t3fd","u":"https://github.com/advisories/GHSA-jpr7-q523-hx25","d":"2023-11-27","t":"phpseclib/phpseclib: phpseclib vulnerable to denial of service"}],
+"CVE-2023-49337":[{"s":"packagist","id":"PKSA-hcpk-wmjc-z55m","u":"https://github.com/advisories/GHSA-9xxv-q6pp-96wq","d":"2024-02-29","t":"concrete5/concrete5: Concrete CMS Stored XSS"}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2025-51846":[{"s":"cisa-va","id":"VA-26-119-01","d":"2026-04-29","t":"CryptPad unbounded WebSocket frame flood"}]
+}

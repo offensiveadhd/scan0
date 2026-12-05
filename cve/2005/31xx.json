@@ -1,0 +1,6 @@
+{
+"CVE-2005-3120":[{"s":"freebsd","id":"c01170bf-4990","u":"https://vuxml.freebsd.org/freebsd/c01170bf-4990-11da-a1b8-000854d03344.html","d":"2006-10-05","t":"lynx -- remote buffer overflow","f":[["lynx","2.8.5_1"],["lynx-ssl","2.8.5_1"]]}],
+"CVE-2005-3178":[{"s":"freebsd","id":"2f0cb4bb-416d","u":"https://vuxml.freebsd.org/freebsd/2f0cb4bb-416d-11da-99fe-000854d03344.html","d":"2005-10-23","t":"xloadimage -- buffer overflows in NIFF image title handling","f":[["xloadimage","4.1.15"],["xli","1.17.0_4"]]}],
+"CVE-2005-3183":[{"s":"freebsd","id":"18449f92-ab39","u":"https://vuxml.freebsd.org/freebsd/18449f92-ab39-11e6-8011-005056925db4.html","d":"2016-11-29","t":"libwww -- multiple vulnerabilities","f":[["libwww","5.4.0_6"]]}],
+"CVE-2005-3185":[{"s":"curl","id":"CURL-CVE-2005-3185","u":"https://curl.se/docs/CVE-2005-3185.html","d":"2026-10-24","v":"high","t":"NTLM Buffer Overflow","f":[["package","7.15.0"]]}]
+}

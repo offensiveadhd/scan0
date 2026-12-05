@@ -1,0 +1,6 @@
+{
+"CVE-2021-40086":[{"s":"bitnami","id":"BIT-ejbca-2021-40086","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40086.json","d":"2026-09-08","v":"low","f":[["ejbca","7.6.0"]]}],
+"CVE-2021-40087":[{"s":"bitnami","id":"BIT-ejbca-2021-40087","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40087.json","d":"2026-09-08","v":"low","f":[["ejbca","7.6.0"]]}],
+"CVE-2021-40088":[{"s":"bitnami","id":"BIT-ejbca-2021-40088","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40088.json","d":"2026-09-08","v":"medium","f":[["ejbca","7.6.0"]]}],
+"CVE-2021-40089":[{"s":"bitnami","id":"BIT-ejbca-2021-40089","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40089.json","d":"2026-09-08","v":"low","f":[["ejbca","7.6.0"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2009-4487":[{"s":"docker-dhi","id":"DHI-ikgq-mzam-ueji-yofm","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-ikgq-mzam-ueji-yofm.json","d":"2026-12-03","t":"nginx 0.7.64 writes data to a log file without sanitizing non-printable characters, which might allow remote attackers…","f":[["nginx",""]]},{"s":"echo","id":"ECHO-839e-058f-bf10","u":"https://advisory.echohq.com/","d":"2026-12-05","f":[["nginx",""]]}],
+"CVE-2009-4490":[{"s":"docker-dhi","id":"DHI-5o7q-wvyh-g5zi-7omi","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-5o7q-wvyh-g5zi-7omi.json","d":"2026-11-24","t":"mini_httpd 1.19 writes data to a log file without sanitizing non-printable characters, which might allow remote…","f":[["mini-httpd",""]]}],
+"CVE-2009-4497":[{"s":"freebsd","id":"0491d15a-5875","u":"https://vuxml.freebsd.org/freebsd/0491d15a-5875-11df-8d80-0015587e2cc1.html","d":"2010-05-05","t":"lxr -- multiple XSS vulnerabilities","f":[["lxr",""]]}]
+}

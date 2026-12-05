@@ -1,0 +1,4 @@
+{
+"CVE-2026-79304":[{"s":"bsi","id":"WID-SEC-2026-3561","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3561","d":"2026-09-24","v":"medium","t":"CyberPanel: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen"}],
+"CVE-2026-79306":[{"s":"bsi","id":"WID-SEC-2026-3561","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3561","d":"2026-09-24","v":"medium","t":"CyberPanel: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen"}]
+}

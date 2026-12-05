@@ -1,0 +1,3 @@
+{
+"CVE-2013-0900":[{"s":"mageia","id":"MGASA-2013-0315","u":"https://advisories.mageia.org/MGASA-2013-0315.html","d":"2013-10-25","t":"Updated icu packages fix multiple security vulnerbilities","f":[["icu","4.8.1.1-2.1.mga2"]]}]
+}

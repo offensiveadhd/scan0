@@ -1,0 +1,5 @@
+{
+"CVE-2011-4458":[{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-4459":[{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-4460":[{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}]
+}

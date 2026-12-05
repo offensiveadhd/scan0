@@ -1,0 +1,4 @@
+{
+"CVE-2003-0510":[{"s":"freebsd","id":"c480eb5e-7f00","u":"https://vuxml.freebsd.org/freebsd/c480eb5e-7f00-11d8-868e-000347dd607f.html","d":"2004-03-29","t":"ezbounce remote format string vulnerability","f":[["ezbounce","1.04.a_1"]]}],
+"CVE-2003-0577":[{"s":"freebsd","id":"9fccad5a-7096","u":"https://vuxml.freebsd.org/freebsd/9fccad5a-7096-11d8-873f-0020ed76ef5a.html","d":"2004-03-07","t":"mpg123 vulnerabilities","f":[["mpg123",""]]}]
+}

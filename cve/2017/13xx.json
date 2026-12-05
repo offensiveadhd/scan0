@@ -1,0 +1,4 @@
+{
+"CVE-2017-1307":[{"s":"freebsd","id":"1f8de723-dab3","u":"https://vuxml.freebsd.org/freebsd/1f8de723-dab3-11e7-b5af-a4badb2f4699.html","d":"2017-12-06","t":"FreeBSD -- WPA2 protocol vulnerability","f":[["FreeBSD","11.1_2"]]}],
+"CVE-2017-1308":[{"s":"freebsd","id":"1f8de723-dab3","u":"https://vuxml.freebsd.org/freebsd/1f8de723-dab3-11e7-b5af-a4badb2f4699.html","d":"2017-12-06","t":"FreeBSD -- WPA2 protocol vulnerability","f":[["FreeBSD","11.1_2"]]}]
+}

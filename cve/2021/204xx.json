@@ -1,0 +1,5 @@
+{
+"CVE-2021-20400":[{"s":"bsi","id":"WID-SEC-2025-0227","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-0227","d":"2026-08-12","v":"high","t":"IBM QRadar SIEM: Mehrere Schwachstellen"}],
+"CVE-2021-20401":[{"s":"bsi","id":"WID-SEC-2026-3721","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3721","d":"2026-10-05","v":"medium","t":"IBM QRadar SIEM: Mehrere Schwachstellen"}],
+"CVE-2021-20480":[{"s":"bsi","id":"WID-SEC-2026-4428","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4428","d":"2026-11-10","v":"high","t":"IBM WebSphere Service Registry and Repository: Mehrere Schwachstellen"}]
+}

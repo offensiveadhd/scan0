@@ -1,0 +1,5 @@
+{
+"CVE-2020-26304":[{"s":"cleanstart","id":"CLEANSTART-2026-ZH66984","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-ZH66984.json","d":"2026-11-10","t":"Foundation is a front-end framework","f":[["argo-workflows","4.0.15-r2"]]}],
+"CVE-2020-26311":[{"s":"tuxcare","id":"CLSA-2026-1772496673","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1772496673.json","d":"2026-10-15","t":"TuxCare security update for useragent (1 CVE)","f":[["useragent","2.3.0-tuxcare.1"]]},{"s":"tuxcare","id":"CLSA-2026-1776731779","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1776731779.json","d":"2026-10-15","t":"TuxCare security update for useragent (1 CVE)","f":[["useragent","2.2.1-tuxcare.1"]]}],
+"CVE-2020-26312":[{"s":"go","id":"GO-2024-2849","u":"https://pkg.go.dev/vuln/GO-2024-2849","d":"2024-06-05","t":"dotmesh arbitrary file read and/or write in github.com/dotmesh-io/dotmesh","f":[["github.com/dotmesh-io/dotmesh",""]]}]
+}

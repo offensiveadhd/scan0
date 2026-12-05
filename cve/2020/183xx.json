@@ -1,0 +1,5 @@
+{
+"CVE-2020-18324":[{"s":"packagist","id":"PKSA-2whw-phcs-cg4c","u":"https://github.com/advisories/GHSA-xj7h-g7rh-gjcw","d":"2022-03-05","t":"intelliants/subrion: Cross-site Scripting in Subrion CMS"}],
+"CVE-2020-18325":[{"s":"packagist","id":"PKSA-yp37-4w18-q9by","u":"https://github.com/advisories/GHSA-pcwq-7wrw-r8jv","d":"2022-03-05","t":"intelliants/subrion: Cross-site Scripting in intelliants/subrion"}],
+"CVE-2020-18326":[{"s":"packagist","id":"PKSA-vrjh-f8pb-xrmn","u":"https://github.com/advisories/GHSA-9cc3-5w85-pxvx","d":"2022-03-05","t":"intelliants/subrion: Cross Site Request Forgery in intelliants/subrion"}]
+}

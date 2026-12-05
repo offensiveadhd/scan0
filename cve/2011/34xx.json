@@ -1,0 +1,14 @@
+{
+"CVE-2011-3464":[{"s":"suse","id":"CVE-2011-3464","u":"https://www.suse.com/security/cve/CVE-2011-3464.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Desktop 12 SP1","libpng15-15-1.5.22-2.2"],["SUSE Linux Enterprise Desktop 12 SP2","libpng15-15-1.5.22-4.1"],["SUSE Linux Enterprise Desktop 12 SP3","libpng15-15-1.5.22-9.1"],["SUSE Linux Enterprise Desktop 12 SP4","libpng15-15-1.5.22-9.1"],["SUSE Linux Enterprise High Performance Computing 12 SP1","libpng15-15-1.5.22-2.2"],["SUSE Linux Enterprise High Performance Computing 12 SP2","libpng15-15-1.5.22-4.1"]]}],
+"CVE-2011-3486":[{"s":"cisa-ics","id":"ICSA-11-279-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-279-04","d":"2025-06-09","t":"Beckhoff TwinCAT Read Access Violation"}],
+"CVE-2011-3489":[{"s":"cisa-ics","id":"ICSA-11-273-03A","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-273-03a","d":"2025-06-05","t":"Rockwell RSLogix Overflow Vulnerability"}],
+"CVE-2011-3490":[{"s":"cisa-ics","id":"ICSA-11-263-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-263-01","d":"2025-06-05","t":"Measuresoft ScadaPro Vulnerabilities"}],
+"CVE-2011-3491":[{"s":"cisa-ics","id":"ICSA-11-294-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-294-01","d":"2025-06-09","t":"Progea Movicon Power HMI Vulnerabilities"}],
+"CVE-2011-3492":[{"s":"cisa-ics","id":"ICSA-11-264-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-264-01","d":"2025-06-05","t":"AzeoTech DAQFactory Stack Overflow"}],
+"CVE-2011-3493":[{"s":"cisa-ics","id":"ICSA-11-280-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-280-01","d":"2025-06-09","t":"Cogent DataHub Vulnerabilities"}],
+"CVE-2011-3495":[{"s":"cisa-ics","id":"ICSA-11-263-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-263-01","d":"2025-06-05","t":"Measuresoft ScadaPro Vulnerabilities"}],
+"CVE-2011-3496":[{"s":"cisa-ics","id":"ICSA-11-263-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-263-01","d":"2025-06-05","t":"Measuresoft ScadaPro Vulnerabilities"}],
+"CVE-2011-3497":[{"s":"cisa-ics","id":"ICSA-11-263-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-263-01","d":"2025-06-05","t":"Measuresoft ScadaPro Vulnerabilities"}],
+"CVE-2011-3498":[{"s":"cisa-ics","id":"ICSA-11-294-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-294-01","d":"2025-06-09","t":"Progea Movicon Power HMI Vulnerabilities"}],
+"CVE-2011-3499":[{"s":"cisa-ics","id":"ICSA-11-294-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-294-01","d":"2025-06-09","t":"Progea Movicon Power HMI Vulnerabilities"}]
+}

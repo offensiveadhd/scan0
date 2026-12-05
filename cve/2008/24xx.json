@@ -1,0 +1,4 @@
+{
+"CVE-2008-2469":[{"s":"freebsd","id":"2ddbfd29-a455","u":"https://vuxml.freebsd.org/freebsd/2ddbfd29-a455-11dd-a55e-00163e000016.html","d":"2008-10-27","t":"libspf2 -- Buffer overflow","f":[["libspf2","1.2.8"]]}],
+"CVE-2008-2476":[{"s":"freebsd","id":"6b8cadce-db0b","u":"https://vuxml.freebsd.org/freebsd/6b8cadce-db0b-11dd-aa56-000bcdf0a03b.html","d":"2016-08-09","t":"FreeBSD -- IPv6 Neighbor Discovery Protocol routing vulnerability","f":[["FreeBSD","6.3_5"]]}]
+}

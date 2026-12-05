@@ -1,0 +1,3 @@
+{
+"CVE-2006-6303":[{"s":"freebsd","id":"a8674c14-83d7","u":"https://vuxml.freebsd.org/freebsd/a8674c14-83d7-11db-88d5-0012f06707f0.html","d":"2010-05-12","t":"ruby -- cgi.rb library Denial of Service","f":[["ruby","1.8.5_5,1"],["ruby_static",""]]}]
+}

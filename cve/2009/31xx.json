@@ -1,0 +1,6 @@
+{
+"CVE-2009-3111":[{"s":"freebsd","id":"1b3f854b-e4bd","u":"https://vuxml.freebsd.org/freebsd/1b3f854b-e4bd-11de-b276-000d8787e1be.html","d":"2009-12-14","t":"freeradius -- remote packet of death vulnerability","f":[["freeradius","1.1.8"]]}],
+"CVE-2009-3125":[{"s":"freebsd","id":"b9ec7fe3-a38a","u":"https://vuxml.freebsd.org/freebsd/b9ec7fe3-a38a-11de-9c6b-003048818f40.html","d":"2009-09-17","t":"bugzilla -- two SQL injections, sensitive data exposure","f":[["bugzilla","3.4.2"]]}],
+"CVE-2009-3165":[{"s":"freebsd","id":"b9ec7fe3-a38a","u":"https://vuxml.freebsd.org/freebsd/b9ec7fe3-a38a-11de-9c6b-003048818f40.html","d":"2009-09-17","t":"bugzilla -- two SQL injections, sensitive data exposure","f":[["bugzilla","3.4.2"]]}],
+"CVE-2009-3166":[{"s":"freebsd","id":"b9ec7fe3-a38a","u":"https://vuxml.freebsd.org/freebsd/b9ec7fe3-a38a-11de-9c6b-003048818f40.html","d":"2009-09-17","t":"bugzilla -- two SQL injections, sensitive data exposure","f":[["bugzilla","3.4.2"]]}]
+}

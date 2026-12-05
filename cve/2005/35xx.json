@@ -1,0 +1,5 @@
+{
+"CVE-2005-3534":[{"s":"freebsd","id":"43770b1c-72f6","u":"https://vuxml.freebsd.org/freebsd/43770b1c-72f6-11da-8c1d-000e0c2e438a.html","d":"2005-12-25","t":"nbd-server -- buffer overflow vulnerability","f":[["nbd-server","2.8.2_1"]]}],
+"CVE-2005-3536":[{"s":"freebsd","id":"28c9243a-72ed","u":"https://vuxml.freebsd.org/freebsd/28c9243a-72ed-11da-8c1d-000e0c2e438a.html","d":"2006-02-16","t":"phpbb -- multiple vulnerabilities","f":[["phpbb","2.0.18"]]}],
+"CVE-2005-3537":[{"s":"freebsd","id":"28c9243a-72ed","u":"https://vuxml.freebsd.org/freebsd/28c9243a-72ed-11da-8c1d-000e0c2e438a.html","d":"2006-02-16","t":"phpbb -- multiple vulnerabilities","f":[["phpbb","2.0.18"]]}]
+}

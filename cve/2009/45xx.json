@@ -1,0 +1,3 @@
+{
+"CVE-2009-4538":[{"s":"suse","id":"CVE-2009-4538","u":"https://www.suse.com/security/cve/CVE-2009-4538.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","kernel-docs-3.0.101-63.1"],["SUSE Linux Enterprise Desktop 12 SP1","kernel-default-3.12.49-11.1"],["SUSE Linux Enterprise Desktop 12 SP2","kernel-default-4.4.21-69.1"],["SUSE Linux Enterprise Desktop 12 SP3","kernel-default-4.4.73-5.1"],["SUSE Linux Enterprise Desktop 12 SP4","kernel-default-4.12.14-94.41.1"],["SUSE Linux Enterprise Desktop 12","kernel-default-3.12.28-4.6"]]}]
+}

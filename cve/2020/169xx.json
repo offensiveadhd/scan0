@@ -1,0 +1,3 @@
+{
+"CVE-2020-16971":[{"s":"wolfi","id":"logstash-8","u":"https://images.chainguard.dev/security/CVE-2020-16971","f":[["wolfi","8.16.0-r0"]]},{"s":"chainguard","id":"logstash-8","u":"https://images.chainguard.dev/security/CVE-2020-16971","f":[["chainguard","8.16.0-r0"]]}]
+}

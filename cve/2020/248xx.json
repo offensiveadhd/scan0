@@ -1,0 +1,11 @@
+{
+"CVE-2020-24821":[{"s":"arch","id":"AVG-2254","u":"https://security.archlinux.org/AVG-2254","v":"low","f":[["libelfin",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-24822":[{"s":"arch","id":"AVG-2254","u":"https://security.archlinux.org/AVG-2254","v":"low","f":[["libelfin",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-24823":[{"s":"arch","id":"AVG-2254","u":"https://security.archlinux.org/AVG-2254","v":"low","f":[["libelfin",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-24824":[{"s":"arch","id":"AVG-2254","u":"https://security.archlinux.org/AVG-2254","v":"low","f":[["libelfin",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-24825":[{"s":"arch","id":"AVG-2254","u":"https://security.archlinux.org/AVG-2254","v":"low","f":[["libelfin",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-24826":[{"s":"arch","id":"AVG-2254","u":"https://security.archlinux.org/AVG-2254","v":"low","f":[["libelfin",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-24827":[{"s":"arch","id":"AVG-2254","u":"https://security.archlinux.org/AVG-2254","v":"low","f":[["libelfin",""]],"x":{"status":"Vulnerable"}}],
+"CVE-2020-24890":[{"s":"alpine","id":"libraw","u":"https://security.alpinelinux.org/vuln/CVE-2020-24890","f":[["3.20","0.20.0-r0"],["3.21","0.20.0-r0"],["3.22","0.20.0-r0"],["3.23","0.20.0-r0"],["3.24","0.20.0-r0"],["3.25","0.20.0-r0"],["edge","0.20.0-r0"]]},{"s":"cleanstart","id":"CLEANSTART-2024-AV14421","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2024/CLEANSTART-2024-AV14421.json","d":"2024-05-07","t":"libraw 20","f":[["libraw","0.20.0-r0"]]},{"s":"echo","id":"ECHO-808d-06a6-31bd","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["libraw","0.20.1"]]}],
+"CVE-2020-24899":[{"s":"alpine","id":"libraw","u":"https://security.alpinelinux.org/vuln/CVE-2020-24899","f":[["3.20","0.20.0-r0"],["3.21","0.20.0-r0"],["3.22","0.20.0-r0"],["3.23","0.20.0-r0"],["3.24","0.20.0-r0"],["3.25","0.20.0-r0"],["edge","0.20.0-r0"]]},{"s":"cleanstart","id":"CLEANSTART-2024-JX49321","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2024/CLEANSTART-2024-JX49321.json","d":"2024-05-07","t":"Nagios XI 5","f":[["libraw","0.20.0-r0"]]}]
+}

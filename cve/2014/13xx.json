@@ -1,0 +1,11 @@
+{
+"CVE-2014-1306":[{"s":"mageia","id":"MGASA-2015-0085","u":"https://advisories.mageia.org/MGASA-2015-0085.html","d":"2015-02-26","t":"Updated sympa packages fix CVE-2015-1306","f":[["sympa","6.1.17-3.3.mga4"]]}],
+"CVE-2014-1344":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}],
+"CVE-2014-1384":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}],
+"CVE-2014-1385":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}],
+"CVE-2014-1386":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}],
+"CVE-2014-1387":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}],
+"CVE-2014-1388":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}],
+"CVE-2014-1389":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}],
+"CVE-2014-1390":[{"s":"freebsd","id":"e9ccdb28-9802","u":"https://vuxml.freebsd.org/freebsd/e9ccdb28-9802-11e4-9d9c-bcaec565249c.html","d":"2015-01-09","t":"WebKit-gtk -- Multiple vulnerabilities","f":[["webkit-gtk2","1.4.8"],["webkit-gtk3","1.4.8"]]}]
+}

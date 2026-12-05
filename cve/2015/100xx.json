@@ -1,0 +1,11 @@
+{
+"CVE-2015-10004":[{"s":"go","id":"GO-2020-0023","u":"https://pkg.go.dev/vuln/GO-2020-0023","d":"2024-05-20","t":"Timing side-channel in github.com/robbert229/jwt","f":[["github.com/robbert229/jwt","0.0.0-20170426191122-ca1404ee6e83"]]}],
+"CVE-2015-10009":[{"s":"packagist","id":"PKSA-mrkn-rym7-pghd","u":"https://github.com/advisories/GHSA-cp2p-6xh4-jmcp","d":"2023-01-02","t":"nonfiction/nterchange: nterchange Code Injection vulnerability"}],
+"CVE-2015-10012":[{"s":"packagist","id":"PKSA-hj2w-vvt2-r4ph","u":"https://github.com/advisories/GHSA-6m7c-45ff-3328","d":"2023-01-03","t":"sumocoders/framework-user-bundle: FrameworkUserBundle Generates Error Message Containing Sensitive Information"}],
+"CVE-2015-10018":[{"s":"packagist","id":"PKSA-ddxb-1xhg-r8gj","u":"https://github.com/advisories/GHSA-68hv-8926-j34c","d":"2023-01-06","t":"dbrisinajumi/d2files: DBRisinajumi d2files SQL Injection vulnerability"}],
+"CVE-2015-10029":[{"s":"packagist","id":"PKSA-7rgs-p1xm-5bmq","u":"https://github.com/advisories/GHSA-rh3m-pr36-xh2f","d":"2023-01-07","t":"kelvinmo/simplexrd: kelvinmo simplexrd vulnerable to Improper Restriction of XML External Entity Reference"}],
+"CVE-2015-10030":[{"s":"packagist","id":"PKSA-z3vk-r9v7-cd6x","u":"https://github.com/advisories/GHSA-c9pw-f4wp-22jr","d":"2023-01-08","t":"sukohi/surpass: SUKOHI Surpass Path Traversal vulnerability"}],
+"CVE-2015-10073":[{"s":"packagist","id":"PKSA-w68p-2w9h-jsq6","u":"https://github.com/advisories/GHSA-84mm-prjg-49xm","d":"2023-02-06","t":"tinymighty/wiki-seo: tinymighty WikiSEO is vulnerable to cross-site scripting via modifyHTML function"}],
+"CVE-2015-10077":[{"s":"packagist","id":"PKSA-464d-sys5-tzr5","u":"https://github.com/advisories/GHSA-32gr-x76g-267w","d":"2023-02-10","t":"webbuilders-group/silverstripe-kapost-bridge: SQL injection in webbuilders-group silverstripe-kapost-bridge"}],
+"CVE-2015-10085":[{"s":"go","id":"GO-2023-1590","u":"https://pkg.go.dev/vuln/GO-2023-1590","d":"2024-08-20","t":"GoPistolet vulnerable to Improper Resource Shutdown or Release in github.com/gopistolet/gopistolet","f":[["github.com/gopistolet/gopistolet","0.0.0-20210418093520-a5395f728f8d"]]}]
+}

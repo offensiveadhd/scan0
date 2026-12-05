@@ -1,0 +1,4 @@
+{
+"CVE-2005-2641":[{"s":"freebsd","id":"38c76fcf-1744","u":"https://vuxml.freebsd.org/freebsd/38c76fcf-1744-11da-978e-0001020eed82.html","d":"2005-08-27","t":"pam_ldap -- authentication bypass vulnerability","f":[["pam_ldap","1.8.0"]]}],
+"CVE-2005-2643":[{"s":"freebsd","id":"5fde5c30-0f4e","u":"https://vuxml.freebsd.org/freebsd/5fde5c30-0f4e-11da-bc01-000e0c2e438a.html","d":"2005-09-21","t":"tor -- diffie-hellman handshake flaw","f":[["tor","0.1.0.14"]]}]
+}

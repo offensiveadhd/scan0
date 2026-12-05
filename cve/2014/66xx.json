@@ -1,0 +1,6 @@
+{
+"CVE-2014-6601":[{"s":"mageia","id":"MGASA-2015-0037","u":"https://advisories.mageia.org/MGASA-2015-0037.html","d":"2015-01-24","t":"Updated java-1.7.0-openjdk packages fix security vulnerabilities","f":[["java-1.7.0-openjdk","1.7.0.75-2.5.4.1.mga4"]]}],
+"CVE-2014-6610":[{"s":"mageia","id":"MGASA-2014-0490","u":"https://advisories.mageia.org/MGASA-2014-0490.html","d":"2014-11-26","t":"Updated asterisk packages fix CVE-2014-6610 and mitigate POODLE","f":[["asterisk","11.14.1-1.mga3"]]}],
+"CVE-2014-6631":[{"s":"freebsd","id":"adbb32d9-7ac5","u":"https://vuxml.freebsd.org/freebsd/adbb32d9-7ac5-11e5-b35a-002590263bf5.html","d":"2015-10-25","t":"Joomla! -- Core - XSS Vulnerability","f":[["joomla3","3.2.5"]]}],
+"CVE-2014-6632":[{"s":"freebsd","id":"beb3d5fc-7ac5","u":"https://vuxml.freebsd.org/freebsd/beb3d5fc-7ac5-11e5-b35a-002590263bf5.html","d":"2015-10-25","t":"Joomla! -- Core - Unauthorized Login vulnerability","f":[["joomla3","3.2.5"],["joomla2","2.5.25"]]}]
+}

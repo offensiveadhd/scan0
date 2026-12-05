@@ -1,0 +1,4 @@
+{
+"CVE-2006-3262":[{"s":"freebsd","id":"f70d09cb-0c46","u":"https://vuxml.freebsd.org/freebsd/f70d09cb-0c46-11db-aac7-000c6ec775d9.html","d":"2006-10-05","t":"mambo -- SQL injection vulnerabilities","f":[["mambo","4.5.4"]]}],
+"CVE-2006-3263":[{"s":"freebsd","id":"f70d09cb-0c46","u":"https://vuxml.freebsd.org/freebsd/f70d09cb-0c46-11db-aac7-000c6ec775d9.html","d":"2006-10-05","t":"mambo -- SQL injection vulnerabilities","f":[["mambo","4.5.4"]]}]
+}

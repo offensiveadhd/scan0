@@ -1,0 +1,7 @@
+{
+"CVE-2024-55224":[{"s":"docker-dhi","id":"DHI-tywa-vypz-tr3m-5w4r","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-tywa-vypz-tr3m-5w4r.json","d":"2026-11-28","t":"An HTML injection vulnerability in Vaultwarden prior to v1.32.5 allows attackers to execute arbitrary code via…","f":[["vaultwarden-1",""]]}],
+"CVE-2024-55225":[{"s":"docker-dhi","id":"DHI-wqgp-3skd-x4q3-sck4","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-wqgp-3skd-x4q3-sck4.json","d":"2026-11-28","t":"An issue in the component src/api/identity.rs of Vaultwarden prior to v1.32.5 allows attackers to impersonate users…","f":[["vaultwarden-1",""]]}],
+"CVE-2024-55226":[{"s":"docker-dhi","id":"DHI-3epg-jj7o-363k-ouyv","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-3epg-jj7o-363k-ouyv.json","d":"2026-11-28","t":"Vaultwarden v1.32.5 was discovered to contain an authenticated reflected cross-site scripting (XSS) vulnerability via…","f":[["vaultwarden-1",""]]}],
+"CVE-2024-55227":[{"s":"packagist","id":"PKSA-stb2-ntyy-h4pm","u":"https://github.com/advisories/GHSA-2v3r-gvq5-qqgh","d":"2025-01-27","t":"dolibarr/dolibarr: Dolibarr Cross-site Scripting vulnerability"}],
+"CVE-2024-55228":[{"s":"packagist","id":"PKSA-7r6z-ch6m-82pv","u":"https://github.com/advisories/GHSA-x2j8-vjg7-386r","d":"2025-01-27","t":"dolibarr/dolibarr: Dolibarr Cross-site Scripting vulnerability"}]
+}

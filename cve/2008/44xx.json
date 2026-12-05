@@ -1,0 +1,6 @@
+{
+"CVE-2008-4401":[{"s":"freebsd","id":"78f456fd-9c87","u":"https://vuxml.freebsd.org/freebsd/78f456fd-9c87-11dd-a55e-00163e000016.html","d":"2008-10-17","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin",""]]}],
+"CVE-2008-4409":[{"s":"suse","id":"CVE-2008-4409","u":"https://www.suse.com/security/cve/CVE-2008-4409.html","d":"2026-11-22","v":"moderate","f":[["SUSE Enterprise Storage 6","libxml2-2-2.9.7-3.6.1"],["SUSE Linux Enterprise Desktop 11 SP4","libxml2-devel-2.7.6-0.31.1"],["SUSE Linux Enterprise Desktop 12 SP1","libxml2-2-2.9.1-10.1"],["SUSE Linux Enterprise Desktop 12 SP2","libxml2-2-2.9.4-27.1"],["SUSE Linux Enterprise Desktop 12 SP3","libxml2-2-2.9.4-45.1"],["SUSE Linux Enterprise Desktop 12 SP4","libxml2-2-2.9.4-46.15.1"]]}],
+"CVE-2008-4437":[{"s":"freebsd","id":"1d96305d-6ae6","u":"https://vuxml.freebsd.org/freebsd/1d96305d-6ae6-11dd-91d5-000c29d47fd7.html","d":"2010-05-12","t":"Bugzilla -- Directory Traversal in importxml.pl","f":[["bugzilla","2.22.4"]]}],
+"CVE-2008-4482":[{"s":"echo","id":"ECHO-3380-4ff5-deb7","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["xerces-c-2.6.0",""]]}]
+}

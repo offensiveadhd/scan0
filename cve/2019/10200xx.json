@@ -1,0 +1,5 @@
+{
+"CVE-2019-1020001":[{"s":"openeuler","id":"OESA-2021-1289","u":"https://www.openeuler.org/en/security/security-bulletins/detail/?id=openEuler-SA-2021-1289","d":"2026-08-06","v":"high","t":"rubygem-yard security update","f":[["rubygem-yard","0.9.26-1.oe1"]]}],
+"CVE-2019-1020002":[{"s":"packagist","id":"PKSA-p6s7-nx8q-jntj","u":"https://github.com/advisories/GHSA-fg52-xjfc-9rh8","d":"2022-05-24","t":"pterodactyl/panel: Pterodactyl vulnerable to 2FA Sniffing"}],
+"CVE-2019-1020014":[{"s":"mageia","id":"MGASA-2019-0269","u":"https://advisories.mageia.org/MGASA-2019-0269.html","d":"2019-09-12","t":"Updated docker packages fix security vulnerability","f":[["docker","18.06.3-1.2.mga6"]]}]
+}

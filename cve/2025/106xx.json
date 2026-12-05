@@ -1,0 +1,9 @@
+{
+"CVE-2025-10630":[{"s":"go","id":"GO-2025-3976","u":"https://pkg.go.dev/vuln/GO-2025-3976","d":"2025-09-24","t":"Grafana-Zabbix ReDoS vulnerability in github.com/alexanderzobnin/grafana-zabbix","f":[["github.com/alexanderzobnin/grafana-zabbix",""]]}],
+"CVE-2025-10653":[{"s":"cisa-ics","id":"ICSA-25-275-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-275-01","d":"2025-10-02","t":"Raise3D Pro2 Series 3D Printers**"}],
+"CVE-2025-10659":[{"s":"cisa-ics","id":"ICSA-25-273-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-273-01","d":"2025-09-30","t":"MegaSys Enterprises Telenium Online Web Application"}],
+"CVE-2025-10678":[{"s":"go","id":"GO-2025-4040","u":"https://pkg.go.dev/vuln/GO-2025-4040","d":"2025-10-30","t":"NetBird VPN does not remove the default password of an admin account in github.com/netbirdio/netbird","f":[["github.com/netbirdio/netbird","0.57.0"]]}],
+"CVE-2025-10680":[{"s":"freebsd","id":"e5cf9f44-9a64","u":"https://vuxml.freebsd.org/freebsd/e5cf9f44-9a64-11f0-8241-93c889bb8de1.html","d":"2025-09-25","t":"openvpn-devel -- script injection vulnerability from trusted but malicious server","f":[["openvpn-devel","g20250925,1"]]}],
+"CVE-2025-10681":[{"s":"cisa-ics","id":"ICSA-26-055-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-055-03","d":"2026-07-02","t":"Gardyn Home Kit (Update B)"}],
+"CVE-2025-10698":[{"s":"euvd","id":"EUVD-2025-211313","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-211313","d":"2026-11-16","c":6}]
+}

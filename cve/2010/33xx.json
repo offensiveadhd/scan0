@@ -1,0 +1,4 @@
+{
+"CVE-2010-3313":[{"s":"packagist","id":"PKSA-zq3g-9kry-y27k","u":"https://github.com/advisories/GHSA-5gx6-f2qq-475f","d":"2022-05-17","t":"egroupware/egroupware: EGroupware Code Injection vulnerability"}],
+"CVE-2010-3384":[{"s":"freebsd","id":"e7fd27b2-3ae9","u":"https://vuxml.freebsd.org/freebsd/e7fd27b2-3ae9-11e1-8b5c-00262d5ed8ee.html","d":"2012-01-09","t":"torcs -- untrusted local library loading","f":[["torcs","1.3.2"]]}]
+}

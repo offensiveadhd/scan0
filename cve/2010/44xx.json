@@ -1,0 +1,7 @@
+{
+"CVE-2010-4409":[{"s":"suse","id":"CVE-2010-4409","u":"https://www.suse.com/security/cve/CVE-2010-4409.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","icu-4.0-7.26.15"],["SUSE Linux Enterprise Server 11 SP1-TERADATA","libicu-32bit-4.0-7.26.1"],["SUSE Linux Enterprise Server 11 SP2","libicu-32bit-4.0-7.26.1"],["SUSE Linux Enterprise Server 11 SP3","libicu-32bit-4.0-7.26.15"],["SUSE Linux Enterprise Server 11 SP4","icu-4.0-7.26.15"],["SUSE Linux Enterprise Server for SAP Applications 11 SP4","icu-4.0-7.26.15"]],"x":{"status":"partly fixed"}}],
+"CVE-2010-4411":[{"s":"freebsd","id":"c8c927e5-2891","u":"https://vuxml.freebsd.org/freebsd/c8c927e5-2891-11e0-8f26-00151735203a.html","d":"2011-01-25","t":"bugzilla -- multiple serious vulnerabilities","f":[["bugzilla","3.6.4"]]}],
+"CVE-2010-4481":[{"s":"packagist","id":"PKSA-58bw-cgd9-bddb","u":"https://github.com/advisories/GHSA-gmc7-jvv7-w245","d":"2022-05-17","t":"phpmyadmin/phpmyadmin: phpMyAdmin allows remote attackers to bypass authentication and obtain sensitive information"}],
+"CVE-2010-4492":[{"s":"freebsd","id":"35ecdcbe-3501","u":"https://vuxml.freebsd.org/freebsd/35ecdcbe-3501-11e0-afcd-0015f2db7bde.html","d":"2011-02-10","t":"webkit-gtk2 -- Multiple vurnabilities.","f":[["webkit-gtk2","1.2.7"]]}],
+"CVE-2010-4493":[{"s":"freebsd","id":"35ecdcbe-3501","u":"https://vuxml.freebsd.org/freebsd/35ecdcbe-3501-11e0-afcd-0015f2db7bde.html","d":"2011-02-10","t":"webkit-gtk2 -- Multiple vurnabilities.","f":[["webkit-gtk2","1.2.7"]]}]
+}

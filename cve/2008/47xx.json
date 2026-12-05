@@ -1,0 +1,7 @@
+{
+"CVE-2008-4725":[{"s":"freebsd","id":"f5c4d7f7-9f4b","u":"https://vuxml.freebsd.org/freebsd/f5c4d7f7-9f4b-11dd-bab1-001999392805.html","d":"2010-05-02","t":"opera -- multiple vulnerabilities","f":[["opera","9.61"]]}],
+"CVE-2008-4791":[{"s":"freebsd","id":"12efc567-9879","u":"https://vuxml.freebsd.org/freebsd/12efc567-9879-11dd-a5e7-0030843d3802.html","d":"2010-05-12","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.11"],["drupal6","6.5"]]}],
+"CVE-2008-4792":[{"s":"freebsd","id":"12efc567-9879","u":"https://vuxml.freebsd.org/freebsd/12efc567-9879-11dd-a5e7-0030843d3802.html","d":"2010-05-12","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.11"],["drupal6","6.5"]]}],
+"CVE-2008-4793":[{"s":"freebsd","id":"12efc567-9879","u":"https://vuxml.freebsd.org/freebsd/12efc567-9879-11dd-a5e7-0030843d3802.html","d":"2010-05-12","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.11"],["drupal6","6.5"]]},{"s":"packagist","id":"PKSA-px5q-pmxj-zt61","u":"https://github.com/advisories/GHSA-ph2j-5hxq-gxrr","d":"2022-05-17","t":"drupal/drupal: Drupal Node Validation Bypass in the node module API"}],
+"CVE-2008-4794":[{"s":"freebsd","id":"0e30e802-a9db","u":"https://vuxml.freebsd.org/freebsd/0e30e802-a9db-11dd-93a2-000bcdf0a03b.html","d":"2010-05-02","t":"opera -- multiple vulnerabilities","f":[["opera","9.62"]]}]
+}

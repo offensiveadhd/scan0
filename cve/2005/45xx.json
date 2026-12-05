@@ -1,0 +1,4 @@
+{
+"CVE-2005-4591":[{"s":"freebsd","id":"92140bc9-7bde","u":"https://vuxml.freebsd.org/freebsd/92140bc9-7bde-11da-8ec4-0002b3b60e4c.html","d":"2006-01-07","t":"bogofilter -- heap corruption through malformed input","f":[["bogofilter","0.96.3"]]}],
+"CVE-2005-4592":[{"s":"freebsd","id":"b747b2a9-7be0","u":"https://vuxml.freebsd.org/freebsd/b747b2a9-7be0-11da-8ec4-0002b3b60e4c.html","d":"2006-01-07","t":"bogofilter -- heap corruption through excessively long words","f":[["bogofilter","0.96.3"]]}]
+}

@@ -1,0 +1,10 @@
+{
+"CVE-2006-4447":[{"s":"echo","id":"ECHO-d549-71a5-1971","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["xterm",""]]}],
+"CVE-2006-4454":[{"s":"freebsd","id":"09639ccc-3abb","u":"https://vuxml.freebsd.org/freebsd/09639ccc-3abb-11db-81e1-000e0c2e438a.html","d":"2011-09-03","t":"hlstats -- multiple cross site scripting vulnerabilities","f":[["hlstats",""]]}],
+"CVE-2006-4481":[{"s":"suse","id":"CVE-2006-4481","u":"https://www.suse.com/security/cve/CVE-2006-4481.html","d":"2026-11-26","v":"important","x":{"status":"under review"}},{"s":"freebsd","id":"ea09c5df-4362","u":"https://vuxml.freebsd.org/freebsd/ea09c5df-4362-11db-81e1-000e0c2e438a.html","d":"2014-03-28","t":"php -- multiple vulnerabilities","f":[["php4","4.4.4"],["php4-cli","4.4.4"]]}],
+"CVE-2006-4482":[{"s":"freebsd","id":"ea09c5df-4362","u":"https://vuxml.freebsd.org/freebsd/ea09c5df-4362-11db-81e1-000e0c2e438a.html","d":"2014-03-28","t":"php -- multiple vulnerabilities","f":[["php4","4.4.4"],["php4-cli","4.4.4"]]}],
+"CVE-2006-4483":[{"s":"freebsd","id":"ea09c5df-4362","u":"https://vuxml.freebsd.org/freebsd/ea09c5df-4362-11db-81e1-000e0c2e438a.html","d":"2014-03-28","t":"php -- multiple vulnerabilities","f":[["php4","4.4.4"],["php4-cli","4.4.4"]]}],
+"CVE-2006-4484":[{"s":"freebsd","id":"ea09c5df-4362","u":"https://vuxml.freebsd.org/freebsd/ea09c5df-4362-11db-81e1-000e0c2e438a.html","d":"2014-03-28","t":"php -- multiple vulnerabilities","f":[["php4","4.4.4"],["php4-cli","4.4.4"]]}],
+"CVE-2006-4485":[{"s":"freebsd","id":"ea09c5df-4362","u":"https://vuxml.freebsd.org/freebsd/ea09c5df-4362-11db-81e1-000e0c2e438a.html","d":"2014-03-28","t":"php -- multiple vulnerabilities","f":[["php4","4.4.4"],["php4-cli","4.4.4"]]}],
+"CVE-2006-4486":[{"s":"freebsd","id":"ea09c5df-4362","u":"https://vuxml.freebsd.org/freebsd/ea09c5df-4362-11db-81e1-000e0c2e438a.html","d":"2014-03-28","t":"php -- multiple vulnerabilities","f":[["php4","4.4.4"],["php4-cli","4.4.4"]]}]
+}

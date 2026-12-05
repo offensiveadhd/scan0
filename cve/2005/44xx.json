@@ -1,0 +1,3 @@
+{
+"CVE-2005-4463":[{"s":"freebsd","id":"e0b342a1-d2ae","u":"https://vuxml.freebsd.org/freebsd/e0b342a1-d2ae-11da-a672-000e0c2e438a.html","d":"2006-04-23","t":"wordpress -- full path disclosure","f":[["wordpress","1.5.2"]]}]
+}

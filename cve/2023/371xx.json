@@ -1,0 +1,12 @@
+{
+"CVE-2023-37185":[{"s":"azure-linux","id":"AZL-109478","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-109478.json","d":"2026-11-23","t":"CVE-2023-37185 affecting package blosc 1.21.6-1","f":[["blosc",""]]}],
+"CVE-2023-37186":[{"s":"azure-linux","id":"AZL-109481","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-109481.json","d":"2026-11-23","t":"CVE-2023-37186 affecting package blosc 1.21.6-1","f":[["blosc",""]]}],
+"CVE-2023-37187":[{"s":"azure-linux","id":"AZL-109484","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-109484.json","d":"2026-11-23","t":"CVE-2023-37187 affecting package blosc 1.21.6-1","f":[["blosc",""]]}],
+"CVE-2023-37188":[{"s":"azure-linux","id":"AZL-109487","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-109487.json","d":"2026-11-23","t":"CVE-2023-37188 affecting package blosc 1.21.6-1","f":[["blosc",""]]}],
+"CVE-2023-37194":[{"s":"cisa-ics","id":"ICSA-23-285-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-285-01","d":"2023-10-10","t":"Siemens SIMATIC CP products"},{"s":"siemens","id":"SSA-784849","u":"https://cert-portal.siemens.com/productcert/html/ssa-784849.html","d":"2023-10-10","t":"SSA-784849: Direct Memory Access Vulnerabilities in SIMATIC CP Devices"}],
+"CVE-2023-37195":[{"s":"cisa-ics","id":"ICSA-23-285-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-285-01","d":"2023-10-10","t":"Siemens SIMATIC CP products"},{"s":"siemens","id":"SSA-784849","u":"https://cert-portal.siemens.com/productcert/html/ssa-784849.html","d":"2023-10-10","t":"SSA-784849: Direct Memory Access Vulnerabilities in SIMATIC CP Devices"}],
+"CVE-2023-37196":[{"s":"schneider","id":"SEVD-2023-192-01","u":"https://www.se.com/us/en/download/document/7EN52-0390/","d":"2023-07-11","t":"​​StruxureWare Data Center Expert​"}],
+"CVE-2023-37197":[{"s":"schneider","id":"SEVD-2023-192-01","u":"https://www.se.com/us/en/download/document/7EN52-0390/","d":"2023-07-11","t":"​​StruxureWare Data Center Expert​"}],
+"CVE-2023-37198":[{"s":"schneider","id":"SEVD-2023-192-01","u":"https://www.se.com/us/en/download/document/7EN52-0390/","d":"2023-07-11","t":"​​StruxureWare Data Center Expert​"}],
+"CVE-2023-37199":[{"s":"schneider","id":"SEVD-2023-192-01","u":"https://www.se.com/us/en/download/document/7EN52-0390/","d":"2023-07-11","t":"​​StruxureWare Data Center Expert​"}]
+}

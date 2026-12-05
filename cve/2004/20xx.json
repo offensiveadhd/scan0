@@ -1,0 +1,3 @@
+{
+"CVE-2004-2068":[{"s":"freebsd","id":"a051a4ec-3aa1","u":"https://vuxml.freebsd.org/freebsd/a051a4ec-3aa1-4dd1-9bdc-a61eb5700153.html","d":"2005-05-13","t":"leafnode fetchnews denial-of-service triggered by truncated transmission","f":[["leafnode",""]]}]
+}

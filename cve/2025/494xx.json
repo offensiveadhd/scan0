@@ -1,0 +1,9 @@
+{
+"CVE-2025-49456":[{"s":"ncsc-nl","id":"NCSC-2025-0254","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0254","d":"2025-08-13","t":"Kwetsbaarheden verholpen in Zoom"}],
+"CVE-2025-49457":[{"s":"ncsc-nl","id":"NCSC-2025-0254","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0254","d":"2025-08-13","t":"Kwetsbaarheden verholpen in Zoom"}],
+"CVE-2025-49462":[{"s":"ncsc-nl","id":"NCSC-2025-0228","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0228","d":"2025-07-11","t":"Kwetsbaarheden verholpen in Zoom Clients"}],
+"CVE-2025-49463":[{"s":"ncsc-nl","id":"NCSC-2025-0228","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0228","d":"2025-07-11","t":"Kwetsbaarheden verholpen in Zoom Clients"}],
+"CVE-2025-49464":[{"s":"ncsc-nl","id":"NCSC-2025-0228","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0228","d":"2025-07-11","t":"Kwetsbaarheden verholpen in Zoom Clients"}],
+"CVE-2025-49466":[{"s":"alpine","id":"aerc","u":"https://security.alpinelinux.org/vuln/CVE-2025-49466","f":[["3.23","1.21.0-r0"],["3.24","1.21.0-r0"],["3.25","1.21.0-r0"],["edge","1.21.0-r0"]]}],
+"CVE-2025-49487":[{"s":"jvn","id":"JVNDB-2025-009150","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-009150.html","d":"2025-07-17","t":"Security updates for Trend Micro products (June 2025)"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-1999-1085":[{"s":"cisa-ics","id":"ICSA-21-075-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-075-02","d":"2026-04-16","t":"GE UR Family (Update A)"}],
+"CVE-1999-1090":[{"s":"azure-linux","id":"AZL-53404","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-53404.json","d":"2026-12-04","t":"CVE-1999-1090 affecting package telnet 0.17-81","f":[["telnet",""]]},{"s":"azure-linux","id":"AZL-7381","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7381.json","d":"2026-03-10","t":"CVE-1999-1090 affecting package telnet 0.17-81","f":[["telnet",""]]}]
+}

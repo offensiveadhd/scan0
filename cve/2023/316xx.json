@@ -1,0 +1,4 @@
+{
+"CVE-2023-31606":[{"s":"mageia","id":"MGASA-2023-0291","u":"https://advisories.mageia.org/MGASA-2023-0291.html","d":"2023-10-20","t":"Updated ruby-RedCloth packages fix a security vulnerability","f":[["ruby-RedCloth","4.3.2-5.1.mga8"]]}],
+"CVE-2023-31655":[{"s":"bitnami","id":"BIT-keydb-2023-31655","u":"https://github.com/bitnami/vulndb/blob/main/data/keydb/BIT-keydb-2023-31655.json","d":"2026-09-08","v":"high","f":[["keydb","7.0.11"]]},{"s":"bitnami","id":"BIT-redis-2023-31655","u":"https://github.com/bitnami/vulndb/blob/main/data/redis/BIT-redis-2023-31655.json","d":"2026-09-08","v":"high","f":[["redis","7.0.11"]]},{"s":"bitnami","id":"BIT-valkey-2023-31655","u":"https://github.com/bitnami/vulndb/blob/main/data/valkey/BIT-valkey-2023-31655.json","d":"2025-04-03","v":"high","f":[["valkey","7.0.11"]]}]
+}

@@ -1,0 +1,7 @@
+{
+"CVE-2023-36236":[{"s":"packagist","id":"PKSA-8qxk-cvft-wh5z","u":"https://github.com/advisories/GHSA-c962-g533-823f","d":"2024-01-17","t":"bagisto/bagisto: Cross-site Scripting in Bagisto"}],
+"CVE-2023-36237":[{"s":"packagist","id":"PKSA-w4jp-j8db-3n21","u":"https://github.com/advisories/GHSA-7p7q-fjfw-v3gf","d":"2024-02-27","t":"bagisto/bagisto: Bagisto Cross-Site Request Forgery vulnerability"}],
+"CVE-2023-36238":[{"s":"packagist","id":"PKSA-wb8p-jgfr-t7k3","u":"https://github.com/advisories/GHSA-pmc7-hmmw-g96q","d":"2024-03-13","t":"bagisto/bagisto: Bagisto vulnerable to Insecure Direct Object Reference (IDOR)"}],
+"CVE-2023-36259":[{"s":"packagist","id":"PKSA-sjnz-y9q2-6vt6","u":"https://github.com/advisories/GHSA-v89q-c273-3p42","d":"2024-01-30","t":"superbig/craft-audit: Craft CMS Audit Plugin Cross Site Scripting vulnerability"}],
+"CVE-2023-36260":[{"s":"packagist","id":"PKSA-yq9g-7wmy-ph9w","u":"https://github.com/advisories/GHSA-6p78-f7h9-6838","d":"2024-01-30","t":"craftcms/cms: Craft CMS Feed-Me"}]
+}

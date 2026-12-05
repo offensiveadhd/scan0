@@ -1,0 +1,4 @@
+{
+"CVE-2020-22643":[{"s":"packagist","id":"PKSA-nqp4-6r7p-84mb","u":"https://github.com/advisories/GHSA-65x8-9vgm-5fg5","d":"2022-05-24","t":"feehi/cms: Feehi CMS arbitrary file upload vulnerability"}],
+"CVE-2020-22669":[{"s":"mageia","id":"MGASA-2024-0070","u":"https://advisories.mageia.org/MGASA-2024-0070.html","d":"2024-03-18","t":"Updated apache-mod_security-crs packages fix security vulnerabilities","f":[["apache-mod_security-crs","3.3.5-1.mga9"]]}]
+}

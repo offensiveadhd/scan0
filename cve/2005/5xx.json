@@ -1,0 +1,10 @@
+{
+"CVE-2005-0503":[{"s":"freebsd","id":"fb03b1c6-8a8a","u":"https://vuxml.freebsd.org/freebsd/fb03b1c6-8a8a-11d9-81f7-02023f003c9f.html","d":"2005-03-01","t":"uim -- privilege escalation vulnerability","f":[["ja-uim","0.4.6"]]}],
+"CVE-2005-0527":[{"s":"freebsd","id":"cbfde1cd-87eb","u":"https://vuxml.freebsd.org/freebsd/cbfde1cd-87eb-11d9-aa18-0001020eed82.html","d":"2005-02-26","t":"mozilla -- arbitrary code execution vulnerability","f":[["firefox","1.0.1,1"],["mozilla","1.7.6,2"],["linux-mozilla","1.7.6"],["netscape7",""]]}],
+"CVE-2005-0543":[{"s":"freebsd","id":"882ef43b-901f","u":"https://vuxml.freebsd.org/freebsd/882ef43b-901f-11d9-a22c-0001020eed82.html","d":"2005-03-08","t":"phpmyadmin -- arbitrary file include and XSS vulnerabilities","f":[["phpmyadmin","2.6.1.2"]]}],
+"CVE-2005-0544":[{"s":"freebsd","id":"a7062952-9023","u":"https://vuxml.freebsd.org/freebsd/a7062952-9023-11d9-a22c-0001020eed82.html","d":"2005-03-08","t":"phpmyadmin -- information disclosure vulnerability","f":[["phpmyadmin","2.6.1.2"]]}],
+"CVE-2005-0546":[{"s":"freebsd","id":"b2d248ad-88f6","u":"https://vuxml.freebsd.org/freebsd/b2d248ad-88f6-11d9-aa18-0001020eed82.html","d":"2005-04-05","t":"cyrus-imapd -- multiple buffer overflow vulnerabilities","f":[["cyrus-imapd","2.1.18"]]}],
+"CVE-2005-0567":[{"s":"freebsd","id":"882ef43b-901f","u":"https://vuxml.freebsd.org/freebsd/882ef43b-901f-11d9-a22c-0001020eed82.html","d":"2005-03-08","t":"phpmyadmin -- arbitrary file include and XSS vulnerabilities","f":[["phpmyadmin","2.6.1.2"]]}],
+"CVE-2005-0585":[{"s":"suse","id":"CVE-2005-0585","u":"https://www.suse.com/security/cve/CVE-2005-0585.html","d":"2026-11-28","v":"low","x":{"status":"under review"}}],
+"CVE-2005-0596":[{"s":"freebsd","id":"07f3fe15-a9de","u":"https://vuxml.freebsd.org/freebsd/07f3fe15-a9de-11d9-a788-0001020eed82.html","d":"2005-04-10","t":"php -- readfile() DoS vulnerability","f":[["mod_php4-twig","4.3.5_7"],["mod_php","4.3.5_7,1"]]}]
+}

@@ -1,0 +1,11 @@
+{
+"CVE-2018-16947":[{"s":"mageia","id":"MGASA-2019-0021","u":"https://advisories.mageia.org/MGASA-2019-0021.html","d":"2019-01-08","t":"Updated openafs packages fix security vulnerabilities","f":[["openafs","1.6.23-1.mga6"]]}],
+"CVE-2018-16948":[{"s":"mageia","id":"MGASA-2019-0021","u":"https://advisories.mageia.org/MGASA-2019-0021.html","d":"2019-01-08","t":"Updated openafs packages fix security vulnerabilities","f":[["openafs","1.6.23-1.mga6"]]}],
+"CVE-2018-16949":[{"s":"mageia","id":"MGASA-2019-0021","u":"https://advisories.mageia.org/MGASA-2019-0021.html","d":"2019-01-08","t":"Updated openafs packages fix security vulnerabilities","f":[["openafs","1.6.23-1.mga6"]]}],
+"CVE-2018-16974":[{"s":"packagist","id":"PKSA-qmjm-n6jj-pynx","u":"https://github.com/advisories/GHSA-77j2-7whr-6vpx","d":"2022-05-14","t":"elefant/cms: Elefant CMS Code Execution Vulnerability"}],
+"CVE-2018-16975":[{"s":"packagist","id":"PKSA-9193-1pv3-hh7s","u":"https://github.com/advisories/GHSA-x2w2-qgv6-8xrm","d":"2022-05-13","t":"elefant/cms: Elefant CMS PHP Code Execution Vulnerability"}],
+"CVE-2018-16976":[{"s":"mageia","id":"MGASA-2018-0434","u":"https://advisories.mageia.org/MGASA-2018-0434.html","d":"2018-11-03","t":"Updated gitolite packages fix security vulnerability","f":[["gitolite","3.6.10-1.mga6"]]}],
+"CVE-2018-16982":[{"s":"mageia","id":"MGASA-2018-0443","u":"https://advisories.mageia.org/MGASA-2018-0443.html","d":"2018-11-11","t":"Updated opencc packages fix security vulnerability","f":[["opencc","1.0.3-3.1.mga6"]]}],
+"CVE-2018-16984":[{"s":"arch","id":"AVG-773","u":"https://security.archlinux.org/AVG-773","v":"medium","f":[["python-django","2.1.2-1"]]},{"s":"freebsd","id":"004d8c23-c710","u":"https://vuxml.freebsd.org/freebsd/004d8c23-c710-11e8-98c7-000c29434208.html","d":"2018-10-03","t":"Django -- password hash disclosure","f":[["py34-django21","2.1.2"]]}],
+"CVE-2018-16999":[{"s":"mageia","id":"MGASA-2020-0303","u":"https://advisories.mageia.org/MGASA-2020-0303.html","d":"2020-07-31","t":"Updated nasm packages fix security vulnerability","f":[["nasm","2.14.02-1.mga7"]]}]
+}

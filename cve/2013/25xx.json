@@ -1,0 +1,4 @@
+{
+"CVE-2013-2503":[{"s":"freebsd","id":"ad82b0e9-c3d6","u":"https://vuxml.freebsd.org/freebsd/ad82b0e9-c3d6-11e5-b5fe-002590263bf5.html","d":"2016-01-26","t":"privoxy -- malicious server spoofing as proxy vulnerability","f":[["privoxy","3.0.21"]]}],
+"CVE-2013-2566":[{"s":"cisa-ics","id":"ICSA-21-075-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-075-02","d":"2026-04-16","t":"GE UR Family (Update A)"},{"s":"cisa-ics","id":"ICSA-22-160-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-160-01","d":"2022-06-09","t":"Mitsubishi Electric Air Conditioning Systems"},{"s":"mageia","id":"MGASA-2013-0337","u":"https://advisories.mageia.org/MGASA-2013-0337.html","d":"2013-11-20","t":"Updated firefox, rootcerts, nspr & nss packages fix security vulnerabilities","f":[["rootcerts","20131111.00-1.mga2"],["nspr","4.10.2-1.mga2"],["nss","3.15.3-1.mga2"],["firefox","24.1.1-1.mga2"],["firefox-l10n","24.1.1-1.mga2"]]}]
+}

@@ -1,0 +1,14 @@
+{
+"CVE-2007-1320":[{"s":"freebsd","id":"0ac89b39-f829","u":"https://vuxml.freebsd.org/freebsd/0ac89b39-f829-11db-b55c-000e0c6d38a9.html","d":"2007-05-02","t":"qemu -- several vulnerabilities","f":[["qemu","0.9.0_1"]]}],
+"CVE-2007-1321":[{"s":"freebsd","id":"0ac89b39-f829","u":"https://vuxml.freebsd.org/freebsd/0ac89b39-f829-11db-b55c-000e0c6d38a9.html","d":"2007-05-02","t":"qemu -- several vulnerabilities","f":[["qemu","0.9.0_1"]]}],
+"CVE-2007-1322":[{"s":"freebsd","id":"0ac89b39-f829","u":"https://vuxml.freebsd.org/freebsd/0ac89b39-f829-11db-b55c-000e0c6d38a9.html","d":"2007-05-02","t":"qemu -- several vulnerabilities","f":[["qemu","0.9.0_1"]]}],
+"CVE-2007-1323":[{"s":"freebsd","id":"0ac89b39-f829","u":"https://vuxml.freebsd.org/freebsd/0ac89b39-f829-11db-b55c-000e0c6d38a9.html","d":"2007-05-02","t":"qemu -- several vulnerabilities","f":[["qemu","0.9.0_1"]]}],
+"CVE-2007-1343":[{"s":"freebsd","id":"72999d57-d6f6","u":"https://vuxml.freebsd.org/freebsd/72999d57-d6f6-11db-961b-005056847b26.html","d":"2007-04-08","t":"WebCalendar -- \"noSet\" variable overwrite vulnerability","f":[["WebCalendar","1.0.5"]]}],
+"CVE-2007-1349":[{"s":"freebsd","id":"ef2ffb03-f2b0","u":"https://vuxml.freebsd.org/freebsd/ef2ffb03-f2b0-11db-ad25-0010b5a0a860.html","d":"2007-06-27","t":"mod_perl -- remote DoS in PATH_INFO parsing","f":[["mod_perl","1.30"],["mod_perl2","2.0.3_2,3"]]}],
+"CVE-2007-1355":[{"s":"freebsd","id":"ab2575d6-39f0","u":"https://vuxml.freebsd.org/freebsd/ab2575d6-39f0-11dc-b8cc-000fea449b8a.html","d":"2007-07-24","t":"tomcat -- XSS vulnerability in sample applications","f":[["apache-tomcat","6.0.11"],["tomcat","5.5.24"],["jakarta-tomcat","5.5.24"]]}],
+"CVE-2007-1358":[{"s":"freebsd","id":"872623af-39ec","u":"https://vuxml.freebsd.org/freebsd/872623af-39ec-11dc-b8cc-000fea449b8a.html","d":"2007-07-24","t":"tomcat -- multiple vulnerabilities","f":[["apache-tomcat","4.1.36"],["tomcat","5.5.23"],["jakarta-tomcat","4.1.0"]]}],
+"CVE-2007-1366":[{"s":"freebsd","id":"0ac89b39-f829","u":"https://vuxml.freebsd.org/freebsd/0ac89b39-f829-11db-b55c-000e0c6d38a9.html","d":"2007-05-02","t":"qemu -- several vulnerabilities","f":[["qemu","0.9.0_1"]]}],
+"CVE-2007-1384":[{"s":"freebsd","id":"73f53712-d028","u":"https://vuxml.freebsd.org/freebsd/73f53712-d028-11db-8c07-0211d85f11fb.html","d":"2007-03-14","t":"ktorrent -- multiple vulnerabilities","f":[["ktorrent","2.1.2"],["ktorrent-devel","20070311"]]}],
+"CVE-2007-1385":[{"s":"freebsd","id":"73f53712-d028","u":"https://vuxml.freebsd.org/freebsd/73f53712-d028-11db-8c07-0211d85f11fb.html","d":"2007-03-14","t":"ktorrent -- multiple vulnerabilities","f":[["ktorrent","2.1.2"],["ktorrent-devel","20070311"]]}],
+"CVE-2007-1399":[{"s":"suse","id":"CVE-2007-1399","u":"https://www.suse.com/security/cve/CVE-2007-1399.html","d":"2026-11-29","v":"critical","x":{"status":"under review"}}]
+}

@@ -1,0 +1,7 @@
+{
+"CVE-2021-26539":[{"s":"tuxcare","id":"CLSA-2026-1776644763","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1776644763.json","d":"2026-10-15","t":"TuxCare security update for sanitize-html (3 CVEs)","f":[["sanitize-html","1.27.5-tuxcare.2"]]}],
+"CVE-2021-26540":[{"s":"tuxcare","id":"CLSA-2026-1776644763","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1776644763.json","d":"2026-10-15","t":"TuxCare security update for sanitize-html (3 CVEs)","f":[["sanitize-html","1.27.5-tuxcare.2"]]}],
+"CVE-2021-26559":[{"s":"bitnami","id":"BIT-airflow-2021-26559","u":"https://github.com/bitnami/vulndb/blob/main/data/airflow/BIT-airflow-2021-26559.json","d":"2026-09-08","v":"medium","t":"CWE-284 Improper Access Control on Configurations Endpoint for the Stable API","f":[["airflow","2.0.1"]]}],
+"CVE-2021-26598":[{"s":"packagist","id":"PKSA-75ft-cy7k-h3rp","u":"https://github.com/advisories/GHSA-48p3-xfvw-g59c","d":"2022-03-29","t":"impresscms/impresscms: Incorrect Access Control in ImpressCMS"}],
+"CVE-2021-26599":[{"s":"packagist","id":"PKSA-2gtw-gd3p-t2h7","u":"https://github.com/advisories/GHSA-jc4v-vvg6-xg78","d":"2022-03-29","t":"impresscms/impresscms: SQL Injection in ImpressCMS"}]
+}

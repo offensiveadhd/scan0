@@ -1,0 +1,7 @@
+{
+"CVE-2006-1804":[{"s":"freebsd","id":"2ecd02e2-e864","u":"https://vuxml.freebsd.org/freebsd/2ecd02e2-e864-11da-b9f4-00123ffe8333.html","d":"2006-05-21","t":"phpmyadmin -- XSRF vulnerabilities","f":[["phpMyAdmin","2.8.1"]]}],
+"CVE-2006-1812":[{"s":"freebsd","id":"d9dc2697-dadf","u":"https://vuxml.freebsd.org/freebsd/d9dc2697-dadf-11da-912f-00123ffe8333.html","d":"2006-05-03","t":"phpwebftp -- \"language\" Local File Inclusion","f":[["phpwebftp","3.3"]]}],
+"CVE-2006-1813":[{"s":"freebsd","id":"d9dc2697-dadf","u":"https://vuxml.freebsd.org/freebsd/d9dc2697-dadf-11da-912f-00123ffe8333.html","d":"2006-05-03","t":"phpwebftp -- \"language\" Local File Inclusion","f":[["phpwebftp","3.3"]]}],
+"CVE-2006-1827":[{"s":"freebsd","id":"8b683bea-d49c","u":"https://vuxml.freebsd.org/freebsd/8b683bea-d49c-11da-a672-000e0c2e438a.html","d":"2006-04-25","t":"asterisk -- denial of service vulnerability, local system access","f":[["asterisk","1.2.7"]]}],
+"CVE-2006-1861":[{"s":"freebsd","id":"b975763f-5210","u":"https://vuxml.freebsd.org/freebsd/b975763f-5210-11db-8f1a-000a48049292.html","d":"2006-10-02","t":"freetype -- LWFN Files Buffer Overflow Vulnerability","f":[["freetype2","2.1.10_5"]]}]
+}

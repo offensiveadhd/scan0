@@ -1,0 +1,4 @@
+{
+"CVE-2026-52022":[{"s":"docker-dhi","id":"DHI-6szu-kmhy-lpgc-bumt","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-6szu-kmhy-lpgc-bumt.json","d":"2026-11-23","t":"An issue in kamailio v.6.1.1 and before allows a remote attacker to cause a denial of service via the IMS P-CSCF…","f":[["kamailio",""]]}],
+"CVE-2026-52023":[{"s":"docker-dhi","id":"DHI-lodr-jymi-7cqj-xbdb","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-lodr-jymi-7cqj-xbdb.json","d":"2026-11-23","t":"An issue in kamailio v.6.1.1 and before allows a remote attacker to cause a denial of service via the…","f":[["kamailio",""]]}]
+}

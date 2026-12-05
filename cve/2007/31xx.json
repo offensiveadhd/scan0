@@ -1,0 +1,9 @@
+{
+"CVE-2007-3106":[{"s":"freebsd","id":"b73335a5-3bbe","u":"https://vuxml.freebsd.org/freebsd/b73335a5-3bbe-11dc-8e83-0016179b2dd5.html","d":"2007-07-26","t":"libvorbis -- Multiple memory corruption flaws","f":[["libvorbis","1.2.0,3"]]}],
+"CVE-2007-3122":[{"s":"freebsd","id":"903654bd-1927","u":"https://vuxml.freebsd.org/freebsd/903654bd-1927-11dc-b8a0-02e0185f8d72.html","d":"2007-06-19","t":"clamav -- multiple vulnerabilities","f":[["clamav","0.90.3"]]}],
+"CVE-2007-3123":[{"s":"freebsd","id":"903654bd-1927","u":"https://vuxml.freebsd.org/freebsd/903654bd-1927-11dc-b8a0-02e0185f8d72.html","d":"2007-06-19","t":"clamav -- multiple vulnerabilities","f":[["clamav","0.90.3"]]}],
+"CVE-2007-3126":[{"s":"mageia","id":"MGASA-2017-0112","u":"https://advisories.mageia.org/MGASA-2017-0112.html","d":"2017-04-21","t":"Updated gimp packages fix security vulnerability","f":[["gimp","2.8.14-4.2.mga5"]]}],
+"CVE-2007-3152":[{"s":"freebsd","id":"70ae62b0-16b0","u":"https://vuxml.freebsd.org/freebsd/70ae62b0-16b0-11dc-b803-0016179b2dd5.html","d":"2010-05-12","t":"c-ares -- DNS Cache Poisoning Vulnerability","f":[["c-ares","1.4.0"]]}],
+"CVE-2007-3153":[{"s":"freebsd","id":"70ae62b0-16b0","u":"https://vuxml.freebsd.org/freebsd/70ae62b0-16b0-11dc-b803-0016179b2dd5.html","d":"2010-05-12","t":"c-ares -- DNS Cache Poisoning Vulnerability","f":[["c-ares","1.4.0"]]}],
+"CVE-2007-3156":[{"s":"freebsd","id":"12b7286f-16a2","u":"https://vuxml.freebsd.org/freebsd/12b7286f-16a2-11dc-b803-0016179b2dd5.html","d":"2010-05-12","t":"webmin -- cross site scripting vulnerability","f":[["webmin","1.350"]]}]
+}

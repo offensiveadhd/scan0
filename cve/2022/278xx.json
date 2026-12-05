@@ -1,0 +1,7 @@
+{
+"CVE-2022-27803":[{"s":"jvn","id":"JVNDB-2022-000035","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000035.html","d":"2024-06-17","v":"medium","c":5.3,"t":"Multiple vulnerabilities in Cybozu Garoon"}],
+"CVE-2022-27807":[{"s":"jvn","id":"JVNDB-2022-000035","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000035.html","d":"2024-06-17","v":"medium","c":5.3,"t":"Multiple vulnerabilities in Cybozu Garoon"}],
+"CVE-2022-27881":[{"s":"bsi","id":"WID-SEC-2023-0266","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0266","d":"2026-10-12","v":"medium","t":"genua genucenter: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff"}],
+"CVE-2022-27882":[{"s":"bsi","id":"WID-SEC-2023-0266","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2023-0266","d":"2026-10-12","v":"medium","t":"genua genucenter: Mehrere Schwachstellen ermöglichen nicht spezifizierten Angriff"}],
+"CVE-2022-27883":[{"s":"jvn","id":"JVNDB-2022-001526","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-001526.html","d":"2022-04-07","v":"high","c":8.5,"t":"Trend Micro Antivirus for Mac vulnerable to privilege escalation"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2021-38713":[{"s":"packagist","id":"PKSA-vgpz-nfs4-td5k","u":"https://github.com/advisories/GHSA-f2rp-j8hv-g5gx","d":"2021-08-30","t":"helloxz/imgurl: Cross-site scripting in imgURL"}],
+"CVE-2021-38714":[{"s":"mageia","id":"MGASA-2021-0476","u":"https://advisories.mageia.org/MGASA-2021-0476.html","d":"2021-10-13","t":"Updated plib packages fix security vulnerability","f":[["plib","1.8.5-13.1.mga8"]]}]
+}

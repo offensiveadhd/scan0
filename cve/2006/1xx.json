@@ -1,0 +1,6 @@
+{
+"CVE-2006-0146":[{"s":"freebsd","id":"116b0820-d59c","u":"https://vuxml.freebsd.org/freebsd/116b0820-d59c-11da-8098-00123ffe8333.html","d":"2006-04-27","t":"lifetype -- ADOdb \"server.php\" Insecure Test Script Security Issue","f":[["lifetype","1.0.3"]]}],
+"CVE-2006-0162":[{"s":"freebsd","id":"612a34ec-81dc","u":"https://vuxml.freebsd.org/freebsd/612a34ec-81dc-11da-a043-0002a5c3d308.html","d":"2006-01-15","t":"clamav -- possible heap overflow in the UPX code","f":[["clamav","0.88"],["clamav-devel","20060110"]]}],
+"CVE-2006-0188":[{"s":"freebsd","id":"af9018b6-a4f5","u":"https://vuxml.freebsd.org/freebsd/af9018b6-a4f5-11da-bb41-0011433a9404.html","d":"2006-02-24","t":"squirrelmail -- multiple vulnerabilities","f":[["squirrelmail","1.4.6"]]}],
+"CVE-2006-0195":[{"s":"freebsd","id":"af9018b6-a4f5","u":"https://vuxml.freebsd.org/freebsd/af9018b6-a4f5-11da-bb41-0011433a9404.html","d":"2006-02-24","t":"squirrelmail -- multiple vulnerabilities","f":[["squirrelmail","1.4.6"]]}]
+}

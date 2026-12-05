@@ -1,0 +1,20 @@
+{
+"CVE-2026-134533":[{"s":"euvd","id":"EUVD-2026-132563","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132563","d":"2026-11-26","c":5.1}],
+"CVE-2026-134534":[{"s":"euvd","id":"EUVD-2026-132564","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132564","d":"2026-11-23","c":5.1}],
+"CVE-2026-134536":[{"s":"euvd","id":"EUVD-2026-132565","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132565","d":"2026-11-24","c":5.3}],
+"CVE-2026-134540":[{"s":"euvd","id":"EUVD-2026-132566","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132566","d":"2026-11-23","c":6.9},{"s":"suse","id":"CVE-2026-134540","u":"https://www.suse.com/security/cve/CVE-2026-134540.html","d":"2026-11-28","v":"moderate","x":{"status":"under review"}}],
+"CVE-2026-134541":[{"s":"euvd","id":"EUVD-2026-132567","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132567","d":"2026-11-26","c":6.9}],
+"CVE-2026-134543":[{"s":"euvd","id":"EUVD-2026-132568","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132568","d":"2026-11-23","c":5.3}],
+"CVE-2026-134544":[{"s":"euvd","id":"EUVD-2026-132569","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132569","d":"2026-11-23","c":5.1}],
+"CVE-2026-134545":[{"s":"euvd","id":"EUVD-2026-132570","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132570","d":"2026-11-23","c":5.3}],
+"CVE-2026-134553":[{"s":"euvd","id":"EUVD-2026-132571","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132571","d":"2026-11-26","c":5.3}],
+"CVE-2026-134560":[{"s":"euvd","id":"EUVD-2026-132572","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132572","d":"2026-11-23","c":4.8},{"s":"suse","id":"CVE-2026-134560","u":"https://www.suse.com/security/cve/CVE-2026-134560.html","d":"2026-11-23","v":"moderate","x":{"status":"under review"}}],
+"CVE-2026-134566":[{"s":"euvd","id":"EUVD-2026-132573","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132573","d":"2026-11-23","c":5.3}],
+"CVE-2026-134567":[{"s":"euvd","id":"EUVD-2026-132574","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132574","d":"2026-11-23","c":5.3}],
+"CVE-2026-134568":[{"s":"euvd","id":"EUVD-2026-132575","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132575","d":"2026-11-26","c":5.3}],
+"CVE-2026-134569":[{"s":"euvd","id":"EUVD-2026-132576","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132576","d":"2026-11-23","c":5.3}],
+"CVE-2026-134570":[{"s":"euvd","id":"EUVD-2026-132577","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132577","d":"2026-11-23","c":5.3}],
+"CVE-2026-134571":[{"s":"euvd","id":"EUVD-2026-132578","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132578","d":"2026-11-23","c":5.1}],
+"CVE-2026-134572":[{"s":"euvd","id":"EUVD-2026-132630","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-132630","d":"2026-11-26","c":5.3}],
+"CVE-2026-134591":[{"s":"euvd","id":"EUVD-2026-141238","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141238","d":"2026-12-02","c":7},{"s":"erlang","id":"EEF-CVE-2026-134591","u":"https://cna.erlef.org/cves/CVE-2026-134591.html","d":"2026-12-02","t":"API keys sent on the GraphQL websocket are written to the application log in Varsel","f":[["package",""]]}]
+}

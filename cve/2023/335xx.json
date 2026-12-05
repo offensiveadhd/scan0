@@ -1,0 +1,6 @@
+{
+"CVE-2023-33551":[{"s":"mageia","id":"MGASA-2024-0241","u":"https://advisories.mageia.org/MGASA-2024-0241.html","d":"2024-06-28","t":"Updated erofs-utils packages fix security vulnerabilities","f":[["erofs-utils","1.7.1-1.mga9"]]}],
+"CVE-2023-33552":[{"s":"mageia","id":"MGASA-2024-0241","u":"https://advisories.mageia.org/MGASA-2024-0241.html","d":"2024-06-28","t":"Updated erofs-utils packages fix security vulnerabilities","f":[["erofs-utils","1.7.1-1.mga9"]]}],
+"CVE-2023-33568":[{"s":"packagist","id":"PKSA-rnp2-6b48-619h","u":"https://github.com/advisories/GHSA-fpvg-m786-h5vr","d":"2023-06-13","t":"dolibarr/dolibarr: Dolibarr vulnerable to unauthenticated database access"}],
+"CVE-2023-33595":[{"s":"python-psf","id":"PSF-2023-3","u":"https://github.com/psf/advisory-database/blob/main/advisories/python/PSF-2023-3.json","d":"2023-08-28","f":[["package",""]]}]
+}

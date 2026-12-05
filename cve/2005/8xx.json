@@ -1,0 +1,6 @@
+{
+"CVE-2005-0814":[{"s":"freebsd","id":"72cdf2ab-5b87","u":"https://vuxml.freebsd.org/freebsd/72cdf2ab-5b87-11dc-812d-0011098b2f36.html","d":"2008-01-07","t":"lsh -- multiple vulnerabilities","f":[["lsh","2.0.1"]]}],
+"CVE-2005-0868":[{"s":"azure-linux","id":"AZL-37051","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-37051.json","d":"2026-12-04","t":"CVE-2005-0868 affecting package tn5250 0.17.6-4","f":[["tn5250",""]]},{"s":"azure-linux","id":"AZL-7383","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7383.json","d":"2026-03-10","t":"CVE-2005-0868 affecting package tn5250 0.17.4-26","f":[["tn5250",""]]}],
+"CVE-2005-0869":[{"s":"freebsd","id":"50457509-d05e","u":"https://vuxml.freebsd.org/freebsd/50457509-d05e-11d9-9aed-000e0c2e438a.html","d":"2005-12-25","t":"phpSysInfo -- cross site scripting vulnerability","f":[["phpSysInfo","2.5.1"]]}],
+"CVE-2005-0870":[{"s":"freebsd","id":"50457509-d05e","u":"https://vuxml.freebsd.org/freebsd/50457509-d05e-11d9-9aed-000e0c2e438a.html","d":"2005-12-25","t":"phpSysInfo -- cross site scripting vulnerability","f":[["phpSysInfo","2.5.1"]]}]
+}

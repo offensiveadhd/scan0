@@ -1,0 +1,10 @@
+{
+"CVE-2012-6068":[{"s":"cisa-ics","id":"ICSA-14-084-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-14-084-01","d":"2025-06-06","t":"Festo CECX-X-(C1/M1) Controller Vulnerabilities"}],
+"CVE-2012-6069":[{"s":"cisa-ics","id":"ICSA-14-084-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-14-084-01","d":"2025-06-06","t":"Festo CECX-X-(C1/M1) Controller Vulnerabilities"}],
+"CVE-2012-6075":[{"s":"xen","id":"XSA-41","u":"https://xenbits.xen.org/xsa/advisory-41.html","d":"2013-01-16","t":"qemu (e1000 device driver): Buffer overflow when processing large packets"}],
+"CVE-2012-6080":[{"s":"freebsd","id":"a264b1b0-5726","u":"https://vuxml.freebsd.org/freebsd/a264b1b0-5726-11e2-9483-14dae938ec40.html","d":"2013-01-06","t":"moinmoin -- Multiple vulnerabilities","f":[["moinmoin","1.9.6"]]}],
+"CVE-2012-6081":[{"s":"freebsd","id":"a264b1b0-5726","u":"https://vuxml.freebsd.org/freebsd/a264b1b0-5726-11e2-9483-14dae938ec40.html","d":"2013-01-06","t":"moinmoin -- Multiple vulnerabilities","f":[["moinmoin","1.9.6"]]}],
+"CVE-2012-6082":[{"s":"freebsd","id":"a264b1b0-5726","u":"https://vuxml.freebsd.org/freebsd/a264b1b0-5726-11e2-9483-14dae938ec40.html","d":"2013-01-06","t":"moinmoin -- Multiple vulnerabilities","f":[["moinmoin","1.9.6"]]}],
+"CVE-2012-6096":[{"s":"freebsd","id":"97c22a94-5b8b","u":"https://vuxml.freebsd.org/freebsd/97c22a94-5b8b-11e2-b131-000c299b62e1.html","d":"2013-01-10","t":"nagios -- buffer overflow in history.cgi","f":[["nagios","3.4.3_1"]]}],
+"CVE-2012-6099":[{"s":"packagist","id":"PKSA-tnt1-sgnc-qc5p","u":"https://github.com/advisories/GHSA-cr78-rphw-w73p","d":"2022-05-13","t":"moodle/moodle: Moodle Arbitrary File Read via Backup Functionality"}]
+}

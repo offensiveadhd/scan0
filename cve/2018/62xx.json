@@ -1,0 +1,6 @@
+{
+"CVE-2018-6218":[{"s":"jvn","id":"JVNDB-2018-000013","u":"https://jvndb.jvn.jp/en/contents/2018/JVNDB-2018-000013.html","d":"2018-04-11","v":"high","c":7.8,"t":"Insecure DLL Loading issue in multiple Trend Micro products"}],
+"CVE-2018-6249":[{"s":"debian","id":"nvidia-graphics-drivers","u":"https://security-tracker.debian.org/tracker/CVE-2018-6249","f":[["forky","390.48-1"]]}],
+"CVE-2018-6253":[{"s":"debian","id":"nvidia-graphics-drivers","u":"https://security-tracker.debian.org/tracker/CVE-2018-6253","f":[["forky","390.48-1"]]}],
+"CVE-2018-6260":[{"s":"debian","id":"nvidia-graphics-drivers","u":"https://security-tracker.debian.org/tracker/CVE-2018-6260","f":[["forky","410.104-1"]]}]
+}

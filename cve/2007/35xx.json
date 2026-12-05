@@ -1,0 +1,4 @@
+{
+"CVE-2007-3507":[{"s":"freebsd","id":"32d38cbb-2632","u":"https://vuxml.freebsd.org/freebsd/32d38cbb-2632-11dc-94da-0016179b2dd5.html","d":"2007-08-10","t":"flac123 -- stack overflow in comment parsing","f":[["flac123","0.0.10"]]}],
+"CVE-2007-3564":[{"s":"curl","id":"CURL-CVE-2007-3564","u":"https://curl.se/docs/CVE-2007-3564.html","d":"2026-10-24","v":"low","t":"GnuTLS insufficient cert verification","f":[["package","7.16.4"]]}]
+}
