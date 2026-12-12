@@ -1,0 +1,3 @@
+{
+"CVE-2025-1000876":[{"s":"tuxcare","id":"CLSA-2025-1762180511","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_os/debian10els/CLSA-2025-1762180511.json","d":"2026-11-29","t":"Fix CVE(s): CVE-2025-1000876","f":[["binutils","2.31.1-16+tuxcare.els8"],["binutils-aarch64-linux-gnu","2.31.1-16+tuxcare.els8"],["binutils-alpha-linux-gnu","2.31.1-16+tuxcare.els8"],["binutils-arm-linux-gnueabi","2.31.1-16+tuxcare.els8"],["binutils-arm-linux-gnueabihf","2.31.1-16+tuxcare.els8"],["binutils-common","2.31.1-16+tuxcare.els8"],["binutils-dev","2.31.1-16+tuxcare.els8"],["binutils-doc","2.31.1-16+tuxcare.els8"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2020-23700":[{"s":"packagist","id":"PKSA-qp76-stj4-b14w","u":"https://github.com/advisories/GHSA-592v-7frm-h44q","d":"2021-09-08","t":"lavalite/cms: Cross-site scripting in LavaLite-CMS"}],
+"CVE-2020-23761":[{"s":"packagist","id":"PKSA-t3s1-2jd6-mrr8","u":"https://github.com/advisories/GHSA-xhc3-5pgf-p576","d":"2022-05-24","t":"intelliants/subrion: subrion CMS Cross Site Scripting (XSS) vulnerability"}],
+"CVE-2020-23793":[{"s":"debian","id":"spice","u":"https://security-tracker.debian.org/tracker/CVE-2020-23793","f":[["bookworm","0.13.90-0.1"],["forky","0.13.90-0.1"],["trixie","0.13.90-0.1"]]},{"s":"suse","id":"CVE-2020-23793","u":"https://www.suse.com/security/cve/CVE-2020-23793.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}]
+}

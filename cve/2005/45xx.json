@@ -1,0 +1,6 @@
+{
+"CVE-2005-4501":[{"s":"debian","id":"mediawiki","u":"https://security-tracker.debian.org/tracker/CVE-2005-4501","f":[["bookworm","1.4.13-1"],["forky","1.4.13-1"],["trixie","1.4.13-1"]]}],
+"CVE-2005-4584":[{"s":"debian","id":"bzflag","u":"https://security-tracker.debian.org/tracker/CVE-2005-4584","v":"low","f":[["bookworm","2.0.6.20060412-1"],["forky","2.0.6.20060412-1"],["trixie","2.0.6.20060412-1"]]}],
+"CVE-2005-4591":[{"s":"debian","id":"bogofilter","u":"https://security-tracker.debian.org/tracker/CVE-2005-4591","f":[["bookworm","0.96.3"],["forky","0.96.3"],["trixie","0.96.3"]]},{"s":"freebsd","id":"92140bc9-7bde","u":"https://vuxml.freebsd.org/freebsd/92140bc9-7bde-11da-8ec4-0002b3b60e4c.html","d":"2006-01-07","t":"bogofilter -- heap corruption through malformed input","f":[["bogofilter","0.96.3"]]}],
+"CVE-2005-4592":[{"s":"debian","id":"bogofilter","u":"https://security-tracker.debian.org/tracker/CVE-2005-4592","f":[["bookworm","0.96.3"],["forky","0.96.3"],["trixie","0.96.3"]]},{"s":"freebsd","id":"b747b2a9-7be0","u":"https://vuxml.freebsd.org/freebsd/b747b2a9-7be0-11da-8ec4-0002b3b60e4c.html","d":"2006-01-07","t":"bogofilter -- heap corruption through excessively long words","f":[["bogofilter","0.96.3"]]}]
+}

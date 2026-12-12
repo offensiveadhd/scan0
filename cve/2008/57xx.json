@@ -1,0 +1,8 @@
+{
+"CVE-2008-5700":[{"s":"suse","id":"CVE-2008-5700","u":"https://www.suse.com/security/cve/CVE-2008-5700.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2008-5705":[{"s":"freebsd","id":"58997463-e012","u":"https://vuxml.freebsd.org/freebsd/58997463-e012-11dd-a765-0030843d3802.html","d":"2009-01-11","t":"verlihub -- insecure temporary file usage and arbitrary command execution","f":[["verlihub","0.9.8.d.r2_2,1"]]}],
+"CVE-2008-5706":[{"s":"freebsd","id":"58997463-e012","u":"https://vuxml.freebsd.org/freebsd/58997463-e012-11dd-a765-0030843d3802.html","d":"2009-01-11","t":"verlihub -- insecure temporary file usage and arbitrary command execution","f":[["verlihub","0.9.8.d.r2_2,1"]]}],
+"CVE-2008-5714":[{"s":"debian","id":"qemu","u":"https://security-tracker.debian.org/tracker/CVE-2008-5714","v":"low","f":[["bookworm","0.9.1-10"],["forky","0.9.1-10"],["trixie","0.9.1-10"]]}],
+"CVE-2008-5718":[{"s":"debian","id":"netatalk","u":"https://security-tracker.debian.org/tracker/CVE-2008-5718","v":"medium","f":[["forky","2.0.4~beta2-1"],["trixie","2.0.4~beta2-1"]]},{"s":"freebsd","id":"72cba7b0-13cd","u":"https://vuxml.freebsd.org/freebsd/72cba7b0-13cd-11de-a964-0030843d3802.html","d":"2009-03-18","t":"netatalk -- arbitrary command execution in papd daemon","f":[["netatalk","2.0.3_5,1"]]}],
+"CVE-2008-5743":[{"s":"freebsd","id":"a02c9595-e018","u":"https://vuxml.freebsd.org/freebsd/a02c9595-e018-11dd-a765-0030843d3802.html","d":"2009-01-11","t":"pdfjam -- insecure temporary files","f":[["pdfjam","1.20_4"]]}]
+}

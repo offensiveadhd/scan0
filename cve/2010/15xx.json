@@ -1,0 +1,10 @@
+{
+"CVE-2010-1501":[{"s":"freebsd","id":"19419b3b-92bd","u":"https://vuxml.freebsd.org/freebsd/19419b3b-92bd-11df-b140-0015f2db7bde.html","d":"2010-07-18","t":"webkit-gtk2 -- Multiple vulnerabilities","f":[["webkit-gtk2","1.2.3"]]}],
+"CVE-2010-1512":[{"s":"debian","id":"aria2","u":"https://security-tracker.debian.org/tracker/CVE-2010-1512","f":[["bookworm","1.9.3-1"],["forky","1.9.3-1"],["trixie","1.9.3-1"]]}],
+"CVE-2010-1513":[{"s":"debian","id":"ziproxy","u":"https://security-tracker.debian.org/tracker/CVE-2010-1513","f":[["bookworm","3.1.0-1"],["forky","3.1.0-1"],["trixie","3.1.0-1"]]},{"s":"freebsd","id":"b43004b8-6a53","u":"https://vuxml.freebsd.org/freebsd/b43004b8-6a53-11df-bc7b-0245fb008c0b.html","d":"2010-05-28","t":"ziproxy -- atypical huge picture files vulnerability","f":[["ziproxy","3.0.1"]]}],
+"CVE-2010-1526":[{"s":"debian","id":"libgdiplus","u":"https://security-tracker.debian.org/tracker/CVE-2010-1526","v":"low","f":[["bookworm","2.6.7-2"],["forky","2.6.7-2"],["trixie","2.6.7-2"]]}],
+"CVE-2010-1585":[{"s":"freebsd","id":"45f102cd-4456","u":"https://vuxml.freebsd.org/freebsd/45f102cd-4456-11e0-9580-4061862b8c22.html","d":"2011-03-01","t":"mozilla -- multiple vulnerabilities","f":[["firefox","3.6.14,1"],["libxul","1.9.2.14"],["linux-firefox","3.6.14,1"],["linux-firefox-devel","3.5.17"]]}],
+"CVE-2010-1593":[{"s":"packagist","id":"PKSA-2jwn-hg5z-dtn6","u":"https://github.com/advisories/GHSA-wg4m-vvp6-2hc5","d":"2022-05-14","t":"silverstripe/cms: SilverStripe vulnerable to Cross-site Scripting"},{"s":"packagist","id":"PKSA-wbdb-v7tw-pbtq","u":"https://github.com/advisories/GHSA-wg4m-vvp6-2hc5","d":"2022-05-14","t":"silverstripe/framework: SilverStripe vulnerable to Cross-site Scripting"}],
+"CVE-2010-1594":[{"s":"debian","id":"ocsinventory-server","u":"https://security-tracker.debian.org/tracker/CVE-2010-1594","f":[["bookworm","1.02.1-1"]]}],
+"CVE-2010-1595":[{"s":"debian","id":"ocsinventory-server","u":"https://security-tracker.debian.org/tracker/CVE-2010-1595","f":[["bookworm","1.02.1-1"]]}]
+}

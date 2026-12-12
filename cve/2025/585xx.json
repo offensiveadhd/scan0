@@ -1,0 +1,16 @@
+{
+"CVE-2025-58576":[{"s":"jvn","id":"JVNDB-2025-000113","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-000113.html","d":"2025-12-11","v":"medium","c":6.1,"t":"Multiple vulnerabilities in GroupSession"}],
+"CVE-2025-58578":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58579":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58580":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58581":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58582":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58583":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58584":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58585":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58586":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58587":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58589":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58590":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}],
+"CVE-2025-58591":[{"s":"sick","id":"SCA-2025-0010","d":"2026-05-13","t":"Multiple vulnerabilities in SICK Enterprise Analytics and SICK Logistic Analytics Products"}]
+}

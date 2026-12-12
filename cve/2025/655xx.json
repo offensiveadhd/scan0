@@ -1,0 +1,7 @@
+{
+"CVE-2025-65500":[{"s":"debian","id":"libcoap3","u":"https://security-tracker.debian.org/tracker/CVE-2025-65500","f":[["bookworm",""],["forky","4.3.5-2"],["trixie","4.3.4-1.1+deb13u2"]]}],
+"CVE-2025-65501":[{"s":"debian","id":"libcoap3","u":"https://security-tracker.debian.org/tracker/CVE-2025-65501","f":[["bookworm",""],["forky","4.3.5-2"],["trixie","4.3.4-1.1+deb13u2"]]}],
+"CVE-2025-65502":[{"s":"debian","id":"swupdate","u":"https://security-tracker.debian.org/tracker/CVE-2025-65502","f":[["bookworm",""],["forky","2025.12+dfsg-1"],["trixie",""]]}],
+"CVE-2025-65586":[{"s":"cert-cc","id":"VU#481830","u":"https://kb.cert.org/vuls/id/481830","d":"2026-01-27","t":"Libheif uncompressed codec lacks bounds check leading to application crash"},{"s":"msrc","id":"CVE-2025-65586","u":"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-65586","d":"2026-12-12"}],
+"CVE-2025-65587":[{"s":"cert-cc","id":"VU#907705","u":"https://kb.cert.org/vuls/id/907705","d":"2026-03-12","t":"Graphql-upload-minimal has a prototype pollution vulnerability."}]
+}

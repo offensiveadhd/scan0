@@ -1,0 +1,15 @@
+{
+"CVE-2006-3627":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-3627","v":"high","f":[["bookworm","0.99.2-1"],["forky","0.99.2-1"],["trixie","0.99.2-1"]]}],
+"CVE-2006-3628":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-3628","v":"high","f":[["bookworm","0.99.2-1"],["forky","0.99.2-1"],["trixie","0.99.2-1"]]}],
+"CVE-2006-3629":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-3629","v":"high","f":[["bookworm","0.99.2-1"],["forky","0.99.2-1"],["trixie","0.99.2-1"]]}],
+"CVE-2006-3630":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-3630","v":"high","f":[["bookworm","0.99.2-1"],["forky","0.99.2-1"],["trixie","0.99.2-1"]]}],
+"CVE-2006-3631":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-3631","v":"high","f":[["bookworm","0.99.2-1"],["forky","0.99.2-1"],["trixie","0.99.2-1"]]}],
+"CVE-2006-3632":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-3632","v":"high","f":[["bookworm","0.99.2-1"],["forky","0.99.2-1"],["trixie","0.99.2-1"]]}],
+"CVE-2006-3636":[{"s":"freebsd","id":"fffa9257-3c17","u":"https://vuxml.freebsd.org/freebsd/fffa9257-3c17-11db-86ab-00123ffe8333.html","d":"2006-10-04","t":"mailman -- Multiple Vulnerabilities","f":[["mailman","2.1.9.r1"]]}],
+"CVE-2006-3668":[{"s":"debian","id":"libdumb","u":"https://security-tracker.debian.org/tracker/CVE-2006-3668","v":"medium","f":[["bookworm","1:0.9.3-5"],["forky","1:0.9.3-5"],["trixie","1:0.9.3-5"]]}],
+"CVE-2006-3677":[{"s":"freebsd","id":"e2a92664-1d60","u":"https://vuxml.freebsd.org/freebsd/e2a92664-1d60-11db-88cf-000c6ec775d9.html","d":"2006-11-02","t":"mozilla -- multiple vulnerabilities","f":[["firefox","1.5.0.5,1"],["linux-firefox","1.5.0.5"],["linux-firefox-devel","3.0.a2006.07.26"],["seamonkey","1.0.3"]]}],
+"CVE-2006-3681":[{"s":"debian","id":"awstats","u":"https://security-tracker.debian.org/tracker/CVE-2006-3681","f":[["bookworm","6.5-2"],["forky","6.5-2"],["trixie","6.5-2"]]}],
+"CVE-2006-3682":[{"s":"debian","id":"awstats","u":"https://security-tracker.debian.org/tracker/CVE-2006-3682","v":"low","f":[["bookworm","6.5-2"],["forky","6.5-2"],["trixie","6.5-2"]]}],
+"CVE-2006-3694":[{"s":"freebsd","id":"76562594-1f19","u":"https://vuxml.freebsd.org/freebsd/76562594-1f19-11db-b7d4-0008743bf21a.html","d":"2006-07-30","t":"ruby -- multiple vulnerabilities","f":[["ruby","1.8.*"]]}],
+"CVE-2006-3695":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2006-3695","v":"medium","f":[["forky","0.9.6-1"],["trixie","0.9.6-1"]]}]
+}

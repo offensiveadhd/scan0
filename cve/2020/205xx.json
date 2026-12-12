@@ -1,0 +1,4 @@
+{
+"CVE-2020-20523":[{"s":"packagist","id":"PKSA-syk8-gvyq-j2jd","u":"https://github.com/advisories/GHSA-rvjp-j5j4-c9j5","d":"2023-08-11","t":"gilacms/gila: Gila CMS Cross-site Scripting Vulnerability"}],
+"CVE-2020-20589":[{"s":"packagist","id":"PKSA-jxg1-1d9b-gw27","u":"https://github.com/advisories/GHSA-pwh3-3pcm-6vjh","d":"2022-12-15","t":"feehi/feehicms: FeehiCMS vulnerable to Cross Site Scripting"}]
+}

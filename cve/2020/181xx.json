@@ -1,0 +1,4 @@
+{
+"CVE-2020-18151":[{"s":"packagist","id":"PKSA-mk69-nwc6-yt4m","u":"https://github.com/advisories/GHSA-842m-vp3r-qwwr","d":"2022-05-24","t":"thinkcmf/thinkcmf: ThinkCMF Cross Site Request Forgerly (CSRF) vulnerability"}],
+"CVE-2020-18155":[{"s":"packagist","id":"PKSA-5g65-c9d8-257c","u":"https://github.com/advisories/GHSA-7q44-gfvq-6g93","d":"2021-09-08","t":"intelliants/subrion: SQL Injection in Subrion CMS"}]
+}

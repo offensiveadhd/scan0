@@ -1,0 +1,6 @@
+{
+"CVE-2023-37611":[{"s":"packagist","id":"PKSA-2dd8-45js-5fhk","u":"https://github.com/advisories/GHSA-6qjf-7g3j-qx25","d":"2023-09-19","t":"neos/media-browser: Neos CMS Cross Site Scripting vulnerability"}],
+"CVE-2023-37649":[{"s":"packagist","id":"PKSA-61gq-gryd-k7qp","u":"https://github.com/advisories/GHSA-9r25-4j77-9wc7","d":"2023-07-20","t":"cockpit-hq/cockpit: Cockpit CMS vulnerable to incorrect access control"}],
+"CVE-2023-37650":[{"s":"packagist","id":"PKSA-6cf3-m793-4f7h","u":"https://github.com/advisories/GHSA-45g2-r339-pjwf","d":"2023-07-20","t":"cockpit-hq/cockpit: Cockpit CMS Cross-Site Request Forgery vulnerability"}],
+"CVE-2023-37692":[{"s":"packagist","id":"PKSA-mn5j-jgxn-wwt6","u":"https://github.com/advisories/GHSA-r47v-rxcg-p28j","d":"2023-07-26","t":"october/october: Stored Cross-Site Scripting October CMS"}]
+}

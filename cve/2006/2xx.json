@@ -1,0 +1,12 @@
+{
+"CVE-2006-0224":[{"s":"debian","id":"libast","u":"https://security-tracker.debian.org/tracker/CVE-2006-0224","f":[["bookworm","0.7-1"],["forky","0.7-1"],["trixie","0.7-1"]]}],
+"CVE-2006-0225":[{"s":"debian","id":"dropbear","u":"https://security-tracker.debian.org/tracker/CVE-2006-0225","f":[["bookworm","0.48-1"],["forky","0.48-1"],["trixie","0.48-1"]]},{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2006-0225","v":"low","f":[["bookworm","1:4.3p2-1"],["forky","1:4.3p2-1"],["trixie","1:4.3p2-1"]]}],
+"CVE-2006-0226":[{"s":"freebsd","id":"dade3316-9d31","u":"https://vuxml.freebsd.org/freebsd/dade3316-9d31-11da-8c1d-000e0c2e438a.html","d":"2016-08-09","t":"IEEE 802.11 -- buffer overflow","f":[["FreeBSD","6.0_3"]]}],
+"CVE-2006-0292":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-0292","f":[["bookworm","1.5.0.2-1"],["forky","1.5.0.2-1"],["trixie","1.5.0.2-1"]]}],
+"CVE-2006-0294":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-0294","f":[["bookworm","1.5.0.2-1"],["forky","1.5.0.2-1"],["trixie","1.5.0.2-1"]]}],
+"CVE-2006-0295":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-0295","f":[["bookworm","1.5.0.2-1"],["forky","1.5.0.2-1"],["trixie","1.5.0.2-1"]]}],
+"CVE-2006-0296":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-0296","f":[["bookworm","1.5.0.2-1"],["forky","1.5.0.2-1"],["trixie","1.5.0.2-1"]]}],
+"CVE-2006-0297":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-0297","f":[["bookworm","1.5.0.2-1"],["forky","1.5.0.2-1"],["trixie","1.5.0.2-1"]]}],
+"CVE-2006-0298":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-0298","f":[["bookworm","1.5.0.2-1"],["forky","1.5.0.2-1"],["trixie","1.5.0.2-1"]]}],
+"CVE-2006-0299":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-0299","f":[["bookworm","1.5.0.2-1"],["forky","1.5.0.2-1"],["trixie","1.5.0.2-1"]]}]
+}

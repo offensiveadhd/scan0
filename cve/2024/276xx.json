@@ -1,0 +1,4 @@
+{
+"CVE-2024-27628":[{"s":"debian","id":"dcmtk","u":"https://security-tracker.debian.org/tracker/CVE-2024-27628","f":[["bookworm","3.6.7-9~deb12u2"],["forky","3.6.8-6"],["trixie","3.6.8-6"]]},{"s":"mageia","id":"MGASA-2024-0380","u":"https://advisories.mageia.org/MGASA-2024-0380.html","d":"2024-11-27","t":"Updated dcmtk packages fix security vulnerability","f":[["dcmtk","3.6.7-4.2.mga9"]]}],
+"CVE-2024-27629":[{"s":"debian","id":"dcm2niix","u":"https://security-tracker.debian.org/tracker/CVE-2024-27629","f":[["bookworm","1.0.20220720-1+deb12u1"],["forky","1.0.20240202-1"],["trixie","1.0.20240202-1"]]}]
+}

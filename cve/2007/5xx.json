@@ -1,0 +1,7 @@
+{
+"CVE-2007-0510":[{"s":"debian","id":"awffull","u":"https://security-tracker.debian.org/tracker/CVE-2007-0510","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2007-0539":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2007-0539","v":"low","f":[["bookworm","2.1.0-1"],["forky","2.1.0-1"],["trixie","2.1.0-1"]]}],
+"CVE-2007-0540":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2007-0540","v":"low","f":[["bookworm","2.1.0-1"],["forky","2.1.0-1"],["trixie","2.1.0-1"]]}],
+"CVE-2007-0541":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2007-0541","v":"low","f":[["bookworm","2.1.0-1"],["forky","2.1.0-1"],["trixie","2.1.0-1"]]}],
+"CVE-2007-0578":[{"s":"debian","id":"mpg123","u":"https://security-tracker.debian.org/tracker/CVE-2007-0578","f":[["bookworm","0.61-5"],["forky","0.61-5"],["trixie","0.61-5"]]}]
+}

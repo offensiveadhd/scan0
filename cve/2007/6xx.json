@@ -1,0 +1,8 @@
+{
+"CVE-2007-0619":[{"s":"debian","id":"chmlib","u":"https://security-tracker.debian.org/tracker/CVE-2007-0619","v":"medium","f":[["bookworm","2:0.39-1"],["forky","2:0.39-1"],["trixie","2:0.39-1"]]}],
+"CVE-2007-0640":[{"s":"debian","id":"zabbix","u":"https://security-tracker.debian.org/tracker/CVE-2007-0640","f":[["bookworm","1:1.1.4-8"],["forky","1:1.1.4-8"],["trixie","1:1.1.4-8"]]}],
+"CVE-2007-0653":[{"s":"freebsd","id":"20e23b65-a52e","u":"https://vuxml.freebsd.org/freebsd/20e23b65-a52e-11e3-ae3a-00224d7c32a2.html","d":"2014-03-06","t":"xmms -- Integer Overflow And Underflow Vulnerabilities","f":[["xmms",""]]}],
+"CVE-2007-0654":[{"s":"freebsd","id":"20e23b65-a52e","u":"https://vuxml.freebsd.org/freebsd/20e23b65-a52e-11e3-ae3a-00224d7c32a2.html","d":"2014-03-06","t":"xmms -- Integer Overflow And Underflow Vulnerabilities","f":[["xmms",""]]}],
+"CVE-2007-0657":[{"s":"debian","id":"nexuiz","u":"https://security-tracker.debian.org/tracker/CVE-2007-0657","v":"medium","f":[["bookworm","2.2.3-1"],["forky","2.2.3-1"],["trixie","2.2.3-1"]]}],
+"CVE-2007-0667":[{"s":"debian","id":"sql-ledger","u":"https://security-tracker.debian.org/tracker/CVE-2007-0667","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

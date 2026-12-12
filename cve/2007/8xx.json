@@ -1,0 +1,11 @@
+{
+"CVE-2007-0800":[{"s":"freebsd","id":"12bd6ecf-c430","u":"https://vuxml.freebsd.org/freebsd/12bd6ecf-c430-11db-95c5-000c6ec775d9.html","d":"2007-04-19","t":"mozilla -- multiple vulnerabilities","f":[["firefox","1.5.0.10,1"],["linux-firefox","1.5.0.10"],["lightning","0.3.1"],["seamonkey","1.0.8"]]}],
+"CVE-2007-0801":[{"s":"debian","id":"firefox-esr","u":"https://security-tracker.debian.org/tracker/CVE-2007-0801","v":"low","f":[["bookworm","45.0esr-1"],["forky","45.0esr-1"],["trixie","45.0esr-1"]]}],
+"CVE-2007-0844":[{"s":"debian","id":"libpam-ssh","u":"https://security-tracker.debian.org/tracker/CVE-2007-0844","v":"low","f":[["forky","1.91.0-9.2"],["trixie","1.91.0-9.2"]]}],
+"CVE-2007-0855":[{"s":"debian","id":"rar","u":"https://security-tracker.debian.org/tracker/CVE-2007-0855","v":"high","f":[["bookworm","1:3.7b1-1"],["forky","1:3.7b1-1"],["trixie","1:3.7b1-1"]]},{"s":"debian","id":"unrar-nonfree","u":"https://security-tracker.debian.org/tracker/CVE-2007-0855","v":"high","f":[["bookworm","1:3.7.3-1"],["forky","1:3.7.3-1"],["trixie","1:3.7.3-1"]]},{"s":"freebsd","id":"94234e00-be8a","u":"https://vuxml.freebsd.org/freebsd/94234e00-be8a-11db-b2ec-000c6ec775d9.html","d":"2007-02-17","t":"rar -- password prompt buffer overflow vulnerability","f":[["rar","3.70.b1,1"],["unrar","3.70.b1,4"]]}],
+"CVE-2007-0857":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}],
+"CVE-2007-0894":[{"s":"debian","id":"mediawiki","u":"https://security-tracker.debian.org/tracker/CVE-2007-0894","f":[["bookworm","1:1.10"],["forky","1:1.10"],["trixie","1:1.10"]]}],
+"CVE-2007-0897":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-0897","f":[["bookworm","0.90-1"],["forky","0.90-1"],["trixie","0.90-1"]]}],
+"CVE-2007-0898":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-0898","f":[["bookworm","0.90-1"],["forky","0.90-1"],["trixie","0.90-1"]]}],
+"CVE-2007-0899":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-0899","f":[["bookworm","0.90-1"],["forky","0.90-1"],["trixie","0.90-1"]]}]
+}

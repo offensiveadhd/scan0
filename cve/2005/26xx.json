@@ -1,0 +1,14 @@
+{
+"CVE-2005-2612":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2005-2612","v":"high","f":[["bookworm","1.5.2-1"],["forky","1.5.2-1"],["trixie","1.5.2-1"]]}],
+"CVE-2005-2641":[{"s":"freebsd","id":"38c76fcf-1744","u":"https://vuxml.freebsd.org/freebsd/38c76fcf-1744-11da-978e-0001020eed82.html","d":"2005-08-27","t":"pam_ldap -- authentication bypass vulnerability","f":[["pam_ldap","1.8.0"]]}],
+"CVE-2005-2643":[{"s":"debian","id":"tor","u":"https://security-tracker.debian.org/tracker/CVE-2005-2643","v":"medium","f":[["bookworm","0.1.0.14-1"],["forky","0.1.0.14-1"],["trixie","0.1.0.14-1"]]},{"s":"freebsd","id":"5fde5c30-0f4e","u":"https://vuxml.freebsd.org/freebsd/5fde5c30-0f4e-11da-bc01-000e0c2e438a.html","d":"2005-09-21","t":"tor -- diffie-hellman handshake flaw","f":[["tor","0.1.0.14"]]}],
+"CVE-2005-2654":[{"s":"debian","id":"phpldapadmin","u":"https://security-tracker.debian.org/tracker/CVE-2005-2654","v":"medium","f":[["bookworm","0.9.6c-5"],["forky","0.9.6c-5"],["trixie","0.9.6c-5"]]}],
+"CVE-2005-2655":[{"s":"debian","id":"maildrop","u":"https://security-tracker.debian.org/tracker/CVE-2005-2655","v":"medium","f":[["bookworm","2.0.2-7"],["forky","2.0.2-7"],["trixie","2.0.2-7"]]}],
+"CVE-2005-2656":[{"s":"debian","id":"polygen","u":"https://security-tracker.debian.org/tracker/CVE-2005-2656","v":"low","f":[["bookworm","1.0.6-9"],["forky","1.0.6-9"],["trixie","1.0.6-9"]]}],
+"CVE-2005-2659":[{"s":"debian","id":"chmlib","u":"https://security-tracker.debian.org/tracker/CVE-2005-2659","v":"medium","f":[["bookworm","0.37-2"],["forky","0.37-2"],["trixie","0.37-2"]]}],
+"CVE-2005-2660":[{"s":"debian","id":"apachetop","u":"https://security-tracker.debian.org/tracker/CVE-2005-2660","f":[["bookworm","0.12.5-3"],["forky","0.12.5-3"],["trixie","0.12.5-3"]]}],
+"CVE-2005-2661":[{"s":"debian","id":"up-imapproxy","u":"https://security-tracker.debian.org/tracker/CVE-2005-2661","v":"high","f":[["bookworm","1.2.4-2"],["forky","1.2.4-2"],["trixie","1.2.4-2"]]}],
+"CVE-2005-2666":[{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2005-2666","f":[["bookworm","1:4.0p1-1"],["forky","1:4.0p1-1"],["trixie","1:4.0p1-1"]]}],
+"CVE-2005-2672":[{"s":"debian","id":"lm-sensors","u":"https://security-tracker.debian.org/tracker/CVE-2005-2672","v":"medium","f":[["bookworm","1:2.9.1-7"],["forky","1:2.9.1-7"],["trixie","1:2.9.1-7"]]}],
+"CVE-2005-2693":[{"s":"debian","id":"cvs","u":"https://security-tracker.debian.org/tracker/CVE-2005-2693","v":"low","f":[["bookworm","1:1.11.5-4"],["forky","1:1.11.5-4"],["trixie","1:1.11.5-4"]]}]
+}

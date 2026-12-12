@@ -1,0 +1,8 @@
+{
+"CVE-2018-25100":[{"s":"debian","id":"libmojolicious-perl","u":"https://security-tracker.debian.org/tracker/CVE-2018-25100","f":[["bookworm","7.71+dfsg-1"],["forky","7.71+dfsg-1"],["trixie","7.71+dfsg-1"]]}],
+"CVE-2018-25103":[{"s":"cert-cc","id":"VU#312260","u":"https://kb.cert.org/vuls/id/312260","d":"2024-07-10","t":"Use-after-free vulnerability in lighttpd version 1.4.50 and earlier"},{"s":"debian","id":"lighttpd","u":"https://security-tracker.debian.org/tracker/CVE-2018-25103","f":[["bookworm","1.4.52-1"],["forky","1.4.52-1"],["trixie","1.4.52-1"]]}],
+"CVE-2018-25107":[{"s":"debian","id":"libcrypt-random-source-perl","u":"https://security-tracker.debian.org/tracker/CVE-2018-25107","f":[["bookworm","0.14-1"],["forky","0.14-1"],["trixie","0.14-1"]]}],
+"CVE-2018-25110":[{"s":"debian","id":"node-marked","u":"https://security-tracker.debian.org/tracker/CVE-2018-25110","f":[["bookworm","0.5.1+dfsg-1"],["forky","0.5.1+dfsg-1"],["trixie","0.5.1+dfsg-1"]]},{"s":"tuxcare","id":"CLSA-2026-1773188128","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1773188128.json","d":"2026-10-21","t":"TuxCare security update for marked (8 CVEs)","f":[["marked","0.2.10-tuxcare.1"]]}],
+"CVE-2018-25154":[{"s":"debian","id":"barcode","u":"https://security-tracker.debian.org/tracker/CVE-2018-25154","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-25157":[{"s":"packagist","id":"PKSA-r347-9jgf-7h41","u":"https://github.com/advisories/GHSA-gcpq-mrgg-v5f3","d":"2026-02-11","t":"phraseanet/phraseanet: Phraseanet vulnerable to stored cross-site scripting through crafted file names"}]
+}

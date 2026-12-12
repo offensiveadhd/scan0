@@ -1,0 +1,5 @@
+{
+"CVE-2019-1003010":[{"s":"azure-linux","id":"AZL-112946","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-112946.json","d":"2026-11-16","t":"CVE-2019-1003010 affecting package git 2.45.4-3","f":[["git",""]]}],
+"CVE-2019-1003049":[{"s":"arch","id":"AVG-948","u":"https://security.archlinux.org/AVG-948","v":"medium","f":[["jenkins","2.172-1"]]},{"s":"oracle-cpu","id":"cpuapr2022","u":"https://www.oracle.com/security-alerts/cpuapr2022.html","d":"2022-04-19","t":"Oracle Critical Patch Update Advisory - April 2022"}],
+"CVE-2019-1003050":[{"s":"arch","id":"AVG-948","u":"https://security.archlinux.org/AVG-948","v":"medium","f":[["jenkins","2.172-1"]]},{"s":"oracle-cpu","id":"cpuapr2022","u":"https://www.oracle.com/security-alerts/cpuapr2022.html","d":"2022-04-19","t":"Oracle Critical Patch Update Advisory - April 2022"}]
+}

@@ -1,0 +1,10 @@
+{
+"CVE-2007-1405":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2007-1405","f":[["forky","0.10.4-1"],["trixie","0.10.4-1"]]}],
+"CVE-2007-1406":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2007-1406","f":[["forky","0.10.4-1"],["trixie","0.10.4-1"]]}],
+"CVE-2007-1436":[{"s":"debian","id":"sql-ledger","u":"https://security-tracker.debian.org/tracker/CVE-2007-1436","f":[["bookworm","2.8.14-1"],["forky","2.8.14-1"],["trixie","2.8.14-1"]]}],
+"CVE-2007-1437":[{"s":"debian","id":"sql-ledger","u":"https://security-tracker.debian.org/tracker/CVE-2007-1437","f":[["bookworm","2.8.14-1"],["forky","2.8.14-1"],["trixie","2.8.14-1"]]}],
+"CVE-2007-1444":[{"s":"debian","id":"netperf","u":"https://security-tracker.debian.org/tracker/CVE-2007-1444","v":"medium","f":[["bookworm","2.4.3-8"],["forky","2.4.3-8"],["trixie","2.4.3-8"]]}],
+"CVE-2007-1463":[{"s":"debian","id":"inkscape","u":"https://security-tracker.debian.org/tracker/CVE-2007-1463","v":"low","f":[["bookworm","0.45.1-1"],["forky","0.45.1-1"],["trixie","0.45.1-1"]]}],
+"CVE-2007-1464":[{"s":"debian","id":"inkscape","u":"https://security-tracker.debian.org/tracker/CVE-2007-1464","v":"medium","f":[["bookworm","0.45.1-1"],["forky","0.45.1-1"],["trixie","0.45.1-1"]]}],
+"CVE-2007-1466":[{"s":"debian","id":"libwpd","u":"https://security-tracker.debian.org/tracker/CVE-2007-1466","v":"medium","f":[["bookworm","0.8.9-1"],["forky","0.8.9-1"],["trixie","0.8.9-1"]]}]
+}

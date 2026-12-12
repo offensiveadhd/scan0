@@ -1,0 +1,13 @@
+{
+"CVE-2026-140900":[{"s":"euvd","id":"EUVD-2026-150973","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-150973","d":"2026-12-09","c":9.8},{"s":"bsi","id":"WID-SEC-2026-5139","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5139","d":"2026-12-09","v":"high","t":"HCL Commerce: Schwachstelle ermöglicht Denial of Service"}],
+"CVE-2026-140990":[{"s":"euvd","id":"EUVD-2026-141210","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141210","d":"2026-12-08","c":2.3}],
+"CVE-2026-140991":[{"s":"euvd","id":"EUVD-2026-141462","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141462","d":"2026-12-02","c":5.3}],
+"CVE-2026-140992":[{"s":"euvd","id":"EUVD-2026-145570","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145570","d":"2026-12-05","c":9.8}],
+"CVE-2026-140993":[{"s":"euvd","id":"EUVD-2026-147730","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147730","d":"2026-12-08","c":6.5}],
+"CVE-2026-140994":[{"s":"euvd","id":"EUVD-2026-145561","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145561","d":"2026-12-05","c":7.3}],
+"CVE-2026-140995":[{"s":"euvd","id":"EUVD-2026-145482","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145482","d":"2026-12-05","c":7.1}],
+"CVE-2026-140996":[{"s":"euvd","id":"EUVD-2026-151175","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-151175","d":"2026-12-09","c":8.8}],
+"CVE-2026-140997":[{"s":"euvd","id":"EUVD-2026-145469","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145469","d":"2026-12-05","c":7.1}],
+"CVE-2026-140998":[{"s":"euvd","id":"EUVD-2026-145435","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145435","d":"2026-12-05","c":7.1}],
+"CVE-2026-140999":[{"s":"euvd","id":"EUVD-2026-145577","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-145577","d":"2026-12-05","c":7.1}]
+}

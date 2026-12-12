@@ -1,0 +1,4 @@
+{
+"CVE-2006-5379":[{"s":"debian","id":"nvidia-graphics-drivers","u":"https://security-tracker.debian.org/tracker/CVE-2006-5379","f":[["bookworm","1.0.8776-1"],["forky","1.0.8776-1"],["trixie","1.0.8776-1"]]},{"s":"freebsd","id":"a6d9da4a-5d5e","u":"https://vuxml.freebsd.org/freebsd/a6d9da4a-5d5e-11db-8faf-000c6ec775d9.html","d":"2006-10-21","t":"NVIDIA UNIX driver -- arbitrary root code execution vulnerability","f":[["nvidia-driver","1.0.8776"]]}],
+"CVE-2006-5397":[{"s":"debian","id":"libx11","u":"https://security-tracker.debian.org/tracker/CVE-2006-5397","v":"low","f":[["bookworm","2:1.0.3-3"],["forky","2:1.0.3-3"],["trixie","2:1.0.3-3"]]}]
+}

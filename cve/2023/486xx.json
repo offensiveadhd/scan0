@@ -1,0 +1,12 @@
+{
+"CVE-2023-48631":[{"s":"bsi","id":"WID-SEC-2024-1226","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2024-1226","d":"2026-12-03","v":"high","t":"Red Hat OpenShift: Mehrere Schwachstellen"},{"s":"bsi","id":"WID-SEC-2026-1229","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-1229","d":"2026-08-03","v":"high","t":"Atlassian Bamboo, Bitbucket, Confluence, Jira: Mehrere Schwachstellen"}],
+"CVE-2023-48648":[{"s":"packagist","id":"PKSA-dg8d-2ptg-hb9j","u":"https://github.com/advisories/GHSA-m87h-jxr6-f82w","d":"2023-11-17","t":"concrete5/concrete5: Concrete CMS allows unauthorized access because directories can be created with insecure permissions"}],
+"CVE-2023-48649":[{"s":"packagist","id":"PKSA-62k8-1sbp-2zs5","u":"https://github.com/advisories/GHSA-36fr-3wg8-q5v8","d":"2023-11-17","t":"concrete5/concrete5: Concrete CMS Cross-site Scripting vulnerability"}],
+"CVE-2023-48650":[{"s":"packagist","id":"PKSA-ph3z-1rkb-jkr2","u":"https://github.com/advisories/GHSA-x577-gcc9-9xjj","d":"2024-02-29","t":"concrete5/concrete5: Concrete CMS Stored XSS in Layout Preset Name"}],
+"CVE-2023-48651":[{"s":"packagist","id":"PKSA-mzrf-7ycs-nx52","u":"https://github.com/advisories/GHSA-45m2-8q7f-93wv","d":"2024-02-29","t":"concrete5/concrete5: Concrete CMS Cross Site Request Forgery (CSRF) vulnerability"}],
+"CVE-2023-48652":[{"s":"packagist","id":"PKSA-cqc1-1kdn-st4p","u":"https://github.com/advisories/GHSA-qp42-5pj7-4ccm","d":"2023-12-25","t":"concrete5/concrete5: Concrete CMS Cross Site Request Forgery (CSRF)"}],
+"CVE-2023-48653":[{"s":"packagist","id":"PKSA-qdvs-5x9y-sbsd","u":"https://github.com/advisories/GHSA-3rxx-8f33-7p6p","d":"2024-02-29","t":"concrete5/concrete5: Concrete CMS Cross Site Request Forgery (CSRF) vulnerability"}],
+"CVE-2023-48691":[{"s":"cisa-ics","id":"ICSA-25-226-25","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-226-25","d":"2025-08-14","t":"Rockwell Automation Micro800"}],
+"CVE-2023-48692":[{"s":"cisa-ics","id":"ICSA-25-226-25","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-226-25","d":"2025-08-14","t":"Rockwell Automation Micro800"}],
+"CVE-2023-48693":[{"s":"cisa-ics","id":"ICSA-25-226-25","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-226-25","d":"2025-08-14","t":"Rockwell Automation Micro800"}]
+}

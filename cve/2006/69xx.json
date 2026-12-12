@@ -1,0 +1,11 @@
+{
+"CVE-2006-6909":[{"s":"debian","id":"edbrowse","u":"https://security-tracker.debian.org/tracker/CVE-2006-6909","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2006-6939":[{"s":"debian","id":"ed","u":"https://security-tracker.debian.org/tracker/CVE-2006-6939","f":[["bookworm","0.2-19"],["forky","0.2-19"],["trixie","0.2-19"]]}],
+"CVE-2006-6942":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-6942","v":"medium","f":[["bookworm","4:2.9.1.1-2"],["forky","4:2.9.1.1-2"],["trixie","4:2.9.1.1-2"]]}],
+"CVE-2006-6943":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-6943","f":[["bookworm","4:2.9.1.1-2"],["forky","4:2.9.1.1-2"],["trixie","4:2.9.1.1-2"]]}],
+"CVE-2006-6944":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-6944","v":"medium","f":[["bookworm","4:2.9.1.1-2"],["forky","4:2.9.1.1-2"],["trixie","4:2.9.1.1-2"]]}],
+"CVE-2006-6965":[{"s":"debian","id":"dokuwiki","u":"https://security-tracker.debian.org/tracker/CVE-2006-6965","v":"low","f":[["bookworm","0.0.20061106-1"],["forky","0.0.20061106-1"],["trixie","0.0.20061106-1"]]}],
+"CVE-2006-6969":[{"s":"suse","id":"CVE-2006-6969","u":"https://www.suse.com/security/cve/CVE-2006-6969.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2006-6979":[{"s":"debian","id":"amarok","u":"https://security-tracker.debian.org/tracker/CVE-2006-6979","v":"low","f":[["forky","1.4.4-1"],["trixie","1.4.4-1"]]}],
+"CVE-2006-6980":[{"s":"debian","id":"amarok","u":"https://security-tracker.debian.org/tracker/CVE-2006-6980","f":[["forky","1.4.4-4"],["trixie","1.4.4-4"]]}]
+}

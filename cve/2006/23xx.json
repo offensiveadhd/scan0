@@ -1,0 +1,6 @@
+{
+"CVE-2006-2313":[{"s":"freebsd","id":"17f53c1d-2ae9","u":"https://vuxml.freebsd.org/freebsd/17f53c1d-2ae9-11db-a6e2-000e0c2e438a.html","d":"2006-08-13","t":"postgresql -- encoding based SQL injection","f":[["postgresql","7.3.15"]]}],
+"CVE-2006-2314":[{"s":"debian","id":"pygresql","u":"https://security-tracker.debian.org/tracker/CVE-2006-2314","v":"medium","f":[["bookworm","3.8-1.1"],["forky","3.8-1.1"],["trixie","3.8-1.1"]]},{"s":"freebsd","id":"17f53c1d-2ae9","u":"https://vuxml.freebsd.org/freebsd/17f53c1d-2ae9-11db-a6e2-000e0c2e438a.html","d":"2006-08-13","t":"postgresql -- encoding based SQL injection","f":[["postgresql","7.3.15"]]}],
+"CVE-2006-2362":[{"s":"debian","id":"binutils","u":"https://security-tracker.debian.org/tracker/CVE-2006-2362","v":"low","f":[["bookworm","2.17-1"],["forky","2.17-1"],["trixie","2.17-1"]]}],
+"CVE-2006-2366":[{"s":"debian","id":"libopenobex","u":"https://security-tracker.debian.org/tracker/CVE-2006-2366","f":[["bookworm","1.2-3"],["forky","1.2-3"],["trixie","1.2-3"]]}]
+}

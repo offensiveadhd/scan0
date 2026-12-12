@@ -1,0 +1,8 @@
+{
+"CVE-2005-1306":[{"s":"freebsd","id":"02bc9b7c-e019","u":"https://vuxml.freebsd.org/freebsd/02bc9b7c-e019-11d9-a8bd-000cf18bbe54.html","d":"2005-08-28","t":"acroread -- XML External Entity vulnerability","f":[["acroread7","7.0.1"]]}],
+"CVE-2005-1308":[{"s":"debian","id":"courier","u":"https://security-tracker.debian.org/tracker/CVE-2005-1308","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2005-1344":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2005-1344","f":[["bookworm","2.0.54-3"],["forky","2.0.54-3"],["trixie","2.0.54-3"]]}],
+"CVE-2005-1345":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2005-1345","f":[["bookworm","2.5.9-7"],["forky","2.5.9-7"],["trixie","2.5.9-7"]]}],
+"CVE-2005-1349":[{"s":"debian","id":"libconvert-uulib-perl","u":"https://security-tracker.debian.org/tracker/CVE-2005-1349","f":[["bookworm","1.0.5.1"],["forky","1.0.5.1"],["trixie","1.0.5.1"]]}],
+"CVE-2005-1391":[{"s":"debian","id":"pound","u":"https://security-tracker.debian.org/tracker/CVE-2005-1391","v":"medium","f":[["forky","1.8.2-1.1"],["trixie","1.8.2-1.1"]]}]
+}

@@ -1,0 +1,7 @@
+{
+"CVE-2017-1000":[{"s":"bsi","id":"WID-SEC-2026-4000","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4000","d":"2026-10-16","v":"high","t":"Google Android: Mehrere Schwachstellen"}],
+"CVE-2017-1081":[{"s":"freebsd","id":"51d1282d-420e","u":"https://vuxml.freebsd.org/freebsd/51d1282d-420e-11e7-82c5-14dae9d210b8.html","d":"2017-05-26","t":"FreeBSD -- ipfilter(4) fragment handling panic","f":[["FreeBSD-kernel","11.0_10"]]}],
+"CVE-2017-1086":[{"s":"freebsd","id":"34a3f9b5-dab3","u":"https://vuxml.freebsd.org/freebsd/34a3f9b5-dab3-11e7-b5af-a4badb2f4699.html","d":"2017-12-06","t":"FreeBSD -- Kernel data leak via ptrace(PT_LWPINFO)","f":[["FreeBSD-kernel","11.1_4"]]}],
+"CVE-2017-1087":[{"s":"freebsd","id":"5b1463dd-dab3","u":"https://vuxml.freebsd.org/freebsd/5b1463dd-dab3-11e7-b5af-a4badb2f4699.html","d":"2017-12-06","t":"FreeBSD -- POSIX shm allows jails to access global namespace","f":[["FreeBSD-kernel","10.4_3"]]}],
+"CVE-2017-1088":[{"s":"freebsd","id":"759059ac-dab3","u":"https://vuxml.freebsd.org/freebsd/759059ac-dab3-11e7-b5af-a4badb2f4699.html","d":"2017-12-06","t":"FreeBSD -- Information leak in kldstat(2)","f":[["FreeBSD-kernel","11.1_4"]]}]
+}

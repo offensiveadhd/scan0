@@ -1,0 +1,8 @@
+{
+"CVE-2012-1207":[{"s":"packagist","id":"PKSA-pjyz-r5kr-crf2","u":"https://github.com/advisories/GHSA-4x28-j85r-668q","d":"2022-05-17","t":"forkcms/forkcms: ForkCMS Directory Traversal vulnerability"}],
+"CVE-2012-1209":[{"s":"packagist","id":"PKSA-g3mc-6pbn-ysq8","u":"https://github.com/advisories/GHSA-v3fg-x8jw-m974","d":"2022-05-14","t":"forkcms/forkcms: Fork CMS XSS via Highlight Parameter"}],
+"CVE-2012-1253":[{"s":"debian","id":"roundcube","u":"https://security-tracker.debian.org/tracker/CVE-2012-1253","v":"low","f":[["bookworm","0.7-1"],["forky","0.7-1"],["trixie","0.7-1"]]}],
+"CVE-2012-1257":[{"s":"debian","id":"pidgin","u":"https://security-tracker.debian.org/tracker/CVE-2012-1257","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2012-1293":[{"s":"debian","id":"fex","u":"https://security-tracker.debian.org/tracker/CVE-2012-1293","v":"low","f":[["bookworm","20120215-1"],["trixie","20120215-1"]]}],
+"CVE-2012-1296":[{"s":"packagist","id":"PKSA-6yyg-s4nz-79xf","u":"https://github.com/advisories/GHSA-qjjq-rcq8-jw6j","d":"2022-05-17","t":"elefant/cms: Elefant CMS Multiple XSS Vulnerabilities"}]
+}

@@ -1,0 +1,19 @@
+{
+"CVE-2026-138600":[{"s":"euvd","id":"EUVD-2026-137953","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-137953","d":"2026-11-30","c":8.1}],
+"CVE-2026-138608":[{"s":"euvd","id":"EUVD-2026-152254","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152254","d":"2026-12-10","c":8.6}],
+"CVE-2026-138609":[{"s":"euvd","id":"EUVD-2026-152255","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152255","d":"2026-12-10","c":8.7}],
+"CVE-2026-138612":[{"s":"euvd","id":"EUVD-2026-152256","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152256","d":"2026-12-10","c":7.1}],
+"CVE-2026-138613":[{"s":"euvd","id":"EUVD-2026-152258","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152258","d":"2026-12-10","c":8.7}],
+"CVE-2026-138620":[{"s":"euvd","id":"EUVD-2026-151435","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-151435","d":"2026-12-12","c":8.2},{"s":"bsi","id":"WID-SEC-2026-5167","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5167","d":"2026-12-10","v":"high","t":"Grub: Mehrere Schwachstellen ermöglichen Codeausführung"},{"s":"msrc","id":"CVE-2026-138620","u":"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-138620","d":"2026-12-12","v":"important","c":8.2,"t":"Grub2: grub2: theme-controlled viewport integer wrap allows out-of-bounds framebuffer writes via gfxmenu"},{"s":"debian","id":"grub2","u":"https://security-tracker.debian.org/tracker/CVE-2026-138620","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-138623":[{"s":"debian","id":"grub2","u":"https://security-tracker.debian.org/tracker/CVE-2026-138623","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-138643":[{"s":"debian","id":"grub2","u":"https://security-tracker.debian.org/tracker/CVE-2026-138643","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-138650":[{"s":"euvd","id":"EUVD-2026-138009","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-138009","d":"2026-12-01","c":8.7}],
+"CVE-2026-138651":[{"s":"euvd","id":"EUVD-2026-138010","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-138010","d":"2026-12-01","c":8.7}],
+"CVE-2026-138661":[{"s":"euvd","id":"EUVD-2026-147100","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147100","d":"2026-12-10","c":5.1}],
+"CVE-2026-138662":[{"s":"euvd","id":"EUVD-2026-147101","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147101","d":"2026-12-10","c":6.9}],
+"CVE-2026-138668":[{"s":"euvd","id":"EUVD-2026-139560","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139560","d":"2026-12-01","c":5.1}],
+"CVE-2026-138669":[{"s":"euvd","id":"EUVD-2026-139565","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139565","d":"2026-12-03","c":5.3}],
+"CVE-2026-138670":[{"s":"euvd","id":"EUVD-2026-139615","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-139615","d":"2026-12-01","c":9.3}],
+"CVE-2026-138678":[{"s":"euvd","id":"EUVD-2026-138114","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-138114","d":"2026-12-04","c":5.3}],
+"CVE-2026-138697":[{"s":"euvd","id":"EUVD-2026-141658","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-141658","d":"2026-12-02","c":9.3},{"s":"incibe","id":"multiples-vulnerabilidades-en-endpoint-security-de-watchguar","u":"https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-endpoint-security-de-watchguard","d":"2026-12-03","t":"Múltiples vulnerabilidades en Endpoint Security de WatchGuard"}]
+}

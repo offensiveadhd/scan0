@@ -1,0 +1,15 @@
+{
+"CVE-2008-0100":[{"s":"debian","id":"whitedune","u":"https://security-tracker.debian.org/tracker/CVE-2008-0100","v":"medium","f":[["bookworm","0.28.13-1"]]}],
+"CVE-2008-0101":[{"s":"debian","id":"whitedune","u":"https://security-tracker.debian.org/tracker/CVE-2008-0101","v":"medium","f":[["bookworm","0.28.13-1"]]}],
+"CVE-2008-0122":[{"s":"debian","id":"glibc","u":"https://security-tracker.debian.org/tracker/CVE-2008-0122","f":[["bookworm","2.2-1"],["forky","2.2-1"],["trixie","2.2-1"]]}],
+"CVE-2008-0162":[{"s":"debian","id":"splitvt","u":"https://security-tracker.debian.org/tracker/CVE-2008-0162","f":[["bookworm","1.6.6-4"],["forky","1.6.6-4"],["trixie","1.6.6-4"]]}],
+"CVE-2008-0165":[{"s":"debian","id":"ikiwiki","u":"https://security-tracker.debian.org/tracker/CVE-2008-0165","f":[["bookworm","2.42"],["forky","2.42"],["trixie","2.42"]]},{"s":"freebsd","id":"8d2c0ce1-08b6","u":"https://vuxml.freebsd.org/freebsd/8d2c0ce1-08b6-11dd-94b4-0016d325a0ed.html","d":"2010-05-12","t":"ikiwiki -- cross site request forging","f":[["ikiwiki","2.42"]]}],
+"CVE-2008-0166":[{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2008-0166","v":"high","f":[["bookworm","4.7p1-9"],["forky","4.7p1-9"],["trixie","4.7p1-9"]]},{"s":"debian","id":"openssl","u":"https://security-tracker.debian.org/tracker/CVE-2008-0166","v":"high","f":[["bookworm","0.9.8g-9"],["forky","0.9.8g-9"],["trixie","0.9.8g-9"]]}],
+"CVE-2008-0169":[{"s":"debian","id":"ikiwiki","u":"https://security-tracker.debian.org/tracker/CVE-2008-0169","v":"medium","f":[["bookworm","2.48"],["forky","2.48"],["trixie","2.48"]]},{"s":"freebsd","id":"09066828-2ef1","u":"https://vuxml.freebsd.org/freebsd/09066828-2ef1-11dd-a0d8-0016d325a0ed.html","d":"2010-05-12","t":"ikiwiki -- empty password security hole","f":[["ikiwiki","2.47_1"]]}],
+"CVE-2008-0191":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-0191","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2008-0192":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-0192","f":[["bookworm","2.0.10-1"],["forky","2.0.10-1"],["trixie","2.0.10-1"]]}],
+"CVE-2008-0193":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-0193","f":[["bookworm","2.1.0-1"],["forky","2.1.0-1"],["trixie","2.1.0-1"]]}],
+"CVE-2008-0194":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-0194","f":[["bookworm","2.1.0-1"],["forky","2.1.0-1"],["trixie","2.1.0-1"]]}],
+"CVE-2008-0195":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-0195","f":[["bookworm","2.1.0-1"],["forky","2.1.0-1"],["trixie","2.1.0-1"]]}],
+"CVE-2008-0196":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-0196","f":[["bookworm","2.3.3-1"],["forky","2.3.3-1"],["trixie","2.3.3-1"]]}]
+}

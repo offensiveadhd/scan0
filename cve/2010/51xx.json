@@ -1,0 +1,12 @@
+{
+"CVE-2010-5100":[{"s":"packagist","id":"PKSA-h5r9-g3hp-54f3","u":"https://github.com/advisories/GHSA-9hh2-8cw6-hfv7","d":"2022-05-17","t":"typo3/cms-install: TYPO3 Cross-Site Scripting vulnerability in the Install Tool"}],
+"CVE-2010-5101":[{"s":"packagist","id":"PKSA-w4tj-m9km-cqk6","u":"https://github.com/advisories/GHSA-rmqc-wfjm-3f66","d":"2022-05-17","t":"typo3/cms: TYPO3 Directory Traversal vulnerability"}],
+"CVE-2010-5103":[{"s":"packagist","id":"PKSA-2rgx-hkxq-7r4j","u":"https://github.com/advisories/GHSA-r2w2-2r2x-fpcx","d":"2022-05-17","t":"typo3/cms: TYPO3 SQL Injection vulnerability"}],
+"CVE-2010-5104":[{"s":"packagist","id":"PKSA-1gz3-81f5-ttyn","u":"https://github.com/advisories/GHSA-xgc2-q928-27wv","d":"2022-05-17","t":"typo3/cms-core: TYPO3 Sensitive Information Disclosure via escapeStrForLike method"}],
+"CVE-2010-5105":[{"s":"debian","id":"blender","u":"https://security-tracker.debian.org/tracker/CVE-2010-5105","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2010-5106":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2010-5106","f":[["bookworm","3.0.3-1"],["forky","3.0.3-1"],["trixie","3.0.3-1"]]}],
+"CVE-2010-5107":[{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2010-5107","v":"low","f":[["bookworm","1:6.0p1-4"],["forky","1:6.0p1-4"],["trixie","1:6.0p1-4"]]}],
+"CVE-2010-5108":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2010-5108","f":[["forky","0.11.7-1"],["trixie","0.11.7-1"]]}],
+"CVE-2010-5109":[{"s":"debian","id":"claws-mail","u":"https://security-tracker.debian.org/tracker/CVE-2010-5109","f":[["bookworm","3.11.1-2"],["forky","3.11.1-2"],["trixie","3.11.1-2"]]},{"s":"debian","id":"libytnef","u":"https://security-tracker.debian.org/tracker/CVE-2010-5109","v":"low","f":[["bookworm","1.5-5"],["forky","1.5-5"],["trixie","1.5-5"]]},{"s":"mageia","id":"MGASA-2014-0531","u":"https://advisories.mageia.org/MGASA-2014-0531.html","d":"2014-12-19","t":"Updated claws-mail packages fix security vulnerability","f":[["claws-mail","3.11.1-1.1.mga4"]]}],
+"CVE-2010-5110":[{"s":"debian","id":"poppler","u":"https://security-tracker.debian.org/tracker/CVE-2010-5110","f":[["bookworm","0.16.3-1"],["forky","0.16.3-1"],["trixie","0.16.3-1"]]}]
+}

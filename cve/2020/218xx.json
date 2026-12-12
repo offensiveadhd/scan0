@@ -1,0 +1,6 @@
+{
+"CVE-2020-21808":[{"s":"packagist","id":"PKSA-xs5f-vwmg-j124","u":"https://github.com/advisories/GHSA-84gf-rw24-pfqg","d":"2022-05-24","t":"nukeviet/nukeviet: NukeViet SQL Injection vulnerability via topicsid parameter"}],
+"CVE-2020-21809":[{"s":"packagist","id":"PKSA-2rnz-cg96-x3qg","u":"https://github.com/advisories/GHSA-m8jx-mxf9-2rpw","d":"2022-05-24","t":"nukeviet/nukeviet: NukeViet SQL Injection vulnerability"}],
+"CVE-2020-21890":[{"s":"debian","id":"ghostscript","u":"https://security-tracker.debian.org/tracker/CVE-2020-21890","f":[["bookworm","9.51~dfsg-1"],["forky","9.51~dfsg-1"],["trixie","9.51~dfsg-1"]]}],
+"CVE-2020-21896":[{"s":"debian","id":"mupdf","u":"https://security-tracker.debian.org/tracker/CVE-2020-21896","f":[["bookworm","1.19.0+ds1-1"],["forky","1.19.0+ds1-1"],["trixie","1.19.0+ds1-1"]]}]
+}

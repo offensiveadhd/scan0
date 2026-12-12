@@ -1,0 +1,6 @@
+{
+"CVE-2025-36123":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36123","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36123 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-36138":[{"s":"ncsc-nl","id":"NCSC-2025-0347","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0347","d":"2025-11-03","t":"Kwetsbaarheden verholpen in IBM QRadar SIEM"}],
+"CVE-2025-36170":[{"s":"ncsc-nl","id":"NCSC-2025-0347","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0347","d":"2025-11-03","t":"Kwetsbaarheden verholpen in IBM QRadar SIEM"}],
+"CVE-2025-36184":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36184","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36184 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}]
+}

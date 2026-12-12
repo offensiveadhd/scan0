@@ -1,0 +1,4 @@
+{
+"CVE-2020-22885":[{"s":"debian","id":"mujs","u":"https://security-tracker.debian.org/tracker/CVE-2020-22885","f":[["bookworm","1.0.9-1"],["forky","1.0.9-1"],["trixie","1.0.9-1"]]}],
+"CVE-2020-22886":[{"s":"debian","id":"mujs","u":"https://security-tracker.debian.org/tracker/CVE-2020-22886","f":[["bookworm","1.0.9-1"],["forky","1.0.9-1"],["trixie","1.0.9-1"]]}]
+}

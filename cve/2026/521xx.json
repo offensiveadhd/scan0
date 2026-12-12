@@ -1,0 +1,5 @@
+{
+"CVE-2026-52130":[{"s":"debian","id":"llama.cpp","u":"https://security-tracker.debian.org/tracker/CVE-2026-52130","f":[["forky",""]]}],
+"CVE-2026-52131":[{"s":"debian","id":"llama.cpp","u":"https://security-tracker.debian.org/tracker/CVE-2026-52131","f":[["forky",""]]}],
+"CVE-2026-52132":[{"s":"debian","id":"llama.cpp","u":"https://security-tracker.debian.org/tracker/CVE-2026-52132","f":[["forky",""]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2008-6472":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2008-6472","v":"low","f":[["bookworm","1.0.5-1"],["forky","1.0.5-1"],["trixie","1.0.5-1"]]}],
+"CVE-2008-6495":[{"s":"jvn","id":"JVNDB-2021-000909","u":"https://jvndb.jvn.jp/en/contents/2021/JVNDB-2021-000909.html","d":"2021-04-22","v":"medium","c":6.1,"t":"yappa-ng vulnerable to cross-site scripting"}]
+}

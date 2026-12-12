@@ -1,0 +1,4 @@
+{
+"CVE-2025-51005":[{"s":"debian","id":"tcpreplay","u":"https://security-tracker.debian.org/tracker/CVE-2025-51005","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-51006":[{"s":"debian","id":"tcpreplay","u":"https://security-tracker.debian.org/tracker/CVE-2025-51006","f":[["bookworm",""],["forky","4.5.2-1"],["trixie",""]]}]
+}

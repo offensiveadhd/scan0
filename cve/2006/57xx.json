@@ -1,0 +1,12 @@
+{
+"CVE-2006-5705":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2006-5705","f":[["bookworm","2.0.5-0.1"],["forky","2.0.5-0.1"],["trixie","2.0.5-0.1"]]}],
+"CVE-2006-5718":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-5718","v":"low","f":[["bookworm","4:2.9.0.3-1"],["forky","4:2.9.0.3-1"],["trixie","4:2.9.0.3-1"]]}],
+"CVE-2006-5734":[{"s":"packagist","id":"PKSA-fj53-yfyr-yhvw","u":"https://github.com/advisories/GHSA-8jc3-5p29-qgjx","d":"2024-02-02","t":"phpmailer/phpmailer: PHPMailer Local file inclusion"},{"s":"packagist","id":"PKSA-p2yp-xk2h-r1tg","u":"https://github.com/PHPMailer/PHPMailer/security/advisories/GHSA-8jc3-5p29-qgjx","d":"2020-03-05","t":"phpmailer: 2006-11-06 Local file inclusion"}],
+"CVE-2006-5740":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-5740","v":"medium","f":[["bookworm","0.99.4-1"],["forky","0.99.4-1"],["trixie","0.99.4-1"]]}],
+"CVE-2006-5747":[{"s":"debian","id":"firefox-esr","u":"https://security-tracker.debian.org/tracker/CVE-2006-5747","v":"high","f":[["bookworm","45.0esr-1"],["forky","45.0esr-1"],["trixie","45.0esr-1"]]}],
+"CVE-2006-5748":[{"s":"debian","id":"firefox-esr","u":"https://security-tracker.debian.org/tracker/CVE-2006-5748","v":"high","f":[["bookworm","45.0esr-1"],["forky","45.0esr-1"],["trixie","45.0esr-1"]]}],
+"CVE-2006-5752":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2006-5752","v":"low","f":[["bookworm","2.2.4-2"],["forky","2.2.4-2"],["trixie","2.2.4-2"]]},{"s":"freebsd","id":"c115271d-602b","u":"https://vuxml.freebsd.org/freebsd/c115271d-602b-11dc-898c-001921ab2fa4.html","d":"2007-09-11","t":"apache -- multiple vulnerabilities","f":[["apache","2.2.6"]]}],
+"CVE-2006-5755":[{"s":"suse","id":"CVE-2006-5755","u":"https://www.suse.com/security/cve/CVE-2006-5755.html","d":"2026-11-26","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-5778":[{"s":"debian","id":"linux-ftpd","u":"https://security-tracker.debian.org/tracker/CVE-2006-5778","v":"low","f":[["bookworm","0.17-23"]]}],
+"CVE-2006-5794":[{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2006-5794","f":[["bookworm","1:4.3p2-6"],["forky","1:4.3p2-6"],["trixie","1:4.3p2-6"]]}]
+}

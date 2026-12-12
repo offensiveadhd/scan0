@@ -1,0 +1,7 @@
+{
+"CVE-2009-2703":[{"s":"debian","id":"pidgin","u":"https://security-tracker.debian.org/tracker/CVE-2009-2703","v":"low","f":[["bookworm","2.6.2"],["forky","2.6.2"],["trixie","2.6.2"]]}],
+"CVE-2009-2726":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2009-2726","f":[["forky","1:1.6.2.0~dfsg~rc1-1"]]}],
+"CVE-2009-2730":[{"s":"freebsd","id":"856a6f84-8b30","u":"https://vuxml.freebsd.org/freebsd/856a6f84-8b30-11de-8062-00e0815b8da8.html","d":"2009-08-17","t":"GnuTLS -- improper SSL certificate verification","f":[["gnutls","2.8.3"],["gnutls-devel","2.9.0"]]}],
+"CVE-2009-2762":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2009-2762","f":[["bookworm","2.8.3-2"],["forky","2.8.3-2"],["trixie","2.8.3-2"]]},{"s":"freebsd","id":"2430e9c3-8741","u":"https://vuxml.freebsd.org/freebsd/2430e9c3-8741-11de-938e-003048590f9e.html","d":"2010-05-02","t":"wordpress -- remote admin password reset vulnerability","f":[["wordpress","2.8.4,1"],["de-wordpress","2.8.4"],["wordpress-mu","2.8.4a"]]}],
+"CVE-2009-2767":[{"s":"suse","id":"CVE-2009-2767","u":"https://www.suse.com/security/cve/CVE-2009-2767.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}]
+}

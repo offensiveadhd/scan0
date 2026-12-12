@@ -1,0 +1,5 @@
+{
+"CVE-2011-0340":[{"s":"cisa-ics","id":"ICSA-12-137-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-137-02","d":"2025-06-06","t":"Advantech Studio ISSymbol ActiveX Buffer Overflow"},{"s":"cisa-ics","id":"ICSA-12-249-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-249-03","d":"2025-06-18","t":"InduSoft ISSymbol ActiveX Control Buffer Overflow"}],
+"CVE-2011-0342":[{"s":"cisa-ics","id":"ICSA-11-273-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-273-02","d":"2025-06-05","t":"InduSoft ISSymbol ActiveX Control Buffer Overflow"}],
+"CVE-2011-0343":[{"s":"debian","id":"syslog-ng","u":"https://security-tracker.debian.org/tracker/CVE-2011-0343","f":[["bookworm","3.1.3-2"],["forky","3.1.3-2"],["trixie","3.1.3-2"]]}]
+}

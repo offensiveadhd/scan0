@@ -1,0 +1,12 @@
+{
+"CVE-2006-1206":[{"s":"debian","id":"dropbear","u":"https://security-tracker.debian.org/tracker/CVE-2006-1206","f":[["bookworm","0.48-1"],["forky","0.48-1"],["trixie","0.48-1"]]},{"s":"suse","id":"CVE-2006-1206","u":"https://www.suse.com/security/cve/CVE-2006-1206.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2006-1236":[{"s":"debian","id":"crossfire","u":"https://security-tracker.debian.org/tracker/CVE-2006-1236","v":"medium","f":[["bookworm","1.9.0-2"],["forky","1.9.0-2"],["trixie","1.9.0-2"]]}],
+"CVE-2006-1251":[{"s":"debian","id":"sa-exim","u":"https://security-tracker.debian.org/tracker/CVE-2006-1251","f":[["bookworm","4.2.1-1"],["trixie","4.2.1-1"]]}],
+"CVE-2006-1258":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-1258","f":[["bookworm","4:2.8.0.2-2"],["forky","4:2.8.0.2-2"],["trixie","4:2.8.0.2-2"]]},{"s":"freebsd","id":"7b55f5c2-c58b","u":"https://vuxml.freebsd.org/freebsd/7b55f5c2-c58b-11da-9110-00123ffe8333.html","d":"2006-04-06","t":"phpmyadmin -- 'set_theme' Cross-Site Scripting","f":[["phpMyAdmin","2.8.0.2"]]}],
+"CVE-2006-1263":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2006-1263","f":[["bookworm","2.0.2-1"],["forky","2.0.2-1"],["trixie","2.0.2-1"]]}],
+"CVE-2006-1279":[{"s":"debian","id":"libcgi-session-perl","u":"https://security-tracker.debian.org/tracker/CVE-2006-1279","v":"low","f":[["bookworm","4.11-1"],["forky","4.11-1"],["trixie","4.11-1"]]}],
+"CVE-2006-1280":[{"s":"debian","id":"libcgi-session-perl","u":"https://security-tracker.debian.org/tracker/CVE-2006-1280","v":"low","f":[["bookworm","4.07-1"],["forky","4.07-1"],["trixie","4.07-1"]]}],
+"CVE-2006-1283":[{"s":"freebsd","id":"e93bc5b0-bb2e","u":"https://vuxml.freebsd.org/freebsd/e93bc5b0-bb2e-11da-b2fb-000e0c2e438a.html","d":"2006-06-09","t":"OPIE -- arbitrary password change","f":[["FreeBSD","6.0_6"]]}],
+"CVE-2006-1295":[{"s":"debian","id":"spip","u":"https://security-tracker.debian.org/tracker/CVE-2006-1295","f":[["forky","2.0.6-1"],["trixie","2.0.6-1"]]}],
+"CVE-2006-1296":[{"s":"debian","id":"beagle","u":"https://security-tracker.debian.org/tracker/CVE-2006-1296","v":"low","f":[["bookworm","0.2.3-1"],["forky","0.2.3-1"],["trixie","0.2.3-1"]]}]
+}

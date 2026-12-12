@@ -1,0 +1,18 @@
+{
+"CVE-2019-16645":[{"s":"cisa-ics","id":"ICSA-23-129-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-129-02","d":"2023-05-10","t":"Hitachi Energy MSM"}],
+"CVE-2019-16669":[{"s":"packagist","id":"PKSA-gq6g-x89v-2xr9","u":"https://github.com/advisories/GHSA-jh2j-7248-9p3c","d":"2022-05-24","t":"pagekit/pagekit: Pagekit User enumeration"}],
+"CVE-2019-16670":[{"s":"cisa-ics","id":"ICSA-19-339-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-339-02","d":"2019-12-05","t":"Weidmueller Industrial Ethernet Switches"}],
+"CVE-2019-16671":[{"s":"cisa-ics","id":"ICSA-19-339-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-339-02","d":"2019-12-05","t":"Weidmueller Industrial Ethernet Switches"}],
+"CVE-2019-16672":[{"s":"cisa-ics","id":"ICSA-19-339-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-339-02","d":"2019-12-05","t":"Weidmueller Industrial Ethernet Switches"}],
+"CVE-2019-16673":[{"s":"cisa-ics","id":"ICSA-19-339-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-339-02","d":"2019-12-05","t":"Weidmueller Industrial Ethernet Switches"}],
+"CVE-2019-16674":[{"s":"cisa-ics","id":"ICSA-19-339-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-339-02","d":"2019-12-05","t":"Weidmueller Industrial Ethernet Switches"}],
+"CVE-2019-16675":[{"s":"cisa-ics","id":"ICSA-19-302-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-19-302-01","d":"2019-10-29","t":"PHOENIX CONTACT Automation Worx Software Suite"}],
+"CVE-2019-16680":[{"s":"debian","id":"file-roller","u":"https://security-tracker.debian.org/tracker/CVE-2019-16680","f":[["bookworm","3.30.0-1"],["forky","3.30.0-1"],["trixie","3.30.0-1"]]},{"s":"rocky","id":"RLSA-2020:4820","u":"https://errata.rockylinux.org/RLSA-2020:4820","d":"2026-12-04","t":"Moderate: file-roller security update","f":[["file-roller","0:3.28.1-3.el8"],["file-roller-debuginfo","0:3.28.1-3.el8"],["file-roller-debugsource","0:3.28.1-3.el8"]]}],
+"CVE-2019-16682":[{"s":"packagist","id":"PKSA-72wh-php7-vx6s","u":"https://github.com/advisories/GHSA-hcpv-xh8q-f3vq","d":"2022-05-24","t":"sfroemken/url_redirect: url_redirect for Typo3 SQLi Vulnerability"}],
+"CVE-2019-16685":[{"s":"packagist","id":"PKSA-gfmr-z3gk-w196","u":"https://github.com/advisories/GHSA-fvxr-767j-f28v","d":"2022-05-24","t":"dolibarr/dolibarr: Dolibarr stored Cross-site Scripting vulnerability"}],
+"CVE-2019-16686":[{"s":"packagist","id":"PKSA-k92d-ckvs-x7xn","u":"https://github.com/advisories/GHSA-m44p-cfwj-wwr6","d":"2022-05-24","t":"dolibarr/dolibarr: Dolibarr Cross-site Scripting in a User Note section"}],
+"CVE-2019-16687":[{"s":"packagist","id":"PKSA-fv7c-j1vk-mbn1","u":"https://github.com/advisories/GHSA-m9q9-4m25-23gc","d":"2022-05-24","t":"dolibarr/dolibarr: Dolibarr Cross-site Scripting in a User Profile in a Signature section"}],
+"CVE-2019-16688":[{"s":"packagist","id":"PKSA-2nch-w11s-z9bj","u":"https://github.com/advisories/GHSA-9h46-g4c9-7976","d":"2022-05-24","t":"dolibarr/dolibarr: Dolibarr stored Cross-site Scripting in an Email Template section"}],
+"CVE-2019-16698":[{"s":"packagist","id":"PKSA-m5xq-8hx5-n4v7","u":"https://github.com/advisories/GHSA-j2w4-45qm-r674","d":"2022-05-24","t":"directmailteam/direct-mail: direct_mail for Typo3 sensitive data exposure"}],
+"CVE-2019-16699":[{"s":"packagist","id":"PKSA-2bqy-qfrg-yqd5","u":"https://github.com/advisories/GHSA-598p-rv6p-g7qc","d":"2022-05-24","t":"sjbr/sr-freecap: sr_freecap for Typo3 RCE Vulnerability"}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2006-0625":[{"s":"debian","id":"spip","u":"https://security-tracker.debian.org/tracker/CVE-2006-0625","v":"medium","f":[["forky","2.0.6-1"],["trixie","2.0.6-1"]]}],
+"CVE-2006-0626":[{"s":"debian","id":"spip","u":"https://security-tracker.debian.org/tracker/CVE-2006-0626","v":"medium","f":[["forky","2.0.6-1"],["trixie","2.0.6-1"]]}],
+"CVE-2006-0635":[{"s":"debian","id":"tcc","u":"https://security-tracker.debian.org/tracker/CVE-2006-0635","v":"low","f":[["bookworm","0.9.24~cvs20070502-1"],["trixie","0.9.24~cvs20070502-1"]]}],
+"CVE-2006-0677":[{"s":"debian","id":"heimdal","u":"https://security-tracker.debian.org/tracker/CVE-2006-0677","f":[["bookworm","0.7.2-1"],["forky","0.7.2-1"],["trixie","0.7.2-1"]]},{"s":"freebsd","id":"b62c80c2-b81a","u":"https://vuxml.freebsd.org/freebsd/b62c80c2-b81a-11da-bec5-00123ffe8333.html","d":"2006-03-20","t":"heimdal -- Multiple vulnerabilities","f":[["heimdal","0.6.6"]]}]
+}

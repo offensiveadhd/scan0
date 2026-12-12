@@ -1,0 +1,13 @@
+{
+"CVE-2007-6520":[{"s":"freebsd","id":"31b045e7-ae75","u":"https://vuxml.freebsd.org/freebsd/31b045e7-ae75-11dc-a5f9-001a4d49522b.html","d":"2007-12-29","t":"opera -- multiple vulnerabilities","f":[["opera","9.25"]]}],
+"CVE-2007-6521":[{"s":"freebsd","id":"31b045e7-ae75","u":"https://vuxml.freebsd.org/freebsd/31b045e7-ae75-11dc-a5f9-001a4d49522b.html","d":"2007-12-29","t":"opera -- multiple vulnerabilities","f":[["opera","9.25"]]}],
+"CVE-2007-6522":[{"s":"freebsd","id":"31b045e7-ae75","u":"https://vuxml.freebsd.org/freebsd/31b045e7-ae75-11dc-a5f9-001a4d49522b.html","d":"2007-12-29","t":"opera -- multiple vulnerabilities","f":[["opera","9.25"]]}],
+"CVE-2007-6524":[{"s":"freebsd","id":"31b045e7-ae75","u":"https://vuxml.freebsd.org/freebsd/31b045e7-ae75-11dc-a5f9-001a4d49522b.html","d":"2007-12-29","t":"opera -- multiple vulnerabilities","f":[["opera","9.25"]]}],
+"CVE-2007-6531":[{"s":"debian","id":"xfce4-panel","u":"https://security-tracker.debian.org/tracker/CVE-2007-6531","v":"low","f":[["bookworm","4.4.2"],["forky","4.4.2"],["trixie","4.4.2"]]},{"s":"freebsd","id":"024edd06-c933","u":"https://vuxml.freebsd.org/freebsd/024edd06-c933-11dc-810c-0016179b2dd5.html","d":"2008-02-13","t":"xfce -- multiple vulnerabilities","f":[["xfce4-panel","4.4.2"]]}],
+"CVE-2007-6532":[{"s":"freebsd","id":"024edd06-c933","u":"https://vuxml.freebsd.org/freebsd/024edd06-c933-11dc-810c-0016179b2dd5.html","d":"2008-02-13","t":"xfce -- multiple vulnerabilities","f":[["xfce4-panel","4.4.2"]]}],
+"CVE-2007-6562":[{"s":"debian","id":"tcpreen","u":"https://security-tracker.debian.org/tracker/CVE-2007-6562","v":"medium","f":[["bookworm","1.4.3-0.3"],["forky","1.4.3-0.3"],["trixie","1.4.3-0.3"]]}],
+"CVE-2007-6595":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-6595","v":"low","f":[["bookworm","0.92.1~dfsg-1"],["forky","0.92.1~dfsg-1"],["trixie","0.92.1~dfsg-1"]]}],
+"CVE-2007-6596":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-6596","f":[["bookworm","0.92.1~dfsg-1"],["forky","0.92.1~dfsg-1"],["trixie","0.92.1~dfsg-1"]]}],
+"CVE-2007-6598":[{"s":"debian","id":"dovecot","u":"https://security-tracker.debian.org/tracker/CVE-2007-6598","v":"low","f":[["bookworm","1:1.0.10-1"],["forky","1:1.0.10-1"],["trixie","1:1.0.10-1"]]}],
+"CVE-2007-6599":[{"s":"debian","id":"openafs","u":"https://security-tracker.debian.org/tracker/CVE-2007-6599","v":"medium","f":[["bookworm","1.4.6.dfsg1-1"],["trixie","1.4.6.dfsg1-1"]]}]
+}

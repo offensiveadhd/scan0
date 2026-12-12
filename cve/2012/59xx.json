@@ -1,0 +1,13 @@
+{
+"CVE-2012-5958":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5959":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5960":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5961":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5962":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5963":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5964":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5965":[{"s":"freebsd","id":"2ea6ce3d-6afd","u":"https://vuxml.freebsd.org/freebsd/2ea6ce3d-6afd-11e2-9d4e-bcaec524bf84.html","d":"2013-01-30","t":"upnp -- multiple vulnerabilities","f":[["upnp","1.6.18"]]}],
+"CVE-2012-5972":[{"s":"cisa-ics","id":"ICSA-13-011-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-011-02","d":"2025-06-06","t":"SpecView Directory Traversal"}],
+"CVE-2012-5976":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2012-5976","f":[["forky","1:1.8.13.1~dfsg-2"]]},{"s":"freebsd","id":"f7c87a8a-55d5","u":"https://vuxml.freebsd.org/freebsd/f7c87a8a-55d5-11e2-a255-c8600054b392.html","d":"2013-01-03","t":"asterisk -- multiple vulnerabilities","f":[["asterisk11","11.1.2"],["asterisk10","10.11.1"],["asterisk18","1.8.19.1"]]}],
+"CVE-2012-5977":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2012-5977","f":[["forky","1:1.8.13.1~dfsg-2"]]},{"s":"freebsd","id":"f7c87a8a-55d5","u":"https://vuxml.freebsd.org/freebsd/f7c87a8a-55d5-11e2-a255-c8600054b392.html","d":"2013-01-03","t":"asterisk -- multiple vulnerabilities","f":[["asterisk11","11.1.2"],["asterisk10","10.11.1"],["asterisk18","1.8.19.1"]]}]
+}

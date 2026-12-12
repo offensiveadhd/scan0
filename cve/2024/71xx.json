@@ -1,0 +1,6 @@
+{
+"CVE-2024-7102":[{"s":"bitnami","id":"BIT-gitlab-2024-7102","u":"https://github.com/bitnami/vulndb/blob/main/data/gitlab/BIT-gitlab-2024-7102.json","d":"2026-09-10","v":"critical","t":"Execution with Unnecessary Privileges in GitLab","f":[["gitlab","17.5.0"]]}],
+"CVE-2024-7110":[{"s":"freebsd","id":"49ef501c-62b6","u":"https://vuxml.freebsd.org/freebsd/49ef501c-62b6-11ef-bba5-2cf05da270f3.html","d":"2024-08-25","t":"Gitlab -- vulnerabilities","f":[["gitlab-ce","17.3.1"]]},{"s":"bitnami","id":"BIT-gitlab-2024-7110","u":"https://github.com/bitnami/vulndb/blob/main/data/gitlab/BIT-gitlab-2024-7110.json","d":"2026-09-08","v":"medium","t":"Improper Neutralization of Special Elements used in a Command ('Command Injection') in GitLab","f":[["gitlab","17.3.1"]]}],
+"CVE-2024-7113":[{"s":"cisa-ics","id":"ICSA-24-226-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-226-01","d":"2024-08-13","t":"AVEVA SuiteLink Server"}],
+"CVE-2024-7125":[{"s":"jvn","id":"JVNDB-2024-006646","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-006646.html","d":"2024-08-27","v":"high","c":7.8,"t":"Authentication Bypass Vulnerability in Hitachi Ops Center Common Services"}]
+}

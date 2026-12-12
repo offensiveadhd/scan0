@@ -1,0 +1,7 @@
+{
+"CVE-2026-128418":[{"s":"debian","id":"grub2","u":"https://security-tracker.debian.org/tracker/CVE-2026-128418","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-128419":[{"s":"debian","id":"grub2","u":"https://security-tracker.debian.org/tracker/CVE-2026-128419","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-128420":[{"s":"euvd","id":"EUVD-2026-133837","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-133837","d":"2026-12-01","c":2}],
+"CVE-2026-128422":[{"s":"debian","id":"grub2","u":"https://security-tracker.debian.org/tracker/CVE-2026-128422","f":[["bookworm",""],["forky",""],["trixie",""]]},{"s":"docker-dhi","id":"DHI-vhk7-x7pb-5xnp-ug2q","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-vhk7-x7pb-5xnp-ug2q.json","d":"2026-12-12","t":"- grub2 <unfixed> (bug https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1157160)","f":[["grub2",""]]}],
+"CVE-2026-128424":[{"s":"euvd","id":"EUVD-2026-124855","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-124855","d":"2026-11-13","c":5.3}]
+}

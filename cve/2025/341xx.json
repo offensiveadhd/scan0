@@ -1,0 +1,9 @@
+{
+"CVE-2025-34134":[{"s":"ncsc-nl","id":"NCSC-2025-0349","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0349","d":"2025-11-03","t":"Kwetsbaarheden verholpen in Nagios XI"}],
+"CVE-2025-34135":[{"s":"ncsc-nl","id":"NCSC-2025-0349","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0349","d":"2025-11-03","t":"Kwetsbaarheden verholpen in Nagios XI"}],
+"CVE-2025-34183":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34184":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34185":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34186":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}],
+"CVE-2025-34187":[{"s":"cisa-ics","id":"ICSA-26-036-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-036-04","d":"2026-02-05","t":"Ilevia EVE X1 Server"}]
+}

@@ -1,0 +1,12 @@
+{
+"CVE-2007-5000":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2007-5000","v":"low","f":[["bookworm","2.2.8-1"],["forky","2.2.8-1"],["trixie","2.2.8-1"]]}],
+"CVE-2007-5007":[{"s":"debian","id":"balsa","u":"https://security-tracker.debian.org/tracker/CVE-2007-5007","v":"low","f":[["bookworm","2.3.20-1"],["forky","2.3.20-1"],["trixie","2.3.20-1"]]}],
+"CVE-2007-5028":[{"s":"debian","id":"dibbler","u":"https://security-tracker.debian.org/tracker/CVE-2007-5028","v":"medium","f":[["bookworm","0.6.1-1"],["trixie","0.6.1-1"]]}],
+"CVE-2007-5029":[{"s":"debian","id":"dibbler","u":"https://security-tracker.debian.org/tracker/CVE-2007-5029","v":"low","f":[["bookworm","0.6.1-1"],["trixie","0.6.1-1"]]}],
+"CVE-2007-5030":[{"s":"debian","id":"dibbler","u":"https://security-tracker.debian.org/tracker/CVE-2007-5030","v":"low","f":[["bookworm","0.6.1-1"],["trixie","0.6.1-1"]]}],
+"CVE-2007-5031":[{"s":"debian","id":"dibbler","u":"https://security-tracker.debian.org/tracker/CVE-2007-5031","v":"low","f":[["bookworm","0.6.1-1"],["trixie","0.6.1-1"]]}],
+"CVE-2007-5034":[{"s":"debian","id":"elinks","u":"https://security-tracker.debian.org/tracker/CVE-2007-5034","v":"low","f":[["bookworm","0.11.1-1.5"],["forky","0.11.1-1.5"],["trixie","0.11.1-1.5"]]}],
+"CVE-2007-5037":[{"s":"debian","id":"inotify-tools","u":"https://security-tracker.debian.org/tracker/CVE-2007-5037","v":"medium","f":[["bookworm","3.11-1"],["forky","3.11-1"],["trixie","3.11-1"]]}],
+"CVE-2007-5038":[{"s":"freebsd","id":"f8d3689e-6770","u":"https://vuxml.freebsd.org/freebsd/f8d3689e-6770-11dc-8be8-02e0185f8d72.html","d":"2010-05-12","t":"bugzilla -- \"createmailregexp\" security bypass vulnerability","f":[["bugzilla","3.0.2"]]}],
+"CVE-2007-5081":[{"s":"freebsd","id":"f762ccbb-baed","u":"https://vuxml.freebsd.org/freebsd/f762ccbb-baed-11dc-a302-000102cc8983.html","d":"2008-01-04","t":"linux-realplayer -- multiple vulnerabilities","f":[["linux-realplayer","10.0.9.809.20070726"]]}]
+}

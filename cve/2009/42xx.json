@@ -1,0 +1,11 @@
+{
+"CVE-2009-4212":[{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2009-4212","f":[["bookworm","1.8+dfsg~alpha1-1"],["forky","1.8+dfsg~alpha1-1"],["trixie","1.8+dfsg~alpha1-1"]]}],
+"CVE-2009-4214":[{"s":"debian","id":"rails","u":"https://security-tracker.debian.org/tracker/CVE-2009-4214","v":"low","f":[["bookworm","2.2.3-2"],["forky","2.2.3-2"],["trixie","2.2.3-2"]]}],
+"CVE-2009-4227":[{"s":"debian","id":"xfig","u":"https://security-tracker.debian.org/tracker/CVE-2009-4227","v":"low","f":[["bookworm","1:3.2.5.b-1"],["forky","1:3.2.5.b-1"],["trixie","1:3.2.5.b-1"]]}],
+"CVE-2009-4228":[{"s":"debian","id":"xfig","u":"https://security-tracker.debian.org/tracker/CVE-2009-4228","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2009-4235":[{"s":"debian","id":"acpid","u":"https://security-tracker.debian.org/tracker/CVE-2009-4235","v":"low","f":[["bookworm","1.0.6"],["forky","1.0.6"],["trixie","1.0.6"]]}],
+"CVE-2009-4261":[{"s":"debian","id":"ganeti","u":"https://security-tracker.debian.org/tracker/CVE-2009-4261","v":"low","f":[["bookworm","2.0.5-1"],["trixie","2.0.5-1"]]}],
+"CVE-2009-4270":[{"s":"debian","id":"ghostscript","u":"https://security-tracker.debian.org/tracker/CVE-2009-4270","v":"medium","f":[["bookworm","8.70~dfsg-2.1"],["forky","8.70~dfsg-2.1"],["trixie","8.70~dfsg-2.1"]]}],
+"CVE-2009-4273":[{"s":"debian","id":"systemtap","u":"https://security-tracker.debian.org/tracker/CVE-2009-4273","f":[["bookworm","1.1-1"],["forky","1.1-1"],["trixie","1.1-1"]]},{"s":"suse","id":"CVE-2009-4273","u":"https://www.suse.com/security/cve/CVE-2009-4273.html","d":"2026-11-12","v":"important","f":[["SUSE Enterprise Storage 6","systemtap-3.2-7.6.1"],["SUSE Linux Enterprise Desktop 12 SP1","systemtap-sdt-devel-2.5-4.44"],["SUSE Linux Enterprise Desktop 12 SP2","systemtap-sdt-devel-3.0-7.15"],["SUSE Linux Enterprise Desktop 12 SP3","systemtap-sdt-devel-3.0-10.15"],["SUSE Linux Enterprise Desktop 12 SP4","systemtap-sdt-devel-3.0-15.13"],["SUSE Linux Enterprise Desktop 12","systemtap-sdt-devel-2.5-1.55"]]}],
+"CVE-2009-4274":[{"s":"debian","id":"netpbm-free","u":"https://security-tracker.debian.org/tracker/CVE-2009-4274","v":"medium","f":[["bookworm","2:10.0-12.2"],["forky","2:10.0-12.2"],["trixie","2:10.0-12.2"]]}]
+}

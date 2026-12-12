@@ -1,0 +1,6 @@
+{
+"CVE-2006-3242":[{"s":"debian","id":"mutt","u":"https://security-tracker.debian.org/tracker/CVE-2006-3242","v":"low","f":[["bookworm","1.5.11+cvs20060403-2"],["forky","1.5.11+cvs20060403-2"],["trixie","1.5.11+cvs20060403-2"]]}],
+"CVE-2006-3251":[{"s":"debian","id":"hashcash","u":"https://security-tracker.debian.org/tracker/CVE-2006-3251","f":[["bookworm","1.21"],["forky","1.21"],["trixie","1.21"]]}],
+"CVE-2006-3262":[{"s":"freebsd","id":"f70d09cb-0c46","u":"https://vuxml.freebsd.org/freebsd/f70d09cb-0c46-11db-aac7-000c6ec775d9.html","d":"2006-10-05","t":"mambo -- SQL injection vulnerabilities","f":[["mambo","4.5.4"]]}],
+"CVE-2006-3263":[{"s":"freebsd","id":"f70d09cb-0c46","u":"https://vuxml.freebsd.org/freebsd/f70d09cb-0c46-11db-aac7-000c6ec775d9.html","d":"2006-10-05","t":"mambo -- SQL injection vulnerabilities","f":[["mambo","4.5.4"]]}]
+}

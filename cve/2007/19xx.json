@@ -1,0 +1,10 @@
+{
+"CVE-2007-1923":[{"s":"debian","id":"sql-ledger","u":"https://security-tracker.debian.org/tracker/CVE-2007-1923","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2007-1942":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}],
+"CVE-2007-1943":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}],
+"CVE-2007-1946":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}],
+"CVE-2007-1948":[{"s":"freebsd","id":"632c98be-aad2","u":"https://vuxml.freebsd.org/freebsd/632c98be-aad2-4af2-849f-41a6862afd6a.html","d":"2010-05-12","t":"p5-Imager -- possibly exploitable buffer overflow","f":[["p5-Imager","0.57"]]}],
+"CVE-2007-1958":[{"s":"debian","id":"tinymux","u":"https://security-tracker.debian.org/tracker/CVE-2007-1958","f":[["bookworm","2.4.3.31-1"],["forky","2.4.3.31-1"],["trixie","2.4.3.31-1"]]}],
+"CVE-2007-1959":[{"s":"debian","id":"tinymux","u":"https://security-tracker.debian.org/tracker/CVE-2007-1959","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2007-1997":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-1997","v":"high","f":[["bookworm","0.90.2-1"],["forky","0.90.2-1"],["trixie","0.90.2-1"]]}]
+}

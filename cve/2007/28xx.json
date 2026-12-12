@@ -1,0 +1,13 @@
+{
+"CVE-2007-2807":[{"s":"debian","id":"eggdrop","u":"https://security-tracker.debian.org/tracker/CVE-2007-2807","v":"medium","f":[["bookworm","1.6.18-1.1"],["forky","1.6.18-1.1"],["trixie","1.6.18-1.1"]]}],
+"CVE-2007-2812":[{"s":"freebsd","id":"09639ccc-3abb","u":"https://vuxml.freebsd.org/freebsd/09639ccc-3abb-11db-81e1-000e0c2e438a.html","d":"2011-09-03","t":"hlstats -- multiple cross site scripting vulnerabilities","f":[["hlstats",""]]}],
+"CVE-2007-2821":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2007-2821","v":"high","f":[["bookworm","2.2-1"],["forky","2.2-1"],["trixie","2.2-1"]]}],
+"CVE-2007-2834":[{"s":"freebsd","id":"e595e170-6771","u":"https://vuxml.freebsd.org/freebsd/e595e170-6771-11dc-8be8-02e0185f8d72.html","d":"2007-09-20","t":"openoffice -- arbitrary command execution vulnerability","f":[["openoffice",""]]}],
+"CVE-2007-2835":[{"s":"debian","id":"unicon","u":"https://security-tracker.debian.org/tracker/CVE-2007-2835","f":[["bookworm","3.0.4-12"],["forky","3.0.4-12"],["trixie","3.0.4-12"]]}],
+"CVE-2007-2836":[{"s":"debian","id":"hiki","u":"https://security-tracker.debian.org/tracker/CVE-2007-2836","v":"medium","f":[["bookworm","0.8.7-1"]]}],
+"CVE-2007-2865":[{"s":"debian","id":"phppgadmin","u":"https://security-tracker.debian.org/tracker/CVE-2007-2865","v":"low","f":[["forky","4.1.2-1"],["trixie","4.1.2-1"]]}],
+"CVE-2007-2872":[{"s":"freebsd","id":"71d903fc-602d","u":"https://vuxml.freebsd.org/freebsd/71d903fc-602d-11dc-898c-001921ab2fa4.html","d":"2008-01-14","t":"php -- multiple vulnerabilities","f":[["php5","5.2.4"],["php4","4.4.8"]]}],
+"CVE-2007-2873":[{"s":"debian","id":"spamassassin","u":"https://security-tracker.debian.org/tracker/CVE-2007-2873","v":"low","f":[["bookworm","3.2.1-1"],["forky","3.2.1-1"],["trixie","3.2.1-1"]]},{"s":"freebsd","id":"8092b820-1d6f","u":"https://vuxml.freebsd.org/freebsd/8092b820-1d6f-11dc-a0b2-001921ab2fa4.html","d":"2007-06-18","t":"p5-Mail-SpamAssassin -- local user symlink-attack DoS vulnerability","f":[["p5-Mail-SpamAssassin","3.2.1"]]}],
+"CVE-2007-2893":[{"s":"debian","id":"bochs","u":"https://security-tracker.debian.org/tracker/CVE-2007-2893","v":"low","f":[["bookworm","2.3+20070705-1"],["forky","2.3+20070705-1"],["trixie","2.3+20070705-1"]]}],
+"CVE-2007-2894":[{"s":"debian","id":"bochs","u":"https://security-tracker.debian.org/tracker/CVE-2007-2894","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2025-63082":[{"s":"jvn","id":"JVNDB-2026-000025","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000025.html","d":"2026-02-17","v":"medium","c":4.8,"t":"Joomla! CMS vulnerable to cross-site scripting"},{"s":"bitnami","id":"BIT-joomla-2025-63082","u":"https://github.com/bitnami/vulndb/blob/main/data/joomla/BIT-joomla-2025-63082.json","d":"2026-09-08","v":"medium","t":"Joomla! Core - [20260101] - Inadequate content filtering for data URLs","f":[["joomla","6.0.2"]]}],
+"CVE-2025-63083":[{"s":"bitnami","id":"BIT-joomla-2025-63083","u":"https://github.com/bitnami/vulndb/blob/main/data/joomla/BIT-joomla-2025-63083.json","d":"2026-09-08","v":"medium","t":"Joomla! Core - [20260102] - XSS vector in the pagebreak plugin","f":[["joomla","6.0.2"]]}]
+}

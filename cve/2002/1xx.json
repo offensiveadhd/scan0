@@ -1,0 +1,7 @@
+{
+"CVE-2002-0113":[{"s":"freebsd","id":"d177d9f9-e317","u":"https://vuxml.freebsd.org/freebsd/d177d9f9-e317-11d9-8088-00123f0f7307.html","d":"2005-07-08","t":"nwclient -- multiple vulnerabilities","f":[["nwclient",""]]}],
+"CVE-2002-0114":[{"s":"freebsd","id":"d177d9f9-e317","u":"https://vuxml.freebsd.org/freebsd/d177d9f9-e317-11d9-8088-00123f0f7307.html","d":"2005-07-08","t":"nwclient -- multiple vulnerabilities","f":[["nwclient",""]]}],
+"CVE-2002-0129":[{"s":"azure-linux","id":"AZL-36937","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-36937.json","d":"2026-12-12","t":"CVE-2002-0129 affecting package efax 0.9a-34","f":[["efax",""]]},{"s":"azure-linux","id":"AZL-7197","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7197.json","d":"2026-03-10","t":"CVE-2002-0129 affecting package efax 0.9a-34","f":[["efax",""]]}],
+"CVE-2002-0130":[{"s":"azure-linux","id":"AZL-36938","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-36938.json","d":"2026-12-12","t":"CVE-2002-0130 affecting package efax 0.9a-34","f":[["efax",""]]},{"s":"azure-linux","id":"AZL-7198","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7198.json","d":"2026-03-10","t":"CVE-2002-0130 affecting package efax 0.9a-34","f":[["efax",""]]}],
+"CVE-2002-0177":[{"s":"freebsd","id":"5e92e8a2-5d7b","u":"https://vuxml.freebsd.org/freebsd/5e92e8a2-5d7b-11d8-80e3-0020ed76ef5a.html","d":"2004-02-12","t":"icecast 1.x multiple vulnerabilities","f":[["icecast","1.3.12"]]}]
+}

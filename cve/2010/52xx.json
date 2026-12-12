@@ -1,0 +1,9 @@
+{
+"CVE-2010-5250":[{"s":"cisa-ics","id":"ICSA-25-273-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-273-04","d":"2025-11-13","t":"Festo Controller CECC-S,-LK,-D Family Firmware (Update A)"},{"s":"cisa-ics","id":"ICSA-26-076-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-076-01","d":"2026-03-17","v":"critical","t":"CODESYS in Festo Automation Suite"}],
+"CVE-2010-5293":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2010-5293","f":[["bookworm","3.0.2-1"],["forky","3.0.2-1"],["trixie","3.0.2-1"]]}],
+"CVE-2010-5294":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2010-5294","f":[["bookworm","3.0.2-1"],["forky","3.0.2-1"],["trixie","3.0.2-1"]]}],
+"CVE-2010-5295":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2010-5295","f":[["bookworm","3.0.2-1"],["forky","3.0.2-1"],["trixie","3.0.2-1"]]}],
+"CVE-2010-5296":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2010-5296","f":[["bookworm","3.0.2-1"],["forky","3.0.2-1"],["trixie","3.0.2-1"]]}],
+"CVE-2010-5297":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2010-5297","f":[["bookworm","3.0.1-1"],["forky","3.0.1-1"],["trixie","3.0.1-1"]]}],
+"CVE-2010-5298":[{"s":"debian","id":"openssl","u":"https://security-tracker.debian.org/tracker/CVE-2010-5298","f":[["bookworm","1.0.1g-3"],["forky","1.0.1g-3"],["trixie","1.0.1g-3"]]},{"s":"mageia","id":"MGASA-2014-0187","u":"https://advisories.mageia.org/MGASA-2014-0187.html","d":"2014-04-23","t":"Updated openssl packages fix CVE-2010-5298","f":[["openssl","1.0.1e-1.7.mga3"]]},{"s":"freebsd","id":"0b8d7194-ca88","u":"https://vuxml.freebsd.org/freebsd/0b8d7194-ca88-11e3-9d8d-c80aa9043978.html","d":"2016-08-09","t":"OpenSSL -- Remote Data Injection / DoS","f":[["openssl","1.0.1_11"],["mingw32-openssl",""],["FreeBSD","10.0_2"]]}]
+}

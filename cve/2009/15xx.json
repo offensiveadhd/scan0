@@ -1,0 +1,14 @@
+{
+"CVE-2009-1513":[{"s":"debian","id":"libmodplug","u":"https://security-tracker.debian.org/tracker/CVE-2009-1513","v":"medium","f":[["bookworm","1:0.8.7-1"],["forky","1:0.8.7-1"],["trixie","1:0.8.7-1"]]}],
+"CVE-2009-1515":[{"s":"debian","id":"file","u":"https://security-tracker.debian.org/tracker/CVE-2009-1515","f":[["bookworm","5.02-1"],["forky","5.02-1"],["trixie","5.02-1"]]}],
+"CVE-2009-1563":[{"s":"freebsd","id":"c87aa2d2-c3c4","u":"https://vuxml.freebsd.org/freebsd/c87aa2d2-c3c4-11de-ab08-000f20797ede.html","d":"2009-12-14","t":"mozilla -- multiple vulnerabilities","f":[["firefox","3.5.4,1"],["linux-firefox","3.0.15"],["seamonkey","2.0"]]}],
+"CVE-2009-1570":[{"s":"debian","id":"gimp","u":"https://security-tracker.debian.org/tracker/CVE-2009-1570","v":"medium","f":[["bookworm","2.6.7-1.1"],["forky","2.6.7-1.1"],["trixie","2.6.7-1.1"]]}],
+"CVE-2009-1571":[{"s":"freebsd","id":"f82c85d8-1c6e","u":"https://vuxml.freebsd.org/freebsd/f82c85d8-1c6e-11df-abb2-000f20797ede.html","d":"2010-02-28","t":"mozilla -- multiple vulnerabilities","f":[["firefox","3.5.8,1"],["linux-firefox","3.0.18,1"],["linux-firefox-devel","3.5.8"],["seamonkey","2.0.3"]]}],
+"CVE-2009-1572":[{"s":"freebsd","id":"2748fdde-3a3c","u":"https://vuxml.freebsd.org/freebsd/2748fdde-3a3c-11de-bbc5-00e0815b8da8.html","d":"2009-05-07","t":"quagga -- Denial of Service","f":[["quagga","0.99.11_3"]]}],
+"CVE-2009-1573":[{"s":"debian","id":"xorg-server","u":"https://security-tracker.debian.org/tracker/CVE-2009-1573","v":"low","f":[["bookworm","2:1.6.1.901-3"],["forky","2:1.6.1.901-3"],["trixie","2:1.6.1.901-3"]]}],
+"CVE-2009-1575":[{"s":"freebsd","id":"7a1ab8d4-35c1","u":"https://vuxml.freebsd.org/freebsd/7a1ab8d4-35c1-11de-9672-0030843d3802.html","d":"2010-05-02","t":"drupal -- cross site scripting","f":[["drupal5","5.17"],["drupal6","6.11"]]}],
+"CVE-2009-1576":[{"s":"freebsd","id":"7a1ab8d4-35c1","u":"https://vuxml.freebsd.org/freebsd/7a1ab8d4-35c1-11de-9672-0030843d3802.html","d":"2010-05-02","t":"drupal -- cross site scripting","f":[["drupal5","5.17"],["drupal6","6.11"]]}],
+"CVE-2009-1577":[{"s":"debian","id":"cscope","u":"https://security-tracker.debian.org/tracker/CVE-2009-1577","f":[["bookworm","15.6-1"],["forky","15.6-1"],["trixie","15.6-1"]]},{"s":"freebsd","id":"91a2066b-5ab6","u":"https://vuxml.freebsd.org/freebsd/91a2066b-5ab6-11de-bc9b-0030843d3802.html","d":"2009-06-16","t":"cscope -- buffer overflow","f":[["cscope","15.6"]]}],
+"CVE-2009-1595":[{"s":"freebsd","id":"937adf01-b64a","u":"https://vuxml.freebsd.org/freebsd/937adf01-b64a-11dd-a55e-00163e000016.html","d":"2010-05-02","t":"openfire -- multiple vulnerabilities","f":[["openfire","3.6.1"]]}],
+"CVE-2009-1596":[{"s":"freebsd","id":"e3e30d99-58a8","u":"https://vuxml.freebsd.org/freebsd/e3e30d99-58a8-4a3f-8059-a8b7cd59b881.html","d":"2010-05-02","t":"openfire -- Openfire No Password Changes Security Bypass","f":[["openfire","3.6.4"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2008-7148":[{"s":"debian","id":"synfig","u":"https://security-tracker.debian.org/tracker/CVE-2008-7148","f":[["bookworm","0.61.08-1"],["forky","0.61.08-1"]]}],
+"CVE-2008-7177":[{"s":"debian","id":"nasm","u":"https://security-tracker.debian.org/tracker/CVE-2008-7177","v":"low","f":[["bookworm","2.03.01-1"],["forky","2.03.01-1"],["trixie","2.03.01-1"]]}],
+"CVE-2008-7185":[{"s":"debian","id":"rhythmbox","u":"https://security-tracker.debian.org/tracker/CVE-2008-7185","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

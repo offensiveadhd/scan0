@@ -1,0 +1,7 @@
+{
+"CVE-2006-2802":[{"s":"freebsd","id":"107e2ee5-f941","u":"https://vuxml.freebsd.org/freebsd/107e2ee5-f941-11da-b1fa-020039488e34.html","d":"2006-06-11","t":"libxine -- buffer overflow vulnerability","f":[["libxine","1.1.1_6"]]}],
+"CVE-2006-2833":[{"s":"freebsd","id":"6da7344b-128a","u":"https://vuxml.freebsd.org/freebsd/6da7344b-128a-11db-b25f-00e00c69a70d.html","d":"2006-07-14","t":"drupal -- multiple vulnerabilities","f":[["drupal","4.6.8"]]}],
+"CVE-2006-2875":[{"s":"debian","id":"ioquake3","u":"https://security-tracker.debian.org/tracker/CVE-2006-2875","f":[["bookworm","1.36+svn1788j-1"],["forky","1.36+svn1788j-1"],["trixie","1.36+svn1788j-1"]]}],
+"CVE-2006-2878":[{"s":"debian","id":"dokuwiki","u":"https://security-tracker.debian.org/tracker/CVE-2006-2878","v":"high","f":[["bookworm","0.0.20060309-4"],["forky","0.0.20060309-4"],["trixie","0.0.20060309-4"]]}],
+"CVE-2006-2898":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2006-2898","f":[["forky","1:1.2.10.dfsg-2"]]},{"s":"debian","id":"iaxmodem","u":"https://security-tracker.debian.org/tracker/CVE-2006-2898","f":[["bookworm","0.1.8.dfsg-2"],["trixie","0.1.8.dfsg-2"]]}]
+}

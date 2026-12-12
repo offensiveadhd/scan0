@@ -1,0 +1,4 @@
+{
+"CVE-2020-22524":[{"s":"debian","id":"freeimage","u":"https://security-tracker.debian.org/tracker/CVE-2020-22524","f":[["bookworm","3.18.0+ds2-9+deb12u1"],["trixie","3.18.0+ds2-10"]]}],
+"CVE-2020-22570":[{"s":"debian","id":"memcached","u":"https://security-tracker.debian.org/tracker/CVE-2020-22570","f":[["bookworm","1.6.3-1"],["forky","1.6.3-1"],["trixie","1.6.3-1"]]},{"s":"bitnami","id":"BIT-memcached-2020-22570","u":"https://github.com/bitnami/vulndb/blob/main/data/memcached/BIT-memcached-2020-22570.json","d":"2026-09-08","v":"high","f":[["memcached","1.6.3"]]}]
+}

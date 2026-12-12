@@ -1,0 +1,11 @@
+{
+"CVE-2002-1403":[{"s":"debian","id":"dhcpcd","u":"https://security-tracker.debian.org/tracker/CVE-2002-1403","f":[["forky","1:1.3.22pl2-2"],["trixie","1:1.3.22pl2-2"]]}],
+"CVE-2002-1405":[{"s":"debian","id":"lynx","u":"https://security-tracker.debian.org/tracker/CVE-2002-1405","f":[["bookworm","2.8.4.1b-4"],["forky","2.8.4.1b-4"],["trixie","2.8.4.1b-4"]]}],
+"CVE-2002-1424":[{"s":"debian","id":"mpack","u":"https://security-tracker.debian.org/tracker/CVE-2002-1424","f":[["bookworm","1.5-9"],["forky","1.5-9"],["trixie","1.5-9"]]}],
+"CVE-2002-1425":[{"s":"debian","id":"mpack","u":"https://security-tracker.debian.org/tracker/CVE-2002-1425","f":[["bookworm","1.5-9"],["forky","1.5-9"],["trixie","1.5-9"]]}],
+"CVE-2002-1467":[{"s":"suse","id":"CVE-2002-1467","u":"https://www.suse.com/security/cve/CVE-2002-1467.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-1471":[{"s":"debian","id":"evolution","u":"https://security-tracker.debian.org/tracker/CVE-2002-1471","f":[["bookworm","1.2.0-1"],["forky","1.2.0-1"],["trixie","1.2.0-1"]]}],
+"CVE-2002-1477":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2002-1477","f":[["bookworm","0.6.8a-2"],["forky","0.6.8a-2"],["trixie","0.6.8a-2"]]}],
+"CVE-2002-1478":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2002-1478","f":[["bookworm","0.6.8a-2"],["forky","0.6.8a-2"],["trixie","0.6.8a-2"]]}],
+"CVE-2002-1479":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2002-1479","f":[["bookworm","0.6.8-1"],["forky","0.6.8-1"],["trixie","0.6.8-1"]]}]
+}

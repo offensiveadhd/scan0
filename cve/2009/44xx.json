@@ -1,0 +1,15 @@
+{
+"CVE-2009-4402":[{"s":"debian","id":"sql-ledger","u":"https://security-tracker.debian.org/tracker/CVE-2009-4402","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2009-4404":[{"s":"debian","id":"t-prot","u":"https://security-tracker.debian.org/tracker/CVE-2009-4404","v":"low","f":[["bookworm","2.8-1"],["forky","2.8-1"],["trixie","2.8-1"]]}],
+"CVE-2009-4405":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2009-4405","v":"low","f":[["forky","0.11.6-1"],["trixie","0.11.6-1"]]}],
+"CVE-2009-4411":[{"s":"debian","id":"acl","u":"https://security-tracker.debian.org/tracker/CVE-2009-4411","v":"low","f":[["bookworm","2.2.49-2"],["forky","2.2.49-2"],["trixie","2.2.49-2"]]}],
+"CVE-2009-4427":[{"s":"debian","id":"phpldapadmin","u":"https://security-tracker.debian.org/tracker/CVE-2009-4427","v":"medium","f":[["bookworm","1.1.0.7-1.1"],["forky","1.1.0.7-1.1"],["trixie","1.1.0.7-1.1"]]}],
+"CVE-2009-4459":[{"s":"debian","id":"redmine","u":"https://security-tracker.debian.org/tracker/CVE-2009-4459","f":[["bookworm","0.9.1-1"],["forky","0.9.1-1"],["trixie","0.9.1-1"]]}],
+"CVE-2009-4487":[{"s":"debian","id":"nginx","u":"https://security-tracker.debian.org/tracker/CVE-2009-4487","f":[["bookworm",""],["forky",""],["trixie",""]]},{"s":"docker-dhi","id":"DHI-ikgq-mzam-ueji-yofm","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-ikgq-mzam-ueji-yofm.json","d":"2026-12-03","t":"nginx 0.7.64 writes data to a log file without sanitizing non-printable characters, which might allow remote attackers…","f":[["nginx",""]]},{"s":"echo","id":"ECHO-839e-058f-bf10","u":"https://advisory.echohq.com/","d":"2026-12-08","f":[["nginx",""]]}],
+"CVE-2009-4488":[{"s":"debian","id":"varnish","u":"https://security-tracker.debian.org/tracker/CVE-2009-4488","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2009-4490":[{"s":"debian","id":"mini-httpd","u":"https://security-tracker.debian.org/tracker/CVE-2009-4490","f":[["bookworm",""],["forky",""],["trixie",""]]},{"s":"docker-dhi","id":"DHI-5o7q-wvyh-g5zi-7omi","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-5o7q-wvyh-g5zi-7omi.json","d":"2026-11-24","t":"mini_httpd 1.19 writes data to a log file without sanitizing non-printable characters, which might allow remote…","f":[["mini-httpd",""]]}],
+"CVE-2009-4495":[{"s":"debian","id":"yaws","u":"https://security-tracker.debian.org/tracker/CVE-2009-4495","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2009-4497":[{"s":"freebsd","id":"0491d15a-5875","u":"https://vuxml.freebsd.org/freebsd/0491d15a-5875-11df-8d80-0015587e2cc1.html","d":"2010-05-05","t":"lxr -- multiple XSS vulnerabilities","f":[["lxr",""]]}],
+"CVE-2009-4498":[{"s":"debian","id":"zabbix","u":"https://security-tracker.debian.org/tracker/CVE-2009-4498","f":[["bookworm","1:1.8-1"],["forky","1:1.8-1"],["trixie","1:1.8-1"]]}],
+"CVE-2009-4499":[{"s":"debian","id":"zabbix","u":"https://security-tracker.debian.org/tracker/CVE-2009-4499","f":[["bookworm","1:1.8-1"],["forky","1:1.8-1"],["trixie","1:1.8-1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2024-23525":[{"s":"debian","id":"libspreadsheet-parsexlsx-perl","u":"https://security-tracker.debian.org/tracker/CVE-2024-23525","f":[["bookworm","0.27-3+deb12u2"],["forky","0.31-1"],["trixie","0.31-1"]]}],
+"CVE-2024-23597":[{"s":"jvn","id":"JVNDB-2024-000901","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-000901.html","d":"2024-04-23","v":"medium","c":4.3,"t":"TvRock vulnerable to cross-site request forgery"}]
+}

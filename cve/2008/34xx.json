@@ -1,0 +1,8 @@
+{
+"CVE-2008-3422":[{"s":"debian","id":"mono","u":"https://security-tracker.debian.org/tracker/CVE-2008-3422","v":"low","f":[["bookworm","1.9.1+dfsg-4"],["forky","1.9.1+dfsg-4"],["trixie","1.9.1+dfsg-4"]]}],
+"CVE-2008-3429":[{"s":"debian","id":"httrack","u":"https://security-tracker.debian.org/tracker/CVE-2008-3429","v":"low","f":[["bookworm","3.42.3-1"],["forky","3.42.3-1"],["trixie","3.42.3-1"]]}],
+"CVE-2008-3432":[{"s":"freebsd","id":"f866d2af-bbba","u":"https://vuxml.freebsd.org/freebsd/f866d2af-bbba-11df-8a8d-0008743bf21a.html","d":"2010-09-09","t":"vim6 -- heap-based overflow while parsing shell metacharacters","f":[["vim6","6.3.62"]]}],
+"CVE-2008-3456":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2008-3456","v":"low","f":[["bookworm","4:2.11.8~rc1-1"],["forky","4:2.11.8~rc1-1"],["trixie","4:2.11.8~rc1-1"]]}],
+"CVE-2008-3457":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2008-3457","f":[["bookworm","4:2.11.8~rc1-1"],["forky","4:2.11.8~rc1-1"],["trixie","4:2.11.8~rc1-1"]]}],
+"CVE-2008-3459":[{"s":"debian","id":"openvpn","u":"https://security-tracker.debian.org/tracker/CVE-2008-3459","v":"low","f":[["bookworm","2.1~rc9-1"],["forky","2.1~rc9-1"],["trixie","2.1~rc9-1"]]},{"s":"freebsd","id":"c61ca9cb-64c3","u":"https://vuxml.freebsd.org/freebsd/c61ca9cb-64c3-11dd-954d-006097bcc5f4.html","d":"2008-08-07","t":"openvpn-devel -- arbitrary code execution","f":[["openvpn-devel","2.1.r9"]]}]
+}

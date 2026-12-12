@@ -1,0 +1,8 @@
+{
+"CVE-2007-2318":[{"s":"debian","id":"filezilla","u":"https://security-tracker.debian.org/tracker/CVE-2007-2318","f":[["bookworm","3.0.0~beta2-3"],["forky","3.0.0~beta2-3"],["trixie","3.0.0~beta2-3"]]}],
+"CVE-2007-2348":[{"s":"debian","id":"lftp","u":"https://security-tracker.debian.org/tracker/CVE-2007-2348","f":[["bookworm","3.5.9-1"],["forky","3.5.9-1"],["trixie","3.5.9-1"]]}],
+"CVE-2007-2353":[{"s":"debian","id":"axis","u":"https://security-tracker.debian.org/tracker/CVE-2007-2353","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2007-2356":[{"s":"debian","id":"gimp","u":"https://security-tracker.debian.org/tracker/CVE-2007-2356","f":[["bookworm","2.2.14-2"],["forky","2.2.14-2"],["trixie","2.2.14-2"]]}],
+"CVE-2007-2379":[{"s":"cisa-ics","id":"ICSA-22-097-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-097-01","d":"2022-04-07","t":"Pepperl+Fuchs WirelessHART-Gateway"}],
+"CVE-2007-2383":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2007-2383","v":"low","f":[["forky","1:1.6.2.0~rc3-1"]]},{"s":"debian","id":"jscropperui","u":"https://security-tracker.debian.org/tracker/CVE-2007-2383","v":"low","f":[["bookworm","1.2.1-1"],["forky","1.2.1-1"],["trixie","1.2.1-1"]]},{"s":"debian","id":"libhtml-prototype-perl","u":"https://security-tracker.debian.org/tracker/CVE-2007-2383","v":"low","f":[["bookworm","1.48-3"],["forky","1.48-3"],["trixie","1.48-3"]]},{"s":"debian","id":"symfony","u":"https://security-tracker.debian.org/tracker/CVE-2007-2383","v":"low","f":[["bookworm","1.0.21-1.1"],["forky","1.0.21-1.1"],["trixie","1.0.21-1.1"]]}]
+}

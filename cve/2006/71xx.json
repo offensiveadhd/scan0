@@ -1,0 +1,5 @@
+{
+"CVE-2006-7108":[{"s":"debian","id":"util-linux","u":"https://security-tracker.debian.org/tracker/CVE-2006-7108","f":[["bookworm","2.17.2-9"],["forky","2.17.2-9"],["trixie","2.17.2-9"]]}],
+"CVE-2006-7162":[{"s":"debian","id":"putty","u":"https://security-tracker.debian.org/tracker/CVE-2006-7162","f":[["bookworm","0.59-1"],["forky","0.59-1"],["trixie","0.59-1"]]}],
+"CVE-2006-7191":[{"s":"debian","id":"ldap-account-manager","u":"https://security-tracker.debian.org/tracker/CVE-2006-7191","v":"medium","f":[["bookworm","1.0.0-1"],["forky","1.0.0-1"],["trixie","1.0.0-1"]]}]
+}

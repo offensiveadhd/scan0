@@ -1,0 +1,11 @@
+{
+"CVE-2008-0225":[{"s":"freebsd","id":"02eedd3c-c6b5","u":"https://vuxml.freebsd.org/freebsd/02eedd3c-c6b5-11dc-93b6-000e35248ad7.html","d":"2008-01-19","t":"libxine -- buffer overflow vulnerability","f":[["libxine","1.1.9.1"]]}],
+"CVE-2008-0252":[{"s":"debian","id":"cherrypy3","u":"https://security-tracker.debian.org/tracker/CVE-2008-0252","f":[["bookworm","3.0.2-2"],["forky","3.0.2-2"],["trixie","3.0.2-2"]]}],
+"CVE-2008-0272":[{"s":"freebsd","id":"4451a4c9-c05e","u":"https://vuxml.freebsd.org/freebsd/4451a4c9-c05e-11dc-982e-001372fd0af2.html","d":"2010-05-12","t":"drupal -- cross site request forgery","f":[["drupal5","5.6"],["drupal4","4.7.11"]]}],
+"CVE-2008-0273":[{"s":"freebsd","id":"6f736456-c060","u":"https://vuxml.freebsd.org/freebsd/6f736456-c060-11dc-982e-001372fd0af2.html","d":"2010-05-12","t":"drupal -- cross site scripting (utf8)","f":[["drupal5","5.6"],["drupal4","4.7.11"]]}],
+"CVE-2008-0274":[{"s":"freebsd","id":"f0fa19dd-c060","u":"https://vuxml.freebsd.org/freebsd/f0fa19dd-c060-11dc-982e-001372fd0af2.html","d":"2010-05-12","t":"drupal -- cross site scripting (register_globals)","f":[["drupal5","5.6"],["drupal4","4.7.11"]]}],
+"CVE-2008-0285":[{"s":"debian","id":"ngircd","u":"https://security-tracker.debian.org/tracker/CVE-2008-0285","v":"low","f":[["bookworm","0.10.3-2"],["forky","0.10.3-2"],["trixie","0.10.3-2"]]}],
+"CVE-2008-0295":[{"s":"debian","id":"vlc","u":"https://security-tracker.debian.org/tracker/CVE-2008-0295","v":"medium","f":[["bookworm","0.8.6.c-6"],["forky","0.8.6.c-6"],["trixie","0.8.6.c-6"]]}],
+"CVE-2008-0296":[{"s":"debian","id":"vlc","u":"https://security-tracker.debian.org/tracker/CVE-2008-0296","v":"medium","f":[["bookworm","0.8.6.c-6"],["forky","0.8.6.c-6"],["trixie","0.8.6.c-6"]]}],
+"CVE-2008-0299":[{"s":"debian","id":"paramiko","u":"https://security-tracker.debian.org/tracker/CVE-2008-0299","v":"low","f":[["bookworm","1.6.4-1.1"],["forky","1.6.4-1.1"],["trixie","1.6.4-1.1"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2008-2827":[{"s":"debian","id":"perl","u":"https://security-tracker.debian.org/tracker/CVE-2008-2827","v":"medium","f":[["bookworm","5.10.0-11"],["forky","5.10.0-11"],["trixie","5.10.0-11"]]}],
+"CVE-2008-2829":[{"s":"freebsd","id":"27d01223-c457","u":"https://vuxml.freebsd.org/freebsd/27d01223-c457-11dd-a721-0030843d3802.html","d":"2008-12-07","t":"php -- multiple vulnerabilities","f":[["php5","5.2.7"]]}],
+"CVE-2008-2852":[{"s":"freebsd","id":"bc6a7e79-e111","u":"https://vuxml.freebsd.org/freebsd/bc6a7e79-e111-11dd-afcd-00e0815b8da8.html","d":"2009-01-13","t":"cgiwrap -- XSS Vulnerability","f":[["cgiwrap","4.0_2"]]}]
+}

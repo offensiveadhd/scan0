@@ -1,0 +1,9 @@
+{
+"CVE-2010-0825":[{"s":"debian","id":"xemacs21","u":"https://security-tracker.debian.org/tracker/CVE-2010-0825","v":"low","f":[["bookworm","21.4.22-3.1"]]}],
+"CVE-2010-0826":[{"s":"debian","id":"libnss-db","u":"https://security-tracker.debian.org/tracker/CVE-2010-0826","v":"low","f":[["bookworm","2.2.3pre1-3.2"],["trixie","2.2.3pre1-3.2"]]}],
+"CVE-2010-0827":[{"s":"debian","id":"texlive-bin","u":"https://security-tracker.debian.org/tracker/CVE-2010-0827","v":"low","f":[["bookworm","2009-6"],["forky","2009-6"],["trixie","2009-6"]]}],
+"CVE-2010-0828":[{"s":"freebsd","id":"4c017345-1d89","u":"https://vuxml.freebsd.org/freebsd/4c017345-1d89-11e0-bbee-0014a5e3cda6.html","d":"2011-01-11","t":"MoinMoin -- cross-site scripting vulnerabilities","f":[["moinmoin","1.9.3"]]}],
+"CVE-2010-0829":[{"s":"debian","id":"dvipng","u":"https://security-tracker.debian.org/tracker/CVE-2010-0829","v":"low","f":[["bookworm","1.13-1"],["forky","1.13-1"],["trixie","1.13-1"]]}],
+"CVE-2010-0830":[{"s":"debian","id":"glibc","u":"https://security-tracker.debian.org/tracker/CVE-2010-0830","f":[["bookworm","2.11-1"],["forky","2.11-1"],["trixie","2.11-1"]]},{"s":"suse","id":"CVE-2010-0830","u":"https://www.suse.com/security/cve/CVE-2010-0830.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Server 11 SP1-TERADATA","glibc-2.11.1-0.18.2"]]}],
+"CVE-2010-0831":[{"s":"debian","id":"fastjar","u":"https://security-tracker.debian.org/tracker/CVE-2010-0831","v":"low","f":[["bookworm","2:0.98-3"],["forky","2:0.98-3"],["trixie","2:0.98-3"]]}]
+}

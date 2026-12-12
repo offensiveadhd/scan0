@@ -1,0 +1,3 @@
+{
+"CVE-2020-1597":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]},{"s":"bitnami","id":"BIT-aspnet-core-2020-1597","u":"https://github.com/bitnami/vulndb/blob/main/data/aspnet-core/BIT-aspnet-core-2020-1597.json","d":"2026-09-08","v":"high","t":"ASP.NET Core Denial of Service Vulnerability","f":[["aspnet-core","3.1.1"]]}]
+}

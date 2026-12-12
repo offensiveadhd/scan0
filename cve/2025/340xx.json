@@ -1,0 +1,8 @@
+{
+"CVE-2025-34028":[{"s":"ncsc-nl","id":"NCSC-2025-0138","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0138","d":"2025-05-06","t":"Kwetsbaarheid verholpen in Commvault Command Center"}],
+"CVE-2025-34034":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-34034","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-34034 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-34076":[{"s":"packagist","id":"PKSA-71rr-kg8k-xp1z","u":"https://github.com/advisories/GHSA-j64v-xh5w-8hqj","d":"2025-07-02","t":"microweber/microweber: Microweber CMS API has authenticated local file inclusion vulnerability"}],
+"CVE-2025-34080":[{"s":"jvn","id":"JVNDB-2025-007754","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-007754.html","d":"2025-07-02","v":"medium","c":6.1,"t":"Multiple vulnerabilities in Contec CONPROSYS HMI System (CHS)"}],
+"CVE-2025-34081":[{"s":"jvn","id":"JVNDB-2025-007754","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-007754.html","d":"2025-07-02","v":"medium","c":6.1,"t":"Multiple vulnerabilities in Contec CONPROSYS HMI System (CHS)"}],
+"CVE-2025-34086":[{"s":"azure-linux","id":"AZL-112904","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-112904.json","d":"2026-12-12","t":"CVE-2025-34086 affecting package bolt 0.9.8-1","f":[["bolt",""]]},{"s":"packagist","id":"PKSA-rqwt-k1f7-px9w","u":"https://github.com/advisories/GHSA-p9qc-8jjx-g8cg","d":"2025-07-03","t":"bolt/bolt: Bolt CMS vulnerable to authenticated remote code execution"}]
+}

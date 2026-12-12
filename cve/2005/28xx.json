@@ -1,0 +1,12 @@
+{
+"CVE-2005-2803":[{"s":"debian","id":"hiki","u":"https://security-tracker.debian.org/tracker/CVE-2005-2803","f":[["bookworm","0.8.3-1"]]}],
+"CVE-2005-2820":[{"s":"debian","id":"courier","u":"https://security-tracker.debian.org/tracker/CVE-2005-2820","v":"medium","f":[["bookworm","0.47-9"],["forky","0.47-9"],["trixie","0.47-9"]]}],
+"CVE-2005-2851":[{"s":"debian","id":"smb4k","u":"https://security-tracker.debian.org/tracker/CVE-2005-2851","v":"medium","f":[["forky","0.6.4-1"],["trixie","0.6.4-1"]]}],
+"CVE-2005-2860":[{"s":"debian","id":"nikto","u":"https://security-tracker.debian.org/tracker/CVE-2005-2860","v":"medium","f":[["bookworm","1.35-1.1"],["forky","1.35-1.1"],["trixie","1.35-1.1"]]}],
+"CVE-2005-2864":[{"s":"freebsd","id":"08df5d46-1baf","u":"https://vuxml.freebsd.org/freebsd/08df5d46-1baf-11da-8038-0040f42d58c6.html","d":"2005-09-22","t":"urban -- stack overflow vulnerabilities","f":[["urban","1.5.3_2"]]}],
+"CVE-2005-2869":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2005-2869","v":"medium","f":[["bookworm","4:2.6.4-pl1-1"],["forky","4:2.6.4-pl1-1"],["trixie","4:2.6.4-pl1-1"]]}],
+"CVE-2005-2871":[{"s":"freebsd","id":"8665ebb9-2237","u":"https://vuxml.freebsd.org/freebsd/8665ebb9-2237-11da-978e-0001020eed82.html","d":"2005-10-26","t":"firefox & mozilla -- buffer overflow vulnerability","f":[["firefox","1.0.6_5,1"],["linux-firefox","1.0.7"],["mozilla","1.7.11_1,2"],["linux-mozilla","1.7.12"]]}],
+"CVE-2005-2874":[{"s":"debian","id":"cups","u":"https://security-tracker.debian.org/tracker/CVE-2005-2874","f":[["bookworm","1.1.23-1"],["forky","1.1.23-1"],["trixie","1.1.23-1"]]},{"s":"freebsd","id":"990cf07e-6988","u":"https://vuxml.freebsd.org/freebsd/990cf07e-6988-11d9-a9e7-0001020eed82.html","d":"2005-09-21","t":"cups-base -- CUPS server remote DoS vulnerability","f":[["cups-base","1.1.23"]]}],
+"CVE-2005-2876":[{"s":"debian","id":"util-linux","u":"https://security-tracker.debian.org/tracker/CVE-2005-2876","v":"medium","f":[["bookworm","2.12p-8"],["forky","2.12p-8"],["trixie","2.12p-8"]]}],
+"CVE-2005-2878":[{"s":"debian","id":"mailutils","u":"https://security-tracker.debian.org/tracker/CVE-2005-2878","v":"high","f":[["bookworm","1:0.6.90-3"],["forky","1:0.6.90-3"],["trixie","1:0.6.90-3"]]}]
+}

@@ -1,0 +1,12 @@
+{
+"CVE-2006-2016":[{"s":"debian","id":"phpldapadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-2016","v":"low","f":[["bookworm","0.9.8.3-1"],["forky","0.9.8.3-1"],["trixie","0.9.8.3-1"]]},{"s":"freebsd","id":"6d78202e-e2f9","u":"https://vuxml.freebsd.org/freebsd/6d78202e-e2f9-11da-8674-00123ffe8333.html","d":"2006-05-14","t":"phpldapadmin -- Cross-Site Scripting and Script Insertion vulnerabilities","f":[["phpldapadmin098","0.9.8.3"]]}],
+"CVE-2006-2017":[{"s":"debian","id":"dnsmasq","u":"https://security-tracker.debian.org/tracker/CVE-2006-2017","v":"medium","f":[["bookworm","2.30-1"],["forky","2.30-1"],["trixie","2.30-1"]]}],
+"CVE-2006-2024":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2006-2024","f":[["bookworm","3.8.1"],["forky","3.8.1"],["trixie","3.8.1"]]}],
+"CVE-2006-2025":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2006-2025","f":[["bookworm","3.8.1"],["forky","3.8.1"],["trixie","3.8.1"]]}],
+"CVE-2006-2026":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2006-2026","f":[["bookworm","3.8.1"],["forky","3.8.1"],["trixie","3.8.1"]]}],
+"CVE-2006-2031":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-2031","v":"low","f":[["bookworm","4:2.8.1-1"],["forky","4:2.8.1-1"],["trixie","4:2.8.1-1"]]}],
+"CVE-2006-2069":[{"s":"debian","id":"pdns-recursor","u":"https://security-tracker.debian.org/tracker/CVE-2006-2069","v":"medium","f":[["bookworm","3.0.1-1"],["forky","3.0.1-1"],["trixie","3.0.1-1"]]}],
+"CVE-2006-2073":[{"s":"debian","id":"bind9","u":"https://security-tracker.debian.org/tracker/CVE-2006-2073","v":"low","f":[["bookworm","1:9.3.3-1"],["forky","1:9.3.3-1"],["trixie","1:9.3.3-1"]]}],
+"CVE-2006-2082":[{"s":"debian","id":"ioquake3","u":"https://security-tracker.debian.org/tracker/CVE-2006-2082","f":[["bookworm","1.36+svn1788j-1"],["forky","1.36+svn1788j-1"],["trixie","1.36+svn1788j-1"]]}],
+"CVE-2006-2083":[{"s":"debian","id":"rsync","u":"https://security-tracker.debian.org/tracker/CVE-2006-2083","v":"high","f":[["bookworm","2.6.8-1"],["forky","2.6.8-1"],["trixie","2.6.8-1"]]}]
+}

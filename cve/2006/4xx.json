@@ -1,0 +1,11 @@
+{
+"CVE-2006-0402":[{"s":"debian","id":"zoph","u":"https://security-tracker.debian.org/tracker/CVE-2006-0402","f":[["bookworm","0.5-1"],["forky","0.5-1"],["trixie","0.5-1"]]}],
+"CVE-2006-0405":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2006-0405","f":[["bookworm","3.8.0-2"],["forky","3.8.0-2"],["trixie","3.8.0-2"]]}],
+"CVE-2006-0410":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2006-0410","v":"medium","f":[["bookworm","0.8.6d-1"],["forky","0.8.6d-1"],["trixie","0.8.6d-1"]]},{"s":"debian","id":"libphp-adodb","u":"https://security-tracker.debian.org/tracker/CVE-2006-0410","v":"medium","f":[["bookworm","4.72-0.1"],["forky","4.72-0.1"],["trixie","4.72-0.1"]]}],
+"CVE-2006-0414":[{"s":"debian","id":"tor","u":"https://security-tracker.debian.org/tracker/CVE-2006-0414","f":[["bookworm","0.1.1.11-alpha-1"],["forky","0.1.1.11-alpha-1"],["trixie","0.1.1.11-alpha-1"]]},{"s":"freebsd","id":"d38e1810-9ef7","u":"https://vuxml.freebsd.org/freebsd/d38e1810-9ef7-11da-b410-000e0c2e438a.html","d":"2006-02-16","t":"tor -- malicious tor server can locate a hidden service","f":[["tor","0.1.0.12"]]}],
+"CVE-2006-0433":[{"s":"freebsd","id":"dfb71c00-9d44","u":"https://vuxml.freebsd.org/freebsd/dfb71c00-9d44-11da-8c1d-000e0c2e438a.html","d":"2016-08-09","t":"FreeBSD -- Infinite loop in SACK handling","f":[["FreeBSD","5.4_11"]]}],
+"CVE-2006-0455":[{"s":"freebsd","id":"63fe4189-9f97","u":"https://vuxml.freebsd.org/freebsd/63fe4189-9f97-11da-ac32-0001020eed82.html","d":"2006-02-17","t":"gnupg -- false positive signature verification","f":[["gnupg","1.4.2.1"]]}],
+"CVE-2006-0459":[{"s":"debian","id":"flex","u":"https://security-tracker.debian.org/tracker/CVE-2006-0459","f":[["bookworm","2.5.33-1"],["forky","2.5.33-1"],["trixie","2.5.33-1"]]}],
+"CVE-2006-0460":[{"s":"debian","id":"bomberclone","u":"https://security-tracker.debian.org/tracker/CVE-2006-0460","f":[["bookworm","0.11.6.2-1"],["forky","0.11.6.2-1"],["trixie","0.11.6.2-1"]]}],
+"CVE-2006-0467":[{"s":"debian","id":"pioneers","u":"https://security-tracker.debian.org/tracker/CVE-2006-0467","v":"medium","f":[["bookworm","0.9.49-1"],["forky","0.9.49-1"],["trixie","0.9.49-1"]]}]
+}

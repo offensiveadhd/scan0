@@ -1,0 +1,6 @@
+{
+"CVE-2008-5812":[{"s":"debian","id":"spip","u":"https://security-tracker.debian.org/tracker/CVE-2008-5812","f":[["forky","2.0.6-1"],["trixie","2.0.6-1"]]}],
+"CVE-2008-5813":[{"s":"debian","id":"spip","u":"https://security-tracker.debian.org/tracker/CVE-2008-5813","f":[["forky","2.0.6-1"],["trixie","2.0.6-1"]]}],
+"CVE-2008-5824":[{"s":"debian","id":"audiofile","u":"https://security-tracker.debian.org/tracker/CVE-2008-5824","v":"medium","f":[["bookworm","0.2.6-7.1"],["forky","0.2.6-7.1"],["trixie","0.2.6-7.1"]]}],
+"CVE-2008-5844":[{"s":"suse","id":"CVE-2008-5844","u":"https://www.suse.com/security/cve/CVE-2008-5844.html","d":"2026-11-26","v":"moderate","x":{"status":"under review"}},{"s":"freebsd","id":"1f9e2376-c52f","u":"https://vuxml.freebsd.org/freebsd/1f9e2376-c52f-11dd-8cbc-00163e000016.html","d":"2010-05-02","t":"php5 -- potential magic_quotes_gpc vulnerability","f":[["php5","5.2.8"]]}]
+}

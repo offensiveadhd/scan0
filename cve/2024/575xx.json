@@ -1,0 +1,4 @@
+{
+"CVE-2024-57520":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2024-57520","f":[["forky","1:22.3.0~dfsg+~cs6.15.60671435-1"]]}],
+"CVE-2024-57556":[{"s":"tuxcare","id":"CLSA-2026-1796868593","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1796868593.json","d":"2026-12-10","t":"TuxCare security update for store2 (1 CVE)","f":[["store2","2.14.3-tuxcare.1"]]}]
+}

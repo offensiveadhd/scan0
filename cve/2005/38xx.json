@@ -1,0 +1,5 @@
+{
+"CVE-2005-3856":[{"s":"debian","id":"krusader","u":"https://security-tracker.debian.org/tracker/CVE-2005-3856","v":"low","f":[["bookworm","1.70.0-1"],["forky","1.70.0-1"],["trixie","1.70.0-1"]]}],
+"CVE-2005-3862":[{"s":"debian","id":"unalz","u":"https://security-tracker.debian.org/tracker/CVE-2005-3862","v":"medium","f":[["bookworm","0.55-1"],["forky","0.55-1"],["trixie","0.55-1"]]}],
+"CVE-2005-3885":[{"s":"debian","id":"inkscape","u":"https://security-tracker.debian.org/tracker/CVE-2005-3885","v":"low","f":[["bookworm","0.42-1"],["forky","0.42-1"],["trixie","0.42-1"]]}]
+}

@@ -1,0 +1,11 @@
+{
+"CVE-2009-2334":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2009-2334","v":"low","f":[["bookworm","2.8.3-1"],["forky","2.8.3-1"],["trixie","2.8.3-1"]]}],
+"CVE-2009-2335":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2009-2335","f":[["bookworm","2.8.3-1"],["forky","2.8.3-1"],["trixie","2.8.3-1"]]}],
+"CVE-2009-2336":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2009-2336","f":[["bookworm","2.8.3-1"],["forky","2.8.3-1"],["trixie","2.8.3-1"]]}],
+"CVE-2009-2343":[{"s":"debian","id":"zoph","u":"https://security-tracker.debian.org/tracker/CVE-2009-2343","v":"low","f":[["bookworm","0.7.5-1"],["forky","0.7.5-1"],["trixie","0.7.5-1"]]}],
+"CVE-2009-2346":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2009-2346","f":[["forky","1:1.6.2.0~dfsg~beta3-1"]]}],
+"CVE-2009-2347":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2009-2347","f":[["bookworm","3.8.2-13"],["forky","3.8.2-13"],["trixie","3.8.2-13"]]},{"s":"freebsd","id":"8816bf3a-7929","u":"https://vuxml.freebsd.org/freebsd/8816bf3a-7929-11df-bcce-0018f3e2eb82.html","d":"2010-06-16","t":"tiff -- Multiple integer overflows","f":[["tiff","3.9.4"],["linux-tiff","3.9.4"]]}],
+"CVE-2009-2372":[{"s":"freebsd","id":"be927298-6f97","u":"https://vuxml.freebsd.org/freebsd/be927298-6f97-11de-b444-001372fd0af2.html","d":"2010-05-02","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.19"],["drupal6","6.13"]]}],
+"CVE-2009-2373":[{"s":"freebsd","id":"be927298-6f97","u":"https://vuxml.freebsd.org/freebsd/be927298-6f97-11de-b444-001372fd0af2.html","d":"2010-05-02","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.19"],["drupal6","6.13"]]}],
+"CVE-2009-2374":[{"s":"freebsd","id":"be927298-6f97","u":"https://vuxml.freebsd.org/freebsd/be927298-6f97-11de-b444-001372fd0af2.html","d":"2010-05-02","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.19"],["drupal6","6.13"]]}]
+}

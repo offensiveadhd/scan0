@@ -1,0 +1,8 @@
+{
+"CVE-2011-5223":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2011-5223","v":"low","f":[["bookworm","0.8.7i-1"],["forky","0.8.7i-1"],["trixie","0.8.7i-1"]]}],
+"CVE-2011-5244":[{"s":"debian","id":"evince","u":"https://security-tracker.debian.org/tracker/CVE-2011-5244","f":[["bookworm","2.32.0-1"],["trixie","2.32.0-1"]]},{"s":"azure-linux","id":"AZL-37049","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-37049.json","d":"2026-12-12","t":"CVE-2011-5244 affecting package t1lib 5.1.2-29","f":[["t1lib",""]]},{"s":"azure-linux","id":"AZL-7378","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7378.json","d":"2026-03-10","t":"CVE-2011-5244 affecting package t1lib 5.1.2-28","f":[["t1lib",""]]}],
+"CVE-2011-5268":[{"s":"debian","id":"bip","u":"https://security-tracker.debian.org/tracker/CVE-2011-5268","f":[["bookworm","0.8.9-1"],["forky","0.8.9-1"],["trixie","0.8.9-1"]]}],
+"CVE-2011-5270":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2011-5270","f":[["bookworm","3.2.1+dfsg-1"],["forky","3.2.1+dfsg-1"],["trixie","3.2.1+dfsg-1"]]}],
+"CVE-2011-5271":[{"s":"debian","id":"pacemaker","u":"https://security-tracker.debian.org/tracker/CVE-2011-5271","f":[["bookworm","1.1.6-1"],["forky","1.1.6-1"],["trixie","1.1.6-1"]]}],
+"CVE-2011-5280":[{"s":"debian","id":"boinc","u":"https://security-tracker.debian.org/tracker/CVE-2011-5280","v":"low","f":[["bookworm","7.0.2+dfsg-1"],["forky","7.0.2+dfsg-1"],["trixie","7.0.2+dfsg-1"]]}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2025-45160":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2025-45160","f":[["bookworm","1.2.24+ds1-1+deb12u3"],["forky","1.2.27+ds1-1"],["trixie","1.2.27+ds1-1"]]}]
+}

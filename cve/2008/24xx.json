@@ -1,0 +1,7 @@
+{
+"CVE-2008-2420":[{"s":"debian","id":"stunnel4","u":"https://security-tracker.debian.org/tracker/CVE-2008-2420","v":"low","f":[["bookworm","3:4.22-1.1"],["trixie","3:4.22-1.1"]]}],
+"CVE-2008-2426":[{"s":"debian","id":"imlib2","u":"https://security-tracker.debian.org/tracker/CVE-2008-2426","v":"medium","f":[["bookworm","1.4.0-1.1"],["forky","1.4.0-1.1"],["trixie","1.4.0-1.1"]]}],
+"CVE-2008-2430":[{"s":"debian","id":"vlc","u":"https://security-tracker.debian.org/tracker/CVE-2008-2430","v":"medium","f":[["bookworm","0.8.6.h-1"],["forky","0.8.6.h-1"],["trixie","0.8.6.h-1"]]}],
+"CVE-2008-2469":[{"s":"debian","id":"libspf2","u":"https://security-tracker.debian.org/tracker/CVE-2008-2469","v":"high","f":[["bookworm","1.2.9-1"],["forky","1.2.9-1"],["trixie","1.2.9-1"]]},{"s":"freebsd","id":"2ddbfd29-a455","u":"https://vuxml.freebsd.org/freebsd/2ddbfd29-a455-11dd-a55e-00163e000016.html","d":"2008-10-27","t":"libspf2 -- Buffer overflow","f":[["libspf2","1.2.8"]]}],
+"CVE-2008-2476":[{"s":"freebsd","id":"6b8cadce-db0b","u":"https://vuxml.freebsd.org/freebsd/6b8cadce-db0b-11dd-aa56-000bcdf0a03b.html","d":"2016-08-09","t":"FreeBSD -- IPv6 Neighbor Discovery Protocol routing vulnerability","f":[["FreeBSD","6.3_5"]]}]
+}

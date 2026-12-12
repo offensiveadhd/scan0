@@ -1,0 +1,9 @@
+{
+"CVE-2007-2016":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2007-2016","f":[["bookworm","4:2.6.2-3"],["forky","4:2.6.2-3"],["trixie","4:2.6.2-3"]]}],
+"CVE-2007-2022":[{"s":"freebsd","id":"b42e8c32-34f6","u":"https://vuxml.freebsd.org/freebsd/b42e8c32-34f6-11dc-9bc9-001921ab2fa4.html","d":"2007-07-18","t":"linux-flashplugin -- critical vulnerabilities","f":[["linux-flashplugin",""]]}],
+"CVE-2007-2026":[{"s":"debian","id":"file","u":"https://security-tracker.debian.org/tracker/CVE-2007-2026","v":"low","f":[["bookworm","4.20-6"],["forky","4.20-6"],["trixie","4.20-6"]]}],
+"CVE-2007-2027":[{"s":"debian","id":"elinks","u":"https://security-tracker.debian.org/tracker/CVE-2007-2027","v":"low","f":[["bookworm","0.11.1-1.4"],["forky","0.11.1-1.4"],["trixie","0.11.1-1.4"]]}],
+"CVE-2007-2028":[{"s":"debian","id":"freeradius","u":"https://security-tracker.debian.org/tracker/CVE-2007-2028","v":"low","f":[["bookworm","1.1.6-1"],["forky","1.1.6-1"],["trixie","1.1.6-1"]]},{"s":"freebsd","id":"c110eda2-e995","u":"https://vuxml.freebsd.org/freebsd/c110eda2-e995-11db-a944-0012f06707f0.html","d":"2010-05-12","t":"freeradius -- EAP-TTLS Tunnel Memory Leak Remote DOS Vulnerability","f":[["freeradius",""]]}],
+"CVE-2007-2029":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-2029","v":"low","f":[["bookworm","0.90.2-1"],["forky","0.90.2-1"],["trixie","0.90.2-1"]]}],
+"CVE-2007-2057":[{"s":"debian","id":"aircrack-ng","u":"https://security-tracker.debian.org/tracker/CVE-2007-2057","v":"medium","f":[["bookworm","1:0.7-3"],["forky","1:0.7-3"],["trixie","1:0.7-3"]]}]
+}

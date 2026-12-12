@@ -1,0 +1,11 @@
+{
+"CVE-2012-2515":[{"s":"cisa-ics","id":"ICSA-12-131-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-131-02","d":"2025-06-05","t":"GE Intelligent Platforms Proficy HTML Help Vulnerabilities"}],
+"CVE-2012-2516":[{"s":"cisa-ics","id":"ICSA-12-131-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-131-02","d":"2025-06-05","t":"GE Intelligent Platforms Proficy HTML Help Vulnerabilities"}],
+"CVE-2012-2559":[{"s":"cisa-ics","id":"ICSA-12-185-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-185-01","d":"2025-06-06","t":"WellinTech KingView Multiple Vulnerabilities"}],
+"CVE-2012-2560":[{"s":"cisa-ics","id":"ICSA-12-185-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-185-01","d":"2025-06-06","t":"WellinTech KingView Multiple Vulnerabilities"}],
+"CVE-2012-2582":[{"s":"freebsd","id":"49a6026a-52a3","u":"https://vuxml.freebsd.org/freebsd/49a6026a-52a3-11e2-a289-1c4bd681f0cf.html","d":"2012-12-30","t":"otrs -- XSS vulnerability in Internet Explorer","f":[["otrs","3.1.9"]]},{"s":"freebsd","id":"b50cbbc0-7fb2","u":"https://vuxml.freebsd.org/freebsd/b50cbbc0-7fb2-11e2-9c5a-000d601460a4.html","d":"2013-02-25","t":"otrs -- XSS vulnerability in Internet Explorer could lead to remote code execution","f":[["otrs","3.1.9"]]}],
+"CVE-2012-2595":[{"s":"cisa-ics","id":"ICSA-12-158-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-158-01","d":"2025-06-05","t":"Siemens WinCC Multiple Vulnerabilities"}],
+"CVE-2012-2596":[{"s":"cisa-ics","id":"ICSA-12-158-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-158-01","d":"2025-06-05","t":"Siemens WinCC Multiple Vulnerabilities"}],
+"CVE-2012-2597":[{"s":"cisa-ics","id":"ICSA-12-158-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-158-01","d":"2025-06-05","t":"Siemens WinCC Multiple Vulnerabilities"}],
+"CVE-2012-2598":[{"s":"cisa-ics","id":"ICSA-12-158-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-158-01","d":"2025-06-05","t":"Siemens WinCC Multiple Vulnerabilities"}]
+}

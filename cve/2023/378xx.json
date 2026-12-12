@@ -1,0 +1,7 @@
+{
+"CVE-2023-37836":[{"s":"debian","id":"libjpeg","u":"https://security-tracker.debian.org/tracker/CVE-2023-37836","f":[["bookworm",""],["forky","0.0~git20241105.c719010-1"],["trixie","0.0~git20241105.c719010-1"]]}],
+"CVE-2023-37837":[{"s":"debian","id":"libjpeg","u":"https://security-tracker.debian.org/tracker/CVE-2023-37837","f":[["bookworm",""],["forky","0.0~git20241105.c719010-1"],["trixie","0.0~git20241105.c719010-1"]]}],
+"CVE-2023-37895":[{"s":"debian","id":"jackrabbit","u":"https://security-tracker.debian.org/tracker/CVE-2023-37895","f":[["bookworm",""],["forky","2.20.11-1"],["trixie","2.20.11-1"]]}],
+"CVE-2023-37896":[{"s":"go","id":"GO-2023-1998","u":"https://pkg.go.dev/vuln/GO-2023-1998","d":"2024-05-20","t":"Improper path sanitization in sandbox mode in github.com/projectdiscovery/nuclei/v2","f":[["github.com/projectdiscovery/nuclei/v2","2.9.9"]]}],
+"CVE-2023-37897":[{"s":"packagist","id":"PKSA-dtsr-c39p-kd8y","u":"https://github.com/getgrav/grav/security/advisories/GHSA-9436-3gmp-4f53","d":"2023-07-18","t":"getgrav/grav: Server-side Template Injection (SSTI) mitigation bypass via incorrect filtering of double backslash"}]
+}

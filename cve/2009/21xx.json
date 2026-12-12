@@ -1,0 +1,6 @@
+{
+"CVE-2009-2108":[{"s":"freebsd","id":"d9b01c08-59b3","u":"https://vuxml.freebsd.org/freebsd/d9b01c08-59b3-11de-828e-00e0815b8da8.html","d":"2010-05-02","t":"git -- denial of service vulnerability","f":[["git","1.6.3.2_1"]]}],
+"CVE-2009-2166":[{"s":"debian","id":"ocsinventory-server","u":"https://security-tracker.debian.org/tracker/CVE-2009-2166","f":[["bookworm","1.02.1-1"]]}],
+"CVE-2009-2174":[{"s":"debian","id":"gupnp","u":"https://security-tracker.debian.org/tracker/CVE-2009-2174","v":"low","f":[["bookworm","0.12.6-3.1"],["forky","0.12.6-3.1"],["trixie","0.12.6-3.1"]]}],
+"CVE-2009-2185":[{"s":"debian","id":"strongswan","u":"https://security-tracker.debian.org/tracker/CVE-2009-2185","f":[["bookworm","4.2.14-1.2"],["forky","4.2.14-1.2"],["trixie","4.2.14-1.2"]]}]
+}

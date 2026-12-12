@@ -1,0 +1,7 @@
+{
+"CVE-2009-2559":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2009-2559","f":[["bookworm","1.2.1-1"],["forky","1.2.1-1"],["trixie","1.2.1-1"]]}],
+"CVE-2009-2560":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2009-2560","f":[["bookworm","1.2.1-1"],["forky","1.2.1-1"],["trixie","1.2.1-1"]]}],
+"CVE-2009-2561":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2009-2561","f":[["bookworm","1.2.1-1"],["forky","1.2.1-1"],["trixie","1.2.1-1"]]}],
+"CVE-2009-2562":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2009-2562","v":"low","f":[["bookworm","1.2.1-1"],["forky","1.2.1-1"],["trixie","1.2.1-1"]]}],
+"CVE-2009-2563":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2009-2563","f":[["bookworm","1.2.1-1"],["forky","1.2.1-1"],["trixie","1.2.1-1"]]}]
+}

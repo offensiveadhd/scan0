@@ -1,0 +1,9 @@
+{
+"CVE-2009-4803":[{"s":"packagist","id":"PKSA-3nfb-w4m3-5nft","u":"https://github.com/advisories/GHSA-mp9g-4rg9-8rcm","d":"2022-05-02","t":"svewap/a21glossary: Accessibility Glossary (a21glossary) SQL injection vulnerability"},{"s":"packagist","id":"PKSA-ffmh-bxqn-114f","u":"https://github.com/advisories/GHSA-mp9g-4rg9-8rcm","d":"2022-05-02","t":"wapplersystems/a21glossary: Accessibility Glossary (a21glossary) SQL injection vulnerability"}],
+"CVE-2009-4810":[{"s":"debian","id":"samhain","u":"https://security-tracker.debian.org/tracker/CVE-2009-4810","f":[["bookworm","2.5.4-1"],["forky","2.5.4-1"],["trixie","2.5.4-1"]]}],
+"CVE-2009-4835":[{"s":"debian","id":"libsndfile","u":"https://security-tracker.debian.org/tracker/CVE-2009-4835","f":[["bookworm","1.0.21-3"],["forky","1.0.21-3"],["trixie","1.0.21-3"]]}],
+"CVE-2009-4880":[{"s":"debian","id":"glibc","u":"https://security-tracker.debian.org/tracker/CVE-2009-4880","f":[["bookworm","2.11.1-1"],["forky","2.11.1-1"],["trixie","2.11.1-1"]]}],
+"CVE-2009-4881":[{"s":"debian","id":"glibc","u":"https://security-tracker.debian.org/tracker/CVE-2009-4881","f":[["bookworm","2.11.1-1"],["forky","2.11.1-1"],["trixie","2.11.1-1"]]}],
+"CVE-2009-4896":[{"s":"debian","id":"mlmmj","u":"https://security-tracker.debian.org/tracker/CVE-2009-4896","f":[["bookworm","1.2.17-1.1"],["forky","1.2.17-1.1"],["trixie","1.2.17-1.1"]]}],
+"CVE-2009-4897":[{"s":"debian","id":"ghostscript","u":"https://security-tracker.debian.org/tracker/CVE-2009-4897","f":[["bookworm","8.70~dfsg-1"],["forky","8.70~dfsg-1"],["trixie","8.70~dfsg-1"]]}]
+}

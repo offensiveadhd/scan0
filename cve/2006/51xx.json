@@ -1,0 +1,7 @@
+{
+"CVE-2006-5111":[{"s":"debian","id":"libksba","u":"https://security-tracker.debian.org/tracker/CVE-2006-5111","v":"low","f":[["bookworm","0.9.14-1"],["forky","0.9.14-1"],["trixie","0.9.14-1"]]}],
+"CVE-2006-5116":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-5116","v":"low","f":[["bookworm","4:2.9.0.2-0.1"],["forky","4:2.9.0.2-0.1"],["trixie","4:2.9.0.2-0.1"]]},{"s":"freebsd","id":"19b17ab4-51e0","u":"https://vuxml.freebsd.org/freebsd/19b17ab4-51e0-11db-a5ae-00508d6a62df.html","d":"2006-10-03","t":"phpmyadmin -- XSRF vulnerabilities","f":[["phpMyAdmin","2.9.0.1"]]}],
+"CVE-2006-5117":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2006-5117","f":[["bookworm","4:2.9.0.2-0.1"],["forky","4:2.9.0.2-0.1"],["trixie","4:2.9.0.2-0.1"]]},{"s":"freebsd","id":"19b17ab4-51e0","u":"https://vuxml.freebsd.org/freebsd/19b17ab4-51e0-11db-a5ae-00508d6a62df.html","d":"2006-10-03","t":"phpmyadmin -- XSRF vulnerabilities","f":[["phpMyAdmin","2.9.0.1"]]}],
+"CVE-2006-5121":[{"s":"freebsd","id":"35f2679f-52d7","u":"https://vuxml.freebsd.org/freebsd/35f2679f-52d7-11db-8f1a-000a48049292.html","d":"2007-11-17","t":"postnuke -- admin section SQL injection","f":[["postnuke","0.763"]]}],
+"CVE-2006-5178":[{"s":"freebsd","id":"edabe438-542f","u":"https://vuxml.freebsd.org/freebsd/edabe438-542f-11db-a5ae-00508d6a62df.html","d":"2013-04-01","t":"php -- open_basedir Race Condition Vulnerability","f":[["php4","4.4.4_1"],["php-suhosin","0.9.6"],["php4-cli","4.4.4_1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2024-27516":[{"s":"packagist","id":"PKSA-z6h4-3n5s-hkvd","u":"https://github.com/advisories/GHSA-v4cp-2q7v-hg9q","d":"2024-02-29","t":"remdex/livehelperchat: livehelperchat Server-Side Template Injection"}],
+"CVE-2024-27532":[{"s":"azure-linux","id":"AZL-52557","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-52557.json","d":"2026-03-10","t":"CVE-2024-27532 affecting package fluent-bit for versions less than 2.2.3-6","f":[["fluent-bit","2.2.3-6"]]},{"s":"azure-linux","id":"AZL-52586","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-52586.json","d":"2026-12-12","t":"CVE-2024-27532 affecting package fluent-bit for versions less than 3.1.9-2","f":[["fluent-bit","3.1.9-2"]]},{"s":"oracle-cpu","id":"cpujul2026","u":"https://www.oracle.com/security-alerts/cpujul2026.html","d":"2026-07-21","t":"Oracle Critical Patch Update Advisory - July 2026"}]
+}

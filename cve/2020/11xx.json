@@ -1,0 +1,7 @@
+{
+"CVE-2020-1108":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]},{"s":"bitnami","id":"BIT-powershell-2020-1108","u":"https://github.com/bitnami/vulndb/blob/main/data/powershell/BIT-powershell-2020-1108.json","d":"2026-12-10","v":"high","t":".NET Core & .NET Framework Denial of Service Vulnerability","f":[["powershell",""]]}],
+"CVE-2020-1147":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]}],
+"CVE-2020-1161":[{"s":"bitnami","id":"BIT-aspnet-core-2020-1161","u":"https://github.com/bitnami/vulndb/blob/main/data/aspnet-core/BIT-aspnet-core-2020-1161.json","d":"2026-09-08","v":"high","t":"ASP.NET Core Denial of Service Vulnerability","f":[["aspnet-core","3.1.1"]]}],
+"CVE-2020-1171":[{"s":"azure-linux","id":"AZL-113048","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-113048.json","d":"2026-11-16","t":"CVE-2020-1171 affecting package python-py 1.11.0-1","f":[["python-py",""]]}],
+"CVE-2020-1192":[{"s":"azure-linux","id":"AZL-113051","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-113051.json","d":"2026-11-16","t":"CVE-2020-1192 affecting package python-py 1.11.0-1","f":[["python-py",""]]}]
+}

@@ -1,0 +1,19 @@
+{
+"CVE-2017-2020":[{"s":"freebsd","id":"4b9ca994-e3d9","u":"https://vuxml.freebsd.org/freebsd/4b9ca994-e3d9-11e6-813d-e8e0b747a45a.html","d":"2017-01-26","t":"chromium -- multiple vulnerabilities","f":[["chromium","56.0.2924.76"]]}],
+"CVE-2017-2021":[{"s":"freebsd","id":"4b9ca994-e3d9","u":"https://vuxml.freebsd.org/freebsd/4b9ca994-e3d9-11e6-813d-e8e0b747a45a.html","d":"2017-01-26","t":"chromium -- multiple vulnerabilities","f":[["chromium","56.0.2924.76"]]}],
+"CVE-2017-2022":[{"s":"freebsd","id":"4b9ca994-e3d9","u":"https://vuxml.freebsd.org/freebsd/4b9ca994-e3d9-11e6-813d-e8e0b747a45a.html","d":"2017-01-26","t":"chromium -- multiple vulnerabilities","f":[["chromium","56.0.2924.76"]]}],
+"CVE-2017-2023":[{"s":"freebsd","id":"4b9ca994-e3d9","u":"https://vuxml.freebsd.org/freebsd/4b9ca994-e3d9-11e6-813d-e8e0b747a45a.html","d":"2017-01-26","t":"chromium -- multiple vulnerabilities","f":[["chromium","56.0.2924.76"]]}],
+"CVE-2017-2024":[{"s":"freebsd","id":"4b9ca994-e3d9","u":"https://vuxml.freebsd.org/freebsd/4b9ca994-e3d9-11e6-813d-e8e0b747a45a.html","d":"2017-01-26","t":"chromium -- multiple vulnerabilities","f":[["chromium","56.0.2924.76"]]}],
+"CVE-2017-2025":[{"s":"freebsd","id":"4b9ca994-e3d9","u":"https://vuxml.freebsd.org/freebsd/4b9ca994-e3d9-11e6-813d-e8e0b747a45a.html","d":"2017-01-26","t":"chromium -- multiple vulnerabilities","f":[["chromium","56.0.2924.76"]]}],
+"CVE-2017-2026":[{"s":"freebsd","id":"4b9ca994-e3d9","u":"https://vuxml.freebsd.org/freebsd/4b9ca994-e3d9-11e6-813d-e8e0b747a45a.html","d":"2017-01-26","t":"chromium -- multiple vulnerabilities","f":[["chromium","56.0.2924.76"]]}],
+"CVE-2017-2090":[{"s":"jvn","id":"JVNDB-2017-000027","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000027.html","d":"2017-06-01","v":"medium","c":6.5,"t":"Cybozu Garoon vulnerable to SQL injection"}],
+"CVE-2017-2091":[{"s":"jvn","id":"JVNDB-2017-000028","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000028.html","d":"2017-06-01","v":"medium","c":4.3,"t":"Cybozu Garoon fails to restrict access permission in the Phone Messages function"}],
+"CVE-2017-2092":[{"s":"jvn","id":"JVNDB-2017-000029","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000029.html","d":"2017-06-01","v":"medium","c":5.4,"t":"Cybozu Garoon vulnerable to cross-site scripting"}],
+"CVE-2017-2093":[{"s":"jvn","id":"JVNDB-2017-000030","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000030.html","d":"2017-06-01","v":"medium","c":4.3,"t":"Cybozu Garoon vulnerable to information disclosure"}],
+"CVE-2017-2094":[{"s":"jvn","id":"JVNDB-2017-000031","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000031.html","d":"2017-06-01","v":"medium","c":4.3,"t":"Cybozu Garoon fails to restrict access permission in Workflow and the function \"MultiReport\""}],
+"CVE-2017-2095":[{"s":"jvn","id":"JVNDB-2017-000032","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000032.html","d":"2017-06-01","v":"medium","c":4.3,"t":"Cybozu Garoon fails to restrict access permission in the mail function"}],
+"CVE-2017-2096":[{"s":"jvn","id":"JVNDB-2017-000010","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000010.html","d":"2017-06-06","v":"high","c":7.5,"t":"smalruby-editor vulnerable to OS command injection"}],
+"CVE-2017-2097":[{"s":"jvn","id":"JVNDB-2017-000011","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000011.html","d":"2017-06-06","v":"high","c":7.1,"t":"Knowledge vulnerable to cross-site request forgery"}],
+"CVE-2017-2098":[{"s":"jvn","id":"JVNDB-2017-000014","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000014.html","d":"2017-06-01","v":"medium","c":5,"t":"CubeCart vulnerable to directory traversal"}],
+"CVE-2017-2099":[{"s":"jvn","id":"JVNDB-2017-000018","u":"https://jvndb.jvn.jp/en/contents/2017/JVNDB-2017-000018.html","d":"2017-06-01","v":"medium","c":6.8,"t":"Hands-on Vulnerability Learning Tool \"AppGoat\" vulnerable to remote code execution"}]
+}

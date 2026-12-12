@@ -1,0 +1,4 @@
+{
+"CVE-2006-3913":[{"s":"debian","id":"freeciv","u":"https://security-tracker.debian.org/tracker/CVE-2006-3913","v":"medium","f":[["bookworm","2.0.8-3"],["forky","2.0.8-3"],["trixie","2.0.8-3"]]},{"s":"freebsd","id":"2d9ad236-4d26","u":"https://vuxml.freebsd.org/freebsd/2d9ad236-4d26-11db-b48d-00508d6a62df.html","d":"2006-09-26","t":"freeciv -- Denial of Service Vulnerabilities","f":[["freeciv","2.0.8_2"]]}],
+"CVE-2006-3918":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2006-3918","v":"low","f":[["bookworm","2.0.55-4.1"],["forky","2.0.55-4.1"],["trixie","2.0.55-4.1"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2020-11301":[{"s":"cisa-ics","id":"ICSA-24-074-07","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-074-07","d":"2024-03-14","t":"Siemens SIMATIC"},{"s":"android","id":"ASB-A-179929247","u":"https://source.android.com/security/bulletin/2021-10-01","d":"2021-10-01","v":"critical","f":[[":linux_kernel:Qualcomm","patch level 2021-10-05"],["oss/system/feeds/wlan-open","patch level 2021-10-05"],["oss/wigig-utils","patch level 2021-10-05"]]},{"s":"siemens","id":"SSA-770721","u":"https://cert-portal.siemens.com/productcert/html/ssa-770721.html","d":"2024-03-12","t":"SSA-770721: Multiple Vulnerabilities in SIMATIC RF160B before V2.2"}],
+"CVE-2020-11308":[{"s":"android","id":"ASB-A-175038288","u":"https://source.android.com/security/bulletin/2021-03-01","d":"2021-03-01","v":"high","f":[["abl/tianocore/edk2","patch level 2021-03-05"]]}],
+"CVE-2020-11309":[{"s":"android","id":"ASB-A-175038160","u":"https://source.android.com/security/bulletin/2021-03-01","d":"2021-03-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2021-03-05"]]}]
+}

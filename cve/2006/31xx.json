@@ -1,0 +1,8 @@
+{
+"CVE-2006-3113":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-3113","v":"medium","f":[["bookworm","1.5.0.5-1"],["forky","1.5.0.5-1"],["trixie","1.5.0.5-1"]]},{"s":"freebsd","id":"e2a92664-1d60","u":"https://vuxml.freebsd.org/freebsd/e2a92664-1d60-11db-88cf-000c6ec775d9.html","d":"2006-11-02","t":"mozilla -- multiple vulnerabilities","f":[["firefox","1.5.0.5,1"],["linux-firefox","1.5.0.5"],["linux-firefox-devel","3.0.a2006.07.26"],["seamonkey","1.0.3"]]}],
+"CVE-2006-3119":[{"s":"debian","id":"fbi","u":"https://security-tracker.debian.org/tracker/CVE-2006-3119","f":[["bookworm","2.05-1"],["forky","2.05-1"],["trixie","2.05-1"]]}],
+"CVE-2006-3121":[{"s":"debian","id":"heartbeat","u":"https://security-tracker.debian.org/tracker/CVE-2006-3121","f":[["bookworm","1.2.4-14"],["forky","1.2.4-14"],["trixie","1.2.4-14"]]}],
+"CVE-2006-3124":[{"s":"debian","id":"streamripper","u":"https://security-tracker.debian.org/tracker/CVE-2006-3124","f":[["bookworm","1.61.25-2"],["forky","1.61.25-2"],["trixie","1.61.25-2"]]}],
+"CVE-2006-3125":[{"s":"debian","id":"gtetrinet","u":"https://security-tracker.debian.org/tracker/CVE-2006-3125","f":[["bookworm","0.7.10-1"],["forky","0.7.10-1"],["trixie","0.7.10-1"]]},{"s":"freebsd","id":"0b79743b-3ab7","u":"https://vuxml.freebsd.org/freebsd/0b79743b-3ab7-11db-81e1-000e0c2e438a.html","d":"2006-10-01","t":"gtetrinet -- remote code execution","f":[["gtetrinet","0.7.10"]]}],
+"CVE-2006-3178":[{"s":"debian","id":"chmlib","u":"https://security-tracker.debian.org/tracker/CVE-2006-3178","v":"low","f":[["bookworm","0.38-1"],["forky","0.38-1"],["trixie","0.38-1"]]}]
+}

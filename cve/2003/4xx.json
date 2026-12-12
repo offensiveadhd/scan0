@@ -1,0 +1,20 @@
+{
+"CVE-2003-0407":[{"s":"debian","id":"gbatnav","u":"https://security-tracker.debian.org/tracker/CVE-2003-0407","f":[["bookworm","1.0.4-4"],["forky","1.0.4-4"],["trixie","1.0.4-4"]]}],
+"CVE-2003-0427":[{"s":"debian","id":"mikmod","u":"https://security-tracker.debian.org/tracker/CVE-2003-0427","f":[["bookworm","3.1.6-6"],["forky","3.1.6-6"],["trixie","3.1.6-6"]]}],
+"CVE-2003-0428":[{"s":"suse","id":"CVE-2003-0428","u":"https://www.suse.com/security/cve/CVE-2003-0428.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-0429":[{"s":"suse","id":"CVE-2003-0429","u":"https://www.suse.com/security/cve/CVE-2003-0429.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2003-0431":[{"s":"suse","id":"CVE-2003-0431","u":"https://www.suse.com/security/cve/CVE-2003-0431.html","d":"2026-12-12","v":"critical","x":{"status":"under review"}}],
+"CVE-2003-0432":[{"s":"suse","id":"CVE-2003-0432","u":"https://www.suse.com/security/cve/CVE-2003-0432.html","d":"2026-12-12","v":"critical","x":{"status":"under review"}}],
+"CVE-2003-0434":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2003-0434","f":[["bookworm","2.02pl1-1"],["forky","2.02pl1-1"],["trixie","2.02pl1-1"]]},{"s":"suse","id":"CVE-2003-0434","u":"https://www.suse.com/security/cve/CVE-2003-0434.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-0435":[{"s":"debian","id":"typespeed","u":"https://security-tracker.debian.org/tracker/CVE-2003-0435","f":[["bookworm","0.4.4"],["forky","0.4.4"],["trixie","0.4.4"]]}],
+"CVE-2003-0438":[{"s":"debian","id":"eldav","u":"https://security-tracker.debian.org/tracker/CVE-2003-0438","f":[["bookworm","0.7.2-1"],["forky","0.7.2-1"],["trixie","0.7.2-1"]]}],
+"CVE-2003-0440":[{"s":"debian","id":"semi","u":"https://security-tracker.debian.org/tracker/CVE-2003-0440","f":[["bookworm","1.14.5+20030609-1"],["forky","1.14.5+20030609-1"],["trixie","1.14.5+20030609-1"]]}],
+"CVE-2003-0445":[{"s":"debian","id":"webfs","u":"https://security-tracker.debian.org/tracker/CVE-2003-0445","f":[["bookworm","1.20"],["forky","1.20"],["trixie","1.20"]]}],
+"CVE-2003-0451":[{"s":"suse","id":"CVE-2003-0451","u":"https://www.suse.com/security/cve/CVE-2003-0451.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-0454":[{"s":"debian","id":"xgalaga","u":"https://security-tracker.debian.org/tracker/CVE-2003-0454","f":[["bookworm","2.0.34-22"],["forky","2.0.34-22"],["trixie","2.0.34-22"]]},{"s":"suse","id":"CVE-2003-0454","u":"https://www.suse.com/security/cve/CVE-2003-0454.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-0455":[{"s":"debian","id":"imagemagick","u":"https://security-tracker.debian.org/tracker/CVE-2003-0455","f":[["bookworm","4:5.5.7-1"],["forky","4:5.5.7-1"],["trixie","4:5.5.7-1"]]},{"s":"suse","id":"CVE-2003-0455","u":"https://www.suse.com/security/cve/CVE-2003-0455.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-0459":[{"s":"suse","id":"CVE-2003-0459","u":"https://www.suse.com/security/cve/CVE-2003-0459.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2003-0461":[{"s":"suse","id":"CVE-2003-0461","u":"https://www.suse.com/security/cve/CVE-2003-0461.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-0468":[{"s":"debian","id":"postfix","u":"https://security-tracker.debian.org/tracker/CVE-2003-0468","f":[["bookworm","1.1.12"],["forky","1.1.12"],["trixie","1.1.12"]]},{"s":"suse","id":"CVE-2003-0468","u":"https://www.suse.com/security/cve/CVE-2003-0468.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-0489":[{"s":"debian","id":"tcptraceroute","u":"https://security-tracker.debian.org/tracker/CVE-2003-0489","f":[["bookworm","1.4-4"],["forky","1.4-4"],["trixie","1.4-4"]]}]
+}

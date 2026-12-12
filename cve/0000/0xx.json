@@ -1,0 +1,4 @@
+{
+"CVE-0000-0000":[{"s":"root","id":"ROOT-OS-UBUNTU-2504-CVE-0000-0000","u":"https://www.root.io/","d":"2026-10-04","t":"CVE-0000-0000 in bash - Patched by Root","f":[["bash","5.2.37-1.1ubuntu1.root.io.1"],["rootio-bash","5.2.37-1.1ubuntu1.root.io.1"]]},{"s":"root","id":"ROOT-OS-UBUNTU-2510-CVE-0000-0000","u":"https://www.root.io/","d":"2026-08-19","t":"CVE-0000-0000 in bash - Patched by Root","f":[["bash","5.2.37-2ubuntu5.root.io.1"],["rootio-bash","5.2.37-2ubuntu5.root.io.1"]]}],
+"CVE-0000-00000":[{"s":"cleanstart","id":"CLEANSTART-2026-IZ82823","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-IZ82823.json","d":"2026-10-26","t":"Security fix for CVE-0000-00000 applied in: falkordb 4.16.9-r1","f":[["falkordb","4.16.9-r1"]]}]
+}

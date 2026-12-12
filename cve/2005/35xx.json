@@ -1,0 +1,17 @@
+{
+"CVE-2005-3500":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2005-3500","v":"medium","f":[["bookworm","0.87.1-1"],["forky","0.87.1-1"],["trixie","0.87.1-1"]]}],
+"CVE-2005-3501":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2005-3501","v":"medium","f":[["bookworm","0.87.1-1"],["forky","0.87.1-1"],["trixie","0.87.1-1"]]}],
+"CVE-2005-3524":[{"s":"debian","id":"linux-ftpd-ssl","u":"https://security-tracker.debian.org/tracker/CVE-2005-3524","v":"high","f":[["bookworm","0.17.18+0.3-5"]]}],
+"CVE-2005-3531":[{"s":"debian","id":"fuse","u":"https://security-tracker.debian.org/tracker/CVE-2005-3531","v":"low","f":[["bookworm","2.4.1-0.1"],["trixie","2.4.1-0.1"]]}],
+"CVE-2005-3532":[{"s":"debian","id":"courier","u":"https://security-tracker.debian.org/tracker/CVE-2005-3532","v":"medium","f":[["bookworm","0.47-12"],["forky","0.47-12"],["trixie","0.47-12"]]}],
+"CVE-2005-3534":[{"s":"debian","id":"nbd","u":"https://security-tracker.debian.org/tracker/CVE-2005-3534","f":[["bookworm","1:2.8.3-1"],["forky","1:2.8.3-1"],["trixie","1:2.8.3-1"]]},{"s":"freebsd","id":"43770b1c-72f6","u":"https://vuxml.freebsd.org/freebsd/43770b1c-72f6-11da-8c1d-000e0c2e438a.html","d":"2005-12-25","t":"nbd-server -- buffer overflow vulnerability","f":[["nbd-server","2.8.2_1"]]}],
+"CVE-2005-3535":[{"s":"debian","id":"ketm","u":"https://security-tracker.debian.org/tracker/CVE-2005-3535","v":"low","f":[["bookworm","0.0.6-17sarge1"],["forky","0.0.6-17sarge1"],["trixie","0.0.6-17sarge1"]]}],
+"CVE-2005-3536":[{"s":"freebsd","id":"28c9243a-72ed","u":"https://vuxml.freebsd.org/freebsd/28c9243a-72ed-11da-8c1d-000e0c2e438a.html","d":"2006-02-16","t":"phpbb -- multiple vulnerabilities","f":[["phpbb","2.0.18"]]}],
+"CVE-2005-3537":[{"s":"freebsd","id":"28c9243a-72ed","u":"https://vuxml.freebsd.org/freebsd/28c9243a-72ed-11da-8c1d-000e0c2e438a.html","d":"2006-02-16","t":"phpbb -- multiple vulnerabilities","f":[["phpbb","2.0.18"]]}],
+"CVE-2005-3538":[{"s":"debian","id":"hylafax","u":"https://security-tracker.debian.org/tracker/CVE-2005-3538","f":[["bookworm","2:4.2.4-1"],["forky","2:4.2.4-1"],["trixie","2:4.2.4-1"]]}],
+"CVE-2005-3539":[{"s":"debian","id":"hylafax","u":"https://security-tracker.debian.org/tracker/CVE-2005-3539","f":[["bookworm","2:4.2.4-2"],["forky","2:4.2.4-2"],["trixie","2:4.2.4-2"]]}],
+"CVE-2005-3540":[{"s":"debian","id":"petris","u":"https://security-tracker.debian.org/tracker/CVE-2005-3540","f":[["bookworm","1.0.1-5"],["forky","1.0.1-5"],["trixie","1.0.1-5"]]}],
+"CVE-2005-3559":[{"s":"debian","id":"asterisk","u":"https://security-tracker.debian.org/tracker/CVE-2005-3559","v":"medium","f":[["forky","1:1.2.7.1.dfsg-2"]]}],
+"CVE-2005-3587":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2005-3587","v":"medium","f":[["bookworm","0.87.1-1"],["forky","0.87.1-1"],["trixie","0.87.1-1"]]}],
+"CVE-2005-3590":[{"s":"debian","id":"glibc","u":"https://security-tracker.debian.org/tracker/CVE-2005-3590","f":[["bookworm","2.3.5-3"],["forky","2.3.5-3"],["trixie","2.3.5-3"]]}]
+}

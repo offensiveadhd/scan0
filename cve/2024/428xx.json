@@ -1,0 +1,5 @@
+{
+"CVE-2024-42845":[{"s":"debian","id":"invesalius","u":"https://security-tracker.debian.org/tracker/CVE-2024-42845","f":[["bookworm",""],["forky","3.1.99998-8"],["trixie",""]]}],
+"CVE-2024-42851":[{"s":"debian","id":"exiftags","u":"https://security-tracker.debian.org/tracker/CVE-2024-42851","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2024-42861":[{"s":"debian","id":"linuxptp","u":"https://security-tracker.debian.org/tracker/CVE-2024-42861","f":[["bookworm",""],["forky",""],["trixie",""]]},{"s":"azure-linux","id":"AZL-49731","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-49731.json","d":"2026-03-10","t":"CVE-2024-42861 affecting package linuxptp for versions less than 3.1.1-1","f":[["linuxptp","3.1.1-1"]]},{"s":"azure-linux","id":"AZL-49740","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-49740.json","d":"2026-12-12","t":"CVE-2024-42861 affecting package linuxptp for versions less than 3.1.1-1","f":[["linuxptp","3.1.1-1"]]}]
+}

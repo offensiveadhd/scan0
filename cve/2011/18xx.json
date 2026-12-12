@@ -1,0 +1,13 @@
+{
+"CVE-2011-1829":[{"s":"debian","id":"apt","u":"https://security-tracker.debian.org/tracker/CVE-2011-1829","f":[["bookworm","0.8.15.2"],["forky","0.8.15.2"],["trixie","0.8.15.2"]]}],
+"CVE-2011-1831":[{"s":"debian","id":"ecryptfs-utils","u":"https://security-tracker.debian.org/tracker/CVE-2011-1831","f":[["bookworm","92-1"],["forky","92-1"],["trixie","92-1"]]}],
+"CVE-2011-1832":[{"s":"debian","id":"ecryptfs-utils","u":"https://security-tracker.debian.org/tracker/CVE-2011-1832","f":[["bookworm","92-1"],["forky","92-1"],["trixie","92-1"]]}],
+"CVE-2011-1833":[{"s":"debian","id":"ecryptfs-utils","u":"https://security-tracker.debian.org/tracker/CVE-2011-1833","f":[["bookworm","92-1"],["forky","92-1"],["trixie","92-1"]]},{"s":"suse","id":"CVE-2011-1833","u":"https://www.suse.com/security/cve/CVE-2011-1833.html","d":"2026-11-22","v":"moderate","f":[["SUSE Enterprise Storage 6","ecryptfs-utils-111-2.31"],["SUSE Enterprise Storage 7.1","ecryptfs-utils-111-2.31"],["SUSE Enterprise Storage 7","ecryptfs-utils-111-2.31"],["SUSE Linux Enterprise Desktop 12 SP1","ecryptfs-utils-103-5.35"],["SUSE Linux Enterprise Desktop 12 SP2","ecryptfs-utils-103-7.1"],["SUSE Linux Enterprise Desktop 12 SP3","ecryptfs-utils-103-7.1"]]}],
+"CVE-2011-1834":[{"s":"debian","id":"ecryptfs-utils","u":"https://security-tracker.debian.org/tracker/CVE-2011-1834","f":[["bookworm","92-1"],["forky","92-1"],["trixie","92-1"]]}],
+"CVE-2011-1835":[{"s":"debian","id":"ecryptfs-utils","u":"https://security-tracker.debian.org/tracker/CVE-2011-1835","f":[["bookworm","92-1"],["forky","92-1"],["trixie","92-1"]]}],
+"CVE-2011-1836":[{"s":"debian","id":"ecryptfs-utils","u":"https://security-tracker.debian.org/tracker/CVE-2011-1836","f":[["bookworm","92-1"],["forky","92-1"],["trixie","92-1"]]}],
+"CVE-2011-1837":[{"s":"debian","id":"ecryptfs-utils","u":"https://security-tracker.debian.org/tracker/CVE-2011-1837","f":[["bookworm","92-1"],["forky","92-1"],["trixie","92-1"]]}],
+"CVE-2011-1841":[{"s":"debian","id":"libmojolicious-perl","u":"https://security-tracker.debian.org/tracker/CVE-2011-1841","f":[["bookworm","1.12-1"],["forky","1.12-1"],["trixie","1.12-1"]]}],
+"CVE-2011-1843":[{"s":"debian","id":"tinyproxy","u":"https://security-tracker.debian.org/tracker/CVE-2011-1843","f":[["bookworm","1.8.2-2"],["forky","1.8.2-2"],["trixie","1.8.2-2"]]}],
+"CVE-2011-1898":[{"s":"debian","id":"xen","u":"https://security-tracker.debian.org/tracker/CVE-2011-1898","f":[["bookworm","4.1.1-1"],["forky","4.1.1-1"],["trixie","4.1.1-1"]]},{"s":"xen","id":"XSA-3","u":"https://xenbits.xen.org/xsa/advisory-3.html","d":"2011-05-12","t":"VT-d (PCI passthrough) MSI trap injection"}]
+}

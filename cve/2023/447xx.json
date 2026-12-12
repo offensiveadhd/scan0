@@ -1,0 +1,12 @@
+{
+"CVE-2023-44760":[{"s":"packagist","id":"PKSA-pnzc-59z2-f5y3","u":"https://github.com/advisories/GHSA-4qv6-37xq-mgq2","d":"2023-10-24","t":"concrete5/concrete5: Concrete CMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44761":[{"s":"packagist","id":"PKSA-fmjx-j9wj-jxxq","u":"https://github.com/advisories/GHSA-p4jj-gwpg-9jwh","d":"2023-10-06","t":"concrete5/concrete5: ConcreteCMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44762":[{"s":"packagist","id":"PKSA-4cr9-fm17-v4c8","u":"https://github.com/advisories/GHSA-6fm3-r6mf-j875","d":"2023-10-06","t":"concrete5/concrete5: ConcreteCMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44763":[{"s":"packagist","id":"PKSA-h43h-5y8z-wmzt","u":"https://github.com/advisories/GHSA-wrp2-6v6j-hfmg","d":"2023-10-10","t":"concrete5/concrete5: ConcreteCMS vulnerable to Stored Cross-site Scripting"}],
+"CVE-2023-44764":[{"s":"packagist","id":"PKSA-ppc5-9x8h-722z","u":"https://github.com/advisories/GHSA-j6h5-ggv2-3rfv","d":"2023-10-06","t":"concrete5/concrete5: ConcreteCMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44765":[{"s":"packagist","id":"PKSA-g67y-rdnw-pmf6","u":"https://github.com/advisories/GHSA-6xx7-r8x4-fpjp","d":"2023-10-06","t":"concrete5/concrete5: ConcreteCMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44766":[{"s":"packagist","id":"PKSA-xzkr-c5rd-bz1y","u":"https://github.com/advisories/GHSA-437p-jfm4-2387","d":"2023-10-06","t":"concrete5/concrete5: ConcreteCMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44769":[{"s":"packagist","id":"PKSA-sgtd-47vh-v7xk","u":"https://github.com/advisories/GHSA-8g87-73vq-443p","d":"2023-10-25","t":"tribalsystems/zenario: Zenario CMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44770":[{"s":"packagist","id":"PKSA-1xsc-5sr6-rvqw","u":"https://github.com/advisories/GHSA-mr4w-7vm9-cgqx","d":"2023-10-06","t":"tribalsystems/zenario: Zenario CMS Cross-site Scripting vulnerability"}],
+"CVE-2023-44771":[{"s":"packagist","id":"PKSA-wj4z-2892-4z7j","u":"https://github.com/advisories/GHSA-6cxv-27r2-fp3m","d":"2023-10-06","t":"tribalsystems/zenario: Zenario CMS Cross-site Scripting vulnerability"}]
+}

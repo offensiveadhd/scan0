@@ -1,0 +1,5 @@
+{
+"CVE-2017-13215":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2017-13215","f":[["bookworm","4.4.2-1"],["forky","4.4.2-1"],["trixie","4.4.2-1"]]}],
+"CVE-2017-13216":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2017-13216","f":[["bookworm","4.14.17-1"],["forky","4.14.17-1"],["trixie","4.14.17-1"]]}],
+"CVE-2017-13220":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2017-13220","f":[["bookworm","4.0.2-1"],["forky","4.0.2-1"],["trixie","4.0.2-1"]]},{"s":"suse","id":"CVE-2017-13220","u":"https://www.suse.com/security/cve/CVE-2017-13220.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise High Performance Computing 12","kernel-ec2-3.12.74-60.64.88.1"],["SUSE Linux Enterprise Module for Public Cloud 12","kernel-ec2-3.12.74-60.64.88.1"],["SUSE Linux Enterprise Server 12 SP1-LTSS","kernel-default-3.12.74-60.64.88.1"],["SUSE Linux Enterprise Server 12 SP3","kernel-ec2-3.12.74-60.64.88.1"],["SUSE Linux Enterprise Server 12 SP4","kernel-ec2-3.12.74-60.64.88.1"],["SUSE Linux Enterprise Server 12 SP5-LTSS","kernel-ec2-3.12.74-60.64.88.1"]]}]
+}

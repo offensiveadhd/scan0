@@ -1,0 +1,7 @@
+{
+"CVE-2024-10771":[{"s":"sick","id":"SCA-2024-0006","d":"2024-12-06","t":"Critical vulnerabilities in SICK InspectorP61x, InspectorP62x and TiM3xx"},{"s":"sick","id":"SCA-2026-0001","d":"2026-01-15","t":"Vulnerabilities affecting SICK TDC-X401GL"}],
+"CVE-2024-10772":[{"s":"sick","id":"SCA-2024-0006","d":"2024-12-06","t":"Critical vulnerabilities in SICK InspectorP61x, InspectorP62x and TiM3xx"}],
+"CVE-2024-10773":[{"s":"sick","id":"SCA-2024-0006","d":"2024-12-06","t":"Critical vulnerabilities in SICK InspectorP61x, InspectorP62x and TiM3xx"}],
+"CVE-2024-10774":[{"s":"sick","id":"SCA-2024-0006","d":"2024-12-06","t":"Critical vulnerabilities in SICK InspectorP61x, InspectorP62x and TiM3xx"}],
+"CVE-2024-10776":[{"s":"sick","id":"SCA-2024-0006","d":"2024-12-06","t":"Critical vulnerabilities in SICK InspectorP61x, InspectorP62x and TiM3xx"}]
+}

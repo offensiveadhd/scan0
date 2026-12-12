@@ -1,0 +1,5 @@
+{
+"CVE-2022-40503":[{"s":"android","id":"ASB-A-258057241","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["platform/system/bt","patch level 2023-04-05"],["platform/vendor/qcom-opensource/system/bt","patch level 2023-04-05"]]}],
+"CVE-2022-40537":[{"s":"android","id":"ASB-A-261468700","u":"https://source.android.com/security/bulletin/2023-03-01","d":"2023-03-01","v":"high","f":[["platform/packages/modules/Bluetooth","patch level 2023-03-05"],["platform/system/bt","patch level 2023-03-05"],["platform/vendor/qcom-opensource/bluetooth_ext","patch level 2023-03-05"],["platform/vendor/qcom-opensource/system/bt","patch level 2023-03-05"]]}],
+"CVE-2022-40540":[{"s":"android","id":"ASB-A-261470730","u":"https://source.android.com/security/bulletin/2023-03-01","d":"2023-03-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2023-03-05"]]}]
+}

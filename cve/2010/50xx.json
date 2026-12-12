@@ -1,0 +1,7 @@
+{
+"CVE-2010-5049":[{"s":"debian","id":"zabbix","u":"https://security-tracker.debian.org/tracker/CVE-2010-5049","f":[["bookworm","1:1.8.2-1"],["forky","1:1.8.2-1"],["trixie","1:1.8.2-1"]]}],
+"CVE-2010-5077":[{"s":"debian","id":"openarena","u":"https://security-tracker.debian.org/tracker/CVE-2010-5077","v":"medium","f":[["bookworm","0.8.5-6"],["forky","0.8.5-6"],["trixie","0.8.5-6"]]}],
+"CVE-2010-5097":[{"s":"packagist","id":"PKSA-f6pc-fd6p-97dj","u":"https://github.com/advisories/GHSA-9hw3-4gvp-8mv5","d":"2022-05-17","t":"typo3/cms-frontend: TYPO3 Cross-site scripting (XSS) vulnerability in the click enlarge functionality"}],
+"CVE-2010-5098":[{"s":"packagist","id":"PKSA-vny8-t5h1-gnzp","u":"https://github.com/advisories/GHSA-3mqf-fwc6-vwqw","d":"2022-05-17","t":"typo3/cms-frontend: TYPO3 Cross-site scripting (XSS) vulnerability in the FORM content object"}],
+"CVE-2010-5099":[{"s":"packagist","id":"PKSA-cwcs-d131-qggw","u":"https://github.com/advisories/GHSA-66j3-66cp-6c2m","d":"2022-05-17","t":"typo3/cms: TYPO3 Path Traversal vulnerability"}]
+}

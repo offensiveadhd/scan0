@@ -1,0 +1,7 @@
+{
+"CVE-2006-6406":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2006-6406","v":"medium","f":[["bookworm","0.88.7-1"],["forky","0.88.7-1"],["trixie","0.88.7-1"]]}],
+"CVE-2006-6481":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2006-6481","v":"low","f":[["bookworm","0.88.7-1"],["forky","0.88.7-1"],["trixie","0.88.7-1"]]},{"s":"freebsd","id":"eb5124a4-8a20","u":"https://vuxml.freebsd.org/freebsd/eb5124a4-8a20-11db-b033-00123ffe8333.html","d":"2013-06-19","t":"clamav -- Multipart Nestings Denial of Service","f":[["clamav","0.88.7"],["clamav-devel",""]]}],
+"CVE-2006-6497":[{"s":"debian","id":"firefox-esr","u":"https://security-tracker.debian.org/tracker/CVE-2006-6497","v":"medium","f":[["bookworm","45.0esr-1"],["forky","45.0esr-1"],["trixie","45.0esr-1"]]}],
+"CVE-2006-6498":[{"s":"debian","id":"firefox-esr","u":"https://security-tracker.debian.org/tracker/CVE-2006-6498","v":"high","f":[["bookworm","45.0esr-1"],["forky","45.0esr-1"],["trixie","45.0esr-1"]]}],
+"CVE-2006-6499":[{"s":"debian","id":"firefox-esr","u":"https://security-tracker.debian.org/tracker/CVE-2006-6499","v":"high","f":[["bookworm","45.0esr-1"],["forky","45.0esr-1"],["trixie","45.0esr-1"]]}]
+}

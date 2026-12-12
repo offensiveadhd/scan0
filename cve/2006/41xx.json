@@ -1,0 +1,10 @@
+{
+"CVE-2006-4111":[{"s":"debian","id":"rails","u":"https://security-tracker.debian.org/tracker/CVE-2006-4111","v":"medium","f":[["bookworm","1.1.5-1"],["forky","1.1.5-1"],["trixie","1.1.5-1"]]}],
+"CVE-2006-4112":[{"s":"debian","id":"rails","u":"https://security-tracker.debian.org/tracker/CVE-2006-4112","v":"medium","f":[["bookworm","1.1.6-1"],["forky","1.1.6-1"],["trixie","1.1.6-1"]]}],
+"CVE-2006-4144":[{"s":"debian","id":"graphicsmagick","u":"https://security-tracker.debian.org/tracker/CVE-2006-4144","v":"medium","f":[["bookworm","1.1.7-7"],["forky","1.1.7-7"],["trixie","1.1.7-7"]]},{"s":"debian","id":"imagemagick","u":"https://security-tracker.debian.org/tracker/CVE-2006-4144","v":"medium","f":[["bookworm","7:6.2.4.5.dfsg1-0.10"],["forky","7:6.2.4.5.dfsg1-0.10"],["trixie","7:6.2.4.5.dfsg1-0.10"]]}],
+"CVE-2006-4146":[{"s":"debian","id":"gdb","u":"https://security-tracker.debian.org/tracker/CVE-2006-4146","f":[["bookworm","7.3-1"],["forky","7.3-1"],["trixie","7.3-1"]]}],
+"CVE-2006-4168":[{"s":"debian","id":"libexif","u":"https://security-tracker.debian.org/tracker/CVE-2006-4168","f":[["bookworm","0.6.16-1"],["forky","0.6.16-1"],["trixie","0.6.16-1"]]}],
+"CVE-2006-4182":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2006-4182","v":"high","f":[["bookworm","0.88.5-1"],["forky","0.88.5-1"],["trixie","0.88.5-1"]]}],
+"CVE-2006-4192":[{"s":"debian","id":"libmodplug","u":"https://security-tracker.debian.org/tracker/CVE-2006-4192","v":"medium","f":[["bookworm","1:0.7-5.2"],["forky","1:0.7-5.2"],["trixie","1:0.7-5.2"]]}],
+"CVE-2006-4197":[{"s":"freebsd","id":"ed124f8c-82a2","u":"https://vuxml.freebsd.org/freebsd/ed124f8c-82a2-11db-b46b-0012f06707f0.html","d":"2006-12-02","t":"libmusicbrainz -- multiple buffer overflow vulnerabilities","f":[["libmusicbrainz","2.1.3"]]}]
+}

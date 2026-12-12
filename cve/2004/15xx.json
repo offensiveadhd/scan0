@@ -1,0 +1,5 @@
+{
+"CVE-2004-1559":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2004-1559","f":[["bookworm","1.2.2-1.1"],["forky","1.2.2-1.1"],["trixie","1.2.2-1.1"]]}],
+"CVE-2004-1561":[{"s":"debian","id":"icecast2","u":"https://security-tracker.debian.org/tracker/CVE-2004-1561","f":[["bookworm","2.0.2.debian-1"],["trixie","2.0.2.debian-1"]]}],
+"CVE-2004-1584":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2004-1584","f":[["bookworm","1.2.1-1.1"],["forky","1.2.1-1.1"],["trixie","1.2.1-1.1"]]}]
+}

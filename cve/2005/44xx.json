@@ -1,0 +1,5 @@
+{
+"CVE-2005-4463":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2005-4463","f":[["bookworm","1.5.2-1"],["forky","1.5.2-1"],["trixie","1.5.2-1"]]},{"s":"freebsd","id":"e0b342a1-d2ae","u":"https://vuxml.freebsd.org/freebsd/e0b342a1-d2ae-11da-a672-000e0c2e438a.html","d":"2006-04-23","t":"wordpress -- full path disclosure","f":[["wordpress","1.5.2"]]}],
+"CVE-2005-4470":[{"s":"debian","id":"blender","u":"https://security-tracker.debian.org/tracker/CVE-2005-4470","v":"medium","f":[["bookworm","2.40-1"],["forky","2.40-1"],["trixie","2.40-1"]]}],
+"CVE-2005-4494":[{"s":"debian","id":"spip","u":"https://security-tracker.debian.org/tracker/CVE-2005-4494","v":"medium","f":[["forky","2.0.6-1"],["trixie","2.0.6-1"]]}]
+}

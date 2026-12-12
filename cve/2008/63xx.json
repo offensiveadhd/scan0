@@ -1,0 +1,4 @@
+{
+"CVE-2008-6393":[{"s":"debian","id":"psi","u":"https://security-tracker.debian.org/tracker/CVE-2008-6393","v":"low","f":[["bookworm","0.12.1-1"],["trixie","0.12.1-1"]]}],
+"CVE-2008-6398":[{"s":"debian","id":"sng","u":"https://security-tracker.debian.org/tracker/CVE-2008-6398","f":[["bookworm","1.0.2-6"],["forky","1.0.2-6"],["trixie","1.0.2-6"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2015-9381":[{"s":"debian","id":"freetype","u":"https://security-tracker.debian.org/tracker/CVE-2015-9381","f":[["bookworm","2.6.1-0.1"],["forky","2.6.1-0.1"],["trixie","2.6.1-0.1"]]}],
+"CVE-2015-9382":[{"s":"debian","id":"freetype","u":"https://security-tracker.debian.org/tracker/CVE-2015-9382","f":[["bookworm","2.6.1-0.1"],["forky","2.6.1-0.1"],["trixie","2.6.1-0.1"]]}],
+"CVE-2015-9383":[{"s":"debian","id":"freetype","u":"https://security-tracker.debian.org/tracker/CVE-2015-9383","f":[["bookworm","2.6.3-1"],["forky","2.6.3-1"],["trixie","2.6.3-1"]]},{"s":"suse","id":"CVE-2015-9383","u":"https://www.suse.com/security/cve/CVE-2015-9383.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Server 11 SP3-TERADATA","freetype2-2.3.7-25.45.11.1"]],"x":{"status":"partly fixed"}}]
+}

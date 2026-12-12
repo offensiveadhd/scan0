@@ -1,0 +1,9 @@
+{
+"CVE-2024-6068":[{"s":"cisa-ics","id":"ICSA-24-319-15","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-319-15","d":"2024-11-14","t":"Rockwell Automation Arena Input Analyzer"}],
+"CVE-2024-6071":[{"s":"cisa-ics","id":"ICSA-24-177-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-177-02","d":"2024-07-02","t":"PTC Creo Elements/Direct License Server (Update A)"}],
+"CVE-2024-6077":[{"s":"cisa-ics","id":"ICSA-24-256-18","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-256-18","d":"2024-09-12","t":"Rockwell Automation ControlLogix/GuardLogix 5580 and CompactLogix/Compact GuardLogix 5380"}],
+"CVE-2024-6078":[{"s":"cisa-ics","id":"ICSA-24-226-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-226-05","d":"2024-08-13","t":"Rockwell Automation DataMosaix Private Cloud"}],
+"CVE-2024-6079":[{"s":"cisa-ics","id":"ICSA-24-235-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-235-01","d":"2024-08-22","t":"Rockwell Automation Emulate3D"}],
+"CVE-2024-6089":[{"s":"cisa-ics","id":"ICSA-24-235-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-235-02","d":"2024-08-22","t":"Rockwell Automation 5015 - AENFTXT"}],
+"CVE-2024-6098":[{"s":"cisa-ics","id":"ICSA-24-228-11","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-228-11","d":"2024-08-15","t":"PTC Kepware ThingWorx Kepware Server"}]
+}

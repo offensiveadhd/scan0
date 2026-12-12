@@ -1,0 +1,4 @@
+{
+"CVE-2019-1241":[{"s":"oracle-cpu","id":"cpuapr2021","u":"https://www.oracle.com/security-alerts/cpuapr2021.html","d":"2021-04-20","t":"Oracle Critical Patch Update Advisory - April 2021"}],
+"CVE-2019-1290":[{"s":"freebsd","id":"3c7edc7a-f680","u":"https://vuxml.freebsd.org/freebsd/3c7edc7a-f680-11e9-a87f-a4badb2f4699.html","d":"2019-10-24","t":"FreeBSD -- Multiple vulnerabilities in bzip2","f":[["FreeBSD","12.0_9"]]}]
+}

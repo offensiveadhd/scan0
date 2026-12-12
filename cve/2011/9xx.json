@@ -1,0 +1,8 @@
+{
+"CVE-2011-0904":[{"s":"debian","id":"vino","u":"https://security-tracker.debian.org/tracker/CVE-2011-0904","f":[["bookworm","2.28.2-3"]]}],
+"CVE-2011-0905":[{"s":"debian","id":"vino","u":"https://security-tracker.debian.org/tracker/CVE-2011-0905","f":[["bookworm","2.28.2-3"]]}],
+"CVE-2011-0986":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2011-0986","f":[["bookworm","4:3.3.9.2-1"],["forky","4:3.3.9.2-1"],["trixie","4:3.3.9.2-1"]]},{"s":"packagist","id":"PKSA-4dz8-8xp5-bpxg","u":"https://github.com/advisories/GHSA-wcmm-28rg-mg3r","d":"2022-05-17","t":"phpmyadmin/phpmyadmin: phpMyAdmin allows remote attackers to obtain installation path via direct request for nonexistent file"}],
+"CVE-2011-0987":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2011-0987","f":[["bookworm","4:3.3.9.2-1"],["forky","4:3.3.9.2-1"],["trixie","4:3.3.9.2-1"]]}],
+"CVE-2011-0997":[{"s":"debian","id":"isc-dhcp","u":"https://security-tracker.debian.org/tracker/CVE-2011-0997","f":[["bookworm","4.1.1-P1-16.1"],["trixie","4.1.1-P1-16.1"]]},{"s":"freebsd","id":"7e69f00d-632a","u":"https://vuxml.freebsd.org/freebsd/7e69f00d-632a-11e0-9f3a-001d092480a4.html","d":"2011-04-10","t":"isc-dhcp-client -- dhclient does not strip or escape shell meta-characters","f":[["isc-dhcp31-client","3.1.ESV_1,1"],["isc-dhcp41-client","4.1.e,2"]]}],
+"CVE-2011-0999":[{"s":"suse","id":"CVE-2011-0999","u":"https://www.suse.com/security/cve/CVE-2011-0999.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}]
+}

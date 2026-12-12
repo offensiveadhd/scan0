@@ -1,0 +1,7 @@
+{
+"CVE-2012-3216":[{"s":"chainguard","id":"openjdk-17-openj9","u":"https://images.chainguard.dev/security/CVE-2012-3216","f":[["chainguard","0.53.0-r0"]]},{"s":"chainguard","id":"openjdk-21-openj9","u":"https://images.chainguard.dev/security/CVE-2012-3216","f":[["chainguard","0.48.0-r2"]]},{"s":"chainguard","id":"openjdk-25-openj9","u":"https://images.chainguard.dev/security/CVE-2012-3216","f":[["chainguard","0.59.0-r1"]]},{"s":"chainguard","id":"openjdk-26-openj9","u":"https://images.chainguard.dev/security/CVE-2012-3216","f":[["chainguard","0.59.0-r1"]]},{"s":"chainguard","id":"openjdk-8-openj9","u":"https://images.chainguard.dev/security/CVE-2012-3216","f":[["chainguard","0.53.0-r1"]]}],
+"CVE-2012-3236":[{"s":"debian","id":"gimp","u":"https://security-tracker.debian.org/tracker/CVE-2012-3236","f":[["bookworm","2.8.2-1"],["forky","2.8.2-1"],["trixie","2.8.2-1"]]}],
+"CVE-2012-3251":[{"s":"mageia","id":"MGASA-2013-0163","u":"https://advisories.mageia.org/MGASA-2013-0163.html","d":"2013-06-18","t":"Updated php-geshi package fix security vulnerabilities","f":[["php-geshi","1.0.8.11-1.mga2"]]}],
+"CVE-2012-3291":[{"s":"debian","id":"openconnect","u":"https://security-tracker.debian.org/tracker/CVE-2012-3291","f":[["bookworm","3.18-1"],["forky","3.18-1"],["trixie","3.18-1"]]}],
+"CVE-2012-3292":[{"s":"debian","id":"globus-gridftp-server","u":"https://security-tracker.debian.org/tracker/CVE-2012-3292","f":[["bookworm","6.5-1"],["forky","6.5-1"],["trixie","6.5-1"]]}]
+}

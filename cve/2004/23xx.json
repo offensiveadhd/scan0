@@ -1,0 +1,9 @@
+{
+"CVE-2004-2302":[{"s":"suse","id":"CVE-2004-2302","u":"https://www.suse.com/security/cve/CVE-2004-2302.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2004-2303":[{"s":"debian","id":"mtools","u":"https://security-tracker.debian.org/tracker/CVE-2004-2303","f":[["bookworm","3.9.9"],["forky","3.9.9"],["trixie","3.9.9"]]}],
+"CVE-2004-2313":[{"s":"debian","id":"courier","u":"https://security-tracker.debian.org/tracker/CVE-2004-2313","f":[["bookworm","0.44.2-1"],["forky","0.44.2-1"],["trixie","0.44.2-1"]]}],
+"CVE-2004-2320":[{"s":"suse","id":"CVE-2004-2320","u":"https://www.suse.com/security/cve/CVE-2004-2320.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2004-2372":[{"s":"debian","id":"bochs","u":"https://security-tracker.debian.org/tracker/CVE-2004-2372","f":[["bookworm","2.1.1-1"],["forky","2.1.1-1"],["trixie","2.1.1-1"]]}],
+"CVE-2004-2386":[{"s":"debian","id":"sredird","u":"https://security-tracker.debian.org/tracker/CVE-2004-2386","f":[["bookworm","2.2.1-1.1"],["forky","2.2.1-1.1"],["trixie","2.2.1-1.1"]]}],
+"CVE-2004-2387":[{"s":"debian","id":"sredird","u":"https://security-tracker.debian.org/tracker/CVE-2004-2387","f":[["bookworm","2.2.1-1.1"],["forky","2.2.1-1.1"],["trixie","2.2.1-1.1"]]}]
+}

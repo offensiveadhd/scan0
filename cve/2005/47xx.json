@@ -1,0 +1,7 @@
+{
+"CVE-2005-4713":[{"s":"debian","id":"pam-mysql","u":"https://security-tracker.debian.org/tracker/CVE-2005-4713","v":"low","f":[["bookworm","0.6.2-1"],["forky","0.6.2-1"],["trixie","0.6.2-1"]]}],
+"CVE-2005-4744":[{"s":"debian","id":"freeradius","u":"https://security-tracker.debian.org/tracker/CVE-2005-4744","f":[["bookworm","1.0.5-1"],["forky","1.0.5-1"],["trixie","1.0.5-1"]]},{"s":"freebsd","id":"ec2f2ff5-f710","u":"https://vuxml.freebsd.org/freebsd/ec2f2ff5-f710-11da-9156-000e0c2e438a.html","d":"2006-06-08","t":"freeradius -- multiple vulnerabilities","f":[["freeradius",""]]}],
+"CVE-2005-4745":[{"s":"debian","id":"freeradius","u":"https://security-tracker.debian.org/tracker/CVE-2005-4745","f":[["bookworm","1.0.5-1"],["forky","1.0.5-1"],["trixie","1.0.5-1"]]},{"s":"freebsd","id":"c110eda2-e995","u":"https://vuxml.freebsd.org/freebsd/c110eda2-e995-11db-a944-0012f06707f0.html","d":"2010-05-12","t":"freeradius -- EAP-TTLS Tunnel Memory Leak Remote DOS Vulnerability","f":[["freeradius",""]]}],
+"CVE-2005-4746":[{"s":"debian","id":"freeradius","u":"https://security-tracker.debian.org/tracker/CVE-2005-4746","f":[["bookworm","1.0.5-1"],["forky","1.0.5-1"],["trixie","1.0.5-1"]]}],
+"CVE-2005-4791":[{"s":"debian","id":"beagle","u":"https://security-tracker.debian.org/tracker/CVE-2005-4791","v":"low","f":[["bookworm","0.2.13-1"],["forky","0.2.13-1"],["trixie","0.2.13-1"]]},{"s":"debian","id":"liferea","u":"https://security-tracker.debian.org/tracker/CVE-2005-4791","v":"low","f":[["bookworm","1.4.9-1"],["forky","1.4.9-1"],["trixie","1.4.9-1"]]}]
+}

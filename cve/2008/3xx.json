@@ -1,0 +1,7 @@
+{
+"CVE-2008-0302":[{"s":"debian","id":"apt-listchanges","u":"https://security-tracker.debian.org/tracker/CVE-2008-0302","v":"medium","f":[["bookworm","2.82"],["forky","2.82"],["trixie","2.82"]]}],
+"CVE-2008-0314":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2008-0314","v":"medium","f":[["bookworm","0.92.1~dfsg2-1"],["forky","0.92.1~dfsg2-1"],["trixie","0.92.1~dfsg2-1"]]}],
+"CVE-2008-0318":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2008-0318","v":"medium","f":[["bookworm","0.92.1~dfsg-1"],["forky","0.92.1~dfsg-1"],["trixie","0.92.1~dfsg-1"]]},{"s":"freebsd","id":"be4b0529-dbaf","u":"https://vuxml.freebsd.org/freebsd/be4b0529-dbaf-11dc-9791-000ea6702141.html","d":"2008-02-15","t":"clamav -- ClamAV libclamav PE File Integer Overflow Vulnerability","f":[["clamav","0.92.1"]]}],
+"CVE-2008-0352":[{"s":"suse","id":"CVE-2008-0352","u":"https://www.suse.com/security/cve/CVE-2008-0352.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2008-0386":[{"s":"suse","id":"CVE-2008-0386","u":"https://www.suse.com/security/cve/CVE-2008-0386.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Server 11 SP1","xdg-utils-1.0.2-36.18"],["SUSE Linux Enterprise Server 11 SP2","xdg-utils-1.0.2-36.18"],["SUSE Linux Enterprise Server 11 SP3","xdg-utils-1.0.2-36.18"],["SUSE Linux Enterprise Server 11 SP4","xdg-utils-1.0.2-36.18"],["SUSE Linux Enterprise Server 16.0","xdg-utils-1.2.1-160000.2.2"],["SUSE Linux Enterprise Server 16.1","xdg-utils-1.2.1-160100.2.1"]]}]
+}

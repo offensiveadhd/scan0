@@ -1,0 +1,15 @@
+{
+"CVE-2007-6716":[{"s":"suse","id":"CVE-2007-6716","u":"https://www.suse.com/security/cve/CVE-2007-6716.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2007-6718":[{"s":"debian","id":"mplayer","u":"https://security-tracker.debian.org/tracker/CVE-2007-6718","v":"low","f":[["bookworm","1.0~rc3+svn20100502-1"],["forky","1.0~rc3+svn20100502-1"],["trixie","1.0~rc3+svn20100502-1"]]}],
+"CVE-2007-6720":[{"s":"debian","id":"libmikmod","u":"https://security-tracker.debian.org/tracker/CVE-2007-6720","v":"low","f":[["bookworm","3.1.11-6.1"],["forky","3.1.11-6.1"],["trixie","3.1.11-6.1"]]},{"s":"debian","id":"sdl-mixer1.2","u":"https://security-tracker.debian.org/tracker/CVE-2007-6720","v":"low","f":[["bookworm","1.2.8-1"],["forky","1.2.8-1"],["trixie","1.2.8-1"]]}],
+"CVE-2007-6721":[{"s":"debian","id":"bouncycastle","u":"https://security-tracker.debian.org/tracker/CVE-2007-6721","f":[["bookworm","1.38-1"],["forky","1.38-1"],["trixie","1.38-1"]]}],
+"CVE-2007-6725":[{"s":"debian","id":"ghostscript","u":"https://security-tracker.debian.org/tracker/CVE-2007-6725","v":"medium","f":[["bookworm","8.63.dfsg.1-1"],["forky","8.63.dfsg.1-1"],["trixie","8.63.dfsg.1-1"]]}],
+"CVE-2007-6731":[{"s":"debian","id":"xmp","u":"https://security-tracker.debian.org/tracker/CVE-2007-6731","v":"low","f":[["bookworm","2.6.1-1"],["forky","2.6.1-1"],["trixie","2.6.1-1"]]}],
+"CVE-2007-6732":[{"s":"debian","id":"xmp","u":"https://security-tracker.debian.org/tracker/CVE-2007-6732","v":"low","f":[["bookworm","2.6.1-1"],["forky","2.6.1-1"],["trixie","2.6.1-1"]]}],
+"CVE-2007-6745":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2007-6745","f":[["bookworm","0.91.2-1~volatile1"],["forky","0.91.2-1~volatile1"],["trixie","0.91.2-1~volatile1"]]}],
+"CVE-2007-6746":[{"s":"debian","id":"telepathy-idle","u":"https://security-tracker.debian.org/tracker/CVE-2007-6746","v":"low","f":[["bookworm","0.1.15-1"],["trixie","0.1.15-1"]]}],
+"CVE-2007-6750":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2007-6750","v":"medium","f":[["bookworm","2.2.15-3"],["forky","2.2.15-3"],["trixie","2.2.15-3"]]}],
+"CVE-2007-6755":[{"s":"debian","id":"openssl","u":"https://security-tracker.debian.org/tracker/CVE-2007-6755","f":[["bookworm","1.1.0b-2"],["forky","1.1.0b-2"],["trixie","1.1.0b-2"]]}],
+"CVE-2007-6757":[{"s":"cisa-ics","id":"ICSMA-18-037-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-037-02","d":"2018-03-13","t":"GE Medical Devices Vulnerability"}],
+"CVE-2007-6761":[{"s":"suse","id":"CVE-2007-6761","u":"https://www.suse.com/security/cve/CVE-2007-6761.html","d":"2026-11-19","v":"moderate","x":{"status":"under review"}}]
+}

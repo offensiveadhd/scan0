@@ -1,0 +1,9 @@
+{
+"CVE-2006-4717":[{"s":"freebsd","id":"c0fd7890-4346","u":"https://vuxml.freebsd.org/freebsd/c0fd7890-4346-11db-89cc-000ae42e9b93.html","d":"2010-05-12","t":"drupal-pubcookie -- authentication may be bypassed","f":[["drupal-pubcookie",""]]}],
+"CVE-2006-4731":[{"s":"debian","id":"sql-ledger","u":"https://security-tracker.debian.org/tracker/CVE-2006-4731","f":[["bookworm","2.6.19-1"],["forky","2.6.19-1"],["trixie","2.6.19-1"]]},{"s":"freebsd","id":"0679deeb-8eaf","u":"https://vuxml.freebsd.org/freebsd/0679deeb-8eaf-11db-abc9-0003476f14d3.html","d":"2006-12-18","t":"sql-ledger -- multiple vulnerabilities","f":[["sql-ledger","2.6.22"]]}],
+"CVE-2006-4743":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2006-4743","f":[["bookworm","2.0.5-0.1"],["forky","2.0.5-0.1"],["trixie","2.0.5-0.1"]]}],
+"CVE-2006-4758":[{"s":"freebsd","id":"86526ba4-53c8","u":"https://vuxml.freebsd.org/freebsd/86526ba4-53c8-11db-8f1a-000a48049292.html","d":"2006-12-24","t":"phpbb -- NULL byte injection vulnerability","f":[["phpbb","2.0.22"]]}],
+"CVE-2006-4759":[{"s":"freebsd","id":"e79876e4-5061","u":"https://vuxml.freebsd.org/freebsd/e79876e4-5061-11db-a5ae-00508d6a62df.html","d":"2006-09-30","t":"punbb -- NULL byte injection vulnerability","f":[["punbb","1.2.13"]]}],
+"CVE-2006-4790":[{"s":"freebsd","id":"64bf6234-520d","u":"https://vuxml.freebsd.org/freebsd/64bf6234-520d-11db-8f1a-000a48049292.html","d":"2006-10-02","t":"gnutls -- RSA Signature Forgery Vulnerability","f":[["gnutls","1.4.4"]]}],
+"CVE-2006-4798":[{"s":"debian","id":"sql-ledger","u":"https://security-tracker.debian.org/tracker/CVE-2006-4798","f":[["bookworm","2.4.5-1"],["forky","2.4.5-1"],["trixie","2.4.5-1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2008-6123":[{"s":"debian","id":"net-snmp","u":"https://security-tracker.debian.org/tracker/CVE-2008-6123","v":"low","f":[["bookworm","5.4.3~dfsg-1"],["forky","5.4.3~dfsg-1"],["trixie","5.4.3~dfsg-1"]]}],
+"CVE-2008-6170":[{"s":"freebsd","id":"706c9eef-a077","u":"https://vuxml.freebsd.org/freebsd/706c9eef-a077-11dd-b413-001372fd0af2.html","d":"2010-05-12","t":"drupal -- multiple vulnerabilities","f":[["drupal5","5.12"],["drupal6","6.6"]]}]
+}

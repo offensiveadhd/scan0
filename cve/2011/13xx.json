@@ -1,0 +1,4 @@
+{
+"CVE-2011-1353":[{"s":"freebsd","id":"fa2f386f-4814","u":"https://vuxml.freebsd.org/freebsd/fa2f386f-4814-11e1-89b4-001ec9578670.html","d":"2012-01-26","t":"acroread9 -- Multiple Vulnerabilities","f":[["acroread9","9.4.7"]]}],
+"CVE-2011-1398":[{"s":"freebsd","id":"918f38cd-f71e","u":"https://vuxml.freebsd.org/freebsd/918f38cd-f71e-11e1-8bd8-0022156e8794.html","d":"2012-09-19","t":"php5 -- header splitting attack via carriage-return character","f":[["php5","5.2.17_11"],["php52","5.2.17_11"],["php53","5.3.11"]]}]
+}

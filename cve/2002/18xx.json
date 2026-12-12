@@ -1,0 +1,5 @@
+{
+"CVE-2002-1827":[{"s":"debian","id":"sendmail","u":"https://security-tracker.debian.org/tracker/CVE-2002-1827","f":[["bookworm","8.12-4"],["forky","8.12-4"],["trixie","8.12-4"]]}],
+"CVE-2002-1850":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2002-1850","f":[["bookworm","2.0.42-1"],["forky","2.0.42-1"],["trixie","2.0.42-1"]]}],
+"CVE-2002-1896":[{"s":"debian","id":"alsaplayer","u":"https://security-tracker.debian.org/tracker/CVE-2002-1896","f":[["bookworm","0.99.72-1"],["forky","0.99.72-1"],["trixie","0.99.72-1"]]}]
+}

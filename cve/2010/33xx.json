@@ -1,0 +1,23 @@
+{
+"CVE-2010-3304":[{"s":"debian","id":"dovecot","u":"https://security-tracker.debian.org/tracker/CVE-2010-3304","f":[["bookworm","1.2.13-1"],["forky","1.2.13-1"],["trixie","1.2.13-1"]]}],
+"CVE-2010-3306":[{"s":"debian","id":"weborf","u":"https://security-tracker.debian.org/tracker/CVE-2010-3306","f":[["bookworm","0.12.3-1"],["forky","0.12.3-1"],["trixie","0.12.3-1"]]}],
+"CVE-2010-3311":[{"s":"debian","id":"freetype","u":"https://security-tracker.debian.org/tracker/CVE-2010-3311","f":[["bookworm","2.4.0-1"],["forky","2.4.0-1"],["trixie","2.4.0-1"]]}],
+"CVE-2010-3312":[{"s":"debian","id":"epiphany-browser","u":"https://security-tracker.debian.org/tracker/CVE-2010-3312","f":[["bookworm","2.29.91-1"],["forky","2.29.91-1"],["trixie","2.29.91-1"]]}],
+"CVE-2010-3313":[{"s":"packagist","id":"PKSA-zq3g-9kry-y27k","u":"https://github.com/advisories/GHSA-5gx6-f2qq-475f","d":"2022-05-17","t":"egroupware/egroupware: EGroupware Code Injection vulnerability"}],
+"CVE-2010-3315":[{"s":"debian","id":"subversion","u":"https://security-tracker.debian.org/tracker/CVE-2010-3315","v":"low","f":[["bookworm","1.6.12dfsg-2"],["forky","1.6.12dfsg-2"],["trixie","1.6.12dfsg-2"]]}],
+"CVE-2010-3316":[{"s":"debian","id":"pam","u":"https://security-tracker.debian.org/tracker/CVE-2010-3316","f":[["bookworm","1.1.2-1"],["forky","1.1.2-1"],["trixie","1.1.2-1"]]}],
+"CVE-2010-3349":[{"s":"debian","id":"ardour","u":"https://security-tracker.debian.org/tracker/CVE-2010-3349","v":"low","f":[["bookworm","1:2.8.11-2"],["forky","1:2.8.11-2"],["trixie","1:2.8.11-2"]]}],
+"CVE-2010-3351":[{"s":"debian","id":"bristol","u":"https://security-tracker.debian.org/tracker/CVE-2010-3351","f":[["bookworm","0.60.5-2"],["forky","0.60.5-2"],["trixie","0.60.5-2"]]}],
+"CVE-2010-3357":[{"s":"debian","id":"gnome-subtitles","u":"https://security-tracker.debian.org/tracker/CVE-2010-3357","v":"low","f":[["bookworm","1.0-2"]]}],
+"CVE-2010-3359":[{"s":"debian","id":"gargoyle-free","u":"https://security-tracker.debian.org/tracker/CVE-2010-3359","f":[["bookworm","2009-08-25-2"],["forky","2009-08-25-2"],["trixie","2009-08-25-2"]]}],
+"CVE-2010-3364":[{"s":"debian","id":"vips","u":"https://security-tracker.debian.org/tracker/CVE-2010-3364","f":[["bookworm","7.14.5-2"],["forky","7.14.5-2"],["trixie","7.14.5-2"]]}],
+"CVE-2010-3373":[{"s":"debian","id":"paxtest","u":"https://security-tracker.debian.org/tracker/CVE-2010-3373","f":[["bookworm","1:0.9.9-1"],["forky","1:0.9.9-1"],["trixie","1:0.9.9-1"]]}],
+"CVE-2010-3374":[{"s":"debian","id":"qtcreator","u":"https://security-tracker.debian.org/tracker/CVE-2010-3374","f":[["bookworm","1.3.1-3"],["forky","1.3.1-3"],["trixie","1.3.1-3"]]}],
+"CVE-2010-3378":[{"s":"debian","id":"scilab","u":"https://security-tracker.debian.org/tracker/CVE-2010-3378","f":[["bookworm","5.2.2-8"],["forky","5.2.2-8"],["trixie","5.2.2-8"]]}],
+"CVE-2010-3384":[{"s":"debian","id":"torcs","u":"https://security-tracker.debian.org/tracker/CVE-2010-3384","f":[["bookworm","1.3.1-5"],["forky","1.3.1-5"],["trixie","1.3.1-5"]]},{"s":"freebsd","id":"e7fd27b2-3ae9","u":"https://vuxml.freebsd.org/freebsd/e7fd27b2-3ae9-11e1-8b5c-00262d5ed8ee.html","d":"2012-01-09","t":"torcs -- untrusted local library loading","f":[["torcs","1.3.2"]]}],
+"CVE-2010-3385":[{"s":"debian","id":"tuxguitar","u":"https://security-tracker.debian.org/tracker/CVE-2010-3385","f":[["bookworm","1.2-7"],["forky","1.2-7"],["trixie","1.2-7"]]}],
+"CVE-2010-3386":[{"s":"debian","id":"ust","u":"https://security-tracker.debian.org/tracker/CVE-2010-3386","f":[["bookworm","0.7-2.1"],["forky","0.7-2.1"],["trixie","0.7-2.1"]]}],
+"CVE-2010-3387":[{"s":"debian","id":"vdr","u":"https://security-tracker.debian.org/tracker/CVE-2010-3387","f":[["bookworm","1.6.0-19.1"],["forky","1.6.0-19.1"],["trixie","1.6.0-19.1"]]}],
+"CVE-2010-3393":[{"s":"debian","id":"magics++","u":"https://security-tracker.debian.org/tracker/CVE-2010-3393","f":[["bookworm","2.10.0.dfsg-5.1"],["forky","2.10.0.dfsg-5.1"],["trixie","2.10.0.dfsg-5.1"]]}],
+"CVE-2010-3394":[{"s":"debian","id":"texmacs","u":"https://security-tracker.debian.org/tracker/CVE-2010-3394","f":[["forky","1:1.0.7.7-1.1"],["trixie","1:1.0.7.7-1.1"]]}]
+}

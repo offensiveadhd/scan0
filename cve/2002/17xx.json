@@ -1,0 +1,9 @@
+{
+"CVE-2002-1700":[{"s":"suse","id":"CVE-2002-1700","u":"https://www.suse.com/security/cve/CVE-2002-1700.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-1746":[{"s":"debian","id":"vtun","u":"https://security-tracker.debian.org/tracker/CVE-2002-1746","f":[["bookworm","2.5b2"]]}],
+"CVE-2002-1747":[{"s":"debian","id":"vtun","u":"https://security-tracker.debian.org/tracker/CVE-2002-1747","f":[["bookworm","2.5b2"]]}],
+"CVE-2002-1755":[{"s":"debian","id":"tinc","u":"https://security-tracker.debian.org/tracker/CVE-2002-1755","f":[["bookworm","1.0pre5"],["forky","1.0pre5"],["trixie","1.0pre5"]]}],
+"CVE-2002-1765":[{"s":"debian","id":"evolution","u":"https://security-tracker.debian.org/tracker/CVE-2002-1765","f":[["bookworm","1.0.5"],["forky","1.0.5"],["trixie","1.0.5"]]}],
+"CVE-2002-1782":[{"s":"debian","id":"uw-imap","u":"https://security-tracker.debian.org/tracker/CVE-2002-1782","f":[["bookworm","7:2002ddebian1-2"]]}],
+"CVE-2002-1788":[{"s":"debian","id":"nn","u":"https://security-tracker.debian.org/tracker/CVE-2002-1788","f":[["bookworm","6.6.4-1"],["forky","6.6.4-1"],["trixie","6.6.4-1"]]}]
+}

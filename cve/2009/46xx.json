@@ -1,0 +1,17 @@
+{
+"CVE-2009-4605":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2009-4605","f":[["bookworm","4:3.2.4-1"],["forky","4:3.2.4-1"],["trixie","4:3.2.4-1"]]}],
+"CVE-2009-4631":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4631","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4632":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4632","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4633":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4633","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4634":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4634","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4635":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4635","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4636":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4636","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4637":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4637","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4638":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4638","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4639":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4639","f":[["bookworm","7:2.4.1-1"],["forky","7:2.4.1-1"],["trixie","7:2.4.1-1"]]}],
+"CVE-2009-4640":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2009-4640","f":[["bookworm","4:0.5+svn20090706-3"],["forky","4:0.5+svn20090706-3"],["trixie","4:0.5+svn20090706-3"]]}],
+"CVE-2009-4641":[{"s":"debian","id":"gnome-screensaver","u":"https://security-tracker.debian.org/tracker/CVE-2009-4641","v":"low","f":[["bookworm","2.28.0-2"],["trixie","2.28.0-2"]]}],
+"CVE-2009-4642":[{"s":"debian","id":"gnome-screensaver","u":"https://security-tracker.debian.org/tracker/CVE-2009-4642","f":[["bookworm","2.26.1-2"],["trixie","2.26.1-2"]]}],
+"CVE-2009-4652":[{"s":"debian","id":"ngircd","u":"https://security-tracker.debian.org/tracker/CVE-2009-4652","f":[["bookworm","15-0.1"],["forky","15-0.1"],["trixie","15-0.1"]]}],
+"CVE-2009-4664":[{"s":"debian","id":"fwbuilder","u":"https://security-tracker.debian.org/tracker/CVE-2009-4664","v":"medium","f":[["bookworm","3.0.7-1"],["forky","3.0.7-1"],["trixie","3.0.7-1"]]},{"s":"freebsd","id":"113cd7e9-a4e2","u":"https://vuxml.freebsd.org/freebsd/113cd7e9-a4e2-11de-84af-001195e39404.html","d":"2010-05-02","t":"fwbuilder -- security issue in temporary file handling","f":[["fwbuilder","3.0.7"]]}]
+}

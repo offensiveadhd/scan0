@@ -1,0 +1,10 @@
+{
+"CVE-2018-8100":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8100","f":[["bookworm",""],["forky",""],["trixie",""]]},{"s":"suse","id":"CVE-2018-8100","u":"https://www.suse.com/security/cve/CVE-2018-8100.html","d":"2026-11-22","v":"low","x":{"status":"not affected"}}],
+"CVE-2018-8101":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8101","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-8102":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8102","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-8103":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8103","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-8104":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8104","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-8105":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8105","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-8106":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8106","f":[["bookworm",""],["forky",""],["trixie",""]]},{"s":"suse","id":"CVE-2018-8106","u":"https://www.suse.com/security/cve/CVE-2018-8106.html","d":"2026-11-22","v":"low","x":{"status":"not affected"}}],
+"CVE-2018-8107":[{"s":"debian","id":"xpdf","u":"https://security-tracker.debian.org/tracker/CVE-2018-8107","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

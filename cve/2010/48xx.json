@@ -1,0 +1,10 @@
+{
+"CVE-2010-4802":[{"s":"debian","id":"libmojolicious-perl","u":"https://security-tracker.debian.org/tracker/CVE-2010-4802","f":[["bookworm","0.999929-1"],["forky","0.999929-1"],["trixie","0.999929-1"]]}],
+"CVE-2010-4803":[{"s":"debian","id":"libmojolicious-perl","u":"https://security-tracker.debian.org/tracker/CVE-2010-4803","f":[["bookworm","0.999929-1"],["forky","0.999929-1"],["trixie","0.999929-1"]]}],
+"CVE-2010-4805":[{"s":"suse","id":"CVE-2010-4805","u":"https://www.suse.com/security/cve/CVE-2010-4805.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}],
+"CVE-2010-4817":[{"s":"debian","id":"pithos","u":"https://security-tracker.debian.org/tracker/CVE-2010-4817","f":[["bookworm","0.3.5-1"],["forky","0.3.5-1"],["trixie","0.3.5-1"]]}],
+"CVE-2010-4818":[{"s":"debian","id":"xorg-server","u":"https://security-tracker.debian.org/tracker/CVE-2010-4818","f":[["bookworm","2:1.9.99.902-1"],["forky","2:1.9.99.902-1"],["trixie","2:1.9.99.902-1"]]}],
+"CVE-2010-4819":[{"s":"debian","id":"xorg-server","u":"https://security-tracker.debian.org/tracker/CVE-2010-4819","f":[["bookworm","2:1.9.0.901-1"],["forky","2:1.9.0.901-1"],["trixie","2:1.9.0.901-1"]]}],
+"CVE-2010-4820":[{"s":"debian","id":"ghostscript","u":"https://security-tracker.debian.org/tracker/CVE-2010-4820","f":[["bookworm","8.71~dfsg2-6.1"],["forky","8.71~dfsg2-6.1"],["trixie","8.71~dfsg2-6.1"]]}],
+"CVE-2010-4879":[{"s":"debian","id":"php-dompdf","u":"https://security-tracker.debian.org/tracker/CVE-2010-4879","f":[["bookworm","0.6.1+dfsg-1"]]},{"s":"packagist","id":"PKSA-pw9z-cywx-mmj2","u":"https://github.com/dompdf/dompdf/releases/tag/v0.6.2","d":"2014-03-10","t":"dompdf/dompdf: PHP remote file inclusion vulnerability in dompdf.php"}]
+}

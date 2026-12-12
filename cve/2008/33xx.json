@@ -1,0 +1,9 @@
+{
+"CVE-2008-3328":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2008-3328","f":[["forky","0.11-1"],["trixie","0.11-1"]]}],
+"CVE-2008-3329":[{"s":"debian","id":"links2","u":"https://security-tracker.debian.org/tracker/CVE-2008-3329","v":"low","f":[["bookworm","2.1pre37-1.1"],["forky","2.1pre37-1.1"],["trixie","2.1pre37-1.1"]]}],
+"CVE-2008-3331":[{"s":"freebsd","id":"29255141-c3df","u":"https://vuxml.freebsd.org/freebsd/29255141-c3df-11dd-a721-0030843d3802.html","d":"2008-12-06","t":"mantis -- multiple vulnerabilities","f":[["mantis","1.1.2"]]}],
+"CVE-2008-3332":[{"s":"freebsd","id":"29255141-c3df","u":"https://vuxml.freebsd.org/freebsd/29255141-c3df-11dd-a721-0030843d3802.html","d":"2008-12-06","t":"mantis -- multiple vulnerabilities","f":[["mantis","1.1.2"]]}],
+"CVE-2008-3333":[{"s":"freebsd","id":"29255141-c3df","u":"https://vuxml.freebsd.org/freebsd/29255141-c3df-11dd-a721-0030843d3802.html","d":"2008-12-06","t":"mantis -- multiple vulnerabilities","f":[["mantis","1.1.2"]]}],
+"CVE-2008-3337":[{"s":"debian","id":"pdns","u":"https://security-tracker.debian.org/tracker/CVE-2008-3337","v":"low","f":[["bookworm","2.9.21.1-1"],["forky","2.9.21.1-1"],["trixie","2.9.21.1-1"]]}],
+"CVE-2008-3350":[{"s":"debian","id":"dnsmasq","u":"https://security-tracker.debian.org/tracker/CVE-2008-3350","v":"low","f":[["bookworm","2.44-1"],["forky","2.44-1"],["trixie","2.44-1"]]}]
+}

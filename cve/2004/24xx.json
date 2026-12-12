@@ -1,0 +1,12 @@
+{
+"CVE-2004-2409":[{"s":"debian","id":"samhain","u":"https://security-tracker.debian.org/tracker/CVE-2004-2409","f":[["bookworm","2.0.2"],["forky","2.0.2"],["trixie","2.0.2"]]}],
+"CVE-2004-2410":[{"s":"debian","id":"samhain","u":"https://security-tracker.debian.org/tracker/CVE-2004-2410","f":[["bookworm","2.0.2"],["forky","2.0.2"],["trixie","2.0.2"]]}],
+"CVE-2004-2440":[{"s":"debian","id":"proxytunnel","u":"https://security-tracker.debian.org/tracker/CVE-2004-2440","f":[["bookworm","1.2.0-1"],["forky","1.2.0-1"],["trixie","1.2.0-1"]]}],
+"CVE-2004-2459":[{"s":"debian","id":"gnubiff","u":"https://security-tracker.debian.org/tracker/CVE-2004-2459","v":"medium","f":[["bookworm","2.0.0"],["forky","2.0.0"],["trixie","2.0.0"]]}],
+"CVE-2004-2460":[{"s":"debian","id":"gnubiff","u":"https://security-tracker.debian.org/tracker/CVE-2004-2460","v":"medium","f":[["bookworm","2.0.0"],["forky","2.0.0"],["trixie","2.0.0"]]}],
+"CVE-2004-2461":[{"s":"debian","id":"gnubiff","u":"https://security-tracker.debian.org/tracker/CVE-2004-2461","v":"medium","f":[["bookworm","2.0.0"],["forky","2.0.0"],["trixie","2.0.0"]]}],
+"CVE-2004-2479":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2004-2479","f":[["bookworm","2.5.8"],["forky","2.5.8"],["trixie","2.5.8"]]}],
+"CVE-2004-2480":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2004-2480","f":[["bookworm","2.5"],["forky","2.5"],["trixie","2.5"]]}],
+"CVE-2004-2486":[{"s":"debian","id":"dropbear","u":"https://security-tracker.debian.org/tracker/CVE-2004-2486","f":[["bookworm","0.43-2"],["forky","0.43-2"],["trixie","0.43-2"]]}],
+"CVE-2004-2492":[{"s":"suse","id":"CVE-2004-2492","u":"https://www.suse.com/security/cve/CVE-2004-2492.html","d":"2026-12-12","v":"low","x":{"status":"under review"}}]
+}

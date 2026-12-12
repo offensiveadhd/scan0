@@ -1,0 +1,10 @@
+{
+"CVE-2006-2106":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2006-2106","v":"medium","f":[["forky","0.9.5-1"],["trixie","0.9.5-1"]]}],
+"CVE-2006-2120":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2006-2120","v":"medium","f":[["bookworm","3.8.1"],["forky","3.8.1"],["trixie","3.8.1"]]}],
+"CVE-2006-2191":[{"s":"freebsd","id":"fffa9257-3c17","u":"https://vuxml.freebsd.org/freebsd/fffa9257-3c17-11db-86ab-00123ffe8333.html","d":"2006-10-04","t":"mailman -- Multiple Vulnerabilities","f":[["mailman","2.1.9.r1"]]}],
+"CVE-2006-2193":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2006-2193","v":"medium","f":[["bookworm","3.8.2-4"],["forky","3.8.2-4"],["trixie","3.8.2-4"]]}],
+"CVE-2006-2194":[{"s":"debian","id":"ppp","u":"https://security-tracker.debian.org/tracker/CVE-2006-2194","v":"medium","f":[["bookworm","2.4.4rel-1"],["forky","2.4.4rel-1"],["trixie","2.4.4rel-1"]]}],
+"CVE-2006-2195":[{"s":"freebsd","id":"09429f7c-fd6e","u":"https://vuxml.freebsd.org/freebsd/09429f7c-fd6e-11da-b1cd-0050bf27ba24.html","d":"2006-06-17","t":"horde -- multiple parameter cross site scripting vulnerabilities","f":[["horde",""]]}],
+"CVE-2006-2196":[{"s":"debian","id":"pinball","u":"https://security-tracker.debian.org/tracker/CVE-2006-2196","f":[["bookworm","0.3.1-6"],["forky","0.3.1-6"],["trixie","0.3.1-6"]]}],
+"CVE-2006-2197":[{"s":"freebsd","id":"b9044cc2-8aa5","u":"https://vuxml.freebsd.org/freebsd/b9044cc2-8aa5-11db-bd0d-00123ffe8333.html","d":"2006-12-13","t":"wv2 -- Integer Overflow Vulnerability","f":[["wv2","0.2.3"]]}]
+}

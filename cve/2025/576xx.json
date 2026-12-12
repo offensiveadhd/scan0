@@ -1,0 +1,4 @@
+{
+"CVE-2025-57632":[{"s":"debian","id":"libsmb2","u":"https://security-tracker.debian.org/tracker/CVE-2025-57632","f":[["forky","6.2+dfsg-3"],["trixie","6.2+dfsg-2+deb13u1"]]}],
+"CVE-2025-57699":[{"s":"jvn","id":"JVNDB-2025-000063","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-000063.html","d":"2025-08-22","v":"medium","c":6.7,"t":"Western Digital Kitfox registers a Windows service with an unquoted file path"}]
+}

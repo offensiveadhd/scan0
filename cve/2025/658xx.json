@@ -1,0 +1,8 @@
+{
+"CVE-2025-65803":[{"s":"debian","id":"freeimage","u":"https://security-tracker.debian.org/tracker/CVE-2025-65803","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2025-65807":[{"s":"debian","id":"rust-sd","u":"https://security-tracker.debian.org/tracker/CVE-2025-65807","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-65852":[{"s":"go","id":"GO-2026-4457","u":"https://pkg.go.dev/vuln/GO-2026-4457","d":"2026-02-17","t":"Gogs has authorization bypass in repository deletion API in gogs.io/gogs","f":[["gogs.io/gogs",""]]}],
+"CVE-2025-65854":[{"s":"packagist","id":"PKSA-g1g3-pmx2-vy1t","u":"https://github.com/advisories/GHSA-x6mh-4w8x-p34v","d":"2025-12-12","t":"mineadmin/mineadmin: MineAdmin has an insecure default password"}],
+"CVE-2025-65856":[{"s":"cisa-ics","id":"ICSA-26-113-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-113-05","d":"2026-04-23","t":"Hangzhou Xiongmai Technology Co., Ltd XM530 IP Camera"}],
+"CVE-2025-65865":[{"s":"debian","id":"fastdds","u":"https://security-tracker.debian.org/tracker/CVE-2025-65865","f":[["bookworm",""],["trixie",""]]}]
+}

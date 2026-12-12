@@ -1,0 +1,17 @@
+{
+"CVE-2009-4111":[{"s":"debian","id":"php-mail","u":"https://security-tracker.debian.org/tracker/CVE-2009-4111","v":"medium","f":[["bookworm","1.1.14-2"],["forky","1.1.14-2"],["trixie","1.1.14-2"]]}],
+"CVE-2009-4112":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2009-4112","f":[["bookworm","1.2.1+ds1-1"],["forky","1.2.1+ds1-1"],["trixie","1.2.1+ds1-1"]]}],
+"CVE-2009-4124":[{"s":"freebsd","id":"eab8c3bd-e50c","u":"https://vuxml.freebsd.org/freebsd/eab8c3bd-e50c-11de-9cd0-001a926c7637.html","d":"2009-12-09","t":"ruby -- heap overflow vulnerability","f":[["ruby","1.9.1.376,1"]]}],
+"CVE-2009-4128":[{"s":"debian","id":"grub2","u":"https://security-tracker.debian.org/tracker/CVE-2009-4128","f":[["bookworm","1.97+20091115-1"],["forky","1.97+20091115-1"],["trixie","1.97+20091115-1"]]}],
+"CVE-2009-4134":[{"s":"python-psf","id":"PSF-2010-1","u":"https://github.com/psf/advisory-database/blob/main/advisories/python/PSF-2010-1.json","d":"2010-11-18","t":"rgbimg and imageop overflows","f":[["package",""]]}],
+"CVE-2009-4135":[{"s":"suse","id":"CVE-2009-4135","u":"https://www.suse.com/security/cve/CVE-2009-4135.html","d":"2026-11-27","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2009-4136":[{"s":"freebsd","id":"e7bc5600-eaa0","u":"https://vuxml.freebsd.org/freebsd/e7bc5600-eaa0-11de-bd9c-00215c6a37bb.html","d":"2009-12-17","t":"postgresql -- multiple vulnerabilities","f":[["postgresql-client","7.4.27"]]}],
+"CVE-2009-4137":[{"s":"freebsd","id":"fcbf56dd-e667","u":"https://vuxml.freebsd.org/freebsd/fcbf56dd-e667-11de-920a-00248c9b4be7.html","d":"2010-05-02","t":"piwik -- php code execution","f":[["piwik","0.5.1"]]}],
+"CVE-2009-4142":[{"s":"freebsd","id":"39a25a63-eb5c","u":"https://vuxml.freebsd.org/freebsd/39a25a63-eb5c-11de-b650-00215c6a37bb.html","d":"2009-12-17","t":"php -- multiple vulnerabilities","f":[["php5","5.2.12"]]}],
+"CVE-2009-4143":[{"s":"suse","id":"CVE-2009-4143","u":"https://www.suse.com/security/cve/CVE-2009-4143.html","d":"2026-11-27","v":"moderate","x":{"status":"not affected"}},{"s":"freebsd","id":"39a25a63-eb5c","u":"https://vuxml.freebsd.org/freebsd/39a25a63-eb5c-11de-b650-00215c6a37bb.html","d":"2009-12-17","t":"php -- multiple vulnerabilities","f":[["php5","5.2.12"]]}],
+"CVE-2009-4144":[{"s":"debian","id":"network-manager-applet","u":"https://security-tracker.debian.org/tracker/CVE-2009-4144","v":"low","f":[["bookworm","0.7.2-2"],["forky","0.7.2-2"],["trixie","0.7.2-2"]]}],
+"CVE-2009-4145":[{"s":"debian","id":"network-manager-applet","u":"https://security-tracker.debian.org/tracker/CVE-2009-4145","v":"low","f":[["bookworm","0.7.2-2"],["forky","0.7.2-2"],["trixie","0.7.2-2"]]}],
+"CVE-2009-4159":[{"s":"packagist","id":"PKSA-vmfn-w3rk-d5rm","u":"https://github.com/advisories/GHSA-7x6f-jvmg-6fgp","d":"2022-05-02","t":"directmailteam/direct-mail: TYPO3 Direct Mail Extension Vulnerable to Cross-Site Scripting (XSS)"}],
+"CVE-2009-4160":[{"s":"packagist","id":"PKSA-qj6r-89kv-45mc","u":"https://github.com/advisories/GHSA-p65f-652v-35r2","d":"2022-05-02","t":"jweiland/kk-downloader: TYPO3 Simple Download-System with Counter and Categories Vulnerable to Information Disclosure"}],
+"CVE-2009-4193":[{"s":"debian","id":"merkaartor","u":"https://security-tracker.debian.org/tracker/CVE-2009-4193","v":"low","f":[["bookworm","0.14+svnfixes~20090912-2"],["forky","0.14+svnfixes~20090912-2"],["trixie","0.14+svnfixes~20090912-2"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2026-106931":[{"s":"jvn","id":"JVNDB-2026-000148","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000148.html","d":"2026-11-18","v":"high","c":7.8,"t":"SiteGuard Server Edition vulnerable to OS command injection"}],
+"CVE-2026-106991":[{"s":"euvd","id":"EUVD-2026-115851","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-115851","d":"2026-11-11","c":7.1}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2011-5163":[{"s":"cisa-ics","id":"ICSA-11-279-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-279-02","d":"2025-06-09","t":"CitectSCADA and Mitsubishi MX4 SCADA Batch Server Buffer Overflow"}]
+}

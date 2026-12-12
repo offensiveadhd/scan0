@@ -1,0 +1,6 @@
+{
+"CVE-2006-3007":[{"s":"freebsd","id":"67dbe99f-0f09","u":"https://vuxml.freebsd.org/freebsd/67dbe99f-0f09-11db-94f8-00e029485e38.html","d":"2006-07-11","t":"shoutcast -- cross-site scripting, information exposure","f":[["shoutcast","1.9.7"]]}],
+"CVE-2006-3082":[{"s":"debian","id":"gnupg2","u":"https://security-tracker.debian.org/tracker/CVE-2006-3082","v":"low","f":[["bookworm","1.9.20-1.1"],["forky","1.9.20-1.1"],["trixie","1.9.20-1.1"]]},{"s":"freebsd","id":"f900bda8-0472","u":"https://vuxml.freebsd.org/freebsd/f900bda8-0472-11db-bbf7-000c6ec775d9.html","d":"2006-06-25","t":"gnupg -- user id integer overflow vulnerability","f":[["gnupg","1.4.4"]]}],
+"CVE-2006-3083":[{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2006-3083","v":"medium","f":[["bookworm","1.4.3-9"],["forky","1.4.3-9"],["trixie","1.4.3-9"]]}],
+"CVE-2006-3084":[{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2006-3084","v":"medium","f":[["bookworm","1.4.3-9"],["forky","1.4.3-9"],["trixie","1.4.3-9"]]}]
+}

@@ -1,0 +1,9 @@
+{
+"CVE-2011-4405":[{"s":"debian","id":"system-config-printer","u":"https://security-tracker.debian.org/tracker/CVE-2011-4405","v":"low","f":[["bookworm","1.3.7-1"],["forky","1.3.7-1"],["trixie","1.3.7-1"]]}],
+"CVE-2011-4406":[{"s":"debian","id":"accountsservice","u":"https://security-tracker.debian.org/tracker/CVE-2011-4406","f":[["bookworm","0.6.15-3"],["forky","0.6.15-3"],["trixie","0.6.15-3"]]}],
+"CVE-2011-4407":[{"s":"debian","id":"software-properties","u":"https://security-tracker.debian.org/tracker/CVE-2011-4407","f":[["bookworm","0.76.7debian2+nmu2"]]}],
+"CVE-2011-4415":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2011-4415","f":[["bookworm","2.4.1-1"],["forky","2.4.1-1"],["trixie","2.4.1-1"]]}],
+"CVE-2011-4458":[{"s":"debian","id":"request-tracker4","u":"https://security-tracker.debian.org/tracker/CVE-2011-4458","f":[["bookworm","4.0.5-3"]]},{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-4459":[{"s":"debian","id":"request-tracker4","u":"https://security-tracker.debian.org/tracker/CVE-2011-4459","f":[["bookworm","4.0.5-3"]]},{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}],
+"CVE-2011-4460":[{"s":"debian","id":"request-tracker4","u":"https://security-tracker.debian.org/tracker/CVE-2011-4460","f":[["bookworm","4.0.5-3"]]},{"s":"freebsd","id":"e0a969e4-a512","u":"https://vuxml.freebsd.org/freebsd/e0a969e4-a512-11e1-90b4-e0cb4e266481.html","d":"2012-05-23","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.6"],["rt38","3.8.12"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2024-37794":[{"s":"debian","id":"cvc5","u":"https://security-tracker.debian.org/tracker/CVE-2024-37794","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2024-37795":[{"s":"debian","id":"cvc5","u":"https://security-tracker.debian.org/tracker/CVE-2024-37795","f":[["bookworm",""],["trixie",""]]}]
+}

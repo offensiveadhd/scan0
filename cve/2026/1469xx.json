@@ -1,0 +1,11 @@
+{
+"CVE-2026-146938":[{"s":"euvd","id":"EUVD-2026-147682","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147682","d":"2026-12-10","c":6.5}],
+"CVE-2026-146939":[{"s":"euvd","id":"EUVD-2026-147624","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147624","d":"2026-12-11","c":6.9},{"s":"bsi","id":"WID-SEC-2026-5066","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5066","d":"2026-12-09","v":"high","t":"MISP: Mehrere Schwachstellen"}],
+"CVE-2026-146983":[{"s":"euvd","id":"EUVD-2026-148111","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-148111","d":"2026-12-10","c":6.9}],
+"CVE-2026-146984":[{"s":"euvd","id":"EUVD-2026-148115","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-148115","d":"2026-12-08","c":5.1}],
+"CVE-2026-146995":[{"s":"euvd","id":"EUVD-2026-147659","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147659","d":"2026-12-11","c":4.3}],
+"CVE-2026-146996":[{"s":"euvd","id":"EUVD-2026-147620","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147620","d":"2026-12-08","c":9.4},{"s":"bsi","id":"WID-SEC-2026-5066","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5066","d":"2026-12-09","v":"high","t":"MISP: Mehrere Schwachstellen"}],
+"CVE-2026-146997":[{"s":"euvd","id":"EUVD-2026-147619","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147619","d":"2026-12-08","c":5.1},{"s":"bsi","id":"WID-SEC-2026-5066","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5066","d":"2026-12-09","v":"high","t":"MISP: Mehrere Schwachstellen"}],
+"CVE-2026-146998":[{"s":"euvd","id":"EUVD-2026-147618","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147618","d":"2026-12-08","c":10},{"s":"bsi","id":"WID-SEC-2026-5066","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5066","d":"2026-12-09","v":"high","t":"MISP: Mehrere Schwachstellen"}],
+"CVE-2026-146999":[{"s":"euvd","id":"EUVD-2026-147617","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147617","d":"2026-12-08","c":5.3},{"s":"bsi","id":"WID-SEC-2026-5066","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5066","d":"2026-12-09","v":"high","t":"MISP: Mehrere Schwachstellen"}]
+}

@@ -1,0 +1,14 @@
+{
+"CVE-2002-1119":[{"s":"azure-linux","id":"AZL-109542","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-109542.json","d":"2026-10-27","t":"CVE-2002-1119 affecting package python-py 1.11.0-1","f":[["python-py",""]]}],
+"CVE-2002-1124":[{"s":"debian","id":"purity","u":"https://security-tracker.debian.org/tracker/CVE-2002-1124","f":[["bookworm","1-16"],["forky","1-16"],["trixie","1-16"]]}],
+"CVE-2002-1146":[{"s":"debian","id":"glibc","u":"https://security-tracker.debian.org/tracker/CVE-2002-1146","f":[["bookworm","2.3"],["forky","2.3"],["trixie","2.3"]]},{"s":"suse","id":"CVE-2002-1146","u":"https://www.suse.com/security/cve/CVE-2002-1146.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-1154":[{"s":"debian","id":"analog","u":"https://security-tracker.debian.org/tracker/CVE-2002-1154","f":[["bookworm","2:5.23"],["forky","2:5.23"],["trixie","2:5.23"]]}],
+"CVE-2002-1156":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2002-1156","f":[["bookworm","2.0.43"],["forky","2.0.43"],["trixie","2.0.43"]]}],
+"CVE-2002-1158":[{"s":"debian","id":"canna","u":"https://security-tracker.debian.org/tracker/CVE-2002-1158","f":[["bookworm","3.6p1-1"],["forky","3.6p1-1"],["trixie","3.6p1-1"]]}],
+"CVE-2002-1159":[{"s":"debian","id":"canna","u":"https://security-tracker.debian.org/tracker/CVE-2002-1159","f":[["bookworm","3.6p1-1"],["forky","3.6p1-1"],["trixie","3.6p1-1"]]}],
+"CVE-2002-1160":[{"s":"suse","id":"CVE-2002-1160","u":"https://www.suse.com/security/cve/CVE-2002-1160.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-1165":[{"s":"debian","id":"sendmail","u":"https://security-tracker.debian.org/tracker/CVE-2002-1165","f":[["bookworm","8.12.3-5"],["forky","8.12.3-5"],["trixie","8.12.3-5"]]}],
+"CVE-2002-1170":[{"s":"debian","id":"net-snmp","u":"https://security-tracker.debian.org/tracker/CVE-2002-1170","f":[["bookworm","5.0.6"],["forky","5.0.6"],["trixie","5.0.6"]]}],
+"CVE-2002-1174":[{"s":"debian","id":"fetchmail","u":"https://security-tracker.debian.org/tracker/CVE-2002-1174","f":[["bookworm","6.1.0-1"],["forky","6.1.0-1"],["trixie","6.1.0-1"]]}],
+"CVE-2002-1175":[{"s":"debian","id":"fetchmail","u":"https://security-tracker.debian.org/tracker/CVE-2002-1175","f":[["bookworm","6.1.0-1"],["forky","6.1.0-1"],["trixie","6.1.0-1"]]}]
+}

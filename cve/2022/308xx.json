@@ -1,0 +1,5 @@
+{
+"CVE-2022-30852":[{"s":"packagist","id":"PKSA-wh9k-vr98-538j","u":"https://github.com/advisories/GHSA-4v4p-87m3-5423","d":"2022-07-09","t":"idno/known: Known v1.3.1 contains Insecure Direct Object Reference"}],
+"CVE-2022-30874":[{"s":"packagist","id":"PKSA-psph-r4j9-yzz8","u":"https://github.com/advisories/GHSA-pm37-5j5m-6cvw","d":"2022-06-22","t":"nukeviet/nukeviet: Cross-site Scripting in NukeViet CMS"}],
+"CVE-2022-30875":[{"s":"packagist","id":"PKSA-5s75-whhh-z8cd","u":"https://github.com/advisories/GHSA-f2g5-426f-353q","d":"2022-06-09","t":"dolibarr/dolibarr: Cross-site Scripting in Dolibarr"}]
+}

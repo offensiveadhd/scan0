@@ -1,0 +1,5 @@
+{
+"CVE-2021-42917":[{"s":"debian","id":"kodi","u":"https://security-tracker.debian.org/tracker/CVE-2021-42917","f":[["bookworm","2:19.3+dfsg1-1"],["forky","2:19.3+dfsg1-1"],["trixie","2:19.3+dfsg1-1"]]},{"s":"arch","id":"AVG-2509","u":"https://security.archlinux.org/AVG-2509","v":"low","f":[["kodi","19.3-1"]]}],
+"CVE-2021-42948":[{"s":"debian","id":"hoteldruid","u":"https://security-tracker.debian.org/tracker/CVE-2021-42948","f":[["bookworm","3.0.4-1"]]}],
+"CVE-2021-42949":[{"s":"debian","id":"hoteldruid","u":"https://security-tracker.debian.org/tracker/CVE-2021-42949","f":[["bookworm","3.0.4-1"]]}]
+}

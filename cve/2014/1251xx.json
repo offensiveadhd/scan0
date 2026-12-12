@@ -1,0 +1,4 @@
+{
+"CVE-2014-125107":[{"s":"packagist","id":"PKSA-963j-jyq8-w5bt","u":"https://github.com/advisories/GHSA-625p-jwcp-r2r5","d":"2023-12-19","t":"corveda/phpsandbox: Corveda PHPSandbox Protection Mechanism Failure vulnerability"}],
+"CVE-2014-125112":[{"s":"debian","id":"libplack-middleware-session-perl","u":"https://security-tracker.debian.org/tracker/CVE-2014-125112","f":[["bookworm","0.24-1"],["forky","0.24-1"],["trixie","0.24-1"]]}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2019-2024":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2019-2024","f":[["bookworm","4.16.5-1"],["forky","4.16.5-1"],["trixie","4.16.5-1"]]}],
+"CVE-2019-2025":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2019-2025","f":[["bookworm","4.19.9-1"],["forky","4.19.9-1"],["trixie","4.19.9-1"]]}],
+"CVE-2019-2054":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2019-2054","f":[["bookworm","4.8.5-1"],["forky","4.8.5-1"],["trixie","4.8.5-1"]]},{"s":"suse","id":"CVE-2019-2054","u":"https://www.suse.com/security/cve/CVE-2019-2054.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}],
+"CVE-2019-2094":[{"s":"oracle-cpu","id":"cpujan2020","u":"https://www.oracle.com/security-alerts/cpujan2020.html","d":"2020-01-14","t":"Oracle Critical Patch Update Advisory - January 2020"},{"s":"oracle-cpu","id":"cpujul2020","u":"https://www.oracle.com/security-alerts/cpujul2020.html","d":"2020-07-14","t":"Oracle Critical Patch Update Advisory - July 2020"}]
+}

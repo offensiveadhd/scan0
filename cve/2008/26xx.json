@@ -1,0 +1,7 @@
+{
+"CVE-2008-2654":[{"s":"debian","id":"motion","u":"https://security-tracker.debian.org/tracker/CVE-2008-2654","v":"low","f":[["bookworm","3.2.9-3"],["forky","3.2.9-3"],["trixie","3.2.9-3"]]}],
+"CVE-2008-2665":[{"s":"freebsd","id":"ee6fa2bd-406a","u":"https://vuxml.freebsd.org/freebsd/ee6fa2bd-406a-11dd-936a-0015af872849.html","d":"2008-09-04","t":"php -- input validation error in safe_mode","f":[["php5","5.2.6_2"]]}],
+"CVE-2008-2666":[{"s":"freebsd","id":"ee6fa2bd-406a","u":"https://vuxml.freebsd.org/freebsd/ee6fa2bd-406a-11dd-936a-0015af872849.html","d":"2008-09-04","t":"php -- input validation error in safe_mode","f":[["php5","5.2.6_2"]]}],
+"CVE-2008-2667":[{"s":"debian","id":"courier-authlib","u":"https://security-tracker.debian.org/tracker/CVE-2008-2667","f":[["bookworm","0.60.1-2.1"],["forky","0.60.1-2.1"],["trixie","0.60.1-2.1"]]}],
+"CVE-2008-2696":[{"s":"debian","id":"exiv2","u":"https://security-tracker.debian.org/tracker/CVE-2008-2696","v":"low","f":[["bookworm","0.17-1"],["forky","0.17-1"],["trixie","0.17-1"]]}]
+}

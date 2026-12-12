@@ -1,0 +1,8 @@
+{
+"CVE-2005-4600":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2005-4600","f":[["bookworm","2.5.1-3"],["forky","2.5.1-3"],["trixie","2.5.1-3"]]}],
+"CVE-2005-4601":[{"s":"debian","id":"graphicsmagick","u":"https://security-tracker.debian.org/tracker/CVE-2005-4601","f":[["bookworm","1.1.7-1"],["forky","1.1.7-1"],["trixie","1.1.7-1"]]},{"s":"debian","id":"imagemagick","u":"https://security-tracker.debian.org/tracker/CVE-2005-4601","v":"medium","f":[["bookworm","6:6.2.4.5-0.6"],["forky","6:6.2.4.5-0.6"],["trixie","6:6.2.4.5-0.6"]]}],
+"CVE-2005-4644":[{"s":"debian","id":"trac","u":"https://security-tracker.debian.org/tracker/CVE-2005-4644","f":[["forky","0.9.3-1"],["trixie","0.9.3-1"]]}],
+"CVE-2005-4667":[{"s":"debian","id":"unzip","u":"https://security-tracker.debian.org/tracker/CVE-2005-4667","v":"low","f":[["bookworm","5.52-7"],["forky","5.52-7"],["trixie","5.52-7"]]}],
+"CVE-2005-4676":[{"s":"debian","id":"exiv2","u":"https://security-tracker.debian.org/tracker/CVE-2005-4676","f":[["bookworm","0.9"],["forky","0.9"],["trixie","0.9"]]}],
+"CVE-2005-4683":[{"s":"debian","id":"migrationtools","u":"https://security-tracker.debian.org/tracker/CVE-2005-4683","f":[["bookworm","46-2.1"],["forky","46-2.1"],["trixie","46-2.1"]]}]
+}

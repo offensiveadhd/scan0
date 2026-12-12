@@ -1,0 +1,6 @@
+{
+"CVE-2023-49803":[{"s":"tuxcare","id":"CLSA-2026-1789052857","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1789052857.json","d":"2026-10-30","t":"TuxCare security update for @koa/cors (1 CVE)","f":[["@koa/cors","3.4.3-tuxcare.1"]]}],
+"CVE-2023-49807":[{"s":"jvn","id":"JVNDB-2023-000123","u":"https://jvndb.jvn.jp/en/contents/2023/JVNDB-2023-000123.html","d":"2024-03-19","v":"medium","c":5,"t":"Multiple vulnerabilities in GROWI"}],
+"CVE-2023-49810":[{"s":"packagist","id":"PKSA-ybsw-d66n-nyf1","u":"https://github.com/advisories/GHSA-v977-h4hm-rrff","d":"2024-01-10","t":"wwbn/avideo: WWBN AVideo Improper Restriction of Excessive Authentication Attempts vulnerability"}],
+"CVE-2023-49897":[{"s":"cisa-ics","id":"ICSA-23-355-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-355-01","d":"2023-12-21","t":"FXC AE1021/AE1021PE"},{"s":"jvn","id":"JVNDB-2023-009966","u":"https://jvndb.jvn.jp/en/contents/2023/JVNDB-2023-009966.html","d":"2026-11-18","v":"high","c":8,"t":"FXC wireless LAN routers \"AE1021PE\" and \"AE1021\" vulnerable to OS command injection Critical"}]
+}

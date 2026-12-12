@@ -1,0 +1,10 @@
+{
+"CVE-2008-0728":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2008-0728","f":[["bookworm","0.92.1~dfsg-1"],["forky","0.92.1~dfsg-1"],["trixie","0.92.1~dfsg-1"]]}],
+"CVE-2008-0780":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}],
+"CVE-2008-0781":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}],
+"CVE-2008-0782":[{"s":"freebsd","id":"f113bbeb-e3ac","u":"https://vuxml.freebsd.org/freebsd/f113bbeb-e3ac-11dc-bb89-000bcdc1757a.html","d":"2008-02-26","t":"moinmoin -- multiple vulnerabilities","f":[["moinmoin","1.6.1"]]}],
+"CVE-2008-0783":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2008-0783","v":"low","f":[["bookworm","0.8.7b-1"],["forky","0.8.7b-1"],["trixie","0.8.7b-1"]]}],
+"CVE-2008-0784":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2008-0784","f":[["bookworm","0.8.7b-1"],["forky","0.8.7b-1"],["trixie","0.8.7b-1"]]}],
+"CVE-2008-0785":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2008-0785","v":"low","f":[["bookworm","0.8.7b-1"],["forky","0.8.7b-1"],["trixie","0.8.7b-1"]]}],
+"CVE-2008-0786":[{"s":"debian","id":"cacti","u":"https://security-tracker.debian.org/tracker/CVE-2008-0786","f":[["bookworm","0.8.7b-1"],["forky","0.8.7b-1"],["trixie","0.8.7b-1"]]}]
+}

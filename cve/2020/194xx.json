@@ -1,0 +1,5 @@
+{
+"CVE-2020-19497":[{"s":"debian","id":"libmatio","u":"https://security-tracker.debian.org/tracker/CVE-2020-19497","f":[["bookworm","1.5.19-2"],["forky","1.5.19-2"],["trixie","1.5.19-2"]]}],
+"CVE-2020-19498":[{"s":"debian","id":"libheif","u":"https://security-tracker.debian.org/tracker/CVE-2020-19498","f":[["bookworm","1.5.0-1"],["forky","1.5.0-1"],["trixie","1.5.0-1"]]}],
+"CVE-2020-19499":[{"s":"debian","id":"libheif","u":"https://security-tracker.debian.org/tracker/CVE-2020-19499","f":[["bookworm","1.5.0-1"],["forky","1.5.0-1"],["trixie","1.5.0-1"]]}]
+}

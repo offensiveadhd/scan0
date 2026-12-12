@@ -1,0 +1,5 @@
+{
+"CVE-2008-6837":[{"s":"debian","id":"zoph","u":"https://security-tracker.debian.org/tracker/CVE-2008-6837","f":[["bookworm","0.8.0.1-1"],["forky","0.8.0.1-1"],["trixie","0.8.0.1-1"]]}],
+"CVE-2008-6838":[{"s":"debian","id":"zoph","u":"https://security-tracker.debian.org/tracker/CVE-2008-6838","v":"low","f":[["bookworm","0.8.0.1-1"],["forky","0.8.0.1-1"],["trixie","0.8.0.1-1"]]}],
+"CVE-2008-6845":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2008-6845","f":[["bookworm","0.94.dfsg-1"],["forky","0.94.dfsg-1"],["trixie","0.94.dfsg-1"]]}]
+}

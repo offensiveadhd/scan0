@@ -1,0 +1,6 @@
+{
+"CVE-2014-1226":[{"s":"debian","id":"s3d","u":"https://security-tracker.debian.org/tracker/CVE-2014-1226","f":[["bookworm","0.2.2-13"],["forky","0.2.2-13"],["trixie","0.2.2-13"]]}],
+"CVE-2014-1235":[{"s":"debian","id":"graphviz","u":"https://security-tracker.debian.org/tracker/CVE-2014-1235","f":[["bookworm","2.26.3-16.1"],["forky","2.26.3-16.1"],["trixie","2.26.3-16.1"]]}],
+"CVE-2014-1236":[{"s":"debian","id":"graphviz","u":"https://security-tracker.debian.org/tracker/CVE-2014-1236","f":[["bookworm","2.26.3-16.1"],["forky","2.26.3-16.1"],["trixie","2.26.3-16.1"]]},{"s":"mageia","id":"MGASA-2014-0027","u":"https://advisories.mageia.org/MGASA-2014-0027.html","d":"2014-01-24","t":"Updated graphviz packages fix security vulnerabilities","f":[["graphviz","2.28.0-11.1.mga3"]]}],
+"CVE-2014-1263":[{"s":"curl","id":"CURL-CVE-2014-1263","u":"https://curl.se/docs/CVE-2014-1263.html","d":"2026-10-24","v":"medium","t":"not verifying certs for TLS to IP address / Secure Transport","f":[["package","7.36.0"]]}]
+}

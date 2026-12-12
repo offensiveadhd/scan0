@@ -1,0 +1,14 @@
+{
+"CVE-2026-129600":[{"s":"euvd","id":"EUVD-2026-147389","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147389","d":"2026-12-11","c":7.7},{"s":"jvn","id":"JVNDB-2026-047491","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-047491.html","d":"2026-12-11","v":"critical","c":9.8,"t":"Multiple Vulnerabilities in JP1/IT Desktop Management 2"}],
+"CVE-2026-129601":[{"s":"euvd","id":"EUVD-2026-147321","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147321","d":"2026-12-10","c":7.5}],
+"CVE-2026-129602":[{"s":"euvd","id":"EUVD-2026-147322","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147322","d":"2026-12-10","c":7.5}],
+"CVE-2026-129603":[{"s":"euvd","id":"EUVD-2026-147390","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147390","d":"2026-12-11","c":7.5},{"s":"jvn","id":"JVNDB-2026-047491","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-047491.html","d":"2026-12-11","v":"critical","c":9.8,"t":"Multiple Vulnerabilities in JP1/IT Desktop Management 2"}],
+"CVE-2026-129604":[{"s":"euvd","id":"EUVD-2026-147323","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147323","d":"2026-12-10","c":7.5}],
+"CVE-2026-129605":[{"s":"euvd","id":"EUVD-2026-147324","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147324","d":"2026-12-10","c":7.2}],
+"CVE-2026-129606":[{"s":"euvd","id":"EUVD-2026-126176","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-126176","d":"2026-11-16","c":7.1}],
+"CVE-2026-129608":[{"s":"euvd","id":"EUVD-2026-147459","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-147459","d":"2026-12-11","c":9.8}],
+"CVE-2026-129690":[{"s":"euvd","id":"EUVD-2026-126374","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-126374","d":"2026-11-17","c":8.2}],
+"CVE-2026-129691":[{"s":"euvd","id":"EUVD-2026-152921","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152921","d":"2026-12-10","c":5.9}],
+"CVE-2026-129693":[{"s":"euvd","id":"EUVD-2026-152944","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-152944","d":"2026-12-10","c":5.3}],
+"CVE-2026-129699":[{"s":"euvd","id":"EUVD-2026-130071","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-130071","d":"2026-11-19","c":7.1}]
+}

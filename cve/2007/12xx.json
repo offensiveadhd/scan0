@@ -1,0 +1,14 @@
+{
+"CVE-2007-1216":[{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2007-1216","v":"high","f":[["bookworm","1.4.4-8"],["forky","1.4.4-8"],["trixie","1.4.4-8"]]}],
+"CVE-2007-1218":[{"s":"debian","id":"tcpdump","u":"https://security-tracker.debian.org/tracker/CVE-2007-1218","v":"low","f":[["bookworm","3.9.5-2"],["forky","3.9.5-2"],["trixie","3.9.5-2"]]}],
+"CVE-2007-1230":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2007-1230","v":"medium","f":[["bookworm","2.1.2-1"],["forky","2.1.2-1"],["trixie","2.1.2-1"]]}],
+"CVE-2007-1244":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2007-1244","v":"medium","f":[["bookworm","2.1.2-1"],["forky","2.1.2-1"],["trixie","2.1.2-1"]]}],
+"CVE-2007-1246":[{"s":"debian","id":"mplayer","u":"https://security-tracker.debian.org/tracker/CVE-2007-1246","v":"medium","f":[["bookworm","1.0~rc1-13"],["forky","1.0~rc1-13"],["trixie","1.0~rc1-13"]]},{"s":"freebsd","id":"abeb9b64-ce50","u":"https://vuxml.freebsd.org/freebsd/abeb9b64-ce50-11db-bc24-0016179b2dd5.html","d":"2007-03-09","t":"mplayer -- DMO File Parsing Buffer Overflow Vulnerability","f":[["mplayer","0.99.10_5"]]}],
+"CVE-2007-1253":[{"s":"debian","id":"blender","u":"https://security-tracker.debian.org/tracker/CVE-2007-1253","v":"medium","f":[["bookworm","2.42a-6"],["forky","2.42a-6"],["trixie","2.42a-6"]]}],
+"CVE-2007-1262":[{"s":"freebsd","id":"0e575ed3-0764","u":"https://vuxml.freebsd.org/freebsd/0e575ed3-0764-11dc-a80b-0016179b2dd5.html","d":"2007-05-21","t":"squirrelmail -- Cross site scripting in HTML filter","f":[["squirrelmail","1.4.9a"]]}],
+"CVE-2007-1263":[{"s":"debian","id":"gnupg2","u":"https://security-tracker.debian.org/tracker/CVE-2007-1263","f":[["bookworm","2.0.3-1"],["forky","2.0.3-1"],["trixie","2.0.3-1"]]},{"s":"debian","id":"gpgme1.0","u":"https://security-tracker.debian.org/tracker/CVE-2007-1263","v":"low","f":[["bookworm","1.1.2-3"],["forky","1.1.2-3"],["trixie","1.1.2-3"]]}],
+"CVE-2007-1266":[{"s":"debian","id":"evolution","u":"https://security-tracker.debian.org/tracker/CVE-2007-1266","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2007-1267":[{"s":"debian","id":"sylpheed","u":"https://security-tracker.debian.org/tracker/CVE-2007-1267","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2007-1268":[{"s":"debian","id":"mutt","u":"https://security-tracker.debian.org/tracker/CVE-2007-1268","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2007-1269":[{"s":"debian","id":"gnumail","u":"https://security-tracker.debian.org/tracker/CVE-2007-1269","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

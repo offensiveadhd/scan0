@@ -1,0 +1,3 @@
+{
+"CVE-2024-42643":[{"s":"debian","id":"smartdns","u":"https://security-tracker.debian.org/tracker/CVE-2024-42643","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

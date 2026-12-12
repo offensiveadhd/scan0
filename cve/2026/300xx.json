@@ -1,0 +1,4 @@
+{
+"CVE-2026-30040":[{"s":"cert-cc","id":"VU#936962","u":"https://kb.cert.org/vuls/id/936962","d":"2026-06-22","t":"Multiple file parsing vulnerabilities in FastStone Image Viewer 8.3.0.0"}],
+"CVE-2026-30041":[{"s":"cert-cc","id":"VU#936962","u":"https://kb.cert.org/vuls/id/936962","d":"2026-06-22","t":"Multiple file parsing vulnerabilities in FastStone Image Viewer 8.3.0.0"}]
+}

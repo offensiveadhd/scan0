@@ -1,0 +1,4 @@
+{
+"CVE-2011-0191":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2011-0191","f":[["bookworm","3.9.4-1"],["forky","3.9.4-1"],["trixie","3.9.4-1"]]}],
+"CVE-2011-0192":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2011-0192","f":[["bookworm","3.9.4-7"],["forky","3.9.4-7"],["trixie","3.9.4-7"]]}]
+}

@@ -1,0 +1,9 @@
+{
+"CVE-2007-5613":[{"s":"freebsd","id":"6ae7cef2-a6ae","u":"https://vuxml.freebsd.org/freebsd/6ae7cef2-a6ae-11dc-95e6-000c29c5647f.html","d":"2007-12-10","t":"jetty -- multiple vulnerabilities","f":[["jetty","6.1.6"]]}],
+"CVE-2007-5614":[{"s":"freebsd","id":"6ae7cef2-a6ae","u":"https://vuxml.freebsd.org/freebsd/6ae7cef2-a6ae-11dc-95e6-000c29c5647f.html","d":"2007-12-10","t":"jetty -- multiple vulnerabilities","f":[["jetty","6.1.6"]]}],
+"CVE-2007-5615":[{"s":"suse","id":"CVE-2007-5615","u":"https://www.suse.com/security/cve/CVE-2007-5615.html","d":"2026-11-25","v":"moderate","x":{"status":"under review"}},{"s":"freebsd","id":"6ae7cef2-a6ae","u":"https://vuxml.freebsd.org/freebsd/6ae7cef2-a6ae-11dc-95e6-000c29c5647f.html","d":"2007-12-10","t":"jetty -- multiple vulnerabilities","f":[["jetty","6.1.6"]]}],
+"CVE-2007-5626":[{"s":"debian","id":"bacula","u":"https://security-tracker.debian.org/tracker/CVE-2007-5626","f":[["bookworm","5.0.0-1"],["forky","5.0.0-1"],["trixie","5.0.0-1"]]}],
+"CVE-2007-5683":[{"s":"freebsd","id":"20a4eb11-8ea3","u":"https://vuxml.freebsd.org/freebsd/20a4eb11-8ea3-11dc-a396-0016179b2dd5.html","d":"2008-10-03","t":"tikiwiki -- multiple vulnerabilities","f":[["tikiwik","1.9.8.2"]]}],
+"CVE-2007-5684":[{"s":"freebsd","id":"20a4eb11-8ea3","u":"https://vuxml.freebsd.org/freebsd/20a4eb11-8ea3-11dc-a396-0016179b2dd5.html","d":"2008-10-03","t":"tikiwiki -- multiple vulnerabilities","f":[["tikiwik","1.9.8.2"]]}],
+"CVE-2007-5686":[{"s":"debian","id":"shadow","u":"https://security-tracker.debian.org/tracker/CVE-2007-5686","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

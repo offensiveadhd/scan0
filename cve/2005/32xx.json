@@ -1,0 +1,8 @@
+{
+"CVE-2005-3239":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2005-3239","v":"medium","f":[["bookworm","0.87.1-1"],["forky","0.87.1-1"],["trixie","0.87.1-1"]]}],
+"CVE-2005-3251":[{"s":"freebsd","id":"47bdabcf-3cf9","u":"https://vuxml.freebsd.org/freebsd/47bdabcf-3cf9-11da-baa2-0004614cc33d.html","d":"2005-11-08","t":"gallery2 -- file disclosure vulnerability","f":[["gallery2","2.0.1"]]}],
+"CVE-2005-3258":[{"s":"freebsd","id":"1c3142a3-4ab2","u":"https://vuxml.freebsd.org/freebsd/1c3142a3-4ab2-11da-932d-00055d790c25.html","d":"2005-11-01","t":"squid -- FTP server response handling denial of service","f":[["squid","2.5.11_3"]]}],
+"CVE-2005-3265":[{"s":"freebsd","id":"70fc13d9-4ab4","u":"https://vuxml.freebsd.org/freebsd/70fc13d9-4ab4-11da-932d-00055d790c25.html","d":"2005-11-02","t":"skype -- multiple buffer overflow vulnerabilities","f":[["skype","1.2.0.18"]]}],
+"CVE-2005-3267":[{"s":"freebsd","id":"70fc13d9-4ab4","u":"https://vuxml.freebsd.org/freebsd/70fc13d9-4ab4-11da-932d-00055d790c25.html","d":"2005-11-02","t":"skype -- multiple buffer overflow vulnerabilities","f":[["skype","1.2.0.18"]]}],
+"CVE-2005-3299":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2005-3299","v":"high","f":[["bookworm","4:2.6.4-pl2-1"],["forky","4:2.6.4-pl2-1"],["trixie","4:2.6.4-pl2-1"]]}]
+}

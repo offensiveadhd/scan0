@@ -1,0 +1,7 @@
+{
+"CVE-2025-2002":[{"s":"cisa-ics","id":"ICSA-25-077-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-077-04","d":"2025-03-11","t":"Schneider Electric EcoStruxure Panel Server"},{"s":"schneider","id":"SEVD-2025-070-01","u":"https://download.schneider-electric.com/files?p_Doc_Ref=SEVD-2025-070-01&p_enDocType=Security+and+Safety+Notice&p_File_Name=SEVD-2025-070-01.pdf","d":"2025-03-11","t":"EcoStruxure™ Panel Server"}],
+"CVE-2025-2036":[{"s":"freebsd","id":"7cb6642c-0c5a","u":"https://vuxml.freebsd.org/freebsd/7cb6642c-0c5a-11f0-8688-4ccc6adda413.html","d":"2025-03-29","t":"qt6-webengine -- Multiple vulnerabilities","f":[["qt6-pdf","6.8.3"]]}],
+"CVE-2025-2079":[{"s":"cisa-ics","id":"ICSA-25-070-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-070-02","d":"2026-08-25","t":"Optigo Networks Visual BACnet Capture Tool / Optigo Visual Networks Capture Tool (Update A)"}],
+"CVE-2025-2080":[{"s":"cisa-ics","id":"ICSA-25-070-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-070-02","d":"2026-08-25","t":"Optigo Networks Visual BACnet Capture Tool / Optigo Visual Networks Capture Tool (Update A)"}],
+"CVE-2025-2081":[{"s":"cisa-ics","id":"ICSA-25-070-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-070-02","d":"2026-08-25","t":"Optigo Networks Visual BACnet Capture Tool / Optigo Visual Networks Capture Tool (Update A)"}]
+}

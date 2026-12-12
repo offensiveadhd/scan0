@@ -1,0 +1,7 @@
+{
+"CVE-2026-39113":[{"s":"bsi","id":"WID-SEC-2026-3030","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3030","d":"2026-09-17","v":"medium","t":"SQLite: Schwachstelle ermöglicht Denial of Service"},{"s":"echo","id":"ECHO-ba17-0503-20ce","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["sqlite3","3.46.1-7+e6"]]}],
+"CVE-2026-39155":[{"s":"debian","id":"knot","u":"https://security-tracker.debian.org/tracker/CVE-2026-39155","f":[["bookworm",""],["forky","3.5.4-1"],["trixie",""]]},{"s":"echo","id":"ECHO-1c61-a0a1-dfcb","u":"https://advisory.echohq.com/","d":"2026-11-24","f":[["knot",""]]}],
+"CVE-2026-39178":[{"s":"debian","id":"sogo","u":"https://security-tracker.debian.org/tracker/CVE-2026-39178","f":[["bookworm","5.8.0-2+deb12u3"],["trixie","5.12.1-3+deb13u2"]]}],
+"CVE-2026-39179":[{"s":"debian","id":"sogo","u":"https://security-tracker.debian.org/tracker/CVE-2026-39179","f":[["bookworm","5.8.0-2+deb12u3"],["trixie","5.12.1-3+deb13u2"]]}],
+"CVE-2026-39199":[{"s":"debian","id":"libretro-snes9x","u":"https://security-tracker.debian.org/tracker/CVE-2026-39199","f":[["bookworm",""],["forky","1.63+dfsg-2"],["trixie",""]]}]
+}

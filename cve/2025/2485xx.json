@@ -1,0 +1,3 @@
+{
+"CVE-2025-248555":[{"s":"bellsoft","id":"BELL-CVE-2025-248555","u":"https://docs.bell-sw.com/security/cves/CVE-2025-248555","d":"2025-12-23","f":[["openjdk17-lite","17.0.16_p12-r0"]]}]
+}

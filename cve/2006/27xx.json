@@ -1,0 +1,18 @@
+{
+"CVE-2006-2702":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2006-2702","v":"medium","f":[["bookworm","2.0.3-1"],["forky","2.0.3-1"],["trixie","2.0.3-1"]]}],
+"CVE-2006-2723":[{"s":"debian","id":"firefox-esr","u":"https://security-tracker.debian.org/tracker/CVE-2006-2723","f":[["bookworm","45.0esr-1"],["forky","45.0esr-1"],["trixie","45.0esr-1"]]}],
+"CVE-2006-2742":[{"s":"freebsd","id":"40a0185f-ec32","u":"https://vuxml.freebsd.org/freebsd/40a0185f-ec32-11da-be02-000c6ec775d9.html","d":"2006-06-05","t":"drupal -- multiple vulnerabilities","f":[["drupal","4.6.7"]]}],
+"CVE-2006-2743":[{"s":"freebsd","id":"40a0185f-ec32","u":"https://vuxml.freebsd.org/freebsd/40a0185f-ec32-11da-be02-000c6ec775d9.html","d":"2006-06-05","t":"drupal -- multiple vulnerabilities","f":[["drupal","4.6.7"]]}],
+"CVE-2006-2758":[{"s":"suse","id":"CVE-2006-2758","u":"https://www.suse.com/security/cve/CVE-2006-2758.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2006-2762":[{"s":"freebsd","id":"09c92f3a-fd49","u":"https://vuxml.freebsd.org/freebsd/09c92f3a-fd49-11da-995c-605724cdf281.html","d":"2006-06-17","t":"WebCalendar -- information disclosure vulnerability","f":[["WebCalendar","1.0.4"]]}],
+"CVE-2006-2775":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2775","v":"high","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2776":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2776","v":"high","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2778":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2778","v":"high","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2779":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2779","v":"high","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2780":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2780","v":"high","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2781":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2781","v":"high","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2783":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2783","v":"medium","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2786":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2786","v":"medium","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2787":[{"s":"debian","id":"thunderbird","u":"https://security-tracker.debian.org/tracker/CVE-2006-2787","v":"medium","f":[["bookworm","1.5.0.4-1"],["forky","1.5.0.4-1"],["trixie","1.5.0.4-1"]]}],
+"CVE-2006-2789":[{"s":"debian","id":"evolution","u":"https://security-tracker.debian.org/tracker/CVE-2006-2789","v":"low","f":[["bookworm","2.4.0-1"],["forky","2.4.0-1"],["trixie","2.4.0-1"]]}]
+}

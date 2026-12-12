@@ -1,0 +1,7 @@
+{
+"CVE-2022-35583":[{"s":"debian","id":"wkhtmltopdf","u":"https://security-tracker.debian.org/tracker/CVE-2022-35583","f":[["bookworm",""]]}],
+"CVE-2022-35585":[{"s":"packagist","id":"PKSA-fqv6-v114-nkms","u":"https://github.com/advisories/GHSA-9hmc-87h4-w869","d":"2022-08-13","t":"forkcms/forkcms: ForkCMS stored XSS via `start_date` parameter"}],
+"CVE-2022-35587":[{"s":"packagist","id":"PKSA-z936-j7mw-h3k3","u":"https://github.com/advisories/GHSA-65wf-qm95-6mhm","d":"2022-08-13","t":"forkcms/forkcms: ForkCMS XSS via `publish_on_date` parameter"}],
+"CVE-2022-35589":[{"s":"packagist","id":"PKSA-n4yt-knmn-s8xc","u":"https://github.com/advisories/GHSA-q4qv-3x58-rxmh","d":"2022-08-13","t":"forkcms/forkcms: ForkCMS XSS via `publish_on_time` parameter"}],
+"CVE-2022-35590":[{"s":"packagist","id":"PKSA-gzj1-sq51-b9s2","u":"https://github.com/advisories/GHSA-pw4j-r69m-rrr5","d":"2022-08-13","t":"forkcms/forkcms: ForkCMS XSS via `end_date` parameter"}]
+}

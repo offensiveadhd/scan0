@@ -1,0 +1,6 @@
+{
+"CVE-2008-6070":[{"s":"debian","id":"graphicsmagick","u":"https://security-tracker.debian.org/tracker/CVE-2008-6070","f":[["bookworm","1.2.3-1"],["forky","1.2.3-1"],["trixie","1.2.3-1"]]}],
+"CVE-2008-6071":[{"s":"debian","id":"graphicsmagick","u":"https://security-tracker.debian.org/tracker/CVE-2008-6071","f":[["bookworm","1.2.3-1"],["forky","1.2.3-1"],["trixie","1.2.3-1"]]}],
+"CVE-2008-6072":[{"s":"debian","id":"graphicsmagick","u":"https://security-tracker.debian.org/tracker/CVE-2008-6072","f":[["bookworm","1.2.3-1"],["forky","1.2.3-1"],["trixie","1.2.3-1"]]}],
+"CVE-2008-6079":[{"s":"debian","id":"imlib2","u":"https://security-tracker.debian.org/tracker/CVE-2008-6079","f":[["bookworm","1.4.2-1"],["forky","1.4.2-1"],["trixie","1.4.2-1"]]}]
+}

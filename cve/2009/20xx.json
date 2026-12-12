@@ -1,0 +1,3 @@
+{
+"CVE-2009-2044":[{"s":"debian","id":"cairo","u":"https://security-tracker.debian.org/tracker/CVE-2009-2044","f":[["bookworm","1.8.8-2"],["forky","1.8.8-2"],["trixie","1.8.8-2"]]}]
+}

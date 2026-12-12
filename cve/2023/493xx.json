@@ -1,0 +1,12 @@
+{
+"CVE-2023-49316":[{"s":"debian","id":"php-phpseclib3","u":"https://security-tracker.debian.org/tracker/CVE-2023-49316","f":[["bookworm","3.0.19-1+deb12u1"],["forky","3.0.34-1"],["trixie","3.0.34-1"]]},{"s":"packagist","id":"PKSA-vpz8-6fv7-t3fd","u":"https://github.com/advisories/GHSA-jpr7-q523-hx25","d":"2023-11-27","t":"phpseclib/phpseclib: phpseclib vulnerable to denial of service"}],
+"CVE-2023-49337":[{"s":"packagist","id":"PKSA-hcpk-wmjc-z55m","u":"https://github.com/advisories/GHSA-9xxv-q6pp-96wq","d":"2024-02-29","t":"concrete5/concrete5: Concrete CMS Stored XSS"}],
+"CVE-2023-49342":[{"s":"debian","id":"budgie-extras","u":"https://security-tracker.debian.org/tracker/CVE-2023-49342","f":[["bookworm",""],["forky","1.7.1-1"],["trixie","1.7.1-1"]]}],
+"CVE-2023-49343":[{"s":"debian","id":"budgie-extras","u":"https://security-tracker.debian.org/tracker/CVE-2023-49343","f":[["bookworm",""],["forky","1.7.1-1"],["trixie","1.7.1-1"]]}],
+"CVE-2023-49344":[{"s":"debian","id":"budgie-extras","u":"https://security-tracker.debian.org/tracker/CVE-2023-49344","f":[["bookworm",""],["forky","1.7.1-1"],["trixie","1.7.1-1"]]}],
+"CVE-2023-49345":[{"s":"debian","id":"budgie-extras","u":"https://security-tracker.debian.org/tracker/CVE-2023-49345","f":[["bookworm",""],["forky","1.7.1-1"],["trixie","1.7.1-1"]]}],
+"CVE-2023-49346":[{"s":"debian","id":"budgie-extras","u":"https://security-tracker.debian.org/tracker/CVE-2023-49346","f":[["bookworm",""],["forky","1.7.1-1"],["trixie","1.7.1-1"]]}],
+"CVE-2023-49347":[{"s":"debian","id":"budgie-extras","u":"https://security-tracker.debian.org/tracker/CVE-2023-49347","f":[["bookworm",""],["forky","1.7.1-1"],["trixie","1.7.1-1"]]}],
+"CVE-2023-49355":[{"s":"debian","id":"jq","u":"https://security-tracker.debian.org/tracker/CVE-2023-49355","f":[["forky","1.7.1-1"],["trixie","1.7.1-1"]]},{"s":"suse","id":"CVE-2023-49355","u":"https://www.suse.com/security/cve/CVE-2023-49355.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}],
+"CVE-2023-49356":[{"s":"debian","id":"mp3gain","u":"https://security-tracker.debian.org/tracker/CVE-2023-49356","f":[["bookworm","1.6.2-2"],["forky","1.6.2-2"],["trixie","1.6.2-2"]]}]
+}

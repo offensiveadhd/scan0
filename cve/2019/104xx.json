@@ -1,0 +1,8 @@
+{
+"CVE-2019-10401":[{"s":"freebsd","id":"9720bb39-f82a","u":"https://vuxml.freebsd.org/freebsd/9720bb39-f82a-402f-9fe4-e2c875bdda83.html","d":"2019-09-25","t":"jenkins -- multiple vulnerabilities","f":[["jenkins",""],["jenkins-lts",""]]}],
+"CVE-2019-10402":[{"s":"freebsd","id":"9720bb39-f82a","u":"https://vuxml.freebsd.org/freebsd/9720bb39-f82a-402f-9fe4-e2c875bdda83.html","d":"2019-09-25","t":"jenkins -- multiple vulnerabilities","f":[["jenkins",""],["jenkins-lts",""]]}],
+"CVE-2019-10403":[{"s":"freebsd","id":"9720bb39-f82a","u":"https://vuxml.freebsd.org/freebsd/9720bb39-f82a-402f-9fe4-e2c875bdda83.html","d":"2019-09-25","t":"jenkins -- multiple vulnerabilities","f":[["jenkins",""],["jenkins-lts",""]]}],
+"CVE-2019-10404":[{"s":"freebsd","id":"9720bb39-f82a","u":"https://vuxml.freebsd.org/freebsd/9720bb39-f82a-402f-9fe4-e2c875bdda83.html","d":"2019-09-25","t":"jenkins -- multiple vulnerabilities","f":[["jenkins",""],["jenkins-lts",""]]}],
+"CVE-2019-10405":[{"s":"freebsd","id":"9720bb39-f82a","u":"https://vuxml.freebsd.org/freebsd/9720bb39-f82a-402f-9fe4-e2c875bdda83.html","d":"2019-09-25","t":"jenkins -- multiple vulnerabilities","f":[["jenkins",""],["jenkins-lts",""]]}],
+"CVE-2019-10406":[{"s":"freebsd","id":"9720bb39-f82a","u":"https://vuxml.freebsd.org/freebsd/9720bb39-f82a-402f-9fe4-e2c875bdda83.html","d":"2019-09-25","t":"jenkins -- multiple vulnerabilities","f":[["jenkins",""],["jenkins-lts",""]]}]
+}

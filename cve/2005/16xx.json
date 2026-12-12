@@ -1,0 +1,15 @@
+{
+"CVE-2005-1621":[{"s":"freebsd","id":"0274a9f1-0759","u":"https://vuxml.freebsd.org/freebsd/0274a9f1-0759-11da-bc08-0001020eed82.html","d":"2005-08-08","t":"postnuke -- multiple vulnerabilities","f":[["postnuke","0.760"]]}],
+"CVE-2005-1625":[{"s":"freebsd","id":"70c59485-ee5a","u":"https://vuxml.freebsd.org/freebsd/70c59485-ee5a-11d9-8310-0001020eed82.html","d":"2005-07-06","t":"acroread -- buffer overflow vulnerability","f":[["acroread4",""],["acroread","7.0.0"]]}],
+"CVE-2005-1632":[{"s":"debian","id":"cheetah","u":"https://security-tracker.debian.org/tracker/CVE-2005-1632","f":[["bookworm","0.9.16-1"],["forky","0.9.16-1"],["trixie","0.9.16-1"]]}],
+"CVE-2005-1636":[{"s":"freebsd","id":"eeae6cce-d05c","u":"https://vuxml.freebsd.org/freebsd/eeae6cce-d05c-11d9-9aed-000e0c2e438a.html","d":"2005-07-09","t":"mysql-server -- insecure temporary file creation","f":[["mysql-server","4.1.12"]]}],
+"CVE-2005-1669":[{"s":"freebsd","id":"40856a51-e1d9","u":"https://vuxml.freebsd.org/freebsd/40856a51-e1d9-11d9-b875-0001020eed82.html","d":"2005-06-20","t":"opera -- \"javascript:\" URL cross-site scripting vulnerability","f":[["linux-opera","8.01"]]}],
+"CVE-2005-1679":[{"s":"freebsd","id":"8a3ece40-3315","u":"https://vuxml.freebsd.org/freebsd/8a3ece40-3315-11da-a263-0001020eed82.html","d":"2005-10-02","t":"picasm -- buffer overflow vulnerability","f":[["picasm","1.12c"]]}],
+"CVE-2005-1686":[{"s":"debian","id":"gedit","u":"https://security-tracker.debian.org/tracker/CVE-2005-1686","v":"low","f":[["bookworm","2.10.3-1"],["forky","2.10.3-1"],["trixie","2.10.3-1"]]}],
+"CVE-2005-1687":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2005-1687","f":[["bookworm","1.5.1-1"],["forky","1.5.1-1"],["trixie","1.5.1-1"]]}],
+"CVE-2005-1688":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2005-1688","f":[["bookworm","1.5.1-1"],["forky","1.5.1-1"],["trixie","1.5.1-1"]]}],
+"CVE-2005-1689":[{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2005-1689","v":"medium","f":[["bookworm","1.3.6-4"],["forky","1.3.6-4"],["trixie","1.3.6-4"]]}],
+"CVE-2005-1695":[{"s":"freebsd","id":"0274a9f1-0759","u":"https://vuxml.freebsd.org/freebsd/0274a9f1-0759-11da-bc08-0001020eed82.html","d":"2005-08-08","t":"postnuke -- multiple vulnerabilities","f":[["postnuke","0.760"]]}],
+"CVE-2005-1696":[{"s":"freebsd","id":"0274a9f1-0759","u":"https://vuxml.freebsd.org/freebsd/0274a9f1-0759-11da-bc08-0001020eed82.html","d":"2005-08-08","t":"postnuke -- multiple vulnerabilities","f":[["postnuke","0.760"]]}],
+"CVE-2005-1698":[{"s":"freebsd","id":"0274a9f1-0759","u":"https://vuxml.freebsd.org/freebsd/0274a9f1-0759-11da-bc08-0001020eed82.html","d":"2005-08-08","t":"postnuke -- multiple vulnerabilities","f":[["postnuke","0.760"]]}]
+}

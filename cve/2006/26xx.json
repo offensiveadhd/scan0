@@ -1,0 +1,13 @@
+{
+"CVE-2006-2607":[{"s":"debian","id":"cron","u":"https://security-tracker.debian.org/tracker/CVE-2006-2607","v":"medium","f":[["bookworm","3.0pl1-64"],["forky","3.0pl1-64"],["trixie","3.0pl1-64"]]}],
+"CVE-2006-2644":[{"s":"debian","id":"awstats","u":"https://security-tracker.debian.org/tracker/CVE-2006-2644","f":[["bookworm","6.5-2"],["forky","6.5-2"],["trixie","6.5-2"]]}],
+"CVE-2006-2654":[{"s":"freebsd","id":"cf3b9a96-f7bb","u":"https://vuxml.freebsd.org/freebsd/cf3b9a96-f7bb-11da-9156-000e0c2e438a.html","d":"2006-06-09","t":"smbfs -- chroot escape","f":[["FreeBSD","4.10_24"]]}],
+"CVE-2006-2655":[{"s":"freebsd","id":"0ac1aace-f7b9","u":"https://vuxml.freebsd.org/freebsd/0ac1aace-f7b9-11da-9156-000e0c2e438a.html","d":"2006-06-09","t":"ypserv -- Inoperative access controls in ypserv","f":[["FreeBSD","5.3_30"]]}],
+"CVE-2006-2656":[{"s":"debian","id":"tiff","u":"https://security-tracker.debian.org/tracker/CVE-2006-2656","v":"low","f":[["bookworm","3.8.2-3"],["forky","3.8.2-3"],["trixie","3.8.2-3"]]}],
+"CVE-2006-2658":[{"s":"debian","id":"xsp","u":"https://security-tracker.debian.org/tracker/CVE-2006-2658","f":[["bookworm","1.1.15-1"]]}],
+"CVE-2006-2659":[{"s":"debian","id":"courier","u":"https://security-tracker.debian.org/tracker/CVE-2006-2659","f":[["bookworm","0.53.2-1"],["forky","0.53.2-1"],["trixie","0.53.2-1"]]}],
+"CVE-2006-2661":[{"s":"debian","id":"freetype","u":"https://security-tracker.debian.org/tracker/CVE-2006-2661","v":"medium","f":[["bookworm","2.2.1-1"],["forky","2.2.1-1"],["trixie","2.2.1-1"]]}],
+"CVE-2006-2667":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2006-2667","v":"medium","f":[["bookworm","2.0.3-1"],["forky","2.0.3-1"],["trixie","2.0.3-1"]]}],
+"CVE-2006-2691":[{"s":"debian","id":"amule","u":"https://security-tracker.debian.org/tracker/CVE-2006-2691","v":"medium","f":[["bookworm","2.1.2-1"],["forky","2.1.2-1"],["trixie","2.1.2-1"]]}],
+"CVE-2006-2692":[{"s":"debian","id":"amule","u":"https://security-tracker.debian.org/tracker/CVE-2006-2692","v":"medium","f":[["bookworm","2.1.2-1"],["forky","2.1.2-1"],["trixie","2.1.2-1"]]}]
+}

@@ -1,0 +1,8 @@
+{
+"CVE-2023-51885":[{"s":"debian","id":"mathtex","u":"https://security-tracker.debian.org/tracker/CVE-2023-51885","f":[["bookworm",""]]}],
+"CVE-2023-51886":[{"s":"debian","id":"mathtex","u":"https://security-tracker.debian.org/tracker/CVE-2023-51886","f":[["bookworm",""]]}],
+"CVE-2023-51887":[{"s":"debian","id":"mathtex","u":"https://security-tracker.debian.org/tracker/CVE-2023-51887","f":[["bookworm",""]]}],
+"CVE-2023-51888":[{"s":"debian","id":"mathtex","u":"https://security-tracker.debian.org/tracker/CVE-2023-51888","f":[["bookworm",""]]}],
+"CVE-2023-51889":[{"s":"debian","id":"mathtex","u":"https://security-tracker.debian.org/tracker/CVE-2023-51889","f":[["bookworm",""]]}],
+"CVE-2023-51890":[{"s":"debian","id":"mathtex","u":"https://security-tracker.debian.org/tracker/CVE-2023-51890","f":[["bookworm",""]]}]
+}

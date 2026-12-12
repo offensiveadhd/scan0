@@ -1,0 +1,4 @@
+{
+"CVE-1999-0901":[{"s":"azure-linux","id":"AZL-37065","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-37065.json","d":"2026-12-12","t":"CVE-1999-0901 affecting package ypserv 4.2-12","f":[["ypserv",""]]},{"s":"azure-linux","id":"AZL-7455","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7455.json","d":"2026-03-10","t":"CVE-1999-0901 affecting package ypserv 4.1-4","f":[["ypserv",""]]}],
+"CVE-1999-0902":[{"s":"azure-linux","id":"AZL-37066","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-37066.json","d":"2026-12-12","t":"CVE-1999-0902 affecting package ypserv 4.2-12","f":[["ypserv",""]]},{"s":"azure-linux","id":"AZL-7456","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7456.json","d":"2026-03-10","t":"CVE-1999-0902 affecting package ypserv 4.1-4","f":[["ypserv",""]]}]
+}
