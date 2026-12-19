@@ -1,0 +1,4 @@
+{
+"CVE-2025-60538":[{"s":"go","id":"GO-2026-4308","u":"https://pkg.go.dev/vuln/GO-2026-4308","d":"2026-01-13","t":"Shiori is vulnerable to authentication bypass via a brute force attack in github.com/go-shiori/shiori","f":[["github.com/go-shiori/shiori",""]]}],
+"CVE-2025-60542":[{"s":"chainguard","id":"redisinsight","u":"https://images.chainguard.dev/security/CVE-2025-60542","f":[["chainguard","2.70.1-r3"]]},{"s":"root","id":"ROOT-APP-NPM-CVE-2025-60542","u":"https://www.root.io/","d":"2026-08-24","v":"high","t":"CVE-2025-60542 in typeorm - Patched by Root","f":[["typeorm","0.3.19-aikido.1"],["@rootio/typeorm","0.3.19-root.io.1"]]}]
+}

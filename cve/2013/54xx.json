@@ -1,0 +1,3 @@
+{
+"CVE-2013-5456":[{"s":"suse","id":"CVE-2013-5456","u":"https://www.suse.com/security/cve/CVE-2013-5456.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP2","java-1_6_0-ibm-1.6.0_sr15.0-0.5.1"],["SUSE Linux Enterprise Desktop 11 SP3","java-1_6_0-ibm-1.6.0_sr16.2-0.3.1"],["SUSE Linux Enterprise Server 11 SP1-LTSS","java-1_6_0-ibm-1.6.0_sr15.0-0.5.1"],["SUSE Linux Enterprise Server 11 SP1-TERADATA","java-1_6_0-ibm-1.6.0_sr15.0-0.5.1"],["SUSE Linux Enterprise Server 11 SP2","java-1_6_0-ibm-1.6.0_sr15.0-0.5.1"],["SUSE Linux Enterprise Server 11 SP3-TERADATA","java-1_6_0-ibm-1.6.0_sr15.0-0.5.1"]],"x":{"status":"partly fixed"}}]
+}

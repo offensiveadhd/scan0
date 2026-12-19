@@ -1,0 +1,4 @@
+{
+"CVE-2018-1509":[{"s":"bsi","id":"WID-SEC-2026-2751","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2751","d":"2026-08-12","v":"high","t":"IBM InfoSphere Guardium: Mehrere Schwachstellen"}],
+"CVE-2018-1517":[{"s":"suse","id":"CVE-2018-1517","u":"https://www.suse.com/security/cve/CVE-2018-1517.html","d":"2026-11-25","v":"moderate","f":[["SUSE Enterprise Storage 4","java-1_7_1-ibm-1.7.1_sr4.30-38.26.1"],["SUSE Enterprise Storage 6","java-1_8_0-ibm-1.8.0_sr5.20-3.6.2"],["SUSE Enterprise Storage 7.1","java-1_8_0-ibm-1.8.0_sr5.20-3.6.2"],["SUSE Enterprise Storage 7","java-1_8_0-ibm-1.8.0_sr5.20-3.6.2"],["SUSE Linux Enterprise Desktop 11 SP4","java-1_7_1-ibm-devel-1.7.1_sr4.30-26.29.1"],["SUSE Linux Enterprise Desktop 12 SP3","java-1_7_1-ibm-devel-1.7.1_sr4.30-38.26.1"]],"x":{"status":"partly fixed"}}]
+}

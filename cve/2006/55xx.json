@@ -1,0 +1,6 @@
+{
+"CVE-2006-5540":[{"s":"suse","id":"CVE-2006-5540","u":"https://www.suse.com/security/cve/CVE-2006-5540.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-5541":[{"s":"suse","id":"CVE-2006-5541","u":"https://www.suse.com/security/cve/CVE-2006-5541.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2006-5542":[{"s":"suse","id":"CVE-2006-5542","u":"https://www.suse.com/security/cve/CVE-2006-5542.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2006-5595":[{"s":"debian","id":"wireshark","u":"https://security-tracker.debian.org/tracker/CVE-2006-5595","f":[["bookworm","0.99.4-1"],["forky","0.99.4-1"],["trixie","0.99.4-1"]]}]
+}

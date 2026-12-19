@@ -1,0 +1,6 @@
+{
+"CVE-2023-46906":[{"s":"packagist","id":"PKSA-2cgx-y9dm-ckkj","u":"https://github.com/advisories/GHSA-93p6-9cxv-5rpq","d":"2024-01-09","t":"juzaweb/cms: juzawebCMS Incorrect Access Control vulnerability"}],
+"CVE-2023-46925":[{"s":"packagist","id":"PKSA-928k-ckyx-qxfg","u":"https://github.com/advisories/GHSA-9cw9-m7hg-w8mf","d":"2023-11-02","t":"reportico-web/reportico: Reportico Cross-site Scripting vulnerability"}],
+"CVE-2023-46947":[{"s":"packagist","id":"PKSA-44g7-64kg-2nzs","u":"https://github.com/advisories/GHSA-2x28-c7j7-23gv","d":"2023-11-03","t":"intelliants/subrion: Subrion remote command execution vulnerability"}],
+"CVE-2023-46998":[{"s":"debian","id":"libjs-bootbox","u":"https://security-tracker.debian.org/tracker/CVE-2023-46998","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

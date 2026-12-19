@@ -1,0 +1,4 @@
+{
+"CVE-2025-61417":[{"s":"packagist","id":"PKSA-2j77-dkzc-fvh4","u":"https://github.com/advisories/GHSA-4vrf-42cm-7xfw","d":"2025-10-20","t":"tastyigniter/tastyigniter: TastyIgniter vulnerable to Cross-Site Scripting"}],
+"CVE-2025-61457":[{"s":"packagist","id":"PKSA-9m12-t4dn-mzg2","u":"https://github.com/advisories/GHSA-9778-v769-qvjf","d":"2025-10-21","t":"code16/sharp: code16 Sharp vulnerable to Cross Site Scripting (XSS)"}]
+}

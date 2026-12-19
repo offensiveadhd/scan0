@@ -1,0 +1,4 @@
+{
+"CVE-2022-25481":[{"s":"packagist","id":"PKSA-93ch-nz5g-swgx","u":"https://github.com/advisories/GHSA-69wp-xwm7-69wm","d":"2022-03-22","t":"topthink/framework: Exposure of Resource to Wrong Sphere in ThinkPHP Framework"}],
+"CVE-2022-25484":[{"s":"debian","id":"tcpreplay","u":"https://security-tracker.debian.org/tracker/CVE-2022-25484","f":[["bookworm","4.4.2-1"],["forky","4.4.2-1"],["trixie","4.4.2-1"]]}]
+}

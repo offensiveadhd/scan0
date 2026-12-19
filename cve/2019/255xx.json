@@ -1,0 +1,3 @@
+{
+"CVE-2019-25544":[{"s":"suse","id":"CVE-2019-25544","u":"https://www.suse.com/security/cve/CVE-2019-25544.html","d":"2026-11-22","v":"moderate","f":[["SUSE Linux Enterprise Server 12 SP5-LTSS","farstream-data-0.2.8-5.2.4"],["SUSE Linux Enterprise Server LTSS Extended Security 12 SP5","farstream-data-0.2.8-5.2.4"]]}]
+}

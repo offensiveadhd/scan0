@@ -1,0 +1,21 @@
+{
+"CVE-2011-4203":[{"s":"packagist","id":"PKSA-38dn-9n2s-rp4p","u":"https://github.com/advisories/GHSA-4w8m-96v9-2c86","d":"2022-05-13","t":"moodle/moodle: Moodle CRLF Injection Vulnerability in Calendar Component"}],
+"CVE-2011-4278":[{"s":"packagist","id":"PKSA-pxgx-qwr2-pyds","u":"https://github.com/advisories/GHSA-6656-6qwx-4c2m","d":"2022-05-13","t":"moodle/moodle: Moodle XSS In Tag Autocomplete functionality"}],
+"CVE-2011-4279":[{"s":"packagist","id":"PKSA-nqh9-83zt-r1x6","u":"https://github.com/advisories/GHSA-phqj-xp48-7p7c","d":"2022-05-13","t":"moodle/moodle: Moodle does not use the forceloginforprofiles setting for course-profiles access control"}],
+"CVE-2011-4280":[{"s":"packagist","id":"PKSA-wcmx-m3sy-93sz","u":"https://github.com/advisories/GHSA-mx5g-3vxh-rgm8","d":"2022-05-13","t":"moodle/moodle: Moodle vulnerable to XSS via bundled spikephpcoverage library"}],
+"CVE-2011-4281":[{"s":"packagist","id":"PKSA-gfdn-f2sk-yr24","u":"https://github.com/advisories/GHSA-m97f-x4mr-4x3q","d":"2022-05-13","t":"moodle/moodle: Moodle vulnerable to Cross-Site Request Forgery"}],
+"CVE-2011-4282":[{"s":"packagist","id":"PKSA-5kq4-zgqk-j5cj","u":"https://github.com/advisories/GHSA-6xqg-f34f-5fjx","d":"2022-05-13","t":"moodle/moodle: Moodle vulnerable to Cross-site Scripting"}],
+"CVE-2011-4283":[{"s":"packagist","id":"PKSA-s7vw-637w-ksdp","u":"https://github.com/advisories/GHSA-m3xp-4hf3-qfpp","d":"2022-05-13","t":"moodle/moodle: Moodle allows remote attackers to obtain sensitive information"}],
+"CVE-2011-4284":[{"s":"packagist","id":"PKSA-933h-2dyt-k5gz","u":"https://github.com/advisories/GHSA-mw6p-49jf-9935","d":"2022-05-13","t":"moodle/moodle: Moodle allows remote attackers to obtain sensitive information from myprofile block by visiting user-context page"}],
+"CVE-2011-4285":[{"s":"packagist","id":"PKSA-y2w7-928b-32ph","u":"https://github.com/advisories/GHSA-8vjj-wf73-w882","d":"2022-05-13","t":"moodle/moodle: Moodle Incorrect Default Settings"}],
+"CVE-2011-4286":[{"s":"packagist","id":"PKSA-sfph-3qgk-fpgm","u":"https://github.com/advisories/GHSA-86v9-gqh9-8268","d":"2022-05-13","t":"moodle/moodle: Moodle vulnerable to Cross-site Scripting"}],
+"CVE-2011-4287":[{"s":"packagist","id":"PKSA-cssc-drpf-wpbg","u":"https://github.com/advisories/GHSA-j3x5-cwfj-pfcw","d":"2022-05-13","t":"moodle/moodle: Moodle does not force password changes for autosubscribed users"}],
+"CVE-2011-4289":[{"s":"packagist","id":"PKSA-jnm1-z1rz-x9dt","u":"https://github.com/advisories/GHSA-3qg4-2fcm-c8f9","d":"2022-05-13","t":"moodle/moodle: Moodle does not recogniz configuration setting that makes e-mail addresses visible only to course members"}],
+"CVE-2011-4291":[{"s":"packagist","id":"PKSA-m8t5-zt8k-65m3","u":"https://github.com/advisories/GHSA-m2pf-4pf8-45j2","d":"2022-05-13","t":"moodle/moodle: Moodle allows remote authenticated users to cause a denial of service (invalid database records)"}],
+"CVE-2011-4292":[{"s":"packagist","id":"PKSA-tjdv-jwj1-ycd6","u":"https://github.com/advisories/GHSA-fhgh-fjh9-vq62","d":"2022-05-13","t":"moodle/moodle: Moodle allows remote authenticated users to cause a denial of service (invalid database records)"}],
+"CVE-2011-4293":[{"s":"packagist","id":"PKSA-g5bd-h7mp-y3rr","u":"https://github.com/advisories/GHSA-wxvp-8q8h-r6rr","d":"2022-05-13","t":"moodle/moodle: Moodle Double-Caches Content, Potentially Writing to a File System's Tmp Directory"}],
+"CVE-2011-4294":[{"s":"packagist","id":"PKSA-9kyd-5k1t-59zy","u":"https://github.com/advisories/GHSA-hxmp-8f47-x9fc","d":"2022-05-13","t":"moodle/moodle: Moodle Open Redirect Via Error Messages"}],
+"CVE-2011-4297":[{"s":"packagist","id":"PKSA-y4rk-tgvy-nn4q","u":"https://github.com/advisories/GHSA-62wv-866c-rh86","d":"2022-05-13","t":"moodle/moodle: Moodle does not properly restrict comment capabilities"}],
+"CVE-2011-4298":[{"s":"packagist","id":"PKSA-96rk-vxkp-2rzk","u":"https://github.com/advisories/GHSA-8hxm-42v5-66hm","d":"2022-05-13","t":"moodle/moodle: Moodle vulnerable to Cross-Site Request Forgery"}],
+"CVE-2011-4299":[{"s":"packagist","id":"PKSA-ggkh-g66v-vpt5","u":"https://github.com/advisories/GHSA-h6px-pvfh-q2jv","d":"2022-05-13","t":"moodle/moodle: Moodle vulnerable to Cross-Site Scripting"}]
+}

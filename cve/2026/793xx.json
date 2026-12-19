@@ -1,0 +1,8 @@
+{
+"CVE-2026-79304":[{"s":"bsi","id":"WID-SEC-2026-3561","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3561","d":"2026-09-24","v":"medium","t":"CyberPanel: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen"}],
+"CVE-2026-79306":[{"s":"bsi","id":"WID-SEC-2026-3561","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3561","d":"2026-09-24","v":"medium","t":"CyberPanel: Mehrere Schwachstellen ermöglichen Offenlegung von Informationen"}],
+"CVE-2026-79310":[{"s":"debian","id":"webpy","u":"https://security-tracker.debian.org/tracker/CVE-2026-79310","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-79311":[{"s":"debian","id":"webpy","u":"https://security-tracker.debian.org/tracker/CVE-2026-79311","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-79312":[{"s":"debian","id":"webpy","u":"https://security-tracker.debian.org/tracker/CVE-2026-79312","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-79313":[{"s":"debian","id":"webpy","u":"https://security-tracker.debian.org/tracker/CVE-2026-79313","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

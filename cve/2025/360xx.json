@@ -1,0 +1,16 @@
+{
+"CVE-2025-36001":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36001","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36001 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-36007":[{"s":"ncsc-nl","id":"NCSC-2025-0347","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0347","d":"2025-11-03","t":"Kwetsbaarheden verholpen in IBM QRadar SIEM"}],
+"CVE-2025-36009":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36009","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36009 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-36038":[{"s":"ncsc-nl","id":"NCSC-2025-0205","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0205","d":"2025-06-26","t":"Kwetsbaarheid verholpen in IBM WebSphere Application Server"}],
+"CVE-2025-36045":[{"s":"bsi","id":"WID-SEC-2026-3476","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3476","d":"2026-09-21","v":"low","t":"IBM Tape Library: Schwachstelle ermöglicht Denial of Service"}],
+"CVE-2025-36047":[{"s":"bsi","id":"WID-SEC-2025-1833","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-1833","d":"2026-10-12","v":"medium","t":"IBM WebSphere Application Server: Schwachstelle ermöglicht Denial of Service"},{"s":"cert-cc","id":"VU#767506","u":"https://kb.cert.org/vuls/id/767506","d":"2026-03-17","t":"HTTP/2 implementations are vulnerable to \"MadeYouReset\" DoS attack through HTTP/2 control frames"}],
+"CVE-2025-36050":[{"s":"ncsc-nl","id":"NCSC-2025-0200","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0200","d":"2025-06-20","t":"Kwetsbaarheden verholpen in IBM QRadar SIEM"}],
+"CVE-2025-36051":[{"s":"bsi","id":"WID-SEC-2026-0783","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0783","d":"2026-09-18","v":"high","t":"IBM QRadar SIEM: Mehrere Schwachstellen"}],
+"CVE-2025-36069":[{"s":"bsi","id":"WID-SEC-2026-4508","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4508","d":"2026-11-11","v":"medium","t":"IBM Tape Library: Mehrere Schwachstellen"}],
+"CVE-2025-36070":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36070","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36070 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-36075":[{"s":"euvd","id":"EUVD-2025-211279","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-211279","d":"2026-11-09","c":5.3}],
+"CVE-2025-36084":[{"s":"bsi","id":"WID-SEC-2026-3513","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3513","d":"2026-09-25","v":"high","t":"IBM Concert: Mehrere Schwachstellen"}],
+"CVE-2025-36096":[{"s":"ncsc-nl","id":"NCSC-2025-0369","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0369","d":"2025-11-18","t":"Kwetsbaarheden verholpen in IBM AIX"}],
+"CVE-2025-36098":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36098","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36098 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}]
+}

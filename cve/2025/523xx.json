@@ -1,0 +1,4 @@
+{
+"CVE-2025-52353":[{"s":"packagist","id":"PKSA-rkhj-gx6y-ns31","u":"https://github.com/advisories/GHSA-gqp9-jh35-439m","d":"2025-08-26","t":"badaso/core: Badaso CMS file upload vulnerability"}],
+"CVE-2025-52392":[{"s":"packagist","id":"PKSA-4pkb-c6k5-3pff","u":"https://github.com/advisories/GHSA-vq9x-w82r-rhmc","d":"2025-08-13","t":"soosyze/soosyze: Soosyze CMS's /user/login endpoint missing rate-limiting and lockout mechanisms"}]
+}

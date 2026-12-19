@@ -1,0 +1,18 @@
+{
+"CVE-2023-39222":[{"s":"jvn","id":"JVNDB-2023-003767","u":"https://jvndb.jvn.jp/en/contents/2023/JVNDB-2023-003767.html","d":"2024-05-22","v":"high","c":8.3,"t":"Multiple vulnerabilities in multiple FURUNO SYSTEMS wireless LAN access point devices in ST(Standalone) mode"}],
+"CVE-2023-39223":[{"s":"jvn","id":"JVNDB-2023-000090","u":"https://jvndb.jvn.jp/en/contents/2023/JVNDB-2023-000090.html","d":"2023-09-05","v":"medium","c":5.3,"t":"Multiple vulnerabilities in CGIs of PMailServer and PMailServer2"}],
+"CVE-2023-39226":[{"s":"cisa-ics","id":"ICSA-23-331-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-331-01","d":"2025-05-06","t":"Delta Electronics InfraSuite Device Master"}],
+"CVE-2023-39227":[{"s":"cisa-ics","id":"ICSMA-23-248-01","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-23-248-01","d":"2023-09-05","t":"Softneta MedDream PACS Premium"}],
+"CVE-2023-39234":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39234","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39235":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39235","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39264":[{"s":"bitnami","id":"BIT-superset-2023-39264","u":"https://github.com/bitnami/vulndb/blob/main/data/superset/BIT-superset-2023-39264.json","d":"2026-09-08","v":"medium","t":"Apache Superset: Stack traces enabled by default","f":[["superset","2.1.1"]]}],
+"CVE-2023-39265":[{"s":"bitnami","id":"BIT-superset-2023-39265","u":"https://github.com/bitnami/vulndb/blob/main/data/superset/BIT-superset-2023-39265.json","d":"2026-09-08","v":"medium","t":"Apache Superset: Possible Unauthorized Registration of SQLite Database Connections","f":[["superset","2.1.1"]]}],
+"CVE-2023-39269":[{"s":"cisa-ics","id":"ICSA-23-222-08","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-222-08","d":"2025-08-12","t":"Siemens RUGGEDCOM ROS Devices"},{"s":"siemens","id":"SSA-770902","u":"https://cert-portal.siemens.com/productcert/html/ssa-770902.html","d":"2025-08-12","t":"SSA-770902: Denial of Service Vulnerability in the Web Server of RUGGEDCOM ROS Devices"}],
+"CVE-2023-39270":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39270","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39271":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39271","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39272":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39272","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39273":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39273","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39274":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39274","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39275":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-39275","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-39298":[{"s":"ncsc-nl","id":"NCSC-2024-0361","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0361","d":"2024-09-10","t":"Kwetsbaarheden verholpen in QNAP QTS en QTS Hero"}]
+}

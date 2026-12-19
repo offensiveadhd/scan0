@@ -1,0 +1,8 @@
+{
+"CVE-2012-3789":[{"s":"freebsd","id":"b50913ce-f4a7","u":"https://vuxml.freebsd.org/freebsd/b50913ce-f4a7-11e1-b135-003067b2972c.html","d":"2012-09-02","t":"bitcoin -- denial of service","f":[["bitcoin","0.6.3"]]}],
+"CVE-2012-3792":[{"s":"cisa-ics","id":"ICSA-12-179-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-179-01","d":"2025-06-05","t":"Pro-Face Pro-Server EX Vulnerabilities"}],
+"CVE-2012-3793":[{"s":"cisa-ics","id":"ICSA-12-179-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-179-01","d":"2025-06-05","t":"Pro-Face Pro-Server EX Vulnerabilities"}],
+"CVE-2012-3794":[{"s":"cisa-ics","id":"ICSA-12-179-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-179-01","d":"2025-06-05","t":"Pro-Face Pro-Server EX Vulnerabilities"}],
+"CVE-2012-3795":[{"s":"cisa-ics","id":"ICSA-12-179-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-179-01","d":"2025-06-05","t":"Pro-Face Pro-Server EX Vulnerabilities"}],
+"CVE-2012-3797":[{"s":"cisa-ics","id":"ICSA-12-179-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-179-01","d":"2025-06-05","t":"Pro-Face Pro-Server EX Vulnerabilities"}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2026-146396":[{"s":"euvd","id":"EUVD-2026-146514","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-146514","d":"2026-12-07","c":7.2}],
+"CVE-2026-146397":[{"s":"euvd","id":"EUVD-2026-146513","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-146513","d":"2026-12-10","c":6.8}],
+"CVE-2026-146398":[{"s":"euvd","id":"EUVD-2026-146390","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-146390","d":"2026-12-07","c":2.3},{"s":"bsi","id":"WID-SEC-2026-5034","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5034","d":"2026-12-07","v":"medium","t":"Webmin: Mehrere Schwachstellen"}],
+"CVE-2026-146399":[{"s":"euvd","id":"EUVD-2026-146389","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-146389","d":"2026-12-07","c":2.3},{"s":"bsi","id":"WID-SEC-2026-5034","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5034","d":"2026-12-07","v":"medium","t":"Webmin: Mehrere Schwachstellen"}]
+}

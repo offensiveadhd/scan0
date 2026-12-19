@@ -1,0 +1,7 @@
+{
+"CVE-2008-6755":[{"s":"debian","id":"zoneminder","u":"https://security-tracker.debian.org/tracker/CVE-2008-6755","f":[["bookworm","1.24.1-1"],["forky","1.24.1-1"],["trixie","1.24.1-1"]]}],
+"CVE-2008-6756":[{"s":"debian","id":"zoneminder","u":"https://security-tracker.debian.org/tracker/CVE-2008-6756","f":[["bookworm","1.22.3-5"],["forky","1.22.3-5"],["trixie","1.22.3-5"]]}],
+"CVE-2008-6762":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-6762","v":"low","f":[["bookworm","2.8.3-1"],["forky","2.8.3-1"],["trixie","2.8.3-1"]]}],
+"CVE-2008-6767":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2008-6767","v":"low","f":[["bookworm","2.8.3-1"],["forky","2.8.3-1"],["trixie","2.8.3-1"]]}],
+"CVE-2008-6792":[{"s":"debian","id":"system-tools-backends","u":"https://security-tracker.debian.org/tracker/CVE-2008-6792","v":"low","f":[["bookworm","2.6.0-6.1"],["forky","2.6.0-6.1"],["trixie","2.6.0-6.1"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2026-26824":[{"s":"debian","id":"r-cran-readxl","u":"https://security-tracker.debian.org/tracker/CVE-2026-26824","f":[["bookworm",""],["forky","1.6.0-1"],["trixie",""]]},{"s":"julia","id":"JLSEC-2026-1301","u":"https://github.com/JuliaLang/SecurityAdvisories.jl/blob/generated/osv/2026/JLSEC-2026-1301.json","d":"2026-12-01","f":[["libxls_jll","1.6.4+0"]]}],
+"CVE-2026-26825":[{"s":"debian","id":"r-cran-readxl","u":"https://security-tracker.debian.org/tracker/CVE-2026-26825","f":[["bookworm",""],["forky","1.6.0-1"],["trixie",""]]},{"s":"julia","id":"JLSEC-2026-1594","u":"https://github.com/JuliaLang/SecurityAdvisories.jl/blob/generated/osv/2026/JLSEC-2026-1594.json","d":"2026-12-01","f":[["libxls_jll","1.6.4+0"]]}],
+"CVE-2026-26832":[{"s":"tuxcare","id":"CLSA-2026-1796757150","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1796757150.json","d":"2026-12-09","t":"TuxCare security update for node-tesseract-ocr (1 CVE)","f":[["node-tesseract-ocr","2.2.1-tuxcare.1"]]}]
+}

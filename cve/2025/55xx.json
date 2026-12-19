@@ -1,0 +1,4 @@
+{
+"CVE-2025-5514":[{"s":"cisa-ics","id":"ICSA-25-233-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-233-01","d":"2025-09-09","t":"Mitsubishi Electric Corporation MELSEC iQ-F Series CPU module (Update A)"}],
+"CVE-2025-5517":[{"s":"cisa-ics","id":"ICSA-26-146-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-146-01","d":"2026-05-26","t":"ABB Terra AC"},{"s":"abb","id":"9AKK108471A8948","u":"https://search.abb.com/library/Download.aspx?DocumentID=9AKK108471A8948&LanguageCode=en&DocumentPartId=PDF&Action=Launch","d":"2025-10-21","t":"Terra AC wallbox Heap Memory Corruption Vulnerability"}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2012-4884":[{"s":"debian","id":"request-tracker4","u":"https://security-tracker.debian.org/tracker/CVE-2012-4884","f":[["bookworm","4.0.7-2"]]},{"s":"freebsd","id":"4b738d54-2427","u":"https://vuxml.freebsd.org/freebsd/4b738d54-2427-11e2-9817-c8600054b392.html","d":"2012-11-01","t":"RT -- Multiple Vulnerabilities","f":[["rt40","4.0.8"],["rt38","3.8.15"]]}],
+"CVE-2012-4885":[{"s":"debian","id":"mediawiki","u":"https://security-tracker.debian.org/tracker/CVE-2012-4885","v":"low","f":[["bookworm","1:1.19.0-1"],["forky","1:1.19.0-1"],["trixie","1:1.19.0-1"]]}],
+"CVE-2012-4898":[{"s":"cisa-ics","id":"ICSA-12-297-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-297-01","d":"2025-06-06","t":"Tropos Wireless Mesh Routers"}],
+"CVE-2012-4899":[{"s":"cisa-ics","id":"ICSA-12-283-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-283-02","d":"2025-06-05","t":"WellinTech KingView User Credentials Not Securely Hashed"}]
+}

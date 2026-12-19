@@ -1,0 +1,4 @@
+{
+"CVE-2002-2016":[{"s":"debian","id":"user-mode-linux","u":"https://security-tracker.debian.org/tracker/CVE-2002-2016","v":"high","f":[["bookworm","2.4.17-9"],["forky","2.4.17-9"],["trixie","2.4.17-9"]]}],
+"CVE-2002-2047":[{"s":"debian","id":"sketch","u":"https://security-tracker.debian.org/tracker/CVE-2002-2047","v":"low","f":[["bookworm","0.6.13-1"],["forky","0.6.13-1"],["trixie","0.6.13-1"]]}]
+}

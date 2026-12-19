@@ -1,0 +1,3 @@
+{
+"CVE-2013-0504":[{"s":"freebsd","id":"dbdac023-80e1","u":"https://vuxml.freebsd.org/freebsd/dbdac023-80e1-11e2-9a29-001060e06fd4.html","d":"2013-02-27","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-f10-flashplugin","11.2r202.273"]]}]
+}

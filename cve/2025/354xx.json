@@ -1,0 +1,11 @@
+{
+"CVE-2025-35430":[{"s":"cisa-va","id":"VA-25-259-01","d":"2025-09-16","t":"CISA Thorium multiple vulnerabilities"}],
+"CVE-2025-35431":[{"s":"cisa-va","id":"VA-25-259-01","d":"2025-09-16","t":"CISA Thorium multiple vulnerabilities"}],
+"CVE-2025-35432":[{"s":"cisa-va","id":"VA-25-259-01","d":"2025-09-16","t":"CISA Thorium multiple vulnerabilities"}],
+"CVE-2025-35433":[{"s":"cisa-va","id":"VA-25-259-01","d":"2025-09-16","t":"CISA Thorium multiple vulnerabilities"}],
+"CVE-2025-35434":[{"s":"cisa-va","id":"VA-25-259-01","d":"2025-09-16","t":"CISA Thorium multiple vulnerabilities"}],
+"CVE-2025-35435":[{"s":"cisa-va","id":"VA-25-259-01","d":"2025-09-16","t":"CISA Thorium multiple vulnerabilities"}],
+"CVE-2025-35436":[{"s":"cisa-va","id":"VA-25-259-01","d":"2025-09-16","t":"CISA Thorium multiple vulnerabilities"}],
+"CVE-2025-35451":[{"s":"cisa-ics","id":"ICSA-25-162-10","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-162-10","d":"2025-06-12","t":"PTZOptics and Other Pan-Tilt-Zoom Cameras"}],
+"CVE-2025-35452":[{"s":"cisa-ics","id":"ICSA-25-162-10","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-162-10","d":"2025-06-12","t":"PTZOptics and Other Pan-Tilt-Zoom Cameras"}]
+}

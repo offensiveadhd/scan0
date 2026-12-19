@@ -1,0 +1,5 @@
+{
+"CVE-2021-1352":[{"s":"cisa-ics","id":"ICSA-21-110-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-110-02","d":"2021-04-20","t":"ICSA-21-110-02_Rockwell Automation Stratix Switches"}],
+"CVE-2021-1385":[{"s":"cisa-ics","id":"ICSA-22-300-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-300-03","d":"2022-10-27","t":"Rockwell Automation Stratix Devices Containing Cisco IOS"}],
+"CVE-2021-1392":[{"s":"cisa-ics","id":"ICSA-21-110-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-110-02","d":"2021-04-20","t":"ICSA-21-110-02_Rockwell Automation Stratix Switches"}]
+}

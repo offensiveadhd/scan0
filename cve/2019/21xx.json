@@ -1,0 +1,8 @@
+{
+"CVE-2019-2101":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2019-2101","f":[["bookworm","4.19.37-1"],["forky","4.19.37-1"],["trixie","4.19.37-1"]]}],
+"CVE-2019-2126":[{"s":"rocky","id":"RLSA-2020:4629","u":"https://errata.rockylinux.org/RLSA-2020:4629","d":"2023-02-02","t":"Moderate: libvpx security update","f":[["libvpx","0:1.7.0-8.el8"],["libvpx-debuginfo","0:1.7.0-8.el8"],["libvpx-debugsource","0:1.7.0-8.el8"],["libvpx-devel","0:1.7.0-8.el8"]]},{"s":"mageia","id":"MGASA-2019-0369","u":"https://advisories.mageia.org/MGASA-2019-0369.html","d":"2019-12-06","t":"Updated libvpx packages fix security vulnerabilities","f":[["libvpx","1.8.1-1.mga7"]]}],
+"CVE-2019-2180":[{"s":"debian","id":"cups","u":"https://security-tracker.debian.org/tracker/CVE-2019-2180","f":[["bookworm","2.2.12-1"],["forky","2.2.12-1"],["trixie","2.2.12-1"]]}],
+"CVE-2019-2181":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2019-2181","f":[["bookworm","5.2.6-1"],["forky","5.2.6-1"],["trixie","5.2.6-1"]]}],
+"CVE-2019-2182":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2019-2182","f":[["bookworm","4.16.5-1"],["forky","4.16.5-1"],["trixie","4.16.5-1"]]}],
+"CVE-2019-2194":[{"s":"android","id":"ASB-A-137284057","u":"https://source.android.com/security/bulletin/2020-10-01","d":"2020-10-01","v":"moderate","f":[["platform/frameworks/native","patch level 2020-10-01"]]}]
+}

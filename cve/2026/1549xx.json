@@ -1,0 +1,11 @@
+{
+"CVE-2026-154903":[{"s":"euvd","id":"EUVD-2026-160783","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160783","d":"2026-12-18","c":9.9}],
+"CVE-2026-154961":[{"s":"euvd","id":"EUVD-2026-159597","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159597","d":"2026-12-17","c":9.3},{"s":"bsi","id":"WID-SEC-2026-5405","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5405","d":"2026-12-18","v":"critical","t":"xwiki: Mehrere Schwachstellen ermöglichen Codeausführung"}],
+"CVE-2026-154975":[{"s":"euvd","id":"EUVD-2026-159679","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159679","d":"2026-12-17","c":8.7}],
+"CVE-2026-154985":[{"s":"euvd","id":"EUVD-2026-161433","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161433","d":"2026-12-18"}],
+"CVE-2026-154986":[{"s":"euvd","id":"EUVD-2026-161434","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161434","d":"2026-12-18"}],
+"CVE-2026-154992":[{"s":"euvd","id":"EUVD-2026-159746","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159746","d":"2026-12-17","c":6.5}],
+"CVE-2026-154997":[{"s":"euvd","id":"EUVD-2026-159624","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159624","d":"2026-12-17","c":8.7},{"s":"bsi","id":"WID-SEC-2026-5405","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5405","d":"2026-12-18","v":"critical","t":"xwiki: Mehrere Schwachstellen ermöglichen Codeausführung"}],
+"CVE-2026-154998":[{"s":"euvd","id":"EUVD-2026-159832","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159832","d":"2026-12-17","c":9.1}],
+"CVE-2026-154999":[{"s":"euvd","id":"EUVD-2026-159626","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159626","d":"2026-12-17","c":5.9},{"s":"cleanstart","id":"CLEANSTART-2026-OT13353","u":"https://github.com/cleanstart-dev/cleanstart-security-advisories/blob/main/advisories/2026/CLEANSTART-2026-OT13353.json","d":"2026-12-17","t":"### Summary A path traversal vulnerability exists on Windows when using the non-default configuration options `UPLOAD_DIR` and `UPLOAD_KEEP_FILENAME=True`","f":[["litellm-database","1.97.1-r5"],["airflow-3","3.0.6-r15"]]}]
+}

@@ -1,0 +1,9 @@
+{
+"CVE-2016-10905":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2016-10905","f":[["bookworm","4.8.5-1"],["forky","4.8.5-1"],["trixie","4.8.5-1"]]}],
+"CVE-2016-10906":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2016-10906","f":[["bookworm","4.5.1-1"],["forky","4.5.1-1"],["trixie","4.5.1-1"]]}],
+"CVE-2016-10907":[{"s":"debian","id":"linux","u":"https://security-tracker.debian.org/tracker/CVE-2016-10907","f":[["bookworm","4.9.2-1"],["forky","4.9.2-1"],["trixie","4.9.2-1"]]},{"s":"suse","id":"CVE-2016-10907","u":"https://www.suse.com/security/cve/CVE-2016-10907.html","d":"2026-11-22","v":"important","x":{"status":"not affected"}}],
+"CVE-2016-10931":[{"s":"rustsec","id":"RUSTSEC-2016-0001","u":"https://rustsec.org/advisories/RUSTSEC-2016-0001.html","d":"2023-06-13","t":"SSL/TLS MitM vulnerability due to insecure defaults","f":[["openssl","0.9.0"]]}],
+"CVE-2016-10932":[{"s":"rustsec","id":"RUSTSEC-2016-0002","u":"https://rustsec.org/advisories/RUSTSEC-2016-0002.html","d":"2023-06-13","t":"HTTPS MitM vulnerability due to lack of hostname verification","f":[["hyper","0.9.4"]]}],
+"CVE-2016-10933":[{"s":"rustsec","id":"RUSTSEC-2016-0003","u":"https://rustsec.org/advisories/RUSTSEC-2016-0003.html","d":"2023-06-13","t":"HTTP download and execution allows MitM RCE","f":[["portaudio",""]]}],
+"CVE-2016-10937":[{"s":"debian","id":"imapfilter","u":"https://security-tracker.debian.org/tracker/CVE-2016-10937","f":[["bookworm","1:2.6.13-1"],["forky","1:2.6.13-1"],["trixie","1:2.6.13-1"]]}]
+}

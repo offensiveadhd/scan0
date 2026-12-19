@@ -1,0 +1,19 @@
+{
+"CVE-2026-152008":[{"s":"euvd","id":"EUVD-2026-158706","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158706","d":"2026-12-16","c":6.5}],
+"CVE-2026-152009":[{"s":"euvd","id":"EUVD-2026-161412","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-161412","d":"2026-12-18","c":9.4}],
+"CVE-2026-152014":[{"s":"euvd","id":"EUVD-2026-158707","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158707","d":"2026-12-16","c":6.5}],
+"CVE-2026-152067":[{"s":"euvd","id":"EUVD-2026-156161","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-156161","d":"2026-12-17","c":8.2}],
+"CVE-2026-152068":[{"s":"euvd","id":"EUVD-2026-156173","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-156173","d":"2026-12-15","c":5.9}],
+"CVE-2026-152070":[{"s":"euvd","id":"EUVD-2026-159863","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159863","d":"2026-12-19","c":8.8,"x":{"exploited":"2026-12-18"}},{"s":"cccs","id":"AV26-1281","u":"https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281","d":"2026-12-18","t":"Acronis security advisory (AV26-1281) - Update 1"}],
+"CVE-2026-152072":[{"s":"euvd","id":"EUVD-2026-159862","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159862","d":"2026-12-17","c":8.8}],
+"CVE-2026-152073":[{"s":"euvd","id":"EUVD-2026-159854","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159854","d":"2026-12-18","c":8.8}],
+"CVE-2026-152074":[{"s":"euvd","id":"EUVD-2026-159859","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159859","d":"2026-12-17","c":8.8}],
+"CVE-2026-152075":[{"s":"euvd","id":"EUVD-2026-159860","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159860","d":"2026-12-17","c":6.5}],
+"CVE-2026-152076":[{"s":"euvd","id":"EUVD-2026-159856","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159856","d":"2026-12-18","c":8.8}],
+"CVE-2026-152077":[{"s":"euvd","id":"EUVD-2026-159855","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159855","d":"2026-12-18","c":7.3}],
+"CVE-2026-152078":[{"s":"euvd","id":"EUVD-2026-159861","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159861","d":"2026-12-17","c":8.8}],
+"CVE-2026-152079":[{"s":"euvd","id":"EUVD-2026-159858","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159858","d":"2026-12-19","c":8.8,"x":{"exploited":"2026-12-18"}},{"s":"cccs","id":"AV26-1281","u":"https://cyber.gc.ca/en/alerts-advisories/acronis-security-advisory-av26-1281","d":"2026-12-18","t":"Acronis security advisory (AV26-1281) - Update 1"}],
+"CVE-2026-152080":[{"s":"euvd","id":"EUVD-2026-159857","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159857","d":"2026-12-17","c":8.8}],
+"CVE-2026-152081":[{"s":"euvd","id":"EUVD-2026-156163","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-156163","d":"2026-12-16","c":5.3},{"s":"debian","id":"rust-pgp","u":"https://security-tracker.debian.org/tracker/CVE-2026-152081","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-152084":[{"s":"euvd","id":"EUVD-2026-156165","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-156165","d":"2026-12-17","c":5.3},{"s":"bsi","id":"WID-SEC-2026-4606","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4606","d":"2026-12-15","v":"high","t":"ONLYOFFICE Docs: Mehrere Schwachstellen"}]
+}

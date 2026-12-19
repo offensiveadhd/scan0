@@ -1,0 +1,4 @@
+{
+"CVE-2015-10141":[{"s":"debian","id":"xdebug","u":"https://security-tracker.debian.org/tracker/CVE-2015-10141","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2015-10149":[{"s":"euvd","id":"EUVD-2015-9441","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2015-9441","d":"2026-11-17","c":9.8},{"s":"debian","id":"libdancer-perl","u":"https://security-tracker.debian.org/tracker/CVE-2015-10149","f":[["bookworm","1.3400+dfsg-1"],["forky","1.3400+dfsg-1"],["trixie","1.3400+dfsg-1"]]}]
+}

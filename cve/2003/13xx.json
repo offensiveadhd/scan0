@@ -1,0 +1,8 @@
+{
+"CVE-2003-1301":[{"s":"suse","id":"CVE-2003-1301","u":"https://www.suse.com/security/cve/CVE-2003-1301.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-1302":[{"s":"suse","id":"CVE-2003-1302","u":"https://www.suse.com/security/cve/CVE-2003-1302.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-1303":[{"s":"suse","id":"CVE-2003-1303","u":"https://www.suse.com/security/cve/CVE-2003-1303.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-1307":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2003-1307","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2003-1308":[{"s":"debian","id":"fvwm","u":"https://security-tracker.debian.org/tracker/CVE-2003-1308","f":[["bookworm","2.5.10-1"],["forky","2.5.10-1"],["trixie","2.5.10-1"]]},{"s":"suse","id":"CVE-2003-1308","u":"https://www.suse.com/security/cve/CVE-2003-1308.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-1332":[{"s":"suse","id":"CVE-2003-1332","u":"https://www.suse.com/security/cve/CVE-2003-1332.html","d":"2026-12-12","v":"moderate","x":{"status":"not affected"}}]
+}

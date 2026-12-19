@@ -1,0 +1,6 @@
+{
+"CVE-2026-38819":[{"s":"debian","id":"opennds","u":"https://security-tracker.debian.org/tracker/CVE-2026-38819","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2026-38820":[{"s":"debian","id":"opennds","u":"https://security-tracker.debian.org/tracker/CVE-2026-38820","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2026-38821":[{"s":"debian","id":"opennds","u":"https://security-tracker.debian.org/tracker/CVE-2026-38821","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2026-38822":[{"s":"debian","id":"opennds","u":"https://security-tracker.debian.org/tracker/CVE-2026-38822","f":[["bookworm",""],["trixie",""]]}]
+}

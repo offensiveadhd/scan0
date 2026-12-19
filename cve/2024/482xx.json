@@ -1,0 +1,15 @@
+{
+"CVE-2024-48208":[{"s":"debian","id":"pure-ftpd","u":"https://security-tracker.debian.org/tracker/CVE-2024-48208","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2024-48218":[{"s":"packagist","id":"PKSA-g1j1-f88w-twmr","u":"https://github.com/advisories/GHSA-h4px-9vmp-p7pv","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48222":[{"s":"packagist","id":"PKSA-3k68-pkvb-hzjf","u":"https://github.com/advisories/GHSA-5g66-93qv-565j","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48223":[{"s":"packagist","id":"PKSA-phnz-xtt4-f7rp","u":"https://github.com/advisories/GHSA-x2fr-vj74-5h35","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48224":[{"s":"packagist","id":"PKSA-59vr-s2ft-5k3y","u":"https://github.com/advisories/GHSA-6j8f-88mh-r9vq","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48225":[{"s":"packagist","id":"PKSA-24k8-87m6-b6gs","u":"https://github.com/advisories/GHSA-vw6x-c5rg-jmjp","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48226":[{"s":"packagist","id":"PKSA-xd9h-8x7f-w3ky","u":"https://github.com/advisories/GHSA-9gw3-qr2f-3vg5","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48227":[{"s":"packagist","id":"PKSA-cpn7-71x8-t5j8","u":"https://github.com/advisories/GHSA-r9v5-q97m-rj5g","d":"2024-10-25","t":"funadmin/funadmin: Logic flaw in Funadmin"}],
+"CVE-2024-48228":[{"s":"packagist","id":"PKSA-nc45-f82j-74m7","u":"https://github.com/advisories/GHSA-j9wp-x5q5-xh2f","d":"2024-10-26","t":"funadmin/funadmin: Funadmin Cross-site Scripting vulnerability"}],
+"CVE-2024-48229":[{"s":"packagist","id":"PKSA-mxrz-4hkg-3h8r","u":"https://github.com/advisories/GHSA-h345-r48x-g68f","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48230":[{"s":"packagist","id":"PKSA-nk92-cdr6-7w2w","u":"https://github.com/advisories/GHSA-2mv8-jjm5-f3hr","d":"2024-10-25","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48231":[{"s":"packagist","id":"PKSA-d4hs-9h6z-k34y","u":"https://github.com/advisories/GHSA-7pp4-388x-2xqj","d":"2024-10-21","t":"funadmin/funadmin: SQL injection in funadmin"}],
+"CVE-2024-48241":[{"s":"mageia","id":"MGASA-2024-0367","u":"https://advisories.mageia.org/MGASA-2024-0367.html","d":"2024-11-22","t":"Updated radare2 packages fix security vulnerability","f":[["radare2","5.8.8-1.3.mga9"]]}]
+}

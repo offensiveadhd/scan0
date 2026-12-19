@@ -1,0 +1,7 @@
+{
+"CVE-2020-20891":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2020-20891","f":[["bookworm","7:4.3-2"],["forky","7:4.3-2"],["trixie","7:4.3-2"]]}],
+"CVE-2020-20892":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2020-20892","f":[["bookworm","7:4.3-2"],["forky","7:4.3-2"],["trixie","7:4.3-2"]]}],
+"CVE-2020-20896":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2020-20896","f":[["bookworm","7:4.3-2"],["forky","7:4.3-2"],["trixie","7:4.3-2"]]}],
+"CVE-2020-20897":[{"s":"suse","id":"CVE-2020-20897","u":"https://www.suse.com/security/cve/CVE-2020-20897.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2020-20898":[{"s":"debian","id":"ffmpeg","u":"https://security-tracker.debian.org/tracker/CVE-2020-20898","f":[["bookworm","7:4.3-2"],["forky","7:4.3-2"],["trixie","7:4.3-2"]]},{"s":"suse","id":"CVE-2020-20898","u":"https://www.suse.com/security/cve/CVE-2020-20898.html","d":"2026-11-22","v":"moderate","f":[["SUSE Enterprise Storage 7.1","libavcodec57-3.4.2-150200.11.41.1"],["SUSE Linux Enterprise Desktop 15 SP5","libavcodec-devel-3.4.2-150200.11.41.1"],["SUSE Linux Enterprise Desktop 15 SP6","libavcodec-devel-3.4.2-150200.11.41.1"],["SUSE Linux Enterprise Desktop 15 SP7","libavcodec-devel-3.4.2-150200.11.41.1"],["SUSE Linux Enterprise High Performance Computing 15 SP2-LTSS","libavcodec57-3.4.2-150200.11.41.1"],["SUSE Linux Enterprise High Performance Computing 15 SP3-LTSS","libavcodec57-3.4.2-150200.11.41.1"]]}]
+}

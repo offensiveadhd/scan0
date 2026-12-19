@@ -1,0 +1,5 @@
+{
+"CVE-2018-25442":[{"s":"euvd","id":"EUVD-2018-21965","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2018-21965","d":"2026-11-21","c":6.9}],
+"CVE-2018-25443":[{"s":"euvd","id":"EUVD-2018-21964","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2018-21964","d":"2026-11-19","c":9.3}],
+"CVE-2018-25445":[{"s":"euvd","id":"EUVD-2018-21967","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2018-21967","d":"2026-12-02","c":7.5},{"s":"debian","id":"libcrypt-jwt-perl","u":"https://security-tracker.debian.org/tracker/CVE-2018-25445","f":[["bookworm","0.024-1"],["forky","0.024-1"],["trixie","0.024-1"]]},{"s":"suse","id":"CVE-2018-25445","u":"https://www.suse.com/security/cve/CVE-2018-25445.html","d":"2026-11-28","v":"moderate","x":{"status":"under review"}}]
+}

@@ -1,0 +1,8 @@
+{
+"CVE-2020-25911":[{"s":"packagist","id":"PKSA-bqwv-kpq3-qmj9","u":"https://github.com/advisories/GHSA-vhfp-9wvj-gwvg","d":"2021-11-01","t":"modx/revolution: XML External Entity vulnerability in MODX CMS"}],
+"CVE-2020-25915":[{"s":"packagist","id":"PKSA-25jc-skwc-418t","u":"https://github.com/advisories/GHSA-4847-gqxx-v9xp","d":"2023-08-11","t":"thinkcmf/thinkcmf: ThinkCMF Cross-site Scripting Vulnerability"}],
+"CVE-2020-25926":[{"s":"cisa-ics","id":"ICSA-21-217-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-217-01","d":"2021-12-16","t":"HCC Embedded InterNiche TCP/IP stack, NicheLite (Update B)"}],
+"CVE-2020-25927":[{"s":"cisa-ics","id":"ICSA-21-217-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-217-01","d":"2021-12-16","t":"HCC Embedded InterNiche TCP/IP stack, NicheLite (Update B)"}],
+"CVE-2020-25928":[{"s":"cisa-ics","id":"ICSA-21-217-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-217-01","d":"2021-12-16","t":"HCC Embedded InterNiche TCP/IP stack, NicheLite (Update B)"}],
+"CVE-2020-25969":[{"s":"debian","id":"gnuplot","u":"https://security-tracker.debian.org/tracker/CVE-2020-25969","f":[["bookworm",""],["forky","6.0.0+dfsg1-1"],["trixie","6.0.0+dfsg1-1"]]},{"s":"openeuler","id":"OESA-2023-1432","u":"https://www.openeuler.org/en/security/security-bulletins/detail/?id=openEuler-SA-2023-1432","d":"2026-08-06","v":"critical","t":"gnuplot security update","f":[["gnuplot","5.0.6-13.oe1"]]},{"s":"photon","id":"gnuplot","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","5.4.6-1.ph4"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2017-6100":[{"s":"debian","id":"tcpdf","u":"https://security-tracker.debian.org/tracker/CVE-2017-6100","f":[["bookworm","6.2.12+dfsg2-1"],["forky","6.2.12+dfsg2-1"],["trixie","6.2.12+dfsg2-1"]]},{"s":"mageia","id":"MGASA-2017-0067","u":"https://advisories.mageia.org/MGASA-2017-0067.html","d":"2017-02-26","t":"Updated php-tcpdf packages fix security vulnerability","f":[["php-tcpdf","6.0.098-1.1.mga5"]]}],
+"CVE-2017-6188":[{"s":"debian","id":"munin","u":"https://security-tracker.debian.org/tracker/CVE-2017-6188","f":[["bookworm","2.0.31-1"],["forky","2.0.31-1"],["trixie","2.0.31-1"]]},{"s":"arch","id":"AVG-953","u":"https://security.archlinux.org/AVG-953","v":"high","f":[["munin","2.0.47-1"]]},{"s":"mageia","id":"MGASA-2017-0101","u":"https://advisories.mageia.org/MGASA-2017-0101.html","d":"2017-04-04","t":"Updated munin packages fix security vulnerability","f":[["munin","2.0.25-1.1.mga5"]]}],
+"CVE-2017-6196":[{"s":"mageia","id":"MGASA-2017-0430","u":"https://advisories.mageia.org/MGASA-2017-0430.html","d":"2017-11-29","t":"Updated ghostscript packages fix security vulnerabilities","f":[["ghostscript","9.22-1.mga5"]]}]
+}

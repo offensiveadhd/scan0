@@ -1,0 +1,4 @@
+{
+"CVE-2025-25975":[{"s":"tuxcare","id":"CLSA-2026-1774916743","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1774916743.json","d":"2026-10-15","t":"TuxCare security update for parse-git-config (1 CVE)","f":[["parse-git-config","3.0.0-tuxcare.1"]]}],
+"CVE-2025-25977":[{"s":"debian","id":"znuny","u":"https://security-tracker.debian.org/tracker/CVE-2025-25977","f":[["bookworm",""],["forky","6.5.24-1"],["trixie",""]]},{"s":"chainguard","id":"opensearch-dashboards-2","u":"https://images.chainguard.dev/security/CVE-2025-25977","f":[["chainguard","2.19.1-r2"]]},{"s":"chainguard","id":"opensearch-dashboards-2-fips","u":"https://images.chainguard.dev/security/CVE-2025-25977","f":[["chainguard","2.19.1-r2"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2020-5776":[{"s":"packagist","id":"PKSA-8v8q-dbk1-d6b1","u":"https://github.com/advisories/GHSA-cv7m-wc7g-7gfp","d":"2021-05-06","t":"dweeves/magmi: Cross-Site Request Forgery in MAGMI"}],
+"CVE-2020-5777":[{"s":"packagist","id":"PKSA-x4q4-xm1x-vpcc","u":"https://github.com/advisories/GHSA-g475-pch5-6wvv","d":"2021-05-06","t":"dweeves/magmi: Authentication bypass in MAGMI"}]
+}

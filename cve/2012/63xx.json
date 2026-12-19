@@ -1,0 +1,5 @@
+{
+"CVE-2012-6303":[{"s":"debian","id":"snack","u":"https://security-tracker.debian.org/tracker/CVE-2012-6303","v":"low","f":[["bookworm","2.2.10-dfsg1-12.1"],["forky","2.2.10-dfsg1-12.1"],["trixie","2.2.10-dfsg1-12.1"]]}],
+"CVE-2012-6329":[{"s":"debian","id":"perl","u":"https://security-tracker.debian.org/tracker/CVE-2012-6329","f":[["bookworm","5.14.2-16"],["forky","5.14.2-16"],["trixie","5.14.2-16"]]}],
+"CVE-2012-6333":[{"s":"debian","id":"xen","u":"https://security-tracker.debian.org/tracker/CVE-2012-6333","f":[["bookworm","4.1.3-8"],["forky","4.1.3-8"],["trixie","4.1.3-8"]]},{"s":"xen","id":"XSA-27","u":"https://xenbits.xen.org/xsa/advisory-27.html","d":"2012-12-03","t":"several HVM operations do not validate the range of their inputs"}]
+}

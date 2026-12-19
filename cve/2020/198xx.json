@@ -1,0 +1,6 @@
+{
+"CVE-2020-19824":[{"s":"debian","id":"mpv","u":"https://security-tracker.debian.org/tracker/CVE-2020-19824","f":[["bookworm","0.30.0-1"],["forky","0.30.0-1"],["trixie","0.30.0-1"]]}],
+"CVE-2020-19825":[{"s":"packagist","id":"PKSA-7mp4-yg6d-q7xs","u":"https://github.com/advisories/GHSA-r58m-v5pr-jhhq","d":"2023-02-16","t":"kimai/kimai: Cross-site Scripting in kimai/kimai"}],
+"CVE-2020-19860":[{"s":"debian","id":"ldns","u":"https://security-tracker.debian.org/tracker/CVE-2020-19860","f":[["bookworm","1.8.1-1"],["forky","1.8.1-1"],["trixie","1.8.1-1"]]}],
+"CVE-2020-19861":[{"s":"debian","id":"ldns","u":"https://security-tracker.debian.org/tracker/CVE-2020-19861","f":[["bookworm","1.8.1-1"],["forky","1.8.1-1"],["trixie","1.8.1-1"]]}]
+}

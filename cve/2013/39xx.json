@@ -1,0 +1,7 @@
+{
+"CVE-2013-3919":[{"s":"freebsd","id":"72f35727-ce83","u":"https://vuxml.freebsd.org/freebsd/72f35727-ce83-11e2-be04-005056a37f68.html","d":"2013-06-07","t":"dns/bind9* -- A recursive resolver can be crashed by a query for a malformed zone","f":[["bind99","9.9.3.1"],["bind99-base","9.9.3.1"],["bind98","9.8.5.1"],["bind98-base","9.8.5.1"]]}],
+"CVE-2013-3927":[{"s":"cisa-ics","id":"ICSA-13-169-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-169-03","d":"2025-06-06","t":"Siemens COMOS Permissions, Privileges, and Access Controls"}],
+"CVE-2013-3957":[{"s":"cisa-ics","id":"ICSA-13-169-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-169-02","d":"2025-06-06","t":"Siemens WinCC 7.2 Multiple Vulnerabilities"}],
+"CVE-2013-3958":[{"s":"cisa-ics","id":"ICSA-13-169-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-169-02","d":"2025-06-06","t":"Siemens WinCC 7.2 Multiple Vulnerabilities"}],
+"CVE-2013-3959":[{"s":"cisa-ics","id":"ICSA-13-169-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-13-169-02","d":"2025-06-06","t":"Siemens WinCC 7.2 Multiple Vulnerabilities"}]
+}

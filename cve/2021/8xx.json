@@ -1,0 +1,22 @@
+{
+"CVE-2021-0869":[{"s":"android","id":"PUB-A-179620905","u":"https://source.android.com/security/bulletin/2021-09-01","d":"2021-09-01","v":"high","f":[["Android","patch level 2021-09-05"]]}],
+"CVE-2021-0870":[{"s":"cisa-ics","id":"ICSA-24-074-07","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-074-07","d":"2024-03-14","t":"Siemens SIMATIC"},{"s":"android","id":"ASB-A-192472262","u":"https://source.android.com/security/bulletin/2021-10-01","d":"2021-10-01","v":"critical","f":[["platform/system/nfc","patch level 2021-10-05"]]},{"s":"siemens","id":"SSA-770721","u":"https://cert-portal.siemens.com/productcert/html/ssa-770721.html","d":"2024-03-12","t":"SSA-770721: Multiple Vulnerabilities in SIMATIC RF160B before V2.2"}],
+"CVE-2021-0871":[{"s":"android","id":"ASB-A-238921253","u":"https://source.android.com/security/bulletin/2022-09-01","d":"2022-09-01","v":"high","f":[["Android","patch level 2022-09-05"]]}],
+"CVE-2021-0872":[{"s":"android","id":"ASB-A-270401229","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0873":[{"s":"android","id":"ASB-A-270392711","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0874":[{"s":"android","id":"ASB-A-270399633","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0875":[{"s":"android","id":"ASB-A-270400061","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0876":[{"s":"android","id":"ASB-A-270400229","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0877":[{"s":"android","id":"ASB-A-273754094","u":"https://source.android.com/security/bulletin/2023-05-01","d":"2023-05-01","v":"high","f":[["Android","patch level 2023-05-05"]]}],
+"CVE-2021-0878":[{"s":"android","id":"ASB-A-270399153","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0879":[{"s":"android","id":"ASB-A-270397970","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0880":[{"s":"android","id":"ASB-A-270396792","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0881":[{"s":"android","id":"ASB-A-270396350","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0882":[{"s":"android","id":"ASB-A-270395803","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0883":[{"s":"android","id":"ASB-A-270395013","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0884":[{"s":"android","id":"ASB-A-270393454","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0885":[{"s":"android","id":"ASB-A-270401914","u":"https://source.android.com/security/bulletin/2023-04-01","d":"2023-04-01","v":"high","f":[["Android","patch level 2023-04-05"]]}],
+"CVE-2021-0887":[{"s":"android","id":"ASB-A-236848817","u":"https://source.android.com/security/bulletin/2022-08-01","d":"2022-08-01","v":"high","f":[["Android","patch level 2022-08-05"]]}],
+"CVE-2021-0889":[{"s":"android","id":"ASB-A-180745296","u":"https://source.android.com/security/bulletin/2021-11-01","d":"2021-11-01","v":"critical","f":[["Android","patch level 2021-11-05"]]}],
+"CVE-2021-0891":[{"s":"android","id":"ASB-A-236849490","u":"https://source.android.com/security/bulletin/2022-08-01","d":"2022-08-01","v":"high","f":[["Android","patch level 2022-08-05"]]}]
+}

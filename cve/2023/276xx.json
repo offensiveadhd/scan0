@@ -1,0 +1,4 @@
+{
+"CVE-2023-27635":[{"s":"debian","id":"debian-goodies","u":"https://security-tracker.debian.org/tracker/CVE-2023-27635","f":[["bookworm",""],["forky","0.88.2"],["trixie","0.88.2"]]}],
+"CVE-2023-27655":[{"s":"suse","id":"CVE-2023-27655","u":"https://www.suse.com/security/cve/CVE-2023-27655.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}]
+}

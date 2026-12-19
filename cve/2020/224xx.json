@@ -1,0 +1,4 @@
+{
+"CVE-2020-22402":[{"s":"debian","id":"sogo","u":"https://security-tracker.debian.org/tracker/CVE-2020-22402","f":[["bookworm","4.3.2-1"],["trixie","4.3.2-1"]]}],
+"CVE-2020-22452":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2020-22452","f":[["bookworm","4:5.0.4+dfsg1-1"],["forky","4:5.0.4+dfsg1-1"],["trixie","4:5.0.4+dfsg1-1"]]},{"s":"packagist","id":"PKSA-d4h1-687r-vcyy","u":"https://github.com/advisories/GHSA-prcg-mc23-hgjh","d":"2023-01-26","t":"phpmyadmin/phpmyadmin: phpmyadmin contains SQL Injection vulnerability"},{"s":"bitnami","id":"BIT-phpmyadmin-2020-22452","u":"https://github.com/bitnami/vulndb/blob/main/data/phpmyadmin/BIT-phpmyadmin-2020-22452.json","d":"2026-09-08","v":"critical","f":[["phpmyadmin","5.2.0"]]}]
+}

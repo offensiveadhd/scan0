@@ -1,0 +1,12 @@
+{
+"CVE-2007-5400":[{"s":"suse","id":"CVE-2007-5400","u":"https://www.suse.com/security/cve/CVE-2007-5400.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2007-5424":[{"s":"suse","id":"CVE-2007-5424","u":"https://www.suse.com/security/cve/CVE-2007-5424.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-5448":[{"s":"suse","id":"CVE-2007-5448","u":"https://www.suse.com/security/cve/CVE-2007-5448.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-5461":[{"s":"suse","id":"CVE-2007-5461","u":"https://www.suse.com/security/cve/CVE-2007-5461.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-5471":[{"s":"suse","id":"CVE-2007-5471","u":"https://www.suse.com/security/cve/CVE-2007-5471.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2007-5473":[{"s":"suse","id":"CVE-2007-5473","u":"https://www.suse.com/security/cve/CVE-2007-5473.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-5476":[{"s":"freebsd","id":"562cf6c4-b9f1","u":"https://vuxml.freebsd.org/freebsd/562cf6c4-b9f1-11dc-a302-000102cc8983.html","d":"2008-01-03","t":"linux-flashplugin -- multiple vulnerabilities","f":[["linux-flashplugin","9.0r115"]]}],
+"CVE-2007-5494":[{"s":"suse","id":"CVE-2007-5494","u":"https://www.suse.com/security/cve/CVE-2007-5494.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-5497":[{"s":"debian","id":"e2fsprogs","u":"https://security-tracker.debian.org/tracker/CVE-2007-5497","f":[["bookworm","1.40.3-1"],["forky","1.40.3-1"],["trixie","1.40.3-1"]]},{"s":"suse","id":"CVE-2007-5497","u":"https://www.suse.com/security/cve/CVE-2007-5497.html","d":"2026-12-11","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","e2fsprogs-devel-1.41.9-2.14.3"],["SUSE Linux Enterprise Server 11 SP1","e2fsprogs-1.41.9-2.1.51"],["SUSE Linux Enterprise Server 11 SP2","e2fsprogs-1.41.9-2.7.1"],["SUSE Linux Enterprise Server 11 SP3","e2fsprogs-1.41.9-2.9.1"],["SUSE Linux Enterprise Server 11 SP4","e2fsprogs-1.41.9-2.14.3"],["SUSE Linux Enterprise Server 16.0","e2fsprogs-1.47.0-160000.3.2"]]},{"s":"freebsd","id":"299e3f81-aee7","u":"https://vuxml.freebsd.org/freebsd/299e3f81-aee7-11dc-b781-0016179b2dd5.html","d":"2007-12-20","t":"e2fsprogs -- heap buffer overflow","f":[["e2fsprogs","1.40.3"]]}],
+"CVE-2007-5498":[{"s":"suse","id":"CVE-2007-5498","u":"https://www.suse.com/security/cve/CVE-2007-5498.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

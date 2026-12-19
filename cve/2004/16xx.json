@@ -1,0 +1,5 @@
+{
+"CVE-2004-1613":[{"s":"suse","id":"CVE-2004-1613","u":"https://www.suse.com/security/cve/CVE-2004-1613.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2004-1617":[{"s":"debian","id":"lynx","u":"https://security-tracker.debian.org/tracker/CVE-2004-1617","v":"low","f":[["bookworm","2.8.5-2sarge1.2"],["forky","2.8.5-2sarge1.2"],["trixie","2.8.5-2sarge1.2"]]},{"s":"suse","id":"CVE-2004-1617","u":"https://www.suse.com/security/cve/CVE-2004-1617.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2004-1689":[{"s":"debian","id":"sudo","u":"https://security-tracker.debian.org/tracker/CVE-2004-1689","f":[["bookworm","1.6.8p3-1"],["forky","1.6.8p3-1"],["trixie","1.6.8p3-1"]]}]
+}

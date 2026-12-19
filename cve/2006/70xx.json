@@ -1,0 +1,3 @@
+{
+"CVE-2006-7094":[{"s":"debian","id":"linux-ftpd","u":"https://security-tracker.debian.org/tracker/CVE-2006-7094","v":"low","f":[["bookworm","0.17-23"]]}]
+}

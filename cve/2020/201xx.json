@@ -1,0 +1,5 @@
+{
+"CVE-2020-20120":[{"s":"packagist","id":"PKSA-gmyc-m525-c6gm","u":"https://github.com/advisories/GHSA-m7h5-fjjq-559f","d":"2021-09-30","t":"topthink/thinkphp: SQL Injection in topthink/thinkphp"}],
+"CVE-2020-20129":[{"s":"packagist","id":"PKSA-sh4c-h6ns-9t87","u":"https://github.com/advisories/GHSA-m72g-42q6-gvc2","d":"2021-10-04","t":"wanglelecc/laracms: Cross-site Scripting in LaraCMS"}],
+"CVE-2020-20178":[{"s":"photon","id":"ansible","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","2.9.22-1.ph4"]]},{"s":"photon","id":"ansible-devel","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","2.9.22-1.ph4"]]}]
+}

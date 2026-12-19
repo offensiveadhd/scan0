@@ -1,0 +1,3 @@
+{
+"CVE-2020-5197":[{"s":"freebsd","id":"01bde18a-2e09","u":"https://vuxml.freebsd.org/freebsd/01bde18a-2e09-11ea-a935-001b217b3468.html","d":"2020-01-03","t":"Gitlab -- Multiple Vulnerabilities","f":[["gitlab-ce","12.6.2"]]},{"s":"bitnami","id":"BIT-gitlab-2020-5197","u":"https://github.com/bitnami/vulndb/blob/main/data/gitlab/BIT-gitlab-2020-5197.json","d":"2026-09-08","v":"medium","f":[["gitlab","12.6.2"]]}]
+}

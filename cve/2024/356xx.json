@@ -1,0 +1,3 @@
+{
+"CVE-2024-35621":[{"s":"packagist","id":"PKSA-c9nv-2t7m-n1sr","u":"https://github.com/getformwork/formwork/security/advisories/GHSA-gx8m-f3mp-fg99","d":"2024-05-25","t":"getformwork/formwork: Cross-site scripting (XSS) in Markdown fields"}]
+}

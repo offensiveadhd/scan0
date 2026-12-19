@@ -1,0 +1,8 @@
+{
+"CVE-2025-10314":[{"s":"cisa-ics","id":"ICSA-26-034-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-034-01","d":"2026-02-03","t":"Mitsubishi Electric FREQSHIP-mini for Windows"},{"s":"jvn","id":"JVNDB-2026-000017","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000017.html","d":"2026-02-05","v":"high","c":7.8,"t":"Improper file access permission settings in Mitsubishi Small-Capacity UPS Shutdown Software FREQSHIP-mini for Windows"}],
+"CVE-2025-10316":[{"s":"packagist","id":"PKSA-qfbz-znvh-pzyh","u":"https://github.com/advisories/GHSA-54pg-2x9h-cmx8","d":"2025-09-16","t":"lavitto/typo3-form-to-database: TYPO3 \"Form to Database\" extension susceptible to Cross-site Scripting"}],
+"CVE-2025-10351":[{"s":"packagist","id":"PKSA-3nd4-696g-321j","u":"https://github.com/advisories/GHSA-mrmx-jfw8-qhgv","d":"2025-10-08","t":"melisplatform/melis-cms: Melis Platform CMS SQL Injection"}],
+"CVE-2025-10352":[{"s":"packagist","id":"PKSA-4z78-5t59-ws2h","u":"https://github.com/advisories/GHSA-p3vc-g9f9-mgw4","d":"2025-10-08","t":"melisplatform/melis-core: Melis Platform CMS Unauthenticated Admin Account Creation"}],
+"CVE-2025-10353":[{"s":"packagist","id":"PKSA-17wp-2fff-jd3r","u":"https://github.com/advisories/GHSA-chw4-gjvw-3gxc","d":"2025-10-08","t":"melisplatform/melis-cms-slider: Melis Platform CMS Unauthenticated File Upload Leading to RCE"}],
+"CVE-2025-10371":[{"s":"cisa-ics","id":"ICSA-26-111-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-111-05","d":"2026-07-30","t":"Hardy Barth Salia EV Charge Controller (Update A)"}]
+}

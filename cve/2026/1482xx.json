@@ -1,0 +1,8 @@
+{
+"CVE-2026-148246":[{"s":"euvd","id":"EUVD-2026-159398","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159398","d":"2026-12-17","c":8.7},{"s":"jvn","id":"JVNDB-2026-000201","u":"https://jvndb.jvn.jp/en/contents/2026/JVNDB-2026-000201.html","d":"2026-12-17","v":"high","c":8.8,"t":"Multiple vulnerabilities in GroupSession"}],
+"CVE-2026-148247":[{"s":"euvd","id":"EUVD-2026-151538","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-151538","d":"2026-12-14","c":5.3}],
+"CVE-2026-148252":[{"s":"euvd","id":"EUVD-2026-160595","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160595","d":"2026-12-18","c":4.6}],
+"CVE-2026-148256":[{"s":"euvd","id":"EUVD-2026-160263","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160263","d":"2026-12-17","c":4.3}],
+"CVE-2026-148257":[{"s":"euvd","id":"EUVD-2026-160262","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160262","d":"2026-12-17","c":4.3}],
+"CVE-2026-148258":[{"s":"euvd","id":"EUVD-2026-160261","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160261","d":"2026-12-17","c":3.3}]
+}

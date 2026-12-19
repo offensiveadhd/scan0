@@ -1,0 +1,13 @@
+{
+"CVE-2022-50942":[{"s":"debian","id":"icingaweb2","u":"https://security-tracker.debian.org/tracker/CVE-2022-50942","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2022-50943":[{"s":"bitnami","id":"BIT-moodle-2022-50943","u":"https://github.com/bitnami/vulndb/blob/main/data/moodle/BIT-moodle-2022-50943.json","d":"2026-09-08","v":"medium","t":"Moodle LMS 4.0 Cross-Site Scripting via course search.php","f":[["moodle",""]]}],
+"CVE-2022-50975":[{"s":"innomic","id":"IDS-2026-0001","u":"https://www.innomic.com/.well-known/csaf/white/2026/ids-2026-0001.html","d":"2026-02-02","v":"high","t":"Unauthorized access affects VibroLine devices"}],
+"CVE-2022-50976":[{"s":"innomic","id":"IDS-2026-0001","u":"https://www.innomic.com/.well-known/csaf/white/2026/ids-2026-0001.html","d":"2026-02-02","v":"high","t":"Unauthorized access affects VibroLine devices"}],
+"CVE-2022-50977":[{"s":"innomic","id":"IDS-2026-0001","u":"https://www.innomic.com/.well-known/csaf/white/2026/ids-2026-0001.html","d":"2026-02-02","v":"high","t":"Unauthorized access affects VibroLine devices"}],
+"CVE-2022-50978":[{"s":"innomic","id":"IDS-2026-0001","u":"https://www.innomic.com/.well-known/csaf/white/2026/ids-2026-0001.html","d":"2026-02-02","v":"high","t":"Unauthorized access affects VibroLine devices"}],
+"CVE-2022-50979":[{"s":"innomic","id":"IDS-2026-0001","u":"https://www.innomic.com/.well-known/csaf/white/2026/ids-2026-0001.html","d":"2026-02-02","v":"high","t":"Unauthorized access affects VibroLine devices"}],
+"CVE-2022-50980":[{"s":"innomic","id":"IDS-2026-0001","u":"https://www.innomic.com/.well-known/csaf/white/2026/ids-2026-0001.html","d":"2026-02-02","v":"high","t":"Unauthorized access affects VibroLine devices"}],
+"CVE-2022-50981":[{"s":"innomic","id":"IDS-2026-0001","u":"https://www.innomic.com/.well-known/csaf/white/2026/ids-2026-0001.html","d":"2026-02-02","v":"high","t":"Unauthorized access affects VibroLine devices"}],
+"CVE-2022-50995":[{"s":"euvd","id":"EUVD-2022-56095","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56095","d":"2026-12-02","c":5.3},{"s":"debian","id":"libwww-form-urlencoded-xs-perl","u":"https://security-tracker.debian.org/tracker/CVE-2022-50995","f":[["bookworm","0.27-1"],["forky","0.27-1"],["trixie","0.27-1"]]}],
+"CVE-2022-50996":[{"s":"euvd","id":"EUVD-2022-56094","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2022-56094","d":"2026-12-02","c":7.5},{"s":"debian","id":"libwww-form-urlencoded-xs-perl","u":"https://security-tracker.debian.org/tracker/CVE-2022-50996","f":[["bookworm","0.28-1"],["forky","0.28-1"],["trixie","0.28-1"]]}]
+}

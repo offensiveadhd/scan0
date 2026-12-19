@@ -1,0 +1,4 @@
+{
+"CVE-2003-1418":[{"s":"suse","id":"CVE-2003-1418","u":"https://www.suse.com/security/cve/CVE-2003-1418.html","d":"2026-12-12","v":"low","f":[["SUSE Linux Enterprise Desktop 11 SP3","apache2-2.2.12-1.51.52.1"],["SUSE Linux Enterprise Desktop 11 SP4","apache2-2.2.12-1.51.52.1"],["SUSE Linux Enterprise Server 11 SP1-TERADATA","apache2-2.2.12-1.51.52.1"],["SUSE Linux Enterprise Server 11 SP3-TERADATA","apache2-2.2.12-1.51.52.1"],["SUSE Linux Enterprise Server 11 SP3","apache2-2.2.12-1.51.52.1"],["SUSE Linux Enterprise Server 11 SP4","apache2-2.2.12-1.51.52.1"]]}],
+"CVE-2003-1439":[{"s":"suse","id":"CVE-2003-1439","u":"https://www.suse.com/security/cve/CVE-2003-1439.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}]
+}

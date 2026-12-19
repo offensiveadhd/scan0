@@ -1,0 +1,15 @@
+{
+"CVE-2020-9016":[{"s":"packagist","id":"PKSA-fhb8-mj38-9kqm","u":"https://github.com/advisories/GHSA-jh69-6vv2-wfp5","d":"2022-05-24","t":"dolibarr/dolibarr: Dolibarr ERP and CRM contain XSS Vulnerability"}],
+"CVE-2020-9044":[{"s":"cisa-ics","id":"ICSA-20-070-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-20-070-05","d":"2020-03-10","t":"Johnson Controls Metasys"}],
+"CVE-2020-9045":[{"s":"cisa-ics","id":"ICSA-20-142-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-20-142-01","d":"2020-05-21","t":"Johnson Controls Software House C-CURE 9000 and American Dynamics victor VMS"}],
+"CVE-2020-9046":[{"s":"cisa-ics","id":"ICSA-20-147-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-20-147-02","d":"2020-05-26","t":"Johnson Controls Kantech EntraPass"}],
+"CVE-2020-9047":[{"s":"cisa-ics","id":"ICSA-20-170-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-20-170-01","d":"2020-07-02","t":"Johnson Controls exacqVision (Update A)"}],
+"CVE-2020-9048":[{"s":"cisa-ics","id":"ICSA-20-282-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-20-282-01","d":"2026-11-18","t":"Johnson Controls Sensormatic Electronics American Dynamics victor Web Client and Software House C•CURE Web Client (Update A)"}],
+"CVE-2020-9049":[{"s":"cisa-ics","id":"ICSA-20-324-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-20-324-01","d":"2020-11-17","t":"Johnson Controls Sensormatic Electronics American Dynamics victor Web Client"}],
+"CVE-2020-9050":[{"s":"cisa-ics","id":"ICSA-21-049-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-049-01","d":"2021-02-18","t":"Johnson Controls Metasys Reporting Engine (MRE) Web Services"}],
+"CVE-2020-9057":[{"s":"cert-cc","id":"VU#142629","u":"https://kb.cert.org/vuls/id/142629","d":"2022-01-09","t":"Silicon Labs Z-Wave chipsets contain multiple vulnerabilities"}],
+"CVE-2020-9058":[{"s":"cert-cc","id":"VU#142629","u":"https://kb.cert.org/vuls/id/142629","d":"2022-01-09","t":"Silicon Labs Z-Wave chipsets contain multiple vulnerabilities"}],
+"CVE-2020-9059":[{"s":"cert-cc","id":"VU#142629","u":"https://kb.cert.org/vuls/id/142629","d":"2022-01-09","t":"Silicon Labs Z-Wave chipsets contain multiple vulnerabilities"}],
+"CVE-2020-9060":[{"s":"cert-cc","id":"VU#142629","u":"https://kb.cert.org/vuls/id/142629","d":"2022-01-09","t":"Silicon Labs Z-Wave chipsets contain multiple vulnerabilities"}],
+"CVE-2020-9061":[{"s":"cert-cc","id":"VU#142629","u":"https://kb.cert.org/vuls/id/142629","d":"2022-01-09","t":"Silicon Labs Z-Wave chipsets contain multiple vulnerabilities"}]
+}

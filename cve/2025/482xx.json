@@ -1,0 +1,10 @@
+{
+"CVE-2025-48200":[{"s":"packagist","id":"PKSA-c6tr-p1v1-385w","u":"https://typo3.org/security/advisory/typo3-ext-sa-2025-008","d":"2025-05-20","t":"sjbr/sr-feuser-register: TYPO3-EXT-SA-2025-008: Multiple vulnerabilities in extension \"Front End User Registration\" (sr_feuser_register)"}],
+"CVE-2025-48201":[{"s":"packagist","id":"PKSA-d8ty-mjhy-wmn3","u":"https://typo3.org/security/advisory/typo3-ext-sa-2025-007","d":"2025-05-20","t":"nitsan/ns-backup: TYPO3-EXT-SA-2025-007: Multiple vulnerabilities in extension \"Backup Plus\" (ns_backup)"}],
+"CVE-2025-48202":[{"s":"packagist","id":"PKSA-p2c4-qwpc-3xvm","u":"https://typo3.org/security/advisory/typo3-ext-sa-2025-006","d":"2025-05-16","t":"in2code/femanager: TYPO3-EXT-SA-2025-006: Insecure Direct Object Reference in extension \"femanager\" (femanager)"}],
+"CVE-2025-48203":[{"s":"packagist","id":"PKSA-hjp9-ybsk-4bdk","u":"https://typo3.org/security/advisory/typo3-ext-sa-2025-005","d":"2025-05-20","t":"clickstorm/cs-seo: TYPO3-EXT-SA-2025-005: Cross-Site Scripting in extension \"[clickstorm] SEO\" (cs_seo)"}],
+"CVE-2025-48204":[{"s":"packagist","id":"PKSA-ch8z-r156-ncs9","u":"https://github.com/advisories/GHSA-463c-jhp2-4mm7","d":"2025-05-21","t":"nitsan/ns-backup: The Backup Plus extension for TYPO3 (ns_backup) allows command injections"}],
+"CVE-2025-48205":[{"s":"packagist","id":"PKSA-6x8h-qxw4-n4zv","u":"https://github.com/advisories/GHSA-cvgc-mx2w-h3w8","d":"2025-05-21","t":"sjbr/sr-feuser-register: The Front End User Registration extension for TYPO3 (sr_feuser_register) allows Insecure Direct Object Reference"}],
+"CVE-2025-48206":[{"s":"packagist","id":"PKSA-qh92-x96z-qvpv","u":"https://github.com/advisories/GHSA-xg53-mhh9-3cq7","d":"2025-05-21","t":"nitsan/ns-backup: The Backup Plus extension for TYPO3 (ns_backup) allows XSS"}],
+"CVE-2025-48207":[{"s":"packagist","id":"PKSA-5f6p-gvn3-6spx","u":"https://typo3.org/security/advisory/typo3-ext-sa-2025-004","d":"2025-05-18","t":"renolit/reint-downloadmanager: TYPO3-EXT-SA-2025-004: Insecure Direct Object Reference in extension \"Download manager\" (reint_downloadmanager)"}]
+}

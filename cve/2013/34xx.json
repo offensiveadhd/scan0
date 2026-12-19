@@ -1,0 +1,3 @@
+{
+"CVE-2013-3495":[{"s":"debian","id":"xen","u":"https://security-tracker.debian.org/tracker/CVE-2013-3495","f":[["bookworm","4.4.1-3"],["forky","4.4.1-3"],["trixie","4.4.1-3"]]},{"s":"xen","id":"XSA-59","u":"https://xenbits.xen.org/xsa/advisory-59.html","d":"2013-08-20","t":"Intel VT-d Interrupt Remapping engines can be evaded by native NMI interrupts"}]
+}

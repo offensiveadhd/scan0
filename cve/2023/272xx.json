@@ -1,0 +1,4 @@
+{
+"CVE-2023-27237":[{"s":"packagist","id":"PKSA-g6vf-n3m4-m9qn","u":"https://github.com/advisories/GHSA-94q4-v5g6-qp7x","d":"2023-05-12","t":"lavalite/cms: LavaLite CMS vulnerable to host header injection attack"}],
+"CVE-2023-27238":[{"s":"packagist","id":"PKSA-zzjm-3hfj-k9w1","u":"https://github.com/advisories/GHSA-6vcf-cfjp-qxcw","d":"2023-05-12","t":"lavalite/cms: LavaLite vulnerable to web cache poisoning"}]
+}
