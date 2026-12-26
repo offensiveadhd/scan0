@@ -1,0 +1,5 @@
+{
+"CVE-2021-25477":[{"s":"android","id":"ASB-A-220262213","u":"https://source.android.com/security/bulletin/2022-04-01","d":"2022-04-01","v":"high","f":[["Android","patch level 2022-04-05"]]}],
+"CVE-2021-25478":[{"s":"android","id":"PUB-A-214309660","u":"https://source.android.com/security/bulletin/2022-03-01","d":"2022-03-01","v":"critical","f":[["Android","patch level 2022-03-05"]]}],
+"CVE-2021-25479":[{"s":"android","id":"PUB-A-214309790","u":"https://source.android.com/security/bulletin/2022-03-01","d":"2022-03-01","v":"critical","f":[["Android","patch level 2022-03-05"]]}]
+}

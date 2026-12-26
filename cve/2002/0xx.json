@@ -1,0 +1,3 @@
+{
+"CVE-2002-0029":[{"s":"suse","id":"CVE-2002-0029","u":"https://www.suse.com/security/cve/CVE-2002-0029.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}},{"s":"freebsd","id":"bf2e7483-d3fa","u":"https://vuxml.freebsd.org/freebsd/bf2e7483-d3fa-440d-8c6e-8f1f2f018818.html","d":"2005-06-01","t":"linux_base -- vulnerabilities in Red Hat 7.1 libraries","f":[["linux_base","7.3"]]}]
+}

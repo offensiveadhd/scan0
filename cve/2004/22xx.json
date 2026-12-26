@@ -1,0 +1,6 @@
+{
+"CVE-2004-2215":[{"s":"debian","id":"rxvt-unicode","u":"https://security-tracker.debian.org/tracker/CVE-2004-2215","f":[["bookworm","3.8-1"],["forky","3.8-1"],["trixie","3.8-1"]]}],
+"CVE-2004-2259":[{"s":"debian","id":"vsftpd","u":"https://security-tracker.debian.org/tracker/CVE-2004-2259","v":"low","f":[["bookworm","2.0.1-1"],["forky","2.0.1-1"],["trixie","2.0.1-1"]]}],
+"CVE-2004-2265":[{"s":"debian","id":"uudeview","u":"https://security-tracker.debian.org/tracker/CVE-2004-2265","v":"low","f":[["bookworm","0.5.20-2.1"],["forky","0.5.20-2.1"],["trixie","0.5.20-2.1"]]},{"s":"suse","id":"CVE-2004-2265","u":"https://www.suse.com/security/cve/CVE-2004-2265.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2004-2269":[{"s":"debian","id":"pads","u":"https://security-tracker.debian.org/tracker/CVE-2004-2269","v":"high","f":[["bookworm","1.1.1"]]}]
+}

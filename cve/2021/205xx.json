@@ -1,0 +1,16 @@
+{
+"CVE-2021-20586":[{"s":"cisa-ics","id":"ICSA-21-021-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-021-04","d":"2021-05-18","t":"Mitsubishi Electric MELFA (Update A)"}],
+"CVE-2021-20587":[{"s":"cisa-ics","id":"ICSA-21-049-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-049-02","d":"2025-06-05","t":"Mitsubishi Electric FA Engineering Software Products (Update H)"}],
+"CVE-2021-20588":[{"s":"cisa-ics","id":"ICSA-21-049-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-049-02","d":"2025-06-05","t":"Mitsubishi Electric FA Engineering Software Products (Update H)"}],
+"CVE-2021-20589":[{"s":"cisa-ics","id":"ICSA-21-131-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-131-02","d":"2022-01-20","t":"Mitsubishi Electric GOT and Tension Controller (Update A)"}],
+"CVE-2021-20590":[{"s":"cisa-ics","id":"ICSA-21-112-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-112-02","d":"2021-07-27","t":"Mitsubishi Electric GOT (Update A)"}],
+"CVE-2021-20591":[{"s":"cisa-ics","id":"ICSA-21-147-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-147-05","d":"2021-05-27","t":"Mitsubishi Electric MELSEC iQ-R Series"}],
+"CVE-2021-20592":[{"s":"cisa-ics","id":"ICSA-21-208-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-208-02","d":"2021-07-27","t":"Mitsubishi Electric GOT2000 series and GT SoftGOT2000"}],
+"CVE-2021-20593":[{"s":"cisa-ics","id":"ICSA-21-182-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-182-04","d":"2021-07-01","t":"Mitsubishi Electric Air Conditioning System"}],
+"CVE-2021-20594":[{"s":"cisa-ics","id":"ICSA-21-250-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-250-01","d":"2024-04-18","t":"Mitsubishi Electric MELSEC iQ-R Series"}],
+"CVE-2021-20595":[{"s":"cisa-ics","id":"ICSA-21-182-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-182-05","d":"2021-07-01","t":"Mitsubishi Electric Air Conditioning Systems"}],
+"CVE-2021-20596":[{"s":"cisa-ics","id":"ICSA-21-201-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-201-01","d":"2021-07-20","t":"Mitsubishi Electric MELSEC-F Series"}],
+"CVE-2021-20597":[{"s":"cisa-ics","id":"ICSA-21-250-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-250-01","d":"2024-04-18","t":"Mitsubishi Electric MELSEC iQ-R Series"}],
+"CVE-2021-20598":[{"s":"cisa-ics","id":"ICSA-21-250-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-250-01","d":"2024-04-18","t":"Mitsubishi Electric MELSEC iQ-R Series"}],
+"CVE-2021-20599":[{"s":"cisa-ics","id":"ICSA-21-287-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-21-287-03","d":"2024-04-18","t":"Mitsubishi Electric MELSEC iQ-R Series"}]
+}

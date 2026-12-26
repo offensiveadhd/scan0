@@ -1,0 +1,6 @@
+{
+"CVE-2019-0542":[{"s":"debian","id":"node-xterm","u":"https://security-tracker.debian.org/tracker/CVE-2019-0542","f":[["bookworm","3.8.1-1"],["forky","3.8.1-1"],["trixie","3.8.1-1"]]},{"s":"freebsd","id":"0a305431-bc98","u":"https://vuxml.freebsd.org/freebsd/0a305431-bc98-11ea-a051-001b217b3468.html","d":"2020-07-02","t":"Gitlab -- Multiple Vulnerabilities","f":[["gitlab-ce","13.1.2"]]}],
+"CVE-2019-0545":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]}],
+"CVE-2019-0548":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]}],
+"CVE-2019-0564":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]}]
+}

@@ -1,0 +1,8 @@
+{
+"CVE-2025-12200":[{"s":"suse","id":"CVE-2025-12200","u":"https://www.suse.com/security/cve/CVE-2025-12200.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}},{"s":"docker-dhi","id":"DHI-vbjr-2rzq-grlr-wrys","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-vbjr-2rzq-grlr-wrys.json","d":"2026-12-07","v":"low","t":"Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. ConsultIDs: none. Reason: This candidate was withdrawn…","f":[["dnsmasq",""]]}],
+"CVE-2025-12204":[{"s":"debian","id":"kamailio","u":"https://security-tracker.debian.org/tracker/CVE-2025-12204","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-12205":[{"s":"debian","id":"kamailio","u":"https://security-tracker.debian.org/tracker/CVE-2025-12205","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-12206":[{"s":"debian","id":"kamailio","u":"https://security-tracker.debian.org/tracker/CVE-2025-12206","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-12207":[{"s":"debian","id":"kamailio","u":"https://security-tracker.debian.org/tracker/CVE-2025-12207","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-12243":[{"s":"bellsoft","id":"BELL-CVE-2025-12243","u":"https://docs.bell-sw.com/security/cves/CVE-2025-12243","d":"2025-12-04","f":[["gnutls","3.8.11-r0"]]}]
+}

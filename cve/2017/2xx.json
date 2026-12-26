@@ -1,0 +1,19 @@
+{
+"CVE-2017-0247":[{"s":"echo","id":"ECHO-bc40-6686-bc02","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["System.Text.Encodings.Web","4.0.0+echo.1"]]}],
+"CVE-2017-0249":[{"s":"echo","id":"ECHO-29ff-42b2-521d","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["Microsoft.AspNetCore.Mvc.Core","1.0.0+echo.1"]]}],
+"CVE-2017-0256":[{"s":"echo","id":"ECHO-9424-2651-8ae8","u":"https://advisory.echohq.com/","d":"2026-11-12","f":[["Microsoft.AspNetCore.Mvc.Core","1.0.0+echo.1"]]}],
+"CVE-2017-0267":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0268":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0269":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0270":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0271":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0272":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0273":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0274":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0275":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0276":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0277":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0278":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0279":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}],
+"CVE-2017-0280":[{"s":"cisa-ics","id":"ICSMA-18-058-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-058-02","d":"2018-02-27","t":"Philips Intellispace Portal ISP Vulnerabilities"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2024-22513":[{"s":"debian","id":"python-djangorestframework-simplejwt","u":"https://security-tracker.debian.org/tracker/CVE-2024-22513","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2024-22563":[{"s":"debian","id":"openvswitch","u":"https://security-tracker.debian.org/tracker/CVE-2024-22563","f":[["bookworm","2.17.2-4"],["forky","2.17.2-4"],["trixie","2.17.2-4"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2008-6218":[{"s":"suse","id":"CVE-2008-6218","u":"https://www.suse.com/security/cve/CVE-2008-6218.html","d":"2026-12-11","v":"important","f":[["SUSE Linux Enterprise Desktop 11 SP4","libpng-devel-1.2.31-5.33.1"],["SUSE Linux Enterprise Server 11 SP1-TERADATA","libpng12-0-1.2.31-5.25.1"],["SUSE Linux Enterprise Server 11 SP2","libpng12-0-1.2.31-5.25.1"],["SUSE Linux Enterprise Server 11 SP3","libpng12-0-1.2.31-5.31.1"],["SUSE Linux Enterprise Server 11 SP4","libpng-devel-1.2.31-5.33.1"],["SUSE Linux Enterprise Server for SAP Applications 11 SP4","libpng-devel-1.2.31-5.33.1"]]}],
+"CVE-2008-6235":[{"s":"debian","id":"vim","u":"https://security-tracker.debian.org/tracker/CVE-2008-6235","v":"low","f":[["bookworm","2:7.2.148-1"],["forky","2:7.2.148-1"],["trixie","2:7.2.148-1"]]},{"s":"suse","id":"CVE-2008-6235","u":"https://www.suse.com/security/cve/CVE-2008-6235.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

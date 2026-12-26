@@ -1,0 +1,5 @@
+{
+"CVE-2007-0313":[{"s":"debian","id":"gosa","u":"https://security-tracker.debian.org/tracker/CVE-2007-0313","v":"medium","f":[["bookworm","2.5.8-1"],["forky","2.5.8-1"],["trixie","2.5.8-1"]]}],
+"CVE-2007-0317":[{"s":"debian","id":"filezilla","u":"https://security-tracker.debian.org/tracker/CVE-2007-0317","v":"medium","f":[["bookworm","3.0.0~beta2-3"],["forky","3.0.0~beta2-3"],["trixie","3.0.0~beta2-3"]]}],
+"CVE-2007-0341":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2007-0341","v":"medium","f":[["bookworm","4:2.9.1.1-2"],["forky","4:2.9.1.1-2"],["trixie","4:2.9.1.1-2"]]}]
+}

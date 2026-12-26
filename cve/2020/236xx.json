@@ -1,0 +1,3 @@
+{
+"CVE-2020-23653":[{"s":"packagist","id":"PKSA-q4g8-f8kq-8djx","u":"https://github.com/advisories/GHSA-4vp2-mj4m-69m4","d":"2022-05-24","t":"zoujingli/thinkadmin: ThinkAdmin insecure unserialize vulnerability"}]
+}

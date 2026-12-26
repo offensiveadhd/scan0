@@ -1,0 +1,5 @@
+{
+"CVE-2024-51058":[{"s":"debian","id":"tcpdf","u":"https://security-tracker.debian.org/tracker/CVE-2024-51058","f":[["bookworm","6.6.2+dfsg1-1+deb12u1"],["forky","6.7.7+dfsg-1"],["trixie","6.7.7+dfsg-1"]]},{"s":"packagist","id":"PKSA-62dz-rc7r-pb8r","u":"https://github.com/advisories/GHSA-rmv2-8jjc-23xw","d":"2024-11-26","t":"tecnickcom/tcpdf: TCPDF Local File Inclusion vulnerability"}],
+"CVE-2024-51092":[{"s":"packagist","id":"PKSA-h2yt-ck16-pnsc","u":"https://github.com/advisories/GHSA-x645-6pf9-xwxw","d":"2024-11-15","t":"librenms/librenms: LibreNMS has an Authenticated OS Command Injection"}],
+"CVE-2024-51093":[{"s":"packagist","id":"PKSA-b5q2-426v-y91n","u":"https://github.com/advisories/GHSA-hw9x-8m75-4vjq","d":"2024-11-12","t":"snipe/snipe-it: Cross Site Scripting vulnerability in Snipe-IT"}]
+}

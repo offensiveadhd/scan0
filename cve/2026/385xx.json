@@ -1,0 +1,6 @@
+{
+"CVE-2026-38527":[{"s":"packagist","id":"PKSA-gcg3-xvcm-8tz7","u":"https://github.com/advisories/GHSA-fpx9-9hq8-w2xc","d":"2026-04-14","t":"krayin/laravel-crm: Webkul Krayin CRM has Server-Side Request Forgery (SSRF)"}],
+"CVE-2026-38529":[{"s":"packagist","id":"PKSA-5xsp-55yb-hdyp","u":"https://github.com/advisories/GHSA-r8rp-5f55-5j9x","d":"2026-04-14","t":"krayin/laravel-crm: Webkul Krayin CRM has Broken Object-Level Authorization (BOLA) in the /Settings/UserController.php"}],
+"CVE-2026-38530":[{"s":"packagist","id":"PKSA-y1wv-79ht-f4db","u":"https://github.com/advisories/GHSA-rm5f-3c25-p4cw","d":"2026-04-14","t":"krayin/laravel-crm: Webkul Krayin CRM has Broken Object-Level Authorization (BOLA) in the /Controllers/Lead/LeadController.php"}],
+"CVE-2026-38532":[{"s":"packagist","id":"PKSA-2w9z-jxqd-y35k","u":"https://github.com/advisories/GHSA-2xx8-j85v-j7wh","d":"2026-04-14","t":"krayin/laravel-crm: Webkul Krayin CRM has Broken Object-Level Authorization (BOLA) in the /Contact/Persons/PersonController.php"}]
+}

@@ -1,0 +1,12 @@
+{
+"CVE-2026-153401":[{"s":"euvd","id":"EUVD-2026-158094","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158094","d":"2026-12-16","c":4.6}],
+"CVE-2026-153402":[{"s":"euvd","id":"EUVD-2026-158100","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158100","d":"2026-12-16","c":8.7}],
+"CVE-2026-153403":[{"s":"euvd","id":"EUVD-2026-158138","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158138","d":"2026-12-16","c":8.7}],
+"CVE-2026-153404":[{"s":"euvd","id":"EUVD-2026-158183","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158183","d":"2026-12-16","c":8.7}],
+"CVE-2026-153405":[{"s":"euvd","id":"EUVD-2026-158298","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158298","d":"2026-12-18","c":10}],
+"CVE-2026-153406":[{"s":"euvd","id":"EUVD-2026-158225","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158225","d":"2026-12-17","c":10}],
+"CVE-2026-153407":[{"s":"euvd","id":"EUVD-2026-158043","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158043","d":"2026-12-16","c":6.3},{"s":"packagist","id":"PKSA-pftt-tv87-jfwt","u":"https://symfony.com/cve-2026-153407","d":"2026-12-16","t":"symfony/ux-live-component: CVE-2026-153407: Information Disclosure in symfony/ux-live-component via the Fingerprint of Child Components"}],
+"CVE-2026-153408":[{"s":"euvd","id":"EUVD-2026-158229","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158229","d":"2026-12-16","c":5.3}],
+"CVE-2026-153409":[{"s":"euvd","id":"EUVD-2026-158238","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158238","d":"2026-12-16","c":5.3}],
+"CVE-2026-153412":[{"s":"euvd","id":"EUVD-2026-165213","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165213","d":"2026-12-23","c":8.7}]
+}

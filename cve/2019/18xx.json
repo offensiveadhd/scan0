@@ -1,0 +1,3 @@
+{
+"CVE-2019-1819":[{"s":"mageia","id":"MGASA-2020-0123","u":"https://advisories.mageia.org/MGASA-2020-0123.html","d":"2020-03-06","t":"Updated chromium-browser-stable packages fix security vulnerabilities","f":[["chromium-browser-stable","80.0.3987.122-1.mga7"],["icu","63.1-1.2.mga7"]]}]
+}

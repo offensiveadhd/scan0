@@ -1,0 +1,5 @@
+{
+"CVE-2006-2502":[{"s":"suse","id":"CVE-2006-2502","u":"https://www.suse.com/security/cve/CVE-2006-2502.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-2563":[{"s":"suse","id":"CVE-2006-2563","u":"https://www.suse.com/security/cve/CVE-2006-2563.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-2575":[{"s":"debian","id":"netpanzer","u":"https://security-tracker.debian.org/tracker/CVE-2006-2575","v":"low","f":[["bookworm","0.8+svn20060319-2"],["forky","0.8+svn20060319-2"],["trixie","0.8+svn20060319-2"]]}]
+}

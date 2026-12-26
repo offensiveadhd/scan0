@@ -1,0 +1,12 @@
+{
+"CVE-2010-1914":[{"s":"suse","id":"CVE-2010-1914","u":"https://www.suse.com/security/cve/CVE-2010-1914.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2010-1915":[{"s":"suse","id":"CVE-2010-1915","u":"https://www.suse.com/security/cve/CVE-2010-1915.html","d":"2026-12-11","v":"moderate","x":{"status":"affected"}}],
+"CVE-2010-1917":[{"s":"suse","id":"CVE-2010-1917","u":"https://www.suse.com/security/cve/CVE-2010-1917.html","d":"2026-12-11","v":"moderate","x":{"status":"affected"}}],
+"CVE-2010-1937":[{"s":"suse","id":"CVE-2010-1937","u":"https://www.suse.com/security/cve/CVE-2010-1937.html","d":"2026-12-11","v":"moderate","f":[["SUSE Linux Enterprise Server 11 SP1-TERADATA","sblim-sfcb-1.3.7-0.19.1"]]}],
+"CVE-2010-1938":[{"s":"suse","id":"CVE-2010-1938","u":"https://www.suse.com/security/cve/CVE-2010-1938.html","d":"2026-12-11","v":"critical","x":{"status":"under review"}}],
+"CVE-2010-1974":[{"s":"suse","id":"CVE-2010-1974","u":"https://www.suse.com/security/cve/CVE-2010-1974.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2010-1975":[{"s":"suse","id":"CVE-2010-1975","u":"https://www.suse.com/security/cve/CVE-2010-1975.html","d":"2026-12-11","v":"moderate","f":[["SUSE Linux Enterprise Server 11 SP1-TERADATA","postgresql-8.3.11-0.1.1"],["SUSE Linux Enterprise Server 11","postgresql-8.3.11-0.1.1"],["SUSE Linux Enterprise Server for SAP Applications 11","postgresql-8.3.11-0.1.1"]]}],
+"CVE-2010-1989":[{"s":"suse","id":"CVE-2010-1989","u":"https://www.suse.com/security/cve/CVE-2010-1989.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2010-1990":[{"s":"suse","id":"CVE-2010-1990","u":"https://www.suse.com/security/cve/CVE-2010-1990.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2010-1993":[{"s":"suse","id":"CVE-2010-1993","u":"https://www.suse.com/security/cve/CVE-2010-1993.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

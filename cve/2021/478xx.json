@@ -1,0 +1,4 @@
+{
+"CVE-2021-47853":[{"s":"packagist","id":"PKSA-gttq-2dn3-2tnq","u":"https://github.com/advisories/GHSA-86gh-c8r8-xwhq","d":"2026-01-21","t":"phppgadmin/phppgadmin: phpPgAdmin contains a remote command execution vulnerability"}],
+"CVE-2021-47857":[{"s":"bitnami","id":"BIT-moodle-2021-47857","u":"https://github.com/bitnami/vulndb/blob/main/data/moodle/BIT-moodle-2021-47857.json","d":"2026-09-10","v":"high","t":"Moodle 3.10.3 - 'label' Persistent Cross Site Scripting","f":[["moodle",""]]}]
+}

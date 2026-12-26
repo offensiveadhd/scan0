@@ -1,0 +1,9 @@
+{
+"CVE-2020-37248":[{"s":"debian","id":"offlineimap3","u":"https://security-tracker.debian.org/tracker/CVE-2020-37248","f":[["bookworm",""],["forky","8.0.3+dfsg-1"],["trixie",""]]}],
+"CVE-2020-37290":[{"s":"euvd","id":"EUVD-2020-31290","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2020-31290","d":"2026-11-18","c":6.9}],
+"CVE-2020-37291":[{"s":"euvd","id":"EUVD-2020-31293","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2020-31293","d":"2026-12-22","c":6.9}],
+"CVE-2020-37292":[{"s":"euvd","id":"EUVD-2020-31292","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2020-31292","d":"2026-12-25","c":9.3}],
+"CVE-2020-37293":[{"s":"euvd","id":"EUVD-2020-31291","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2020-31291","d":"2026-12-22","c":9.3}],
+"CVE-2020-37294":[{"s":"euvd","id":"EUVD-2020-31297","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2020-31297","d":"2026-12-22","c":7.7}],
+"CVE-2020-37295":[{"s":"euvd","id":"EUVD-2020-31299","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2020-31299","d":"2026-12-24","c":9.3}]
+}

@@ -1,0 +1,8 @@
+{
+"CVE-2026-158423":[{"s":"debian","id":"libcrypt-jwt-perl","u":"https://security-tracker.debian.org/tracker/CVE-2026-158423","f":[["bookworm",""],["forky","0.039-1"],["trixie",""]]}],
+"CVE-2026-158424":[{"s":"debian","id":"libcrypt-jwt-perl","u":"https://security-tracker.debian.org/tracker/CVE-2026-158424","f":[["bookworm",""],["forky","0.039-1"],["trixie",""]]}],
+"CVE-2026-158426":[{"s":"euvd","id":"EUVD-2026-166082","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-166082","d":"2026-12-24"}],
+"CVE-2026-158477":[{"s":"euvd","id":"EUVD-2026-167443","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-167443","d":"2026-12-26","c":7.1}],
+"CVE-2026-158478":[{"s":"euvd","id":"EUVD-2026-166559","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-166559","d":"2026-12-24","c":5.3}],
+"CVE-2026-158483":[{"s":"euvd","id":"EUVD-2026-165226","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165226","d":"2026-12-26","c":8.8},{"s":"debian","id":"llama.cpp","u":"https://security-tracker.debian.org/tracker/CVE-2026-158483","f":[["forky",""]]}]
+}

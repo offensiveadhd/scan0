@@ -1,0 +1,6 @@
+{
+"CVE-2021-47960":[{"s":"ncsc-nl","id":"NCSC-2026-0109","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2026-0109","d":"2026-04-10","t":"Kwetsbaarheden verholpen in Synology SSL VPN Client"}],
+"CVE-2021-47961":[{"s":"ncsc-nl","id":"NCSC-2026-0109","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2026-0109","d":"2026-04-10","t":"Kwetsbaarheden verholpen in Synology SSL VPN Client"}],
+"CVE-2021-47986":[{"s":"bitnami","id":"BIT-parse-2021-47986","u":"https://github.com/bitnami/vulndb/blob/main/data/parse/BIT-parse-2021-47986.json","d":"2026-09-08","v":"high","t":"Parse Server - Unreviewed Code Execution via Malicious Version Tags","f":[["parse","4.10.0"]]}],
+"CVE-2021-47987":[{"s":"bitnami","id":"BIT-parse-2021-47987","u":"https://github.com/bitnami/vulndb/blob/main/data/parse/BIT-parse-2021-47987.json","d":"2026-09-25","v":"high","t":"Parse Server - Arbitrary Code Execution via Malicious Version Tags","f":[["parse","4.10.0"]]}]
+}

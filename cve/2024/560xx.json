@@ -1,0 +1,4 @@
+{
+"CVE-2024-56072":[{"s":"debian","id":"fastnetmon","u":"https://security-tracker.debian.org/tracker/CVE-2024-56072","f":[["bookworm","1.2.4-2+deb12u1"],["forky","1.2.8-1"],["trixie","1.2.8-1"]]}],
+"CVE-2024-56073":[{"s":"debian","id":"fastnetmon","u":"https://security-tracker.debian.org/tracker/CVE-2024-56073","f":[["bookworm","1.2.4-2+deb12u1"],["forky","1.2.8-1"],["trixie","1.2.8-1"]]}]
+}

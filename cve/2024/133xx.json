@@ -1,0 +1,11 @@
+{
+"CVE-2024-13301":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-067","u":"https://www.drupal.org/sa-contrib-2024-067","d":"2025-02-20","f":[["drupal/miniorange_oauth_client","4.0.19"]]}],
+"CVE-2024-13302":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-068","u":"https://www.drupal.org/sa-contrib-2024-068","d":"2025-02-20","f":[["drupal/pages_restriction","2.0.3"]]}],
+"CVE-2024-13303":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-069","u":"https://www.drupal.org/sa-contrib-2024-069","d":"2025-02-20","f":[["drupal/download_all_files","2.0.2"]]}],
+"CVE-2024-13304":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-070","u":"https://www.drupal.org/sa-contrib-2024-070","d":"2025-02-20","f":[["drupal/minifyjs","3.0.3"]]}],
+"CVE-2024-13305":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-071","u":"https://www.drupal.org/sa-contrib-2024-071","d":"2025-02-20","f":[["drupal/entity_form_steps","1.1.4"]]}],
+"CVE-2024-13308":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-072","u":"https://www.drupal.org/sa-contrib-2024-072","d":"2025-02-20","f":[["drupal/browser_back_button","2.0.2"]]}],
+"CVE-2024-13309":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-073","u":"https://www.drupal.org/sa-contrib-2024-073","d":"2025-02-20","f":[["drupal/login_disable","2.1.1"]]}],
+"CVE-2024-13310":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-074","u":"https://www.drupal.org/sa-contrib-2024-074","d":"2025-02-20","f":[["drupal/git_utils",""]]}],
+"CVE-2024-13311":[{"s":"drupal","id":"DRUPAL-CONTRIB-2024-075","u":"https://www.drupal.org/sa-contrib-2024-075","d":"2025-02-20","f":[["drupal/all_extensions",""]]}]
+}

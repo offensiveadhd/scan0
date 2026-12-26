@@ -1,0 +1,4 @@
+{
+"CVE-2025-70791":[{"s":"packagist","id":"PKSA-6k48-bbzp-nbmm","u":"https://github.com/advisories/GHSA-5jg5-xqfw-rv92","d":"2026-02-05","t":"microweber/microweber: Microweber has a Cross-site Scripting vulnerability"}],
+"CVE-2025-70792":[{"s":"packagist","id":"PKSA-s4vd-hp6c-hhgj","u":"https://github.com/advisories/GHSA-6w5w-jx4x-vjvw","d":"2026-02-05","t":"microweber/microweber: Microweber Cross-site Scripting vulnerability"}]
+}

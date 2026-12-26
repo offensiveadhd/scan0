@@ -1,0 +1,3 @@
+{
+"CVE-2023-34758":[{"s":"go","id":"GO-2023-1866","u":"https://pkg.go.dev/vuln/GO-2023-1866","d":"2024-08-20","t":"Silver vulnerable to MitM attack against implants due to a cryptography vulnerability in github.com/bishopfox/sliver","f":[["github.com/bishopfox/sliver","1.5.40"]]}]
+}

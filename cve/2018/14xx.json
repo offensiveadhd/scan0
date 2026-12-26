@@ -1,0 +1,4 @@
+{
+"CVE-2018-1417":[{"s":"suse","id":"CVE-2018-1417","u":"https://www.suse.com/security/cve/CVE-2018-1417.html","d":"2026-11-21","v":"important","f":[["SUSE Enterprise Storage 4","java-1_7_1-ibm-1.7.1_sr4.25-38.23.1"],["SUSE Enterprise Storage 6","java-1_8_0-ibm-1.8.0_sr5.15-3.3.4"],["SUSE Enterprise Storage 7.1","java-1_8_0-ibm-1.8.0_sr5.15-3.3.4"],["SUSE Enterprise Storage 7","java-1_8_0-ibm-1.8.0_sr5.15-3.3.4"],["SUSE Linux Enterprise Desktop 11 SP4","java-1_7_1-ibm-devel-1.7.1_sr4.25-26.26.1"],["SUSE Linux Enterprise Desktop 12 SP3","java-1_7_1-ibm-devel-1.7.1_sr4.25-38.23.1"]],"x":{"status":"partly fixed"}}],
+"CVE-2018-1452":[{"s":"freebsd","id":"45671c0e-a652","u":"https://vuxml.freebsd.org/freebsd/45671c0e-a652-11e8-805b-a4badb2f4699.html","d":"2018-08-22","t":"FreeBSD -- Unauthenticated EAPOL-Key Decryption Vulnerability","f":[["FreeBSD","11.2_2"]]}]
+}

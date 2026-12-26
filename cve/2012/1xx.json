@@ -1,0 +1,19 @@
+{
+"CVE-2012-0101":[{"s":"suse","id":"CVE-2012-0101","u":"https://www.suse.com/security/cve/CVE-2012-0101.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0102":[{"s":"suse","id":"CVE-2012-0102","u":"https://www.suse.com/security/cve/CVE-2012-0102.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0105":[{"s":"debian","id":"virtualbox-guest-additions-iso","u":"https://security-tracker.debian.org/tracker/CVE-2012-0105","f":[["bookworm","4.1.8-1"],["forky","4.1.8-1"],["trixie","4.1.8-1"]]},{"s":"suse","id":"CVE-2012-0105","u":"https://www.suse.com/security/cve/CVE-2012-0105.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0106":[{"s":"suse","id":"CVE-2012-0106","u":"https://www.suse.com/security/cve/CVE-2012-0106.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0107":[{"s":"suse","id":"CVE-2012-0107","u":"https://www.suse.com/security/cve/CVE-2012-0107.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0108":[{"s":"suse","id":"CVE-2012-0108","u":"https://www.suse.com/security/cve/CVE-2012-0108.html","d":"2026-12-10","v":"low","x":{"status":"under review"}}],
+"CVE-2012-0111":[{"s":"suse","id":"CVE-2012-0111","u":"https://www.suse.com/security/cve/CVE-2012-0111.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0112":[{"s":"suse","id":"CVE-2012-0112","u":"https://www.suse.com/security/cve/CVE-2012-0112.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0113":[{"s":"suse","id":"CVE-2012-0113","u":"https://www.suse.com/security/cve/CVE-2012-0113.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0114":[{"s":"suse","id":"CVE-2012-0114","u":"https://www.suse.com/security/cve/CVE-2012-0114.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0115":[{"s":"suse","id":"CVE-2012-0115","u":"https://www.suse.com/security/cve/CVE-2012-0115.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0116":[{"s":"suse","id":"CVE-2012-0116","u":"https://www.suse.com/security/cve/CVE-2012-0116.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0117":[{"s":"suse","id":"CVE-2012-0117","u":"https://www.suse.com/security/cve/CVE-2012-0117.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0118":[{"s":"suse","id":"CVE-2012-0118","u":"https://www.suse.com/security/cve/CVE-2012-0118.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0119":[{"s":"suse","id":"CVE-2012-0119","u":"https://www.suse.com/security/cve/CVE-2012-0119.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0120":[{"s":"suse","id":"CVE-2012-0120","u":"https://www.suse.com/security/cve/CVE-2012-0120.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0192":[{"s":"suse","id":"CVE-2012-0192","u":"https://www.suse.com/security/cve/CVE-2012-0192.html","d":"2026-12-10","v":"critical","x":{"status":"under review"}}]
+}

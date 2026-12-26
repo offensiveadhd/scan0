@@ -1,0 +1,4 @@
+{
+"CVE-2022-27044":[{"s":"debian","id":"libsixel","u":"https://security-tracker.debian.org/tracker/CVE-2022-27044","f":[["bookworm","1.10.3-1"],["forky","1.10.3-1"],["trixie","1.10.3-1"]]}],
+"CVE-2022-27046":[{"s":"debian","id":"libsixel","u":"https://security-tracker.debian.org/tracker/CVE-2022-27046","f":[["bookworm","1.10.3-1"],["forky","1.10.3-1"],["trixie","1.10.3-1"]]}]
+}

@@ -1,0 +1,9 @@
+{
+"CVE-2025-65754":[{"s":"go","id":"GO-2025-4228","u":"https://pkg.go.dev/vuln/GO-2025-4228","d":"2025-12-15","t":"Algernon Cross-Site Scripting vulnerability in github.com/xyproto/algernon","f":[["github.com/xyproto/algernon","1.17.5"]]}],
+"CVE-2025-65791":[{"s":"debian","id":"zoneminder","u":"https://security-tracker.debian.org/tracker/CVE-2025-65791","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-65795":[{"s":"go","id":"GO-2025-4217","u":"https://pkg.go.dev/vuln/GO-2025-4217","d":"2025-12-15","t":"memos vulnerability allows the creation of arbitrary accounts in github.com/usememos/memos","f":[["github.com/usememos/memos","0.25.3"]]}],
+"CVE-2025-65796":[{"s":"go","id":"GO-2025-4215","u":"https://pkg.go.dev/vuln/GO-2025-4215","d":"2025-12-15","t":"memos vulnerability allows arbitrarily reactions deletion in github.com/usememos/memos","f":[["github.com/usememos/memos","0.25.3"]]}],
+"CVE-2025-65797":[{"s":"go","id":"GO-2025-4220","u":"https://pkg.go.dev/vuln/GO-2025-4220","d":"2025-12-15","t":"memos vulnerability allows arbitrarily modification or deletion registered identity providers in github.com/usememos/memos","f":[["github.com/usememos/memos","0.25.3"]]}],
+"CVE-2025-65798":[{"s":"go","id":"GO-2025-4216","u":"https://pkg.go.dev/vuln/GO-2025-4216","d":"2025-12-15","t":"memos vulnerability allows arbitrarily modification or deletion of attachments in github.com/usememos/memos","f":[["github.com/usememos/memos","0.25.3"]]}],
+"CVE-2025-65799":[{"s":"go","id":"GO-2025-4218","u":"https://pkg.go.dev/vuln/GO-2025-4218","d":"2025-12-15","t":"memos lacks file name validation or verification in github.com/usememos/memos","f":[["github.com/usememos/memos","0.25.3"]]}]
+}

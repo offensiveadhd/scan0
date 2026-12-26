@@ -1,0 +1,8 @@
+{
+"CVE-2024-53701":[{"s":"jvn","id":"JVNDB-2024-000123","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-000123.html","d":"2024-11-29","v":"low","c":3.1,"t":"Multiple FCNT Android devices vulnerable to authentication bypass"}],
+"CVE-2024-53702":[{"s":"ncsc-nl","id":"NCSC-2024-0464","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0464","d":"2024-12-06","t":"Kwetsbaarheden verholpen in SonicWall SMA100 SSLVPN"}],
+"CVE-2024-53703":[{"s":"ncsc-nl","id":"NCSC-2024-0464","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2024-0464","d":"2024-12-06","t":"Kwetsbaarheden verholpen in SonicWall SMA100 SSLVPN"}],
+"CVE-2024-53704":[{"s":"ncsc-nl","id":"NCSC-2025-0004","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0004","d":"2025-02-18","t":"Kwetsbaarheden verholpen in SonicWall SonicOS"}],
+"CVE-2024-53705":[{"s":"ncsc-nl","id":"NCSC-2025-0004","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0004","d":"2025-02-18","t":"Kwetsbaarheden verholpen in SonicWall SonicOS"}],
+"CVE-2024-53706":[{"s":"ncsc-nl","id":"NCSC-2025-0004","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0004","d":"2025-02-18","t":"Kwetsbaarheden verholpen in SonicWall SonicOS"}]
+}

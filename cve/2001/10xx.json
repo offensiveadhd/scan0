@@ -1,0 +1,5 @@
+{
+"CVE-2001-1013":[{"s":"suse","id":"CVE-2001-1013","u":"https://www.suse.com/security/cve/CVE-2001-1013.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2001-1034":[{"s":"debian","id":"hylafax","u":"https://security-tracker.debian.org/tracker/CVE-2001-1034","f":[["bookworm","4.1.2-2.1"],["forky","4.1.2-2.1"],["trixie","4.1.2-2.1"]]}],
+"CVE-2001-1083":[{"s":"freebsd","id":"5e92e8a2-5d7b","u":"https://vuxml.freebsd.org/freebsd/5e92e8a2-5d7b-11d8-80e3-0020ed76ef5a.html","d":"2004-02-12","t":"icecast 1.x multiple vulnerabilities","f":[["icecast","1.3.12"]]}]
+}

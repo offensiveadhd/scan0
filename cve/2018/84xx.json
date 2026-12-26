@@ -1,0 +1,4 @@
+{
+"CVE-2018-8409":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]}],
+"CVE-2018-8416":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]}]
+}

@@ -1,0 +1,5 @@
+{
+"CVE-2010-10002":[{"s":"packagist","id":"PKSA-qz5w-3wrc-fx3x","u":"https://github.com/advisories/GHSA-ggj9-6x8j-49w9","d":"2023-01-01","t":"simplesamlphp/simplesamlphp-module-openid: SimpleSAMLphp simplesamlphp-module-openid"}],
+"CVE-2010-10004":[{"s":"packagist","id":"PKSA-7zfn-cf6g-wkjz","u":"https://github.com/advisories/GHSA-2phw-rgr7-5pvh","d":"2023-01-09","t":"simplesamlphp/simplesamlphp-module-infocard: Information Cards Module vulnerable to Cross-site Scripting"}],
+"CVE-2010-10008":[{"s":"packagist","id":"PKSA-n5zk-zk57-yfn5","u":"https://github.com/advisories/GHSA-chgc-rqjr-46gg","d":"2023-01-17","t":"simplesamlphp/simplesamlphp-module-openidprovider: simplesamlphp-module-openidprovider Cross Site Scripting vulnerability"}]
+}

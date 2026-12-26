@@ -1,0 +1,8 @@
+{
+"CVE-1999-0103":[{"s":"cisa-ics","id":"ICSMA-18-233-01","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-233-01","d":"2018-10-11","t":"Philips IntelliVue Information Center iX (Update B)"},{"s":"suse","id":"CVE-1999-0103","u":"https://www.suse.com/security/cve/CVE-1999-0103.html","d":"2026-12-12","v":"important","x":{"status":"affected"}}],
+"CVE-1999-0145":[{"s":"azure-linux","id":"AZL-7357","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7357.json","d":"2026-03-10","t":"CVE-1999-0145 affecting package sendmail 8.15.2-46","f":[["sendmail",""]]}],
+"CVE-1999-0150":[{"s":"azure-linux","id":"AZL-6421","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-6421.json","d":"2026-03-10","t":"CVE-1999-0150 affecting package finger for versions less than 0.17-4","f":[["finger","0.17-4"]]}],
+"CVE-1999-0163":[{"s":"azure-linux","id":"AZL-7358","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-7358.json","d":"2026-03-10","t":"CVE-1999-0163 affecting package sendmail 8.15.2-46","f":[["sendmail",""]]}],
+"CVE-1999-0195":[{"s":"suse","id":"CVE-1999-0195","u":"https://www.suse.com/security/cve/CVE-1999-0195.html","d":"2026-12-12","v":"moderate","x":{"status":"not affected"}}],
+"CVE-1999-0199":[{"s":"debian","id":"glibc","u":"https://security-tracker.debian.org/tracker/CVE-1999-0199","f":[["bookworm","2.2-1"],["forky","2.2-1"],["trixie","2.2-1"]]}]
+}

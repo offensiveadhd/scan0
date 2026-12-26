@@ -1,0 +1,4 @@
+{
+"CVE-2020-21146":[{"s":"packagist","id":"PKSA-mftk-qq2w-wcfw","u":"https://github.com/advisories/GHSA-v762-47vh-j7q3","d":"2022-05-24","t":"feehi/cms: Feehi CMS vulnerable to Cross-site Scripting in Username Field"}],
+"CVE-2020-21174":[{"s":"packagist","id":"PKSA-8cvh-znnt-2mw7","u":"https://github.com/advisories/GHSA-q3q5-qvh5-cmw5","d":"2023-06-20","t":"feehi/cms: liufee CMS File Upload vulnerability"}]
+}

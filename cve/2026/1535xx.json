@@ -1,0 +1,7 @@
+{
+"CVE-2026-153512":[{"s":"euvd","id":"EUVD-2026-166081","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-166081","d":"2026-12-23","c":6.1}],
+"CVE-2026-153515":[{"s":"euvd","id":"EUVD-2026-157947","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-157947","d":"2026-12-16","c":3.7},{"s":"bsi","id":"WID-SEC-2026-5311","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5311","d":"2026-12-16","v":"high","t":"Keycloak: Mehrere Schwachstellen"}],
+"CVE-2026-153590":[{"s":"euvd","id":"EUVD-2026-158323","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158323","d":"2026-12-18","c":5.3}],
+"CVE-2026-153592":[{"s":"euvd","id":"EUVD-2026-158328","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158328","d":"2026-12-17","c":5.3}],
+"CVE-2026-153594":[{"s":"euvd","id":"EUVD-2026-158611","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-158611","d":"2026-12-16","c":5.3}]
+}

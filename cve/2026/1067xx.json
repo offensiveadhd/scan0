@@ -1,0 +1,6 @@
+{
+"CVE-2026-106713":[{"s":"euvd","id":"EUVD-2026-117511","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-117511","d":"2026-11-10","c":7.5}],
+"CVE-2026-106714":[{"s":"euvd","id":"EUVD-2026-117512","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-117512","d":"2026-11-10","c":8.1}],
+"CVE-2026-106715":[{"s":"euvd","id":"EUVD-2026-117513","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-117513","d":"2026-11-10","c":5.4}],
+"CVE-2026-106716":[{"s":"euvd","id":"EUVD-2026-117514","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-117514","d":"2026-11-10","c":6.5}]
+}

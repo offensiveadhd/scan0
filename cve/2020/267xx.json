@@ -1,0 +1,4 @@
+{
+"CVE-2020-26759":[{"s":"debian","id":"python-clickhouse-driver","u":"https://security-tracker.debian.org/tracker/CVE-2020-26759","f":[["bookworm","0.2.0-1"],["trixie","0.2.0-1"]]},{"s":"bitnami","id":"BIT-clickhouse-2020-26759","u":"https://github.com/bitnami/vulndb/blob/main/data/clickhouse/BIT-clickhouse-2020-26759.json","d":"2026-09-08","v":"critical","f":[["clickhouse","0.1.5"]]}],
+"CVE-2020-26797":[{"s":"debian","id":"libmediainfo","u":"https://security-tracker.debian.org/tracker/CVE-2020-26797","f":[["bookworm","20.09+dfsg-2"],["forky","20.09+dfsg-2"],["trixie","20.09+dfsg-2"]]},{"s":"arch","id":"AVG-1706","u":"https://security.archlinux.org/AVG-1706","v":"medium","f":[["libmediainfo","20.09-2"]]}]
+}

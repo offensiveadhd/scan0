@@ -1,0 +1,11 @@
+{
+"CVE-2023-33817":[{"s":"debian","id":"hoteldruid","u":"https://security-tracker.debian.org/tracker/CVE-2023-33817","f":[["bookworm",""]]}],
+"CVE-2023-33850":[{"s":"suse","id":"CVE-2023-33850","u":"https://www.suse.com/security/cve/CVE-2023-33850.html","d":"2026-11-21","v":"important","f":[["SUSE Enterprise Storage 7.1","java-1_8_0-ibm-1.8.0_sr8.20-150000.3.86.1"],["SUSE Linux Enterprise Desktop 15 SP7","java-1_8_0-ibm-1.8.0_sr8.20-150000.3.86.1"],["SUSE Linux Enterprise High Performance Computing 12 SP3","java-1_8_0-ibm-1.8.0_sr8.20-30.120.1"],["SUSE Linux Enterprise High Performance Computing 12 SP5","java-1_8_0-ibm-1.8.0_sr8.20-30.120.1"],["SUSE Linux Enterprise High Performance Computing 15 SP3-LTSS","java-1_8_0-ibm-1.8.0_sr8.20-150000.3.86.1"],["SUSE Linux Enterprise High Performance Computing 15 SP4-ESPOS","java-1_8_0-ibm-1.8.0_sr8.20-150000.3.86.1"]],"x":{"status":"partly fixed"}}],
+"CVE-2023-33863":[{"s":"debian","id":"renderdoc","u":"https://security-tracker.debian.org/tracker/CVE-2023-33863","f":[["bookworm","1.24+dfsg-1+deb12u1"]]}],
+"CVE-2023-33864":[{"s":"debian","id":"renderdoc","u":"https://security-tracker.debian.org/tracker/CVE-2023-33864","f":[["bookworm","1.24+dfsg-1+deb12u1"]]}],
+"CVE-2023-33865":[{"s":"debian","id":"renderdoc","u":"https://security-tracker.debian.org/tracker/CVE-2023-33865","f":[["bookworm","1.24+dfsg-1+deb12u1"]]}],
+"CVE-2023-33868":[{"s":"cisa-ics","id":"ICSA-23-187-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-187-01","d":"2023-07-06","t":"PiiGAB M-Bus"}],
+"CVE-2023-33869":[{"s":"cisa-ics","id":"ICSA-23-171-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-171-01","d":"2023-07-13","t":"Enphase Envoy"}],
+"CVE-2023-33871":[{"s":"cisa-ics","id":"ICSA-23-199-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-199-03","d":"2023-07-18","t":"Iagona ScrutisWeb"}],
+"CVE-2023-33873":[{"s":"cisa-ics","id":"ICSA-23-318-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-318-01","d":"2023-11-14","t":"AVEVA Operations Control Logger"}]
+}

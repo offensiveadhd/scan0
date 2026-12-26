@@ -1,0 +1,4 @@
+{
+"CVE-2019-10527":[{"s":"android","id":"ASB-A-147102899","u":"https://source.android.com/security/bulletin/2020-09-01","d":"2020-09-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2020-09-05"]]}],
+"CVE-2019-10580":[{"s":"android","id":"ASB-A-147103019","u":"https://source.android.com/security/bulletin/2020-07-01","d":"2020-07-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2020-07-05"]]}]
+}

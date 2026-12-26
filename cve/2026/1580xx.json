@@ -1,0 +1,5 @@
+{
+"CVE-2026-158040":[{"s":"euvd","id":"EUVD-2026-164905","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-164905","d":"2026-12-23","c":9.3},{"s":"bsi","id":"WID-SEC-2026-5539","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5539","d":"2026-12-24","v":"high","t":"Amazon Deep Java Library: Mehrere Schwachstellen ermöglichen Codeausführung"},{"s":"aws","id":"2026-238-aws","u":"https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/","d":"2026-12-22","t":"CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library"}],
+"CVE-2026-158087":[{"s":"euvd","id":"EUVD-2026-165212","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165212","d":"2026-12-23","c":5.3}],
+"CVE-2026-158088":[{"s":"euvd","id":"EUVD-2026-165214","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-165214","d":"2026-12-23","c":5.3}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2000-0442":[{"s":"freebsd","id":"ebdf65c7-2ca6","u":"https://vuxml.freebsd.org/freebsd/ebdf65c7-2ca6-11d8-9355-0020ed76ef5a.html","d":"2003-12-12","t":"qpopper format string vulnerability","f":[["qpopper","2.53_1"]]}],
+"CVE-2000-0476":[{"s":"suse","id":"CVE-2000-0476","u":"https://www.suse.com/security/cve/CVE-2000-0476.html","d":"2026-12-12","v":"low","x":{"status":"under review"}}]
+}

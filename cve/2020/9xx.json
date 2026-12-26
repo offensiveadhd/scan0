@@ -1,0 +1,4 @@
+{
+"CVE-2020-0938":[{"s":"schneider","id":"SEVD-2021-285-05","u":"https://download.schneider-electric.com/files?p_Doc_Ref=SEVD-2021-285-05&p_enDocType=Security+and+Safety+Notice&p_File_Name=SEVD-2021-285-05_Conext_Advisor_and_Conext_Control_Security_Notification.pdf","d":"2021-10-12","t":"Conext™ Advisor & Conext™ Control V2"}],
+"CVE-2020-0951":[{"s":"bitnami","id":"BIT-powershell-2020-0951","u":"https://github.com/bitnami/vulndb/blob/main/data/powershell/BIT-powershell-2020-0951.json","d":"2026-09-08","v":"medium","t":"Windows Defender Application Control Security Feature Bypass Vulnerability","f":[["powershell","7.1.5"]]}]
+}

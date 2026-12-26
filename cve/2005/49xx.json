@@ -1,0 +1,3 @@
+{
+"CVE-2005-4900":[{"s":"suse","id":"CVE-2005-4900","u":"https://www.suse.com/security/cve/CVE-2005-4900.html","d":"2026-12-11","v":"low","f":[["SUSE Enterprise Storage 6","git-2.16.4-3.9.2"],["SUSE Enterprise Storage 7.1","git-2.26.2-3.31.1"],["SUSE Enterprise Storage 7","git-2.26.2-3.28.2"],["SUSE Linux Enterprise Desktop 15 SP1","git-2.16.4-3.9.2"],["SUSE Linux Enterprise Desktop 15 SP2","git-2.26.2-3.28.2"],["SUSE Linux Enterprise Desktop 15 SP3","git-2.26.2-3.31.1"]],"x":{"status":"partly fixed"}}]
+}

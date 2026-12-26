@@ -1,0 +1,4 @@
+{
+"CVE-2010-4961":[{"s":"packagist","id":"PKSA-6mf8-6b4p-hcvw","u":"https://github.com/advisories/GHSA-9568-hcj9-rf7v","d":"2022-05-17","t":"dmk/webkitpdf: Webkit PDFs for TYPO3 has SQL Injection vulnerability"}],
+"CVE-2010-4962":[{"s":"packagist","id":"PKSA-zjkf-r6pp-yty9","u":"https://github.com/advisories/GHSA-xq29-jcj7-xg86","d":"2022-05-17","t":"dmk/webkitpdf: Webkit PDFs for TYPO3 allows remote attackers to execute arbitrary commands"}]
+}

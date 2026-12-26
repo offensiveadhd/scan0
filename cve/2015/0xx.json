@@ -1,0 +1,4 @@
+{
+"CVE-2015-0001":[{"s":"suse","id":"CVE-2015-0001","u":"https://www.suse.com/security/cve/CVE-2015-0001.html","d":"2026-12-10","v":"low","x":{"status":"under review"}}],
+"CVE-2015-0005":[{"s":"suse","id":"CVE-2015-0005","u":"https://www.suse.com/security/cve/CVE-2015-0005.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}]
+}

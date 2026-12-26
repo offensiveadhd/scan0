@@ -1,0 +1,8 @@
+{
+"CVE-2026-154500":[{"s":"euvd","id":"EUVD-2026-164693","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-164693","d":"2026-12-23","c":6.9}],
+"CVE-2026-154502":[{"s":"govcert-hk","id":"A26-12-47","u":"https://www.govcert.gov.hk/en/alerts_detail.php?id=2268","d":"2026-12-18","t":"Security Alert (A26-12-47): Multiple Vulnerabilities in Juniper Networks Contrail Networking"}],
+"CVE-2026-154576":[{"s":"govcert-hk","id":"A26-12-47","u":"https://www.govcert.gov.hk/en/alerts_detail.php?id=2268","d":"2026-12-18","t":"Security Alert (A26-12-47): Multiple Vulnerabilities in Juniper Networks Contrail Networking"}],
+"CVE-2026-154578":[{"s":"euvd","id":"EUVD-2026-159120","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159120","d":"2026-12-17","c":4.3}],
+"CVE-2026-154579":[{"s":"euvd","id":"EUVD-2026-160891","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-160891","d":"2026-12-20","c":7.1}],
+"CVE-2026-154580":[{"s":"euvd","id":"EUVD-2026-159116","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-159116","d":"2026-12-22","c":3.5}]
+}

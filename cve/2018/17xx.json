@@ -1,0 +1,4 @@
+{
+"CVE-2018-1715":[{"s":"freebsd","id":"268a4289-fc84","u":"https://vuxml.freebsd.org/freebsd/268a4289-fc84-11e8-be12-a4badb2f4699.html","d":"2018-12-10","t":"FreeBSD -- Multiple vulnerabilities in NFS server code","f":[["FreeBSD","11.2_5"]]}],
+"CVE-2018-1716":[{"s":"freebsd","id":"32498c8f-fc84","u":"https://vuxml.freebsd.org/freebsd/32498c8f-fc84-11e8-be12-a4badb2f4699.html","d":"2018-12-10","t":"FreeBSD -- Insufficient bounds checking in bhyve(8) device model","f":[["FreeBSD","11.2_6"]]},{"s":"freebsd","id":"fa6a4a69-03d1","u":"https://vuxml.freebsd.org/freebsd/fa6a4a69-03d1-11e9-be12-a4badb2f4699.html","d":"2018-12-19","t":"FreeBSD -- bootpd buffer overflow","f":[["FreeBSD","12.0_1"]]}]
+}

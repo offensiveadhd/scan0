@@ -1,0 +1,4 @@
+{
+"CVE-2025-46001":[{"s":"packagist","id":"PKSA-x9kt-xczy-6h6p","u":"https://github.com/advisories/GHSA-m5hw-rhvr-f47c","d":"2025-07-18","t":"simogeo/filemanager: simogeo/filemanager arbitrary file upload vulnerability"}],
+"CVE-2025-46002":[{"s":"packagist","id":"PKSA-97cb-d1jm-1mnq","u":"https://github.com/advisories/GHSA-r7q6-6fmq-mx4c","d":"2025-07-18","t":"simogeo/filemanager: Filemanager is vulnerable to Relative Path Traversal through filemanager.php"}]
+}

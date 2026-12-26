@@ -1,0 +1,6 @@
+{
+"CVE-2024-57000":[{"s":"chainguard","id":"kserve","u":"https://images.chainguard.dev/security/CVE-2024-57000","f":[["chainguard","0.14.1-r2"]]}],
+"CVE-2024-57004":[{"s":"debian","id":"roundcube","u":"https://security-tracker.debian.org/tracker/CVE-2024-57004","f":[["bookworm",""],["trixie",""]]}],
+"CVE-2024-57075":[{"s":"tuxcare","id":"CLSA-2026-1798050699","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1798050699.json","d":"2026-12-24","t":"TuxCare security update for eazy-logger (1 CVE)","f":[["eazy-logger","3.0.2-tuxcare.1"]]},{"s":"tuxcare","id":"CLSA-2026-1798066565","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1798066565.json","d":"2026-12-24","t":"TuxCare security update for eazy-logger (1 CVE)","f":[["eazy-logger","4.1.0-tuxcare.1"]]},{"s":"tuxcare","id":"CLSA-2026-1798066708","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1798066708.json","d":"2026-12-24","t":"TuxCare security update for eazy-logger (1 CVE)","f":[["eazy-logger","3.1.0-tuxcare.1"]]}],
+"CVE-2024-57077":[{"s":"tuxcare","id":"CLSA-2026-1771891821","u":"https://github.com/cloudlinux/tuxcare-osv/blob/main/data/els_lang/npm/CLSA-2026-1771891821.json","d":"2026-10-15","t":"TuxCare security update for utils-extend (2 CVEs)","f":[["utils-extend","1.0.8-tuxcare.1"]]}]
+}

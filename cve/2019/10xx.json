@@ -1,0 +1,4 @@
+{
+"CVE-2019-1040":[{"s":"schneider","id":"SEVD-2021-285-05","u":"https://download.schneider-electric.com/files?p_Doc_Ref=SEVD-2021-285-05&p_enDocType=Security+and+Safety+Notice&p_File_Name=SEVD-2021-285-05_Conext_Advisor_and_Conext_Control_Security_Notification.pdf","d":"2021-10-12","t":"Conext™ Advisor & Conext™ Control V2"}],
+"CVE-2019-1068":[{"s":"bsi","id":"WID-SEC-2026-3035","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3035","d":"2026-08-27","v":"high","t":"Microsoft SQL Server: Schwachstelle ermöglicht Ausführen von beliebigem Programmcode mit den Rechten des Dienstes"}]
+}

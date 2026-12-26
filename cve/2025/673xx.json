@@ -1,0 +1,4 @@
+{
+"CVE-2025-67326":[{"s":"freebsd","id":"500cc49c-e93b","u":"https://vuxml.freebsd.org/freebsd/500cc49c-e93b-11f0-b8d8-4ccc6adda413.html","d":"2026-01-04","t":"gstreamer1-plugins-bad -- Out-of-bounds reads in MIDI parser","f":[["gstreamer1-plugins-bad","1.26.10"]]}],
+"CVE-2025-67327":[{"s":"freebsd","id":"500cc49c-e93b","u":"https://vuxml.freebsd.org/freebsd/500cc49c-e93b-11f0-b8d8-4ccc6adda413.html","d":"2026-01-04","t":"gstreamer1-plugins-bad -- Out-of-bounds reads in MIDI parser","f":[["gstreamer1-plugins-bad","1.26.10"]]}]
+}

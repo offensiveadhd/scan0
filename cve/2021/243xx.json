@@ -1,0 +1,4 @@
+{
+"CVE-2021-24323":[{"s":"packagist","id":"PKSA-5c3v-z6jw-1fgc","u":"https://github.com/advisories/GHSA-mp46-7x6q-f28m","d":"2022-05-24","t":"woocommerce/woocommerce: Woocommerce Cross-site Scripting via Additional tax classes field when taxes are enabled"}],
+"CVE-2021-24374":[{"s":"packagist","id":"PKSA-ntwh-q4np-8yyx","u":"https://github.com/advisories/GHSA-5hr6-r8h6-wh22","d":"2022-05-24","t":"automattic/jetpack: JetPack Exposure of Resource to Wrong Sphere"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2023-30300":[{"s":"debian","id":"wabt","u":"https://security-tracker.debian.org/tracker/CVE-2023-30300","f":[["bookworm",""],["forky","1.0.33-1"],["trixie","1.0.33-1"]]}],
+"CVE-2023-30362":[{"s":"debian","id":"libcoap3","u":"https://security-tracker.debian.org/tracker/CVE-2023-30362","f":[["bookworm",""],["forky","4.3.1-2"],["trixie","4.3.1-2"]]},{"s":"openeuler","id":"OESA-2023-1701","u":"https://www.openeuler.org/en/security/security-bulletins/detail/?id=openEuler-SA-2023-1701","d":"2026-08-06","v":"high","t":"dsoftbus security update","f":[["dsoftbus","1.0.0-5.oe2203sp1"]]},{"s":"openeuler","id":"OESA-2023-1702","u":"https://www.openeuler.org/en/security/security-bulletins/detail/?id=openEuler-SA-2023-1702","d":"2026-08-06","v":"high","t":"dsoftbus security update","f":[["dsoftbus","1.0.0-5.oe2203sp2"]]}]
+}

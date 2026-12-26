@@ -1,0 +1,5 @@
+{
+"CVE-2022-42139":[{"s":"cisa-ics","id":"ICSA-23-033-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-033-04","d":"2023-02-02","t":"Delta Electronics DVW-W02W2-E2"}],
+"CVE-2022-42140":[{"s":"cisa-ics","id":"ICSA-23-033-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-033-05","d":"2023-02-02","t":"Delta Electronics DX-2100-L1-CN"}],
+"CVE-2022-42188":[{"s":"packagist","id":"PKSA-fsmt-mc91-tyv1","u":"https://github.com/advisories/GHSA-cm22-88qr-7ffh","d":"2022-10-19","t":"lavalite/cms: Lavalite vulnerable to Arbitrary File Read via Directory Traversal"}]
+}

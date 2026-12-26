@@ -1,0 +1,4 @@
+{
+"CVE-2024-35515":[{"s":"debian","id":"sqlitedict","u":"https://security-tracker.debian.org/tracker/CVE-2024-35515","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2024-35585":[{"s":"cisa-ics","id":"ICSMA-25-294-01","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-25-294-01","d":"2025-10-21","t":"Oxford Nanopore Technologies MinKNOW"}]
+}

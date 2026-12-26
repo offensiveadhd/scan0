@@ -1,0 +1,4 @@
+{
+"CVE-2025-42598":[{"s":"jvn","id":"JVNDB-2025-004079","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-004079.html","d":"2025-04-30","v":"high","c":7.8,"t":"Improper access permission settings in multiple SEIKO EPSON printer drivers for Windows OS"}],
+"CVE-2025-42599":[{"s":"jvn","id":"JVNDB-2025-000027","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-000027.html","d":"2026-11-18","v":"critical","c":9.8,"t":"Active! mail vulnerable to stack-based buffer overflow"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2025-56556":[{"s":"packagist","id":"PKSA-mw3q-qm9d-44tk","u":"https://github.com/advisories/GHSA-h8wv-vv58-468h","d":"2025-09-11","t":"intelliants/subrion: Subrion CMS: Authenticated administrators are able to gain escalated access through Run SQL Query tool"}],
+"CVE-2025-56588":[{"s":"packagist","id":"PKSA-shmy-ndn8-n6b3","u":"https://github.com/advisories/GHSA-27hj-48r9-x2vx","d":"2025-10-01","t":"dolibarr/dolibarr: Dolibarr vulnerable to RCE via the computed field parameter"}]
+}

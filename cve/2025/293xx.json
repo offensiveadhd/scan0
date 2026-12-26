@@ -1,0 +1,5 @@
+{
+"CVE-2025-29364":[{"s":"debian","id":"spim","u":"https://security-tracker.debian.org/tracker/CVE-2025-29364","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-29365":[{"s":"debian","id":"spim","u":"https://security-tracker.debian.org/tracker/CVE-2025-29365","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2025-29366":[{"s":"debian","id":"mupen64plus-core","u":"https://security-tracker.debian.org/tracker/CVE-2025-29366","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

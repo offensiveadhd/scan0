@@ -1,0 +1,3 @@
+{
+"CVE-2025-28254":[{"s":"packagist","id":"PKSA-w13x-wff6-ds6q","u":"https://github.com/advisories/GHSA-95j3-435g-vjcp","d":"2025-02-21","t":"leantime/leantime: Leantime affected by Improper Neutralization of HTML Tags"}]
+}

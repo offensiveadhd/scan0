@@ -1,0 +1,3 @@
+{
+"CVE-2025-7899":[{"s":"packagist","id":"PKSA-6dn8-jtbj-nzf7","u":"https://github.com/advisories/GHSA-x769-3cwv-f8hc","d":"2025-07-22","t":"in2code/powermail: Powermail extension for TYPO3 allows Insecure Direct Object Reference"}]
+}

@@ -1,0 +1,7 @@
+{
+"CVE-2025-36236":[{"s":"ncsc-nl","id":"NCSC-2025-0369","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0369","d":"2025-11-18","t":"Kwetsbaarheden verholpen in IBM AIX"}],
+"CVE-2025-36245":[{"s":"ncsc-nl","id":"NCSC-2025-0302","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0302","d":"2025-09-30","t":"Kwetsbaarheid verholpen in IBM InfoSphere"}],
+"CVE-2025-36250":[{"s":"ncsc-nl","id":"NCSC-2025-0369","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0369","d":"2025-11-18","t":"Kwetsbaarheden verholpen in IBM AIX"}],
+"CVE-2025-36251":[{"s":"ncsc-nl","id":"NCSC-2025-0369","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0369","d":"2025-11-18","t":"Kwetsbaarheden verholpen in IBM AIX"}],
+"CVE-2025-36252":[{"s":"bsi","id":"WID-SEC-2026-4508","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4508","d":"2026-11-11","v":"medium","t":"IBM Tape Library: Mehrere Schwachstellen"}]
+}

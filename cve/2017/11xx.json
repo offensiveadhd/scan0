@@ -1,0 +1,3 @@
+{
+"CVE-2017-1110":[{"s":"freebsd","id":"420243e9-a840","u":"https://vuxml.freebsd.org/freebsd/420243e9-a840-11e7-b5af-a4badb2f4699.html","d":"2017-10-03","t":"FreeBSD -- heimdal KDC-REP service name validation vulnerability","f":[["FreeBSD","11.0_11"]]}]
+}

@@ -1,0 +1,8 @@
+{
+"CVE-2002-0901":[{"s":"debian","id":"amanda","u":"https://security-tracker.debian.org/tracker/CVE-2002-0901","f":[["bookworm","2.4.0b6-1"],["forky","2.4.0b6-1"],["trixie","2.4.0b6-1"]]}],
+"CVE-2002-0906":[{"s":"debian","id":"sendmail","u":"https://security-tracker.debian.org/tracker/CVE-2002-0906","f":[["bookworm","8.12.5"],["forky","8.12.5"],["trixie","8.12.5"]]}],
+"CVE-2002-0914":[{"s":"debian","id":"courier","u":"https://security-tracker.debian.org/tracker/CVE-2002-0914","f":[["bookworm","0.46"],["forky","0.46"],["trixie","0.46"]]}],
+"CVE-2002-0916":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2002-0916","f":[["bookworm","2.4.7"],["forky","2.4.7"],["trixie","2.4.7"]]}],
+"CVE-2002-0972":[{"s":"suse","id":"CVE-2002-0972","u":"https://www.suse.com/security/cve/CVE-2002-0972.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-0985":[{"s":"suse","id":"CVE-2002-0985","u":"https://www.suse.com/security/cve/CVE-2002-0985.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}]
+}

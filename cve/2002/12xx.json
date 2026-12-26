@@ -1,0 +1,16 @@
+{
+"CVE-2002-1200":[{"s":"debian","id":"syslog-ng","u":"https://security-tracker.debian.org/tracker/CVE-2002-1200","f":[["bookworm","1.5.21-1"],["forky","1.5.21-1"],["trixie","1.5.21-1"]]}],
+"CVE-2002-1215":[{"s":"debian","id":"heartbeat","u":"https://security-tracker.debian.org/tracker/CVE-2002-1215","f":[["bookworm","0.4.9.2-1"],["forky","0.4.9.2-1"],["trixie","0.4.9.2-1"]]},{"s":"suse","id":"CVE-2002-1215","u":"https://www.suse.com/security/cve/CVE-2002-1215.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2002-1216":[{"s":"debian","id":"tar","u":"https://security-tracker.debian.org/tracker/CVE-2002-1216","f":[["bookworm","1.13.25"],["forky","1.13.25"],["trixie","1.13.25"]]}],
+"CVE-2002-1219":[{"s":"suse","id":"CVE-2002-1219","u":"https://www.suse.com/security/cve/CVE-2002-1219.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2002-1220":[{"s":"suse","id":"CVE-2002-1220","u":"https://www.suse.com/security/cve/CVE-2002-1220.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-1221":[{"s":"suse","id":"CVE-2002-1221","u":"https://www.suse.com/security/cve/CVE-2002-1221.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-1225":[{"s":"debian","id":"heimdal","u":"https://security-tracker.debian.org/tracker/CVE-2002-1225","f":[["bookworm","0.4e-21"],["forky","0.4e-21"],["trixie","0.4e-21"]]}],
+"CVE-2002-1226":[{"s":"debian","id":"heimdal","u":"https://security-tracker.debian.org/tracker/CVE-2002-1226","f":[["bookworm","0.4e-21"],["forky","0.4e-21"],["trixie","0.4e-21"]]}],
+"CVE-2002-1227":[{"s":"debian","id":"pam","u":"https://security-tracker.debian.org/tracker/CVE-2002-1227","f":[["bookworm","0.76-6"],["forky","0.76-6"],["trixie","0.76-6"]]}],
+"CVE-2002-1232":[{"s":"debian","id":"nis","u":"https://security-tracker.debian.org/tracker/CVE-2002-1232","f":[["bookworm","3.9-6.2"],["forky","3.9-6.2"],["trixie","3.9-6.2"]]}],
+"CVE-2002-1235":[{"s":"debian","id":"heimdal","u":"https://security-tracker.debian.org/tracker/CVE-2002-1235","f":[["bookworm","0.4e-22"],["forky","0.4e-22"],["trixie","0.4e-22"]]},{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2002-1235","f":[["bookworm","1.2.6-2"],["forky","1.2.6-2"],["trixie","1.2.6-2"]]}],
+"CVE-2002-1271":[{"s":"debian","id":"libmailtools-perl","u":"https://security-tracker.debian.org/tracker/CVE-2002-1271","f":[["bookworm","1.51"],["forky","1.51"],["trixie","1.51"]]}],
+"CVE-2002-1275":[{"s":"debian","id":"html2ps","u":"https://security-tracker.debian.org/tracker/CVE-2002-1275","f":[["bookworm","1.0b3-2"],["forky","1.0b3-2"],["trixie","1.0b3-2"]]}],
+"CVE-2002-1277":[{"s":"debian","id":"wmaker","u":"https://security-tracker.debian.org/tracker/CVE-2002-1277","f":[["bookworm","0.80.1-4"],["forky","0.80.1-4"],["trixie","0.80.1-4"]]}]
+}
