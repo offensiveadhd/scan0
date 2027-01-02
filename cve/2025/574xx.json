@@ -1,0 +1,3 @@
+{
+"CVE-2025-57407":[{"s":"packagist","id":"PKSA-v2hc-nbhw-8p3x","u":"https://github.com/advisories/GHSA-46v4-5mc8-q2cf","d":"2025-09-23","t":"gp247/core: GP247 and S-Cart have a stored cross-site scripting (XSS) vulnerability"},{"s":"packagist","id":"PKSA-xf3w-3q5q-ksrg","u":"https://github.com/advisories/GHSA-46v4-5mc8-q2cf","d":"2025-09-23","t":"s-cart/core: GP247 and S-Cart have a stored cross-site scripting (XSS) vulnerability"}]
+}

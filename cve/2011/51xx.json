@@ -1,0 +1,5 @@
+{
+"CVE-2011-5129":[{"s":"suse","id":"CVE-2011-5129","u":"https://www.suse.com/security/cve/CVE-2011-5129.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2011-5163":[{"s":"cisa-ics","id":"ICSA-11-279-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-11-279-02","d":"2025-06-09","t":"CitectSCADA and Mitsubishi MX4 SCADA Batch Server Buffer Overflow"}],
+"CVE-2011-5174":[{"s":"suse","id":"CVE-2011-5174","u":"https://www.suse.com/security/cve/CVE-2011-5174.html","d":"2026-12-10","v":"moderate","f":[["SUSE Linux Enterprise Server 11 SP3-TERADATA","intel-SINIT-1-0.81.3.2"],["SUSE Linux Enterprise Server 11 SP4","intel-SINIT-1-0.81.3.2"],["SUSE Linux Enterprise Server for SAP Applications 11 SP4","intel-SINIT-1-0.81.3.2"]]}]
+}

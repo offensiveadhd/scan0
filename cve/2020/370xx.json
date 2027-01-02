@@ -1,0 +1,3 @@
+{
+"CVE-2020-37014":[{"s":"debian","id":"tryton-sao","u":"https://security-tracker.debian.org/tracker/CVE-2020-37014","f":[["bookworm","5.0.26-1"],["forky","5.0.26-1"],["trixie","5.0.26-1"]]}]
+}

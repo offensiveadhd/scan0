@@ -1,0 +1,8 @@
+{
+"CVE-2014-0602":[{"s":"suse","id":"CVE-2014-0602","u":"https://www.suse.com/security/cve/CVE-2014-0602.html","d":"2026-12-10","v":"important","x":{"status":"under review"}}],
+"CVE-2014-0609":[{"s":"suse","id":"CVE-2014-0609","u":"https://www.suse.com/security/cve/CVE-2014-0609.html","d":"2026-12-10","v":"critical","x":{"status":"under review"}}],
+"CVE-2014-0610":[{"s":"suse","id":"CVE-2014-0610","u":"https://www.suse.com/security/cve/CVE-2014-0610.html","d":"2026-12-10","v":"important","x":{"status":"under review"}}],
+"CVE-2014-0611":[{"s":"suse","id":"CVE-2014-0611","u":"https://www.suse.com/security/cve/CVE-2014-0611.html","d":"2026-12-10","v":"important","x":{"status":"under review"}}],
+"CVE-2014-0625":[{"s":"suse","id":"CVE-2014-0625","u":"https://www.suse.com/security/cve/CVE-2014-0625.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-0691":[{"s":"suse","id":"CVE-2014-0691","u":"https://www.suse.com/security/cve/CVE-2014-0691.html","d":"2026-12-10","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","kernel-docs-3.0.101-63.1"],["SUSE Linux Enterprise Desktop 12 SP1","kernel-default-3.12.49-11.1"],["SUSE Linux Enterprise Desktop 12 SP2","kernel-default-4.4.21-69.1"],["SUSE Linux Enterprise Desktop 12 SP3","kernel-default-4.4.73-5.1"],["SUSE Linux Enterprise Desktop 12 SP4","kernel-default-4.12.14-94.41.1"],["SUSE Linux Enterprise Desktop 12","kernel-default-3.12.28-4.6"]]}]
+}

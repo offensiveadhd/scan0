@@ -1,0 +1,4 @@
+{
+"CVE-2023-23108":[{"s":"debian","id":"crasm","u":"https://security-tracker.debian.org/tracker/CVE-2023-23108","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2023-23109":[{"s":"debian","id":"crasm","u":"https://security-tracker.debian.org/tracker/CVE-2023-23109","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

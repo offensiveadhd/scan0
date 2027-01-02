@@ -1,0 +1,4 @@
+{
+"CVE-2025-63498":[{"s":"debian","id":"sogo","u":"https://security-tracker.debian.org/tracker/CVE-2025-63498","f":[["bookworm","5.8.0-2+deb12u1"],["trixie","5.12.1-3+deb13u1"]]}],
+"CVE-2025-63499":[{"s":"debian","id":"sogo","u":"https://security-tracker.debian.org/tracker/CVE-2025-63499","f":[["bookworm","5.8.0-2+deb12u1"],["trixie","5.12.1-3+deb13u1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2011-20001":[{"s":"cisa-ics","id":"ICSA-25-294-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-294-03","d":"2025-10-14","t":"Siemens SIMATIC S7-1200 CPU V1/V2 Devices"},{"s":"siemens","id":"SSA-625789","u":"https://cert-portal.siemens.com/productcert/html/ssa-625789.html","d":"2025-10-14","t":"SSA-625789: Multiple Vulnerabilities in SIMATIC S7-1200 CPU V1/V2 Devices"}],
+"CVE-2011-20002":[{"s":"cisa-ics","id":"ICSA-25-294-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-294-03","d":"2025-10-14","t":"Siemens SIMATIC S7-1200 CPU V1/V2 Devices"},{"s":"siemens","id":"SSA-625789","u":"https://cert-portal.siemens.com/productcert/html/ssa-625789.html","d":"2025-10-14","t":"SSA-625789: Multiple Vulnerabilities in SIMATIC S7-1200 CPU V1/V2 Devices"}]
+}

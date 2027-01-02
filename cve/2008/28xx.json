@@ -1,0 +1,19 @@
+{
+"CVE-2008-2800":[{"s":"suse","id":"CVE-2008-2800","u":"https://www.suse.com/security/cve/CVE-2008-2800.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2801":[{"s":"suse","id":"CVE-2008-2801","u":"https://www.suse.com/security/cve/CVE-2008-2801.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2802":[{"s":"suse","id":"CVE-2008-2802","u":"https://www.suse.com/security/cve/CVE-2008-2802.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2803":[{"s":"suse","id":"CVE-2008-2803","u":"https://www.suse.com/security/cve/CVE-2008-2803.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2804":[{"s":"suse","id":"CVE-2008-2804","u":"https://www.suse.com/security/cve/CVE-2008-2804.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2805":[{"s":"suse","id":"CVE-2008-2805","u":"https://www.suse.com/security/cve/CVE-2008-2805.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2806":[{"s":"suse","id":"CVE-2008-2806","u":"https://www.suse.com/security/cve/CVE-2008-2806.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2807":[{"s":"suse","id":"CVE-2008-2807","u":"https://www.suse.com/security/cve/CVE-2008-2807.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2808":[{"s":"suse","id":"CVE-2008-2808","u":"https://www.suse.com/security/cve/CVE-2008-2808.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2809":[{"s":"suse","id":"CVE-2008-2809","u":"https://www.suse.com/security/cve/CVE-2008-2809.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2810":[{"s":"suse","id":"CVE-2008-2810","u":"https://www.suse.com/security/cve/CVE-2008-2810.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2811":[{"s":"suse","id":"CVE-2008-2811","u":"https://www.suse.com/security/cve/CVE-2008-2811.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2008-2812":[{"s":"suse","id":"CVE-2008-2812","u":"https://www.suse.com/security/cve/CVE-2008-2812.html","d":"2026-12-11","v":"important","x":{"status":"not affected"}}],
+"CVE-2008-2826":[{"s":"suse","id":"CVE-2008-2826","u":"https://www.suse.com/security/cve/CVE-2008-2826.html","d":"2026-12-11","v":"moderate","x":{"status":"not affected"}}],
+"CVE-2008-2827":[{"s":"debian","id":"perl","u":"https://security-tracker.debian.org/tracker/CVE-2008-2827","v":"medium","f":[["bookworm","5.10.0-11"],["forky","5.10.0-11"],["trixie","5.10.0-11"]]},{"s":"suse","id":"CVE-2008-2827","u":"https://www.suse.com/security/cve/CVE-2008-2827.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2008-2829":[{"s":"suse","id":"CVE-2008-2829","u":"https://www.suse.com/security/cve/CVE-2008-2829.html","d":"2026-12-11","v":"important","f":[["SUSE Linux Enterprise Server 11 SP2","apache2-mod_php5-5.2.14-0.7.24.1"]]},{"s":"freebsd","id":"27d01223-c457","u":"https://vuxml.freebsd.org/freebsd/27d01223-c457-11dd-a721-0030843d3802.html","d":"2008-12-07","t":"php -- multiple vulnerabilities","f":[["php5","5.2.7"]]}],
+"CVE-2008-2852":[{"s":"freebsd","id":"bc6a7e79-e111","u":"https://vuxml.freebsd.org/freebsd/bc6a7e79-e111-11dd-afcd-00e0815b8da8.html","d":"2009-01-13","t":"cgiwrap -- XSS Vulnerability","f":[["cgiwrap","4.0_2"]]}]
+}

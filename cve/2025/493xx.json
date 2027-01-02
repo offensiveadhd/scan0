@@ -1,0 +1,4 @@
+{
+"CVE-2025-49384":[{"s":"jvn","id":"JVNDB-2025-007390","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-007390.html","d":"2025-06-24","t":"Trend Micro Internet Security and Trend Micro Maximum Security vulnerable to link following local privilege escalation (CVE-2025-49384, CVE-2025-49385)"}],
+"CVE-2025-49385":[{"s":"jvn","id":"JVNDB-2025-007390","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-007390.html","d":"2025-06-24","t":"Trend Micro Internet Security and Trend Micro Maximum Security vulnerable to link following local privilege escalation (CVE-2025-49384, CVE-2025-49385)"}]
+}

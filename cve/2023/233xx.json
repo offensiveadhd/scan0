@@ -1,0 +1,4 @@
+{
+"CVE-2023-23333":[{"s":"jvn","id":"JVNDB-2022-001923","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-001923.html","d":"2026-11-18","v":"critical","c":9.8,"t":"Multiple vulnerabilities in CONTEC SolarView Compact"}],
+"CVE-2023-23384":[{"s":"siemens","id":"SSA-556635","u":"https://cert-portal.siemens.com/productcert/html/ssa-556635.html","d":"2024-04-09","t":"SSA-556635: Multiple Vulnerabilities in Telecontrol Server Basic before V3.1.2.0"}]
+}

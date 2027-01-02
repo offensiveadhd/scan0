@@ -1,0 +1,4 @@
+{
+"CVE-2023-36915":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-36915","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}],
+"CVE-2023-36916":[{"s":"debian","id":"gtkwave","u":"https://security-tracker.debian.org/tracker/CVE-2023-36916","f":[["bookworm","3.3.118-0.1~deb12u1"],["forky","3.3.118-0.1"],["trixie","3.3.118-0.1"]]}]
+}

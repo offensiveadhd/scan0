@@ -1,0 +1,4 @@
+{
+"CVE-2025-65345":[{"s":"packagist","id":"PKSA-hxrf-fpvh-g3vm","u":"https://github.com/advisories/GHSA-rr44-8j7r-jg2q","d":"2025-12-03","t":"alexusmai/laravel-file-manager: alexusmai laravel-file-manager is vulnerable to Directory Traversal"}],
+"CVE-2025-65346":[{"s":"packagist","id":"PKSA-1wr2-d1dm-qbvs","u":"https://github.com/advisories/GHSA-q5hg-wppq-r2cc","d":"2025-12-04","t":"alexusmai/laravel-file-manager: alexusmai laravel-file-manager is vulnerable to Directory Traversal via the unzip/extraction functionality"}]
+}

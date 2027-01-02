@@ -1,0 +1,8 @@
+{
+"CVE-2004-1909":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2004-1909","f":[["bookworm","0.68.1"],["forky","0.68.1"],["trixie","0.68.1"]]}],
+"CVE-2004-1915":[{"s":"debian","id":"lcdproc","u":"https://security-tracker.debian.org/tracker/CVE-2004-1915","f":[["bookworm","0.4.5"],["forky","0.4.5"],["trixie","0.4.5"]]}],
+"CVE-2004-1916":[{"s":"debian","id":"lcdproc","u":"https://security-tracker.debian.org/tracker/CVE-2004-1916","f":[["bookworm","0.4.5"],["forky","0.4.5"],["trixie","0.4.5"]]}],
+"CVE-2004-1917":[{"s":"debian","id":"lcdproc","u":"https://security-tracker.debian.org/tracker/CVE-2004-1917","f":[["bookworm","0.4.5"],["forky","0.4.5"],["trixie","0.4.5"]]}],
+"CVE-2004-1948":[{"s":"debian","id":"ncftp","u":"https://security-tracker.debian.org/tracker/CVE-2004-1948","v":"low","f":[["bookworm","2:3.1.8-1"],["forky","2:3.1.8-1"],["trixie","2:3.1.8-1"]]}],
+"CVE-2004-1951":[{"s":"debian","id":"xine-ui","u":"https://security-tracker.debian.org/tracker/CVE-2004-1951","f":[["bookworm","0.99.1"],["forky","0.99.1"],["trixie","0.99.1"]]}]
+}

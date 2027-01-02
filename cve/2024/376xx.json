@@ -1,0 +1,4 @@
+{
+"CVE-2024-37674":[{"s":"bitnami","id":"BIT-moodle-2024-37674","u":"https://github.com/bitnami/vulndb/blob/main/data/moodle/BIT-moodle-2024-37674.json","d":"2026-09-08","v":"medium","f":[["moodle","4.1.10"]]}],
+"CVE-2024-37676":[{"s":"alpine","id":"htop","u":"https://security.alpinelinux.org/vuln/CVE-2024-37676","f":[["3.22","3.4.1-r1"],["3.23","3.4.1-r2"],["3.24","3.5.3-r0"],["3.25","3.5.3-r0"],["edge","3.5.3-r0"]]},{"s":"azure-linux","id":"AZL-42826","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-42826.json","d":"2026-03-10","t":"CVE-2024-37676 affecting package htop 3.0.5-5","f":[["htop",""]]},{"s":"docker-dhi","id":"DHI-5ofg-hodk-droo-pxea","u":"https://github.com/docker-hardened-images/advisories/blob/main/dhi/osv/2026/DHI-5ofg-hodk-droo-pxea.json","d":"2026-12-02","t":"An issue in htop-dev htop v.2.20 allows a local attacker to cause an out-of-bounds access in the…","f":[["htop","3.4.1-r2"]]}]
+}

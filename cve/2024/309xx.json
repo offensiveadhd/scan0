@@ -1,0 +1,5 @@
+{
+"CVE-2024-30916":[{"s":"debian","id":"fastdds","u":"https://security-tracker.debian.org/tracker/CVE-2024-30916","f":[["bookworm",""],["trixie","2.14.1+ds-1"]]}],
+"CVE-2024-30917":[{"s":"debian","id":"fastdds","u":"https://security-tracker.debian.org/tracker/CVE-2024-30917","f":[["bookworm",""],["trixie","2.14.1+ds-1"]]}],
+"CVE-2024-30949":[{"s":"debian","id":"newlib","u":"https://security-tracker.debian.org/tracker/CVE-2024-30949","f":[["bookworm",""],["forky","4.4.0.20231231-2"],["trixie","4.4.0.20231231-2"]]}]
+}

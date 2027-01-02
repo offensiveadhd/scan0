@@ -1,0 +1,4 @@
+{
+"CVE-2025-45333":[{"s":"debian","id":"berkeley-abc","u":"https://security-tracker.debian.org/tracker/CVE-2025-45333","f":[["bookworm",""]]}],
+"CVE-2025-45346":[{"s":"packagist","id":"PKSA-x8hh-kxkq-ppkk","u":"https://github.com/advisories/GHSA-hq25-vp56-qr86","d":"2025-07-29","t":"bacula-web/bacula-web: Bacula-web SQL Injection Vulnerability"}]
+}

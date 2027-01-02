@@ -1,0 +1,10 @@
+{
+"CVE-2024-41254":[{"s":"chainguard","id":"litestream","u":"https://images.chainguard.dev/security/CVE-2024-41254","f":[["chainguard","0.5.2-r0"]]}],
+"CVE-2024-41255":[{"s":"go","id":"GO-2024-3033","u":"https://pkg.go.dev/vuln/GO-2024-3033","d":"2024-08-19","t":"Filestash configured to skip TLS certificate verification when using the FTPS protocol in github.com/mickael-kerjean/filestash","f":[["github.com/mickael-kerjean/filestash",""]]}],
+"CVE-2024-41256":[{"s":"go","id":"GO-2024-3035","u":"https://pkg.go.dev/vuln/GO-2024-3035","d":"2024-08-06","t":"Filestash skips TLS certificate verification process when sending out email verification codes in github.com/mickael-kerjean/filestash","f":[["github.com/mickael-kerjean/filestash",""]]}],
+"CVE-2024-41259":[{"s":"go","id":"GO-2024-3029","u":"https://pkg.go.dev/vuln/GO-2024-3029","d":"2024-08-06","t":"Navidrome uses MD5 hashing algorithm in github.com/navidrome/navidrome","f":[["github.com/navidrome/navidrome",""]]}],
+"CVE-2024-41260":[{"s":"go","id":"GO-2024-3057","u":"https://pkg.go.dev/vuln/GO-2024-3057","d":"2025-12-16","t":"NetBird uses a static initialization vector (IV) in github.com/netbirdio/netbird","f":[["github.com/netbirdio/netbird","0.29.2"]]}],
+"CVE-2024-41264":[{"s":"go","id":"GO-2024-3026","u":"https://pkg.go.dev/vuln/GO-2024-3026","d":"2024-08-06","t":"casdoor's use of`ssh.InsecureIgnoreHostKey()` disables host key verification in github.com/casdoor/casdoor","f":[["github.com/casdoor/casdoor",""]]}],
+"CVE-2024-41265":[{"s":"go","id":"GO-2024-3036","u":"https://pkg.go.dev/vuln/GO-2024-3036","d":"2025-12-16","t":"cortex establishes TLS connections with `InsecureSkipVerify` set to `true` in github.com/cortexproject/cortex","f":[["github.com/cortexlabs/cortex",""]]}],
+"CVE-2024-41270":[{"s":"go","id":"GO-2024-3058","u":"https://pkg.go.dev/vuln/GO-2024-3058","d":"2024-08-19","t":"Gorush uses deprecated TLS versions in github.com/appleboy/gorush","f":[["github.com/appleboy/gorush","1.18.5"]]}]
+}

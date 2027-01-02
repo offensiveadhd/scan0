@@ -1,0 +1,5 @@
+{
+"CVE-2002-1623":[{"s":"suse","id":"CVE-2002-1623","u":"https://www.suse.com/security/cve/CVE-2002-1623.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2002-1661":[{"s":"freebsd","id":"f7a3b18c-624c","u":"https://vuxml.freebsd.org/freebsd/f7a3b18c-624c-4703-9756-b6b27429e5b0.html","d":"2005-05-13","t":"leafnode denial-of-service triggered by article request","f":[["leafnode","1.9.30"]]}],
+"CVE-2002-1697":[{"s":"debian","id":"vtun","u":"https://security-tracker.debian.org/tracker/CVE-2002-1697","f":[["bookworm","2.6-1"]]}]
+}

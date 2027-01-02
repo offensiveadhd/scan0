@@ -1,0 +1,4 @@
+{
+"CVE-2003-1167":[{"s":"freebsd","id":"1613db79-8e52","u":"https://vuxml.freebsd.org/freebsd/1613db79-8e52-11da-8426-000fea0a9611.html","d":"2006-02-07","t":"kpopup -- local root exploit and local denial of service","f":[["kpopup",""]]}],
+"CVE-2003-1170":[{"s":"freebsd","id":"1613db79-8e52","u":"https://vuxml.freebsd.org/freebsd/1613db79-8e52-11da-8426-000fea0a9611.html","d":"2006-02-07","t":"kpopup -- local root exploit and local denial of service","f":[["kpopup",""]]}]
+}

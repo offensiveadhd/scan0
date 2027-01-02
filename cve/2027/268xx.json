@@ -1,0 +1,5 @@
+{
+"CVE-2027-26801":[{"s":"euvd","id":"EUVD-2027-0111","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2027-0111","d":"2027-01-02","c":4.3}],
+"CVE-2027-26802":[{"s":"euvd","id":"EUVD-2027-0110","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2027-0110","d":"2027-01-02","c":5.3}],
+"CVE-2027-26806":[{"s":"euvd","id":"EUVD-2027-0118","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2027-0118","d":"2027-01-02","c":6.5}]
+}

@@ -1,0 +1,8 @@
+{
+"CVE-2004-1834":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2004-1834","f":[["bookworm","2.0.53-1"],["forky","2.0.53-1"],["trixie","2.0.53-1"]]}],
+"CVE-2004-1876":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2004-1876","f":[["bookworm","0.70-1"],["forky","0.70-1"],["trixie","0.70-1"]]}],
+"CVE-2004-1895":[{"s":"suse","id":"CVE-2004-1895","u":"https://www.suse.com/security/cve/CVE-2004-1895.html","d":"2026-12-12","v":"low","x":{"status":"under review"}}],
+"CVE-2004-1897":[{"s":"debian","id":"monit","u":"https://security-tracker.debian.org/tracker/CVE-2004-1897","f":[["bookworm","1:4.2.1-1"],["forky","1:4.2.1-1"],["trixie","1:4.2.1-1"]]}],
+"CVE-2004-1898":[{"s":"debian","id":"monit","u":"https://security-tracker.debian.org/tracker/CVE-2004-1898","f":[["bookworm","1:4.2.1-1"],["forky","1:4.2.1-1"],["trixie","1:4.2.1-1"]]}],
+"CVE-2004-1899":[{"s":"debian","id":"monit","u":"https://security-tracker.debian.org/tracker/CVE-2004-1899","f":[["bookworm","1:4.2.1"],["forky","1:4.2.1"],["trixie","1:4.2.1"]]}]
+}

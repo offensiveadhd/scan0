@@ -1,0 +1,5 @@
+{
+"CVE-2009-4786":[{"s":"freebsd","id":"bec38383-e6cb","u":"https://vuxml.freebsd.org/freebsd/bec38383-e6cb-11de-bdd4-000c2930e89b.html","d":"2010-05-02","t":"pligg -- Cross-Site Scripting and Cross-Site Request Forgery","f":[["pligg","1.0.3b"]]}],
+"CVE-2009-4787":[{"s":"freebsd","id":"bec38383-e6cb","u":"https://vuxml.freebsd.org/freebsd/bec38383-e6cb-11de-bdd4-000c2930e89b.html","d":"2010-05-02","t":"pligg -- Cross-Site Scripting and Cross-Site Request Forgery","f":[["pligg","1.0.3b"]]}],
+"CVE-2009-4788":[{"s":"freebsd","id":"bec38383-e6cb","u":"https://vuxml.freebsd.org/freebsd/bec38383-e6cb-11de-bdd4-000c2930e89b.html","d":"2010-05-02","t":"pligg -- Cross-Site Scripting and Cross-Site Request Forgery","f":[["pligg","1.0.3b"]]}]
+}

@@ -1,0 +1,19 @@
+{
+"CVE-2026-161408":[{"s":"euvd","id":"EUVD-2026-169347","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169347","d":"2026-12-29","c":8.7}],
+"CVE-2026-161409":[{"s":"euvd","id":"EUVD-2026-169348","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169348","d":"2026-12-29","c":7.7}],
+"CVE-2026-161444":[{"s":"euvd","id":"EUVD-2026-169377","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169377","d":"2026-12-29","c":6.5},{"s":"bsi","id":"WID-SEC-2026-5583","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5583","d":"2026-12-29","v":"high","t":"Keycloak: Mehrere Schwachstellen","x":{"noPatch":true}}],
+"CVE-2026-161447":[{"s":"euvd","id":"EUVD-2026-169382","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169382","d":"2026-12-29","c":6.5},{"s":"bsi","id":"WID-SEC-2026-5583","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5583","d":"2026-12-29","v":"high","t":"Keycloak: Mehrere Schwachstellen","x":{"noPatch":true}}],
+"CVE-2026-161452":[{"s":"euvd","id":"EUVD-2026-169386","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169386","d":"2026-12-29","c":6.4},{"s":"bsi","id":"WID-SEC-2026-5583","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5583","d":"2026-12-29","v":"high","t":"Keycloak: Mehrere Schwachstellen","x":{"noPatch":true}}],
+"CVE-2026-161467":[{"s":"euvd","id":"EUVD-2026-169433","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169433","d":"2026-12-29","c":8.7}],
+"CVE-2026-161468":[{"s":"euvd","id":"EUVD-2026-169434","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169434","d":"2026-12-29","c":8.7}],
+"CVE-2026-161469":[{"s":"euvd","id":"EUVD-2026-169435","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169435","d":"2026-12-29","c":9.3}],
+"CVE-2026-161471":[{"s":"euvd","id":"EUVD-2026-169431","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169431","d":"2026-12-29","c":4.3},{"s":"bsi","id":"WID-SEC-2026-5583","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5583","d":"2026-12-29","v":"high","t":"Keycloak: Mehrere Schwachstellen","x":{"noPatch":true}}],
+"CVE-2026-161472":[{"s":"euvd","id":"EUVD-2026-169432","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169432","d":"2026-12-29","c":8.1},{"s":"bsi","id":"WID-SEC-2026-5583","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5583","d":"2026-12-29","v":"high","t":"Keycloak: Mehrere Schwachstellen","x":{"noPatch":true}}],
+"CVE-2026-161483":[{"s":"euvd","id":"EUVD-2026-169449","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169449","d":"2026-12-29","c":8.6},{"s":"bsi","id":"WID-SEC-2026-5587","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5587","d":"2026-12-29","v":"critical","t":"xwiki: Mehrere Schwachstellen"}],
+"CVE-2026-161488":[{"s":"euvd","id":"EUVD-2026-172089","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172089","d":"2026-12-31","c":5.1}],
+"CVE-2026-161489":[{"s":"euvd","id":"EUVD-2026-172082","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-172082","d":"2026-12-31","c":6.3}],
+"CVE-2026-161494":[{"s":"euvd","id":"EUVD-2026-169509","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169509","d":"2026-12-29","c":7.7}],
+"CVE-2026-161496":[{"s":"euvd","id":"EUVD-2026-169508","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169508","d":"2026-12-29","c":8.6}],
+"CVE-2026-161498":[{"s":"euvd","id":"EUVD-2026-170002","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-170002","d":"2026-12-30","c":5.3}],
+"CVE-2026-161499":[{"s":"euvd","id":"EUVD-2026-170041","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-170041","d":"2026-12-30","c":9.4}]
+}

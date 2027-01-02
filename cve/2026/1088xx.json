@@ -1,0 +1,7 @@
+{
+"CVE-2026-108822":[{"s":"debian","id":"kamailio","u":"https://security-tracker.debian.org/tracker/CVE-2026-108822","f":[["bookworm",""],["forky","6.1.5-1"],["trixie",""]]}],
+"CVE-2026-108830":[{"s":"debian","id":"janus","u":"https://security-tracker.debian.org/tracker/CVE-2026-108830","f":[["bookworm",""],["forky",""]]}],
+"CVE-2026-108831":[{"s":"debian","id":"janus","u":"https://security-tracker.debian.org/tracker/CVE-2026-108831","f":[["bookworm",""],["forky",""]]}],
+"CVE-2026-108836":[{"s":"bsi","id":"WID-SEC-2026-3890","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3890","d":"2026-10-13","v":"medium","t":"Ollama: Schwachstelle ermöglicht Umgehen von Sicherheitsvorkehrungen"}],
+"CVE-2026-108838":[{"s":"euvd","id":"EUVD-2026-117108","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-117108","d":"2026-11-08","c":3.3}]
+}

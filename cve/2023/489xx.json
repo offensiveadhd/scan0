@@ -1,0 +1,11 @@
+{
+"CVE-2023-48945":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48945","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48946":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48946","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48947":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48947","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48948":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48948","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48949":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48949","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48950":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48950","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48951":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48951","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48952":[{"s":"debian","id":"virtuoso-opensource","u":"https://security-tracker.debian.org/tracker/CVE-2023-48952","f":[["bookworm",""],["forky","7.2.12+dfsg-0.2"],["trixie","7.2.12+dfsg-0.2"]]}],
+"CVE-2023-48966":[{"s":"packagist","id":"PKSA-v7jp-ch4q-h2qt","u":"https://github.com/advisories/GHSA-7gq9-p94f-g5v9","d":"2023-12-04","t":"zoujingli/thinkadmin: ThinkAdmin arbitrary file upload vulnerability"}]
+}

@@ -1,0 +1,9 @@
+{
+"CVE-2026-104591":[{"s":"debian","id":"libosmocore","u":"https://security-tracker.debian.org/tracker/CVE-2026-104591","f":[["bookworm",""],["forky","1.14.2-1"],["trixie",""]]}],
+"CVE-2026-104592":[{"s":"debian","id":"libosmocore","u":"https://security-tracker.debian.org/tracker/CVE-2026-104592","f":[["bookworm",""],["forky","1.14.2-1"],["trixie",""]]}],
+"CVE-2026-104593":[{"s":"debian","id":"osmo-msc","u":"https://security-tracker.debian.org/tracker/CVE-2026-104593","f":[["bookworm",""],["forky","1.16.0+dfsg1-2"],["trixie",""]]}],
+"CVE-2026-104594":[{"s":"debian","id":"libosmocore","u":"https://security-tracker.debian.org/tracker/CVE-2026-104594","f":[["bookworm",""],["forky","1.14.2-1"],["trixie",""]]}],
+"CVE-2026-104596":[{"s":"debian","id":"libosmocore","u":"https://security-tracker.debian.org/tracker/CVE-2026-104596","f":[["bookworm",""],["forky","1.14.2-1"],["trixie",""]]}],
+"CVE-2026-104597":[{"s":"debian","id":"libosmocore","u":"https://security-tracker.debian.org/tracker/CVE-2026-104597","f":[["bookworm",""],["forky","1.14.2-1"],["trixie",""]]}],
+"CVE-2026-104598":[{"s":"debian","id":"libosmo-sigtran","u":"https://security-tracker.debian.org/tracker/CVE-2026-104598","f":[["forky","2.3.0-1"],["trixie",""]]}]
+}

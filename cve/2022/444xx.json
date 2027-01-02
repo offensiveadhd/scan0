@@ -1,0 +1,19 @@
+{
+"CVE-2022-44425":[{"s":"android","id":"ASB-A-258731891","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44426":[{"s":"android","id":"ASB-A-258728978","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44427":[{"s":"android","id":"ASB-A-258736883","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44428":[{"s":"android","id":"ASB-A-258741356","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44429":[{"s":"android","id":"ASB-A-258743555","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44430":[{"s":"android","id":"ASB-A-258749708","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44431":[{"s":"android","id":"ASB-A-258741360","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44432":[{"s":"android","id":"ASB-A-258743558","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44434":[{"s":"android","id":"ASB-A-258760518","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44435":[{"s":"android","id":"ASB-A-258759189","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44436":[{"s":"android","id":"ASB-A-258760519","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44437":[{"s":"android","id":"ASB-A-258759192","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44438":[{"s":"android","id":"ASB-A-258760781","u":"https://source.android.com/security/bulletin/2023-01-01","d":"2023-01-01","v":"high","f":[["Android","patch level 2023-01-05"]]}],
+"CVE-2022-44449":[{"s":"jvn","id":"JVNDB-2022-000098","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000098.html","d":"2022-12-19","v":"medium","c":4.8,"t":"Zenphoto vulnerable to cross-site scripting"}],
+"CVE-2022-44451":[{"s":"debian","id":"openbabel","u":"https://security-tracker.debian.org/tracker/CVE-2022-44451","f":[["bookworm",""],["forky","3.2.0+dfsg-1"],["trixie",""]]}],
+"CVE-2022-44456":[{"s":"cisa-ics","id":"ICSA-22-347-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-347-03","d":"2023-01-19","t":"Contec CONPROSYS HMI System (CHS)"},{"s":"jvn","id":"JVNDB-2022-002779","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-002779.html","d":"2023-01-11","v":"critical","c":10,"t":"Multiple vulnerabilities in Contec CONPROSYS HMI System (CHS)"}],
+"CVE-2022-44457":[{"s":"cisa-ics","id":"ICSA-22-258-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-258-04","d":"2022-12-13","t":"Siemens Mendix SAML Module"},{"s":"siemens","id":"SSA-638652","u":"https://cert-portal.siemens.com/productcert/pdf/ssa-638652.pdf","d":"2022-12-13","t":"SSA-638652: Authentication Bypass Vulnerability in Mendix SAML Module"}]
+}

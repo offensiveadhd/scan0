@@ -1,0 +1,7 @@
+{
+"CVE-2025-67500":[{"s":"bitnami","id":"BIT-mastodon-2025-67500","u":"https://github.com/bitnami/vulndb/blob/main/data/mastodon/BIT-mastodon-2025-67500.json","d":"2026-10-05","v":"low","t":"Mastodon Error Handling Discrepancy Enables Private Status Existence Enumeration","f":[["mastodon","4.5.3"]]}],
+"CVE-2025-67507":[{"s":"packagist","id":"PKSA-yb9k-ykqx-p2zw","u":"https://github.com/advisories/GHSA-pvcv-q3q7-266g","d":"2025-12-09","t":"filament/filament: Filament multi-factor authentication (app) recovery codes can be used multiple times"}],
+"CVE-2025-67508":[{"s":"go","id":"GO-2025-4232","u":"https://pkg.go.dev/vuln/GO-2025-4232","d":"2025-12-15","t":"gardenctl is vulnerable to Command Injection when used with non‑POSIX shells in github.com/gardener/gardenctl-v2","f":[["github.com/gardener/gardenctl-v2","0.0.0-20251107111549-0bdc484cb5fb"]]}],
+"CVE-2025-67509":[{"s":"packagist","id":"PKSA-3v4g-ypy5-yqkt","u":"https://github.com/neuron-core/neuron-ai/security/advisories/GHSA-j8g6-5gqc-mq36","d":"2025-12-09","t":"neuron-core/neuron-ai: MySQLSelectTool “read-only” bypass via `SELECT ... INTO OUTFILE` (file write → potential RCE)"}],
+"CVE-2025-67510":[{"s":"packagist","id":"PKSA-v9n6-t7d1-c4nb","u":"https://github.com/neuron-core/neuron-ai/security/advisories/GHSA-898v-775g-777c","d":"2025-12-09","t":"neuron-core/neuron-ai: MySQLWriteTool allows arbitrary/destructive SQL when exposed to untrusted prompts (agent “footgun”)"}]
+}

@@ -1,0 +1,3 @@
+{
+"CVE-2026-161067":[{"s":"euvd","id":"EUVD-2026-169438","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-169438","d":"2026-12-29","c":6.6},{"s":"debian","id":"python-httpx2","u":"https://security-tracker.debian.org/tracker/CVE-2026-161067","f":[["forky","2.18.1-1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2011-3712":[{"s":"packagist","id":"PKSA-sw2c-m9vp-fz11","u":"https://github.com/advisories/GHSA-r7p6-fr3x-r877","d":"2022-05-17","t":"cakephp/cakephp: CakePHP 1.3.7 allows remote attackers to obtain sensitive information via a direct request to a .php file"}],
+"CVE-2011-3744":[{"s":"packagist","id":"PKSA-bscq-3hjz-7cqm","u":"https://github.com/advisories/GHSA-jw86-5cjf-mv79","d":"2022-05-17","t":"ezyang/htmlpurifier: HTML Purifier allows remote attackers to obtain sensitive information"}]
+}

@@ -1,0 +1,16 @@
+{
+"CVE-2006-3005":[{"s":"suse","id":"CVE-2006-3005","u":"https://www.suse.com/security/cve/CVE-2006-3005.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3007":[{"s":"freebsd","id":"67dbe99f-0f09","u":"https://vuxml.freebsd.org/freebsd/67dbe99f-0f09-11db-94f8-00e029485e38.html","d":"2006-07-11","t":"shoutcast -- cross-site scripting, information exposure","f":[["shoutcast","1.9.7"]]}],
+"CVE-2006-3011":[{"s":"suse","id":"CVE-2006-3011","u":"https://www.suse.com/security/cve/CVE-2006-3011.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3014":[{"s":"suse","id":"CVE-2006-3014","u":"https://www.suse.com/security/cve/CVE-2006-3014.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3016":[{"s":"suse","id":"CVE-2006-3016","u":"https://www.suse.com/security/cve/CVE-2006-3016.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3017":[{"s":"suse","id":"CVE-2006-3017","u":"https://www.suse.com/security/cve/CVE-2006-3017.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3018":[{"s":"suse","id":"CVE-2006-3018","u":"https://www.suse.com/security/cve/CVE-2006-3018.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2006-3057":[{"s":"suse","id":"CVE-2006-3057","u":"https://www.suse.com/security/cve/CVE-2006-3057.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3081":[{"s":"suse","id":"CVE-2006-3081","u":"https://www.suse.com/security/cve/CVE-2006-3081.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3082":[{"s":"debian","id":"gnupg2","u":"https://security-tracker.debian.org/tracker/CVE-2006-3082","v":"low","f":[["bookworm","1.9.20-1.1"],["forky","1.9.20-1.1"],["trixie","1.9.20-1.1"]]},{"s":"suse","id":"CVE-2006-3082","u":"https://www.suse.com/security/cve/CVE-2006-3082.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}},{"s":"freebsd","id":"f900bda8-0472","u":"https://vuxml.freebsd.org/freebsd/f900bda8-0472-11db-bbf7-000c6ec775d9.html","d":"2006-06-25","t":"gnupg -- user id integer overflow vulnerability","f":[["gnupg","1.4.4"]]}],
+"CVE-2006-3083":[{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2006-3083","v":"medium","f":[["bookworm","1.4.3-9"],["forky","1.4.3-9"],["trixie","1.4.3-9"]]},{"s":"suse","id":"CVE-2006-3083","u":"https://www.suse.com/security/cve/CVE-2006-3083.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-3084":[{"s":"debian","id":"krb5","u":"https://security-tracker.debian.org/tracker/CVE-2006-3084","v":"medium","f":[["bookworm","1.4.3-9"],["forky","1.4.3-9"],["trixie","1.4.3-9"]]},{"s":"suse","id":"CVE-2006-3084","u":"https://www.suse.com/security/cve/CVE-2006-3084.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2006-3085":[{"s":"suse","id":"CVE-2006-3085","u":"https://www.suse.com/security/cve/CVE-2006-3085.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2006-3093":[{"s":"suse","id":"CVE-2006-3093","u":"https://www.suse.com/security/cve/CVE-2006-3093.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

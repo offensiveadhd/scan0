@@ -1,0 +1,15 @@
+{
+"CVE-2004-2607":[{"s":"suse","id":"CVE-2004-2607","u":"https://www.suse.com/security/cve/CVE-2004-2607.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2004-2630":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2004-2630","f":[["bookworm","2:2.6.0-pl2-1"],["forky","2:2.6.0-pl2-1"],["trixie","2:2.6.0-pl2-1"]]}],
+"CVE-2004-2631":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2004-2631","f":[["bookworm","1:2.5.7-pl1-1"],["forky","1:2.5.7-pl1-1"],["trixie","1:2.5.7-pl1-1"]]}],
+"CVE-2004-2632":[{"s":"debian","id":"phpmyadmin","u":"https://security-tracker.debian.org/tracker/CVE-2004-2632","f":[["bookworm","1:2.5.7-pl1-1"],["forky","1:2.5.7-pl1-1"],["trixie","1:2.5.7-pl1-1"]]}],
+"CVE-2004-2652":[{"s":"suse","id":"CVE-2004-2652","u":"https://www.suse.com/security/cve/CVE-2004-2652.html","d":"2026-12-12","v":"low","x":{"status":"under review"}}],
+"CVE-2004-2654":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2004-2654","f":[["bookworm","2.5.6"],["forky","2.5.6"],["trixie","2.5.6"]]}],
+"CVE-2004-2655":[{"s":"debian","id":"xscreensaver","u":"https://security-tracker.debian.org/tracker/CVE-2004-2655","v":"low","f":[["bookworm","4.18-1"],["forky","4.18-1"],["trixie","4.18-1"]]},{"s":"suse","id":"CVE-2004-2655","u":"https://www.suse.com/security/cve/CVE-2004-2655.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2004-2658":[{"s":"suse","id":"CVE-2004-2658","u":"https://www.suse.com/security/cve/CVE-2004-2658.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2004-2660":[{"s":"suse","id":"CVE-2004-2660","u":"https://www.suse.com/security/cve/CVE-2004-2660.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2004-2664":[{"s":"debian","id":"phppgadmin","u":"https://security-tracker.debian.org/tracker/CVE-2004-2664","f":[["forky","4.0.1-2"],["trixie","4.0.1-2"]]}],
+"CVE-2004-2680":[{"s":"debian","id":"libapache2-mod-python","u":"https://security-tracker.debian.org/tracker/CVE-2004-2680","v":"low","f":[["bookworm","3.2.8-1"],["forky","3.2.8-1"]]},{"s":"suse","id":"CVE-2004-2680","u":"https://www.suse.com/security/cve/CVE-2004-2680.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2004-2687":[{"s":"debian","id":"distcc","u":"https://security-tracker.debian.org/tracker/CVE-2004-2687","v":"low","f":[["bookworm","2.18.1-1"],["forky","2.18.1-1"],["trixie","2.18.1-1"]]}],
+"CVE-2004-2698":[{"s":"debian","id":"imwheel","u":"https://security-tracker.debian.org/tracker/CVE-2004-2698","f":[["bookworm","1.0.0pre12-1"],["forky","1.0.0pre12-1"],["trixie","1.0.0pre12-1"]]}]
+}

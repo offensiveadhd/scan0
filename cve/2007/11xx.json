@@ -1,0 +1,4 @@
+{
+"CVE-2007-1103":[{"s":"debian","id":"tor","u":"https://security-tracker.debian.org/tracker/CVE-2007-1103","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2007-1115":[{"s":"suse","id":"CVE-2007-1115","u":"https://www.suse.com/security/cve/CVE-2007-1115.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

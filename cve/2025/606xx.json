@@ -1,0 +1,5 @@
+{
+"CVE-2025-60632":[{"s":"go","id":"GO-2025-4164","u":"https://pkg.go.dev/vuln/GO-2025-4164","d":"2025-12-02","t":"Free5GC is vulnerable to DoS through its Npcf_BDTPolicyControl POST API in github.com/free5gc/pcf","f":[["github.com/free5gc/pcf","1.4.0"]]}],
+"CVE-2025-60633":[{"s":"go","id":"GO-2025-4162","u":"https://pkg.go.dev/vuln/GO-2025-4162","d":"2025-12-15","t":"Free5GC is vulnerable to DoS via the Nudm_SubscriberDataManagement API in github.com/free5gc/openapi","f":[["github.com/free5gc/openapi","1.2.2"],["github.com/free5gc/udm",""]]}],
+"CVE-2025-60638":[{"s":"go","id":"GO-2025-4163","u":"https://pkg.go.dev/vuln/GO-2025-4163","d":"2025-12-02","t":"NSSF panic due to nil pointer dereference when expiry field is omitted in NSSAIAvailability POST in github.com/free5gc/nssf","f":[["github.com/free5gc/nssf","1.4.0"]]}]
+}

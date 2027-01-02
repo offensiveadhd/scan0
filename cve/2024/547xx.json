@@ -1,0 +1,4 @@
+{
+"CVE-2024-54774":[{"s":"packagist","id":"PKSA-6p1r-xpgk-hcz2","u":"https://github.com/advisories/GHSA-9q34-7hfr-h8jm","d":"2024-12-28","t":"dcat/laravel-admin: Dcat Admin Cross-site Scripting (XSS) vulnerability"}],
+"CVE-2024-54775":[{"s":"packagist","id":"PKSA-m82y-5rmz-8w8p","u":"https://github.com/advisories/GHSA-37x3-j9jq-vrjx","d":"2024-12-28","t":"dcat/laravel-admin: Dcat-Admin Cross-Site Scripting (XSS) vulnerability"}]
+}

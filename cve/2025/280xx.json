@@ -1,0 +1,6 @@
+{
+"CVE-2025-28010":[{"s":"packagist","id":"PKSA-xzqv-w6dn-tnz5","u":"https://github.com/advisories/GHSA-hm54-fg2w-2g6j","d":"2025-03-13","t":"modx/revolution: MODX allows cross-site scripting (XSS) via an SVG file"}],
+"CVE-2025-28092":[{"s":"packagist","id":"PKSA-j1x4-mxtx-qyhb","u":"https://github.com/advisories/GHSA-p736-g6pg-hjhw","d":"2025-03-29","t":"shopxo/shopxo: ShopXO Vulnerable to Server-Side Request Forgery (SSRF) via Image Upload"}],
+"CVE-2025-28093":[{"s":"packagist","id":"PKSA-qhm3-1ghs-3nvy","u":"https://github.com/advisories/GHSA-gfhv-5rqh-7qx3","d":"2025-03-29","t":"shopxo/shopxo: ShopXO Vulnerable to Server-Side Request Forgery (SSRF) via Email Settings"}],
+"CVE-2025-28094":[{"s":"packagist","id":"PKSA-9324-gvhq-vph7","u":"https://github.com/advisories/GHSA-24cf-848g-762c","d":"2025-03-29","t":"shopxo/shopxo: ShopXO Vulnerable to Server-Side Request Forgery (SSRF) and Cross-Site Scripting (XSS)"}]
+}

@@ -1,0 +1,6 @@
+{
+"CVE-2023-30207":[{"s":"debian","id":"kodi","u":"https://security-tracker.debian.org/tracker/CVE-2023-30207","f":[["bookworm","2:20.0~rc2+dfsg-2"],["forky","2:20.0~rc2+dfsg-2"],["trixie","2:20.0~rc2+dfsg-2"]]}],
+"CVE-2023-30253":[{"s":"packagist","id":"PKSA-vjp5-yqyb-hsw9","u":"https://github.com/advisories/GHSA-9wqr-5jp4-mjmh","d":"2023-05-29","t":"dolibarr/dolibarr: Dolibarr vulnerable to remote code execution via uppercase manipulation"}],
+"CVE-2023-30259":[{"s":"debian","id":"librecad","u":"https://security-tracker.debian.org/tracker/CVE-2023-30259","f":[["bookworm",""],["forky","2.2.0.2-1"],["trixie","2.2.0.2-1"]]},{"s":"freebsd","id":"b67d768c-1f53","u":"https://vuxml.freebsd.org/freebsd/b67d768c-1f53-11ee-82ed-4ccc6adda413.html","d":"2023-07-10","t":"librecad -- out-of-bounds read in importshp plugin","f":[["librecad","2.2.0.1"]]}],
+"CVE-2023-30260":[{"s":"packagist","id":"PKSA-38bq-8q68-st8x","u":"https://github.com/advisories/GHSA-hhqm-f4m4-pq39","d":"2023-06-23","t":"billz/raspap-webgui: RaspAP raspap-webgui Command Injection vulnerability"}]
+}

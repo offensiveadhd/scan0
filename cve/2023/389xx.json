@@ -1,0 +1,4 @@
+{
+"CVE-2023-38970":[{"s":"packagist","id":"PKSA-23xx-zp1p-2nxq","u":"https://github.com/advisories/GHSA-7422-7rq6-j4qv","d":"2023-08-31","t":"uasoft-indonesia/badaso: Badaso vulnerable to cross-site scripting"}],
+"CVE-2023-38976":[{"s":"go","id":"GO-2023-2017","u":"https://pkg.go.dev/vuln/GO-2023-2017","d":"2024-05-20","t":"Denial of service vulnerability in github.com/weaviate/weaviate","f":[["github.com/weaviate/weaviate","1.20.6"]]}]
+}

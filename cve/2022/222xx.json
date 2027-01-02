@@ -1,0 +1,3 @@
+{
+"CVE-2022-22293":[{"s":"packagist","id":"PKSA-rk5y-hr58-nmpr","u":"https://github.com/advisories/GHSA-g5jm-xhwm-9xp9","d":"2022-01-03","t":"dolibarr/dolibarr: Cross site scripting in dolibarr"}]
+}

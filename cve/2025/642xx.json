@@ -1,0 +1,5 @@
+{
+"CVE-2025-64283":[{"s":"azure-linux","id":"AZL-68996","u":"https://github.com/microsoft/AzureLinuxVulnerabilityData/blob/main/osv/AZL-68996.json","d":"2026-10-22","t":"CVE-2025-64283 affecting package rtkit 0.11-24","f":[["rtkit",""]]}],
+"CVE-2025-64298":[{"s":"cisa-ics","id":"ICSMA-25-336-01","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-25-336-01","d":"2025-12-02","t":"Mirion Medical EC2 Software NMIS BioDose"}],
+"CVE-2025-64299":[{"s":"jvn","id":"JVNDB-2025-000106","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-000106.html","d":"2025-11-21","v":"high","c":7.8,"t":"Multiple vulnerabilities in LogStare Collector"}]
+}

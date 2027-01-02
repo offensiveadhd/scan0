@@ -1,0 +1,10 @@
+{
+"CVE-2025-51501":[{"s":"packagist","id":"PKSA-4smc-cjbc-nnyz","u":"https://github.com/advisories/GHSA-8357-fjvx-xrm8","d":"2025-08-01","t":"microweber/microweber: Microweber has Reflected XSS Vulnerability in the id Parameter"}],
+"CVE-2025-51502":[{"s":"packagist","id":"PKSA-khrd-2cvv-myms","u":"https://github.com/advisories/GHSA-mvj3-hc7j-vp74","d":"2025-08-01","t":"microweber/microweber: Microweber has Reflected XSS Vulnerability in the layout Parameter"}],
+"CVE-2025-51503":[{"s":"packagist","id":"PKSA-jf3z-3xjm-qj8r","u":"https://github.com/advisories/GHSA-782f-gxj5-xvqc","d":"2025-07-31","t":"microweber/microweber: Microweber Has Stored XSS Vulnerability in User Profile Fields"}],
+"CVE-2025-51504":[{"s":"packagist","id":"PKSA-cd5c-j9yz-j2y1","u":"https://github.com/advisories/GHSA-2x2j-3c2v-g3c2","d":"2025-08-01","t":"microweber/microweber: Microweber XSS Vulnerability in the homepage Endpoint"}],
+"CVE-2025-51510":[{"s":"packagist","id":"PKSA-n4nk-wgpq-4ghg","u":"https://github.com/advisories/GHSA-9g9j-3w64-3cjh","d":"2025-08-19","t":"moonshine/moonshine: MoonShine SQL Injection Vulnerability"}],
+"CVE-2025-51511":[{"s":"packagist","id":"PKSA-j99j-jfp1-f8zr","u":"https://github.com/advisories/GHSA-qx44-p258-3c2v","d":"2025-12-23","t":"cadmium-org/cadmium-cms: Cadmium CMS has a background arbitrary file upload vulnerability"}],
+"CVE-2025-51586":[{"s":"packagist","id":"PKSA-4dxn-7gh3-5s8z","u":"https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-8xx5-h6m3-jr33","d":"2025-09-04","t":"prestashop/prestashop: Email enumeration"}],
+"CVE-2025-51591":[{"s":"debian","id":"pandoc","u":"https://security-tracker.debian.org/tracker/CVE-2025-51591","f":[["bookworm",""],["forky",""],["trixie",""]]},{"s":"suse","id":"CVE-2025-51591","u":"https://www.suse.com/security/cve/CVE-2025-51591.html","d":"2026-11-10","v":"moderate","x":{"status":"under review"}}]
+}

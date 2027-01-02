@@ -1,0 +1,4 @@
+{
+"CVE-2019-0708":[{"s":"cisa-ics","id":"ICSMA-20-049-01","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-20-049-01","d":"2020-02-18","t":"Spacelabs Xhibit Telemetry Receiver (XTR)"}],
+"CVE-2019-0757":[{"s":"photon","id":"dotnet-sdk","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 4.0","6.0.428-1.ph4"]]}]
+}

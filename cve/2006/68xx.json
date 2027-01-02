@@ -1,0 +1,11 @@
+{
+"CVE-2006-6808":[{"s":"debian","id":"wordpress","u":"https://security-tracker.debian.org/tracker/CVE-2006-6808","f":[["bookworm","2.0.6-1"],["forky","2.0.6-1"],["trixie","2.0.6-1"]]}],
+"CVE-2006-6811":[{"s":"suse","id":"CVE-2006-6811","u":"https://www.suse.com/security/cve/CVE-2006-6811.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-6832":[{"s":"freebsd","id":"7bb127c1-a5aa","u":"https://vuxml.freebsd.org/freebsd/7bb127c1-a5aa-11db-9ddc-0011098b2f36.html","d":"2007-01-17","t":"joomla -- multiple remote vulnerabilities","f":[["joomla","1.0.12"]]}],
+"CVE-2006-6833":[{"s":"freebsd","id":"7bb127c1-a5aa","u":"https://vuxml.freebsd.org/freebsd/7bb127c1-a5aa-11db-9ddc-0011098b2f36.html","d":"2007-01-17","t":"joomla -- multiple remote vulnerabilities","f":[["joomla","1.0.12"]]}],
+"CVE-2006-6834":[{"s":"freebsd","id":"7bb127c1-a5aa","u":"https://vuxml.freebsd.org/freebsd/7bb127c1-a5aa-11db-9ddc-0011098b2f36.html","d":"2007-01-17","t":"joomla -- multiple remote vulnerabilities","f":[["joomla","1.0.12"]]}],
+"CVE-2006-6852":[{"s":"debian","id":"tdiary","u":"https://security-tracker.debian.org/tracker/CVE-2006-6852","v":"medium","f":[["bookworm","2.0.2+20060303-5"],["forky","2.0.2+20060303-5"],["trixie","2.0.2+20060303-5"]]}],
+"CVE-2006-6858":[{"s":"debian","id":"miredo","u":"https://security-tracker.debian.org/tracker/CVE-2006-6858","v":"medium","f":[["bookworm","1.0.4-2"],["trixie","1.0.4-2"]]}],
+"CVE-2006-6870":[{"s":"debian","id":"avahi","u":"https://security-tracker.debian.org/tracker/CVE-2006-6870","v":"low","f":[["bookworm","0.6.16-1"],["forky","0.6.16-1"],["trixie","0.6.16-1"]]},{"s":"suse","id":"CVE-2006-6870","u":"https://www.suse.com/security/cve/CVE-2006-6870.html","d":"2026-12-11","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","avahi-compat-howl-devel-0.6.23-11.32.1"],["SUSE Linux Enterprise Server 11 SP1","avahi-0.6.23-11.19.22"],["SUSE Linux Enterprise Server 11 SP2","avahi-0.6.23-11.19.22"],["SUSE Linux Enterprise Server 11 SP3","avahi-0.6.23-11.30.4"],["SUSE Linux Enterprise Server 11 SP4","avahi-0.6.23-11.32.1"],["SUSE Linux Enterprise Server 16.0","avahi-0.8-160000.2.2"]]}],
+"CVE-2006-6899":[{"s":"suse","id":"CVE-2006-6899","u":"https://www.suse.com/security/cve/CVE-2006-6899.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2026-51302":[{"s":"ncsc-nl","id":"NCSC-2026-0268","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2026-0268","d":"2026-08-03","t":"Kwetsbaarheid verholpen in SQLite door SQLite Consortium (ingetrokken)"},{"s":"bitnami","id":"BIT-sqlite-2026-51302","u":"https://github.com/bitnami/vulndb/blob/main/data/sqlite/BIT-sqlite-2026-51302.json","d":"2026-07-31","v":"high","f":[["sqlite",""]]}],
+"CVE-2026-51304":[{"s":"bitnami","id":"BIT-sqlite-2026-51304","u":"https://github.com/bitnami/vulndb/blob/main/data/sqlite/BIT-sqlite-2026-51304.json","d":"2026-07-30","v":"high","f":[["sqlite",""]]}]
+}

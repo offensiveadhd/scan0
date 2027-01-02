@@ -1,0 +1,6 @@
+{
+"CVE-2020-4929":[{"s":"bsi","id":"WID-SEC-2026-3721","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3721","d":"2026-10-05","v":"medium","t":"IBM QRadar SIEM: Mehrere Schwachstellen"}],
+"CVE-2020-4932":[{"s":"bsi","id":"WID-SEC-2026-3721","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3721","d":"2026-10-05","v":"medium","t":"IBM QRadar SIEM: Mehrere Schwachstellen"}],
+"CVE-2020-4979":[{"s":"bsi","id":"WID-SEC-2026-3721","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3721","d":"2026-10-05","v":"medium","t":"IBM QRadar SIEM: Mehrere Schwachstellen"}],
+"CVE-2020-4993":[{"s":"bsi","id":"WID-SEC-2026-3721","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3721","d":"2026-10-05","v":"medium","t":"IBM QRadar SIEM: Mehrere Schwachstellen"}]
+}

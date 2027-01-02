@@ -1,0 +1,4 @@
+{
+"CVE-2018-25222":[{"s":"debian","id":"sc","u":"https://security-tracker.debian.org/tracker/CVE-2018-25222","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-25282":[{"s":"suse","id":"CVE-2018-25282","u":"https://www.suse.com/security/cve/CVE-2018-25282.html","d":"2026-11-22","v":"moderate","x":{"status":"not affected"}}]
+}

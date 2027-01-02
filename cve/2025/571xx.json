@@ -1,0 +1,7 @@
+{
+"CVE-2025-57106":[{"s":"debian","id":"vtk9","u":"https://security-tracker.debian.org/tracker/CVE-2025-57106","f":[["bookworm",""],["forky","9.6.2+ds-1"],["trixie",""]]}],
+"CVE-2025-57107":[{"s":"debian","id":"vtk9","u":"https://security-tracker.debian.org/tracker/CVE-2025-57107","f":[["bookworm",""],["forky","9.6.2+ds-1"],["trixie",""]]}],
+"CVE-2025-57108":[{"s":"debian","id":"vtk9","u":"https://security-tracker.debian.org/tracker/CVE-2025-57108","f":[["bookworm",""],["forky","9.6.2+ds-1"],["trixie",""]]}],
+"CVE-2025-57109":[{"s":"debian","id":"vtk9","u":"https://security-tracker.debian.org/tracker/CVE-2025-57109","f":[["bookworm",""],["forky","9.6.2+ds-1"],["trixie",""]]}],
+"CVE-2025-57176":[{"s":"cisa-ics","id":"ICSA-26-069-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-26-069-04","d":"2026-03-10","t":"Ceragon Siklu MultiHaul and EtherHaul Series"}]
+}

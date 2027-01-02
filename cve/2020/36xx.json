@@ -1,0 +1,6 @@
+{
+"CVE-2020-3613":[{"s":"android","id":"ASB-A-148816706","u":"https://source.android.com/security/bulletin/2020-09-01","d":"2020-09-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2020-09-05"]]}],
+"CVE-2020-3656":[{"s":"android","id":"ASB-A-157905780","u":"https://source.android.com/security/bulletin/2020-09-01","d":"2020-09-01","v":"high","f":[[":linux_kernel:Qualcomm","patch level 2020-09-05"]]}],
+"CVE-2020-3698":[{"s":"android","id":"ASB-A-153345312","u":"https://source.android.com/security/bulletin/2020-07-01","d":"2020-07-01","v":"critical","f":[["/platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2020-07-05"],["platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2020-07-05"]]}],
+"CVE-2020-3699":[{"s":"android","id":"ASB-A-153344687","u":"https://source.android.com/security/bulletin/2020-07-01","d":"2020-07-01","v":"critical","f":[["platform/vendor/qcom-opensource/wlan/qcacld-2.0","patch level 2020-07-05"],["platform/vendor/qcom-opensource/wlan/qcacld-3.0","patch level 2020-07-05"]]}]
+}

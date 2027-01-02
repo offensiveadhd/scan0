@@ -1,0 +1,4 @@
+{
+"CVE-2024-34914":[{"s":"packagist","id":"PKSA-9gk3-7t1f-w74k","u":"https://github.com/advisories/GHSA-fqw7-839j-hvxj","d":"2024-05-14","t":"php-censor/php-censor: PHP Censor uses a weak hashing algorithm for the remember me key"}],
+"CVE-2024-34997":[{"s":"debian","id":"joblib","u":"https://security-tracker.debian.org/tracker/CVE-2024-34997","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

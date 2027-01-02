@@ -1,0 +1,5 @@
+{
+"CVE-2018-11129":[{"s":"debian","id":"vcftools","u":"https://security-tracker.debian.org/tracker/CVE-2018-11129","v":"low","f":[["bookworm","0.1.16-1"],["forky","0.1.16-1"],["trixie","0.1.16-1"]]}],
+"CVE-2018-11130":[{"s":"debian","id":"vcftools","u":"https://security-tracker.debian.org/tracker/CVE-2018-11130","v":"low","f":[["bookworm","0.1.16-1"],["forky","0.1.16-1"],["trixie","0.1.16-1"]]}],
+"CVE-2018-11198":[{"s":"packagist","id":"PKSA-p5gz-p62j-36zw","u":"https://github.com/mautic/mautic/security/advisories/GHSA-xcf7-cj8q-pcjm","d":"2021-01-19","t":"mautic/core: XSS vulnerability in Author URL of themes"}]
+}

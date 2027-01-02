@@ -1,0 +1,3 @@
+{
+"CVE-2024-46304":[{"s":"debian","id":"libcoap3","u":"https://security-tracker.debian.org/tracker/CVE-2024-46304","f":[["bookworm",""],["forky","4.3.5-1"],["trixie",""]]}]
+}

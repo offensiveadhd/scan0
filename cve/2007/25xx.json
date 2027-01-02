@@ -1,0 +1,12 @@
+{
+"CVE-2007-2500":[{"s":"suse","id":"CVE-2007-2500","u":"https://www.suse.com/security/cve/CVE-2007-2500.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-2509":[{"s":"suse","id":"CVE-2007-2509","u":"https://www.suse.com/security/cve/CVE-2007-2509.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-2510":[{"s":"suse","id":"CVE-2007-2510","u":"https://www.suse.com/security/cve/CVE-2007-2510.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-2511":[{"s":"suse","id":"CVE-2007-2511","u":"https://www.suse.com/security/cve/CVE-2007-2511.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-2513":[{"s":"suse","id":"CVE-2007-2513","u":"https://www.suse.com/security/cve/CVE-2007-2513.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-2519":[{"s":"suse","id":"CVE-2007-2519","u":"https://www.suse.com/security/cve/CVE-2007-2519.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2007-2524":[{"s":"suse","id":"CVE-2007-2524","u":"https://www.suse.com/security/cve/CVE-2007-2524.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2007-2525":[{"s":"suse","id":"CVE-2007-2525","u":"https://www.suse.com/security/cve/CVE-2007-2525.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-2583":[{"s":"suse","id":"CVE-2007-2583","u":"https://www.suse.com/security/cve/CVE-2007-2583.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2007-2589":[{"s":"suse","id":"CVE-2007-2589","u":"https://www.suse.com/security/cve/CVE-2007-2589.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

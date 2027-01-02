@@ -1,0 +1,7 @@
+{
+"CVE-2026-79515":[{"s":"msrc","id":"CVE-2026-79515","u":"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-79515","d":"2026-12-01","v":"moderate","c":4.3,"t":"An out-of-bounds read in the stbtt_GetGlyphShape component of nothings stb commit 31c1ad3 allows attackers to cause a Denial of Service (DoS) via sending a craf"},{"s":"debian","id":"libstb","u":"https://security-tracker.debian.org/tracker/CVE-2026-79515","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-79516":[{"s":"msrc","id":"CVE-2026-79516","u":"https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-79516","d":"2026-12-01","v":"moderate","c":4,"t":"An out-of-bounds read in the stbsp_vsnprintf function (stb_sprintf.h) of nothings stb commit 31c1ad3 allows attackers to cause a Denial of Service (DoS) via sen","f":[["azl4 stb 0^20260802.2c980bb-5.azl4 on Azure Linux 4.0","0:0^20260802.2c980bb-5.azl4"]]},{"s":"debian","id":"libstb","u":"https://security-tracker.debian.org/tracker/CVE-2026-79516","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-79590":[{"s":"debian","id":"mruby","u":"https://security-tracker.debian.org/tracker/CVE-2026-79590","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2026-79591":[{"s":"debian","id":"r-cran-readxl","u":"https://security-tracker.debian.org/tracker/CVE-2026-79591","f":[["bookworm",""],["forky","1.6.0-1"],["trixie",""]]}],
+"CVE-2026-79592":[{"s":"debian","id":"r-cran-readxl","u":"https://security-tracker.debian.org/tracker/CVE-2026-79592","f":[["bookworm",""],["forky","1.6.0-1"],["trixie",""]]}]
+}

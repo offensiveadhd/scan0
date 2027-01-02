@@ -1,0 +1,5 @@
+{
+"CVE-2023-41633":[{"s":"debian","id":"catdoc","u":"https://security-tracker.debian.org/tracker/CVE-2023-41633","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2023-41675":[{"s":"cisa-ics","id":"ICSA-24-074-11","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-074-11","d":"2026-01-14","t":"Siemens RUGGEDCOM APE1808 with Fortigate NGFW Devices"},{"s":"siemens","id":"SSA-366067","u":"https://cert-portal.siemens.com/productcert/html/ssa-366067.html","d":"2026-01-13","t":"SSA-366067: Multiple Vulnerabilities in Fortigate NGFW Before V7.4.1 on RUGGEDCOM APE1808 Devices"}],
+"CVE-2023-41677":[{"s":"cisa-ics","id":"ICSA-24-074-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-074-05","d":"2026-01-14","t":"Siemens RUGGEDCOM APE1808"},{"s":"siemens","id":"SSA-832273","u":"https://cert-portal.siemens.com/productcert/html/ssa-832273.html","d":"2026-01-13","t":"SSA-832273: Multiple Vulnerabilities in Fortigate NGFW Before V7.4.3 on RUGGEDCOM APE1808 Devices"}]
+}

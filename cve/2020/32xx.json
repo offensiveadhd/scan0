@@ -1,0 +1,10 @@
+{
+"CVE-2020-3200":[{"s":"cisa-ics","id":"ICSA-22-300-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-300-03","d":"2022-10-27","t":"Rockwell Automation Stratix Devices Containing Cisco IOS"}],
+"CVE-2020-3209":[{"s":"cisa-ics","id":"ICSA-22-300-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-300-03","d":"2022-10-27","t":"Rockwell Automation Stratix Devices Containing Cisco IOS"}],
+"CVE-2020-3211":[{"s":"cisa-ics","id":"ICSA-22-300-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-300-03","d":"2022-10-27","t":"Rockwell Automation Stratix Devices Containing Cisco IOS"}],
+"CVE-2020-3218":[{"s":"cisa-ics","id":"ICSA-22-300-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-300-03","d":"2022-10-27","t":"Rockwell Automation Stratix Devices Containing Cisco IOS"}],
+"CVE-2020-3219":[{"s":"cisa-ics","id":"ICSA-22-300-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-300-03","d":"2022-10-27","t":"Rockwell Automation Stratix Devices Containing Cisco IOS"}],
+"CVE-2020-3229":[{"s":"cisa-ics","id":"ICSA-22-300-03","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-300-03","d":"2022-10-27","t":"Rockwell Automation Stratix Devices Containing Cisco IOS"}],
+"CVE-2020-3235":[{"s":"oracle-cpu","id":"cpuoct2020","u":"https://www.oracle.com/security-alerts/cpuoct2020.html","d":"2020-10-20","t":"Oracle Critical Patch Update Advisory - October 2020"}],
+"CVE-2020-3299":[{"s":"mageia","id":"MGASA-2023-0117","u":"https://advisories.mageia.org/MGASA-2023-0117.html","d":"2023-03-30","t":"Updated snort packages fix security vulnerability","f":[["snort","2.9.20-1.mga8"]]}]
+}

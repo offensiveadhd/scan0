@@ -1,0 +1,10 @@
+{
+"CVE-2025-36350":[{"s":"ncsc-nl","id":"NCSC-2025-0213","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0213","d":"2025-07-08","t":"Kwetsbaarheden verholpen in Microsoft Windows"}],
+"CVE-2025-36353":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36353","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36353 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-36357":[{"s":"ncsc-nl","id":"NCSC-2025-0213","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0213","d":"2025-07-08","t":"Kwetsbaarheden verholpen in Microsoft Windows"}],
+"CVE-2025-36365":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36365","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36365 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-36366":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36366","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36366 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}],
+"CVE-2025-36372":[{"s":"bsi","id":"WID-SEC-2026-2057","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2057","d":"2026-08-21","v":"high","t":"IBM DB2: Mehrere Schwachstellen"}],
+"CVE-2025-36374":[{"s":"bsi","id":"WID-SEC-2026-2169","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-2169","d":"2026-07-31","v":"high","t":"IBM DataPower Gateway: Mehrere Schwachstellen"}],
+"CVE-2025-36387":[{"s":"root","id":"ROOT-OS-UBUNTU-2204-CVE-2025-36387","u":"https://www.root.io/","d":"2026-11-20","v":"medium","t":"CVE-2025-36387 in linux - Patched by Root","f":[["linux","5.15.0-204.214.aikido.120"],["rootio-linux","5.15.0-204.214.aikido.120"]]}]
+}

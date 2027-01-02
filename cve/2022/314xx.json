@@ -1,0 +1,15 @@
+{
+"CVE-2022-31465":[{"s":"cisa-ics","id":"ICSA-22-167-11","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-167-11","d":"2025-05-06","t":"Siemens Xpedition Designer"},{"s":"siemens","id":"SSA-988345","u":"https://cert-portal.siemens.com/productcert/html/ssa-988345.html","d":"2023-06-13","t":"SSA-988345: Local Privilege Escalation Vulnerability in Xpedition Designer"}],
+"CVE-2022-31469":[{"s":"open-xchange","id":"OXAS-ADV-2022-0001","u":"https://documentation.open-xchange.com/appsuite/security/advisories/md/2022/oxas-adv-2022-0001.md","d":"2024-01-22","v":"medium","t":"OX App Suite Security Advisory OXAS-ADV-2022-0001"}],
+"CVE-2022-31471":[{"s":"jvn","id":"JVNDB-2022-000058","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000058.html","d":"2024-06-17","v":"medium","c":5,"t":"Multiple vulnerabilities in untangle"},{"s":"debian","id":"python-untangle","u":"https://security-tracker.debian.org/tracker/CVE-2022-31471","f":[["bookworm","1.2.1-1"],["forky","1.2.1-1"],["trixie","1.2.1-1"]]}],
+"CVE-2022-31472":[{"s":"jvn","id":"JVNDB-2022-000035","u":"https://jvndb.jvn.jp/en/contents/2022/JVNDB-2022-000035.html","d":"2024-06-17","v":"medium","c":5.3,"t":"Multiple vulnerabilities in Cybozu Garoon"}],
+"CVE-2022-31479":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31480":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31481":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31482":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31483":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31484":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31485":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31486":[{"s":"cisa-ics","id":"ICSA-22-153-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-22-153-01","d":"2022-06-02","t":"Carrier LenelS2 HID Mercury access panels"}],
+"CVE-2022-31491":[{"s":"cisa-ics","id":"ICSA-25-182-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-182-05","d":"2025-07-01","t":"Voltronic Power and PowerShield UPS monitoring software"}]
+}

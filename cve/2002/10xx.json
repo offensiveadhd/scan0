@@ -1,0 +1,5 @@
+{
+"CVE-2002-1049":[{"s":"debian","id":"hylafax","u":"https://security-tracker.debian.org/tracker/CVE-2002-1049","f":[["bookworm","4.1.2-2.1"],["forky","4.1.2-2.1"],["trixie","4.1.2-2.1"]]}],
+"CVE-2002-1050":[{"s":"debian","id":"hylafax","u":"https://security-tracker.debian.org/tracker/CVE-2002-1050","f":[["bookworm","4.1.2-2.1"],["forky","4.1.2-2.1"],["trixie","4.1.2-2.1"]]}],
+"CVE-2002-1090":[{"s":"debian","id":"libesmtp","u":"https://security-tracker.debian.org/tracker/CVE-2002-1090","f":[["bookworm","0.8.11-1"],["forky","0.8.11-1"],["trixie","0.8.11-1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2006-6235":[{"s":"debian","id":"gnupg2","u":"https://security-tracker.debian.org/tracker/CVE-2006-6235","v":"high","f":[["bookworm","2.0.0-5.2"],["forky","2.0.0-5.2"],["trixie","2.0.0-5.2"]]},{"s":"suse","id":"CVE-2006-6235","u":"https://www.suse.com/security/cve/CVE-2006-6235.html","d":"2026-12-11","v":"important","x":{"status":"under review"}},{"s":"freebsd","id":"4db1669c-8589","u":"https://vuxml.freebsd.org/freebsd/4db1669c-8589-11db-ac4f-02e081235dab.html","d":"2006-12-15","t":"gnupg -- remotely controllable function pointer","f":[["gnupg","1.4.6"]]}],
+"CVE-2006-6297":[{"s":"suse","id":"CVE-2006-6297","u":"https://www.suse.com/security/cve/CVE-2006-6297.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

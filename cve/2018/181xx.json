@@ -1,0 +1,8 @@
+{
+"CVE-2018-18192":[{"s":"debian","id":"libgig","u":"https://security-tracker.debian.org/tracker/CVE-2018-18192","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-18193":[{"s":"debian","id":"libgig","u":"https://security-tracker.debian.org/tracker/CVE-2018-18193","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-18194":[{"s":"debian","id":"libgig","u":"https://security-tracker.debian.org/tracker/CVE-2018-18194","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-18195":[{"s":"debian","id":"libgig","u":"https://security-tracker.debian.org/tracker/CVE-2018-18195","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-18196":[{"s":"debian","id":"libgig","u":"https://security-tracker.debian.org/tracker/CVE-2018-18196","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2018-18197":[{"s":"debian","id":"libgig","u":"https://security-tracker.debian.org/tracker/CVE-2018-18197","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

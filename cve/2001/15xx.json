@@ -1,0 +1,9 @@
+{
+"CVE-2001-1505":[{"s":"debian","id":"tinc","u":"https://security-tracker.debian.org/tracker/CVE-2001-1505","f":[["bookworm","1.0pre5-1"],["forky","1.0pre5-1"],["trixie","1.0pre5-1"]]}],
+"CVE-2001-1507":[{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2001-1507","f":[["bookworm","1:3.0.1"],["forky","1:3.0.1"],["trixie","1:3.0.1"]]}],
+"CVE-2001-1534":[{"s":"debian","id":"apache2","u":"https://security-tracker.debian.org/tracker/CVE-2001-1534","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2001-1562":[{"s":"debian","id":"nvi","u":"https://security-tracker.debian.org/tracker/CVE-2001-1562","f":[["bookworm","1.79-16a.1"],["forky","1.79-16a.1"],["trixie","1.79-16a.1"]]}],
+"CVE-2001-1566":[{"s":"debian","id":"vanessa-logger","u":"https://security-tracker.debian.org/tracker/CVE-2001-1566","f":[["bookworm","0.0.2"],["forky","0.0.2"],["trixie","0.0.2"]]}],
+"CVE-2001-1593":[{"s":"debian","id":"a2ps","u":"https://security-tracker.debian.org/tracker/CVE-2001-1593","v":"low","f":[["bookworm","1:4.14-1.2"],["forky","1:4.14-1.2"],["trixie","1:4.14-1.2"]]},{"s":"suse","id":"CVE-2001-1593","u":"https://www.suse.com/security/cve/CVE-2001-1593.html","d":"2026-12-12","v":"moderate","f":[["openSUSE Tumbleweed","a2ps-4.15-1.1"]]}],
+"CVE-2001-1594":[{"s":"cisa-ics","id":"ICSMA-18-037-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-037-02","d":"2018-03-13","t":"GE Medical Devices Vulnerability"}]
+}

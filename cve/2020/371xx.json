@@ -1,0 +1,5 @@
+{
+"CVE-2020-37127":[{"s":"debian","id":"dnsmasq","u":"https://security-tracker.debian.org/tracker/CVE-2020-37127","f":[["bookworm","2.80-1"],["forky","2.80-1"],["trixie","2.80-1"]]}],
+"CVE-2020-37167":[{"s":"debian","id":"clamav","u":"https://security-tracker.debian.org/tracker/CVE-2020-37167","f":[["bookworm","0.103.0+dfsg-1"],["forky","0.103.0+dfsg-1"],["trixie","0.103.0+dfsg-1"]]}],
+"CVE-2020-37182":[{"s":"debian","id":"redir","u":"https://security-tracker.debian.org/tracker/CVE-2020-37182","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

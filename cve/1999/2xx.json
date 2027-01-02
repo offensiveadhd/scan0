@@ -1,0 +1,4 @@
+{
+"CVE-1999-0236":[{"s":"wolfi","id":"apache2","u":"https://images.chainguard.dev/security/CVE-1999-0236","f":[["wolfi","2.4.63-r1"]]},{"s":"chainguard","id":"apache2","u":"https://images.chainguard.dev/security/CVE-1999-0236","f":[["chainguard","2.4.63-r1"]]}],
+"CVE-1999-0289":[{"s":"wolfi","id":"apache2","u":"https://images.chainguard.dev/security/CVE-1999-0289","f":[["wolfi","2.4.66-r0"]]},{"s":"chainguard","id":"apache2","u":"https://images.chainguard.dev/security/CVE-1999-0289","f":[["chainguard","2.4.66-r0"]]}]
+}

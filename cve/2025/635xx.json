@@ -1,0 +1,5 @@
+{
+"CVE-2025-63520":[{"s":"packagist","id":"PKSA-cs8g-pn8z-dp8k","u":"https://github.com/advisories/GHSA-c2vx-rx6x-m9wj","d":"2025-12-01","t":"feehi/feehicms: FeehiCMS is vulnerable to cross-site scripting via the id parameter of the User Update function"}],
+"CVE-2025-63522":[{"s":"packagist","id":"PKSA-2tvw-ry46-vvzy","u":"https://github.com/advisories/GHSA-w756-rf26-7rmr","d":"2025-12-01","t":"feehi/feehicms: FeehiCMS is vulnerable to reverse tabnabbing"}],
+"CVE-2025-63523":[{"s":"packagist","id":"PKSA-s4mw-3rsw-xxvp","u":"https://github.com/advisories/GHSA-qgc9-p7cj-jvh6","d":"2025-12-01","t":"feehi/feehicms: FeehiCMS fails to enforce server-side immutability"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2002-2102":[{"s":"debian","id":"jzlib","u":"https://security-tracker.debian.org/tracker/CVE-2002-2102","v":"low","f":[["bookworm","0.0.7"],["forky","0.0.7"],["trixie","0.0.7"]]}],
+"CVE-2002-2196":[{"s":"debian","id":"samba","u":"https://security-tracker.debian.org/tracker/CVE-2002-2196","v":"high","f":[["bookworm","2.2.5"],["forky","2.2.5"],["trixie","2.2.5"]]}]
+}

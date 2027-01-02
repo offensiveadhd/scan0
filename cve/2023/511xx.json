@@ -1,0 +1,7 @@
+{
+"CVE-2023-51103":[{"s":"debian","id":"mupdf","u":"https://security-tracker.debian.org/tracker/CVE-2023-51103","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2023-51104":[{"s":"debian","id":"mupdf","u":"https://security-tracker.debian.org/tracker/CVE-2023-51104","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2023-51105":[{"s":"debian","id":"mupdf","u":"https://security-tracker.debian.org/tracker/CVE-2023-51105","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2023-51106":[{"s":"debian","id":"mupdf","u":"https://security-tracker.debian.org/tracker/CVE-2023-51106","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2023-51107":[{"s":"debian","id":"mupdf","u":"https://security-tracker.debian.org/tracker/CVE-2023-51107","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

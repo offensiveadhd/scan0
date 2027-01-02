@@ -1,0 +1,3 @@
+{
+"CVE-2024-50803":[{"s":"packagist","id":"PKSA-dp3c-dd93-8dhf","u":"https://github.com/advisories/GHSA-m5vv-7jxc-8p6x","d":"2024-11-19","t":"redaxo/source: Redaxo Core CMS Cross Site Scripting (XSS)"}]
+}

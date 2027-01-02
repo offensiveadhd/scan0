@@ -1,0 +1,4 @@
+{
+"CVE-2019-7401":[{"s":"freebsd","id":"c95836a0-2b3b","u":"https://vuxml.freebsd.org/freebsd/c95836a0-2b3b-11e9-9838-8c164567ca3c.html","d":"2019-02-08","t":"unit -- heap memory buffer overflow","f":[["unit","1.7.1"]]}],
+"CVE-2019-7443":[{"s":"debian","id":"kauth","u":"https://security-tracker.debian.org/tracker/CVE-2019-7443","f":[["bookworm","5.54.0-2"],["forky","5.54.0-2"],["trixie","5.54.0-2"]]},{"s":"freebsd","id":"e8bcac84-2d5c","u":"https://vuxml.freebsd.org/freebsd/e8bcac84-2d5c-11e9-9a74-e0d55e2a8bf9.html","d":"2019-02-10","t":"kf5-kauth -- Insecure handling of arguments in helpers","f":[["kf5-kauth","5.54.0_2"]]}]
+}

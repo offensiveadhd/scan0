@@ -1,0 +1,7 @@
+{
+"CVE-2014-125026":[{"s":"go","id":"GO-2020-0022","u":"https://pkg.go.dev/vuln/GO-2020-0022","d":"2024-05-20","t":"Out-of-bounds write in github.com/cloudflare/golz4","f":[["github.com/cloudflare/golz4","0.0.0-20140711154735-199f5f787806"]]}],
+"CVE-2014-125029":[{"s":"packagist","id":"PKSA-1c9p-5mqr-5128","u":"https://github.com/advisories/GHSA-ww43-mcvh-35p4","d":"2023-01-08","t":"ttskch/pagination-service-provider: PaginationServiceProvider SQL Injection vulnerability"}],
+"CVE-2014-125051":[{"s":"packagist","id":"PKSA-twhn-mg9w-y76h","u":"https://github.com/advisories/GHSA-7mg5-rw39-q67f","d":"2023-01-06","t":"himiklab/yii2-jqgrid-widget: himiklab yii2-jqgrid-widget vulnerable to SQL Injection"}],
+"CVE-2014-125055":[{"s":"go","id":"GO-2023-1294","u":"https://pkg.go.dev/vuln/GO-2023-1294","d":"2024-08-20","t":"easy-scrypt Observable Timing Discrepancy vulnerability in github.com/agnivade/easy-scrypt","f":[["github.com/agnivade/easy-scrypt","1.0.0"]]}],
+"CVE-2014-125064":[{"s":"go","id":"GO-2023-1494","u":"https://pkg.go.dev/vuln/GO-2023-1494","d":"2024-05-20","t":"SQL injection in github.com/elgs/gosqljson","f":[["github.com/elgs/gosqljson","0.0.0-20220916234230-750f26ee23c7"]]}]
+}

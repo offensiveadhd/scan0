@@ -1,0 +1,4 @@
+{
+"CVE-2026-36340":[{"s":"packagist","id":"PKSA-vkyr-b96k-z2ks","u":"https://github.com/advisories/GHSA-32px-ccfx-cxq3","d":"2026-04-30","t":"krayin/laravel-crm: Krayin CRM allows a remote attacker to execute arbitrary code via compose email function"}],
+"CVE-2026-36341":[{"s":"packagist","id":"PKSA-bfyk-wk4r-cjz9","u":"https://github.com/advisories/GHSA-j822-46r5-h4qx","d":"2026-05-07","t":"krayin/laravel-crm: Webkul Krayin CRM is Vulnerable to Cross-Site Scripting in the /admin/activities/create endpoint"}]
+}

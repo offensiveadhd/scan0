@@ -1,0 +1,3 @@
+{
+"CVE-2020-16782":[{"s":"freebsd","id":"570706ff-7ee0","u":"https://vuxml.freebsd.org/freebsd/570706ff-7ee0-11ea-bd0b-001b217b3468.html","d":"2020-04-15","t":"Gitlab -- Multiple Vulnerabilities","f":[["gitlab-ce","12.9.3"]]}]
+}

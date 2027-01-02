@@ -1,0 +1,9 @@
+{
+"CVE-2002-0703":[{"s":"debian","id":"perl","u":"https://security-tracker.debian.org/tracker/CVE-2002-0703","f":[["bookworm","5.8.0-7"],["forky","5.8.0-7"],["trixie","5.8.0-7"]]}],
+"CVE-2002-0713":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2002-0713","f":[["bookworm","2.4.6-2"],["forky","2.4.6-2"],["trixie","2.4.6-2"]]}],
+"CVE-2002-0714":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2002-0714","f":[["bookworm","2.4.6"],["forky","2.4.6"],["trixie","2.4.6"]]}],
+"CVE-2002-0715":[{"s":"debian","id":"squid","u":"https://security-tracker.debian.org/tracker/CVE-2002-0715","f":[["bookworm","2.4.6-2"],["forky","2.4.6-2"],["trixie","2.4.6-2"]]}],
+"CVE-2002-0738":[{"s":"debian","id":"mhonarc","u":"https://security-tracker.debian.org/tracker/CVE-2002-0738","f":[["bookworm","2.5.11-1"],["forky","2.5.11-1"],["trixie","2.5.11-1"]]}],
+"CVE-2002-0740":[{"s":"debian","id":"slrn","u":"https://security-tracker.debian.org/tracker/CVE-2002-0740","f":[["bookworm","0.9.6.2-9"],["forky","0.9.6.2-9"],["trixie","0.9.6.2-9"]]}],
+"CVE-2002-0765":[{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2002-0765","f":[["bookworm","1:3.3p1-0.0woody1"],["forky","1:3.3p1-0.0woody1"],["trixie","1:3.3p1-0.0woody1"]]}]
+}

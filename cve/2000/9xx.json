@@ -1,0 +1,5 @@
+{
+"CVE-2000-0916":[{"s":"suse","id":"CVE-2000-0916","u":"https://www.suse.com/security/cve/CVE-2000-0916.html","d":"2026-12-12","v":"important","x":{"status":"under review"}}],
+"CVE-2000-0973":[{"s":"curl","id":"CURL-CVE-2000-0973","u":"https://curl.se/docs/CVE-2000-0973.html","d":"2026-10-24","v":"critical","t":"FTP Server Response Buffer Overflow","f":[["package","7.4.1"]]}],
+"CVE-2000-0992":[{"s":"debian","id":"openssh","u":"https://security-tracker.debian.org/tracker/CVE-2000-0992","v":"low","f":[["bookworm","1:3.9p1-1"],["forky","1:3.9p1-1"],["trixie","1:3.9p1-1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2025-34351":[{"s":"chainguard","id":"py3-vllm-cuda-12.4","u":"https://images.chainguard.dev/security/CVE-2025-34351","f":[["chainguard","0.11.2-r1"]]}],
+"CVE-2025-34392":[{"s":"ncsc-nl","id":"NCSC-2025-0392","u":"https://advisories.ncsc.nl/advisory?id=NCSC-2025-0392","d":"2025-12-11","t":"Kwetsbaarheid verholpen in Barracuda Service Center"}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2025-47697":[{"s":"jvn","id":"JVNDB-2025-000034","u":"https://jvndb.jvn.jp/en/contents/2025/JVNDB-2025-000034.html","d":"2025-05-30","v":"medium","c":6.7,"t":"Multiple vulnerabilities in wivia 5"}],
+"CVE-2025-47698":[{"s":"cisa-ics","id":"ICSA-25-261-06","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-261-06","d":"2025-09-18","t":"Cognex In-Sight Explorer and In-Sight Camera Firmware"}]
+}

@@ -1,0 +1,14 @@
+{
+"CVE-2018-3300":[{"s":"oracle-cpu","id":"cpuoct2019-5072832","u":"https://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html","d":"2019-10-15","t":"Oracle Critical Patch Update Advisory - October 2019"}],
+"CVE-2018-3301":[{"s":"oracle-cpu","id":"cpuoct2018-4428296","u":"https://www.oracle.com/technetwork/security-advisory/cpuoct2018-4428296.html","d":"2018-10-16","t":"Oracle Critical Patch Update Advisory - October 2018"}],
+"CVE-2018-3302":[{"s":"oracle-cpu","id":"cpuoct2018-4428296","u":"https://www.oracle.com/technetwork/security-advisory/cpuoct2018-4428296.html","d":"2018-10-16","t":"Oracle Critical Patch Update Advisory - October 2018"}],
+"CVE-2018-3303":[{"s":"oracle-cpu","id":"cpujan2019-5072801","u":"https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html","d":"2019-01-15","t":"Oracle Critical Patch Update Advisory - January 2019"}],
+"CVE-2018-3304":[{"s":"oracle-cpu","id":"cpujan2019-5072801","u":"https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html","d":"2019-01-15","t":"Oracle Critical Patch Update Advisory - January 2019"}],
+"CVE-2018-3305":[{"s":"oracle-cpu","id":"cpujan2019-5072801","u":"https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html","d":"2019-01-15","t":"Oracle Critical Patch Update Advisory - January 2019"}],
+"CVE-2018-3309":[{"s":"oracle-cpu","id":"cpujan2019-5072801","u":"https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html","d":"2019-01-15","t":"Oracle Critical Patch Update Advisory - January 2019"}],
+"CVE-2018-3311":[{"s":"oracle-cpu","id":"cpujan2019-5072801","u":"https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html","d":"2019-01-15","t":"Oracle Critical Patch Update Advisory - January 2019"}],
+"CVE-2018-3312":[{"s":"oracle-cpu","id":"cpuapr2019-5072813","u":"https://www.oracle.com/technetwork/security-advisory/cpuapr2019-5072813.html","d":"2019-04-16","t":"Oracle Critical Patch Update Advisory - April 2019"}],
+"CVE-2018-3314":[{"s":"oracle-cpu","id":"cpuapr2019-5072813","u":"https://www.oracle.com/technetwork/security-advisory/cpuapr2019-5072813.html","d":"2019-04-16","t":"Oracle Critical Patch Update Advisory - April 2019"}],
+"CVE-2018-3315":[{"s":"oracle-cpu","id":"cpujul2019-5072835","u":"https://www.oracle.com/technetwork/security-advisory/cpujul2019-5072835.html","d":"2019-07-16","t":"Oracle Critical Patch Update Advisory - July 2019"}],
+"CVE-2018-3316":[{"s":"oracle-cpu","id":"cpujul2019-5072835","u":"https://www.oracle.com/technetwork/security-advisory/cpujul2019-5072835.html","d":"2019-07-16","t":"Oracle Critical Patch Update Advisory - July 2019"}]
+}

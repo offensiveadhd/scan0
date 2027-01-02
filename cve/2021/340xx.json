@@ -1,0 +1,4 @@
+{
+"CVE-2021-34055":[{"s":"debian","id":"jhead","u":"https://security-tracker.debian.org/tracker/CVE-2021-34055","f":[["bookworm","1:3.06.0.1-5"],["forky","1:3.06.0.1-5"],["trixie","1:3.06.0.1-5"]]}],
+"CVE-2021-34085":[{"s":"debian","id":"mp3gain","u":"https://security-tracker.debian.org/tracker/CVE-2021-34085","f":[["bookworm","1.6.2-1"],["forky","1.6.2-1"],["trixie","1.6.2-1"]]}]
+}

@@ -1,0 +1,4 @@
+{
+"CVE-2025-56760":[{"s":"go","id":"GO-2025-3936","u":"https://pkg.go.dev/vuln/GO-2025-3936","d":"2025-09-08","t":"Memos Vulnerable to Path Traversal via the CreateResource Endpoint in github.com/usememos/memos","f":[["github.com/usememos/memos",""]]}],
+"CVE-2025-56761":[{"s":"go","id":"GO-2025-3937","u":"https://pkg.go.dev/vuln/GO-2025-3937","d":"2025-09-08","t":"Memos Vulnerable to Stored Cross-Site Scripting in github.com/usememos/memos","f":[["github.com/usememos/memos",""]]}]
+}

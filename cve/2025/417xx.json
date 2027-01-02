@@ -1,0 +1,11 @@
+{
+"CVE-2025-41700":[{"s":"bsi","id":"WID-SEC-2025-2700","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2700","d":"2026-09-29","v":"medium","t":"CODESYS Control und Development System: Mehrere Schwachstellen"},{"s":"abb","id":"3ADR011566","u":"https://search.abb.com/library/Download.aspx?DocumentID=3ADR011566&LanguageCode=en&DocumentPartId=&Action=Launch","d":"2026-09-28","t":"ABB Automation Builder - Deserialization of untrusted data"}],
+"CVE-2025-41725":[{"s":"euvd","id":"EUVD-2025-211323","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-211323","d":"2026-11-13","c":6.5}],
+"CVE-2025-41733":[{"s":"cisa-ics","id":"ICSA-25-322-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-322-05","d":"2025-11-18","t":"METZ CONNECT EWIO2"}],
+"CVE-2025-41734":[{"s":"cisa-ics","id":"ICSA-25-322-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-322-05","d":"2025-11-18","t":"METZ CONNECT EWIO2"}],
+"CVE-2025-41735":[{"s":"cisa-ics","id":"ICSA-25-322-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-322-05","d":"2025-11-18","t":"METZ CONNECT EWIO2"}],
+"CVE-2025-41736":[{"s":"cisa-ics","id":"ICSA-25-322-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-322-05","d":"2025-11-18","t":"METZ CONNECT EWIO2"}],
+"CVE-2025-41737":[{"s":"cisa-ics","id":"ICSA-25-322-05","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-322-05","d":"2025-11-18","t":"METZ CONNECT EWIO2"}],
+"CVE-2025-41738":[{"s":"bsi","id":"WID-SEC-2025-2700","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2700","d":"2026-09-29","v":"medium","t":"CODESYS Control und Development System: Mehrere Schwachstellen"},{"s":"abb","id":"3ADR011565","u":"https://search.abb.com/library/Download.aspx?DocumentID=3ADR011565&LanguageCode=en&DocumentPartId=&Action=Launch","d":"2026-09-28","t":"AC500 V3 - Invalid type usage in visualization"}],
+"CVE-2025-41739":[{"s":"bsi","id":"WID-SEC-2025-2700","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2025-2700","d":"2026-09-29","v":"medium","t":"CODESYS Control und Development System: Mehrere Schwachstellen"}]
+}

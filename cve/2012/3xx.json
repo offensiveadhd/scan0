@@ -1,0 +1,10 @@
+{
+"CVE-2012-0309":[{"s":"cisa-ics","id":"ICSA-12-016-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-016-01","d":"2025-06-09","t":"Cogent DataHub XSS and CRLF"}],
+"CVE-2012-0310":[{"s":"cisa-ics","id":"ICSA-12-016-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-12-016-01","d":"2025-06-09","t":"Cogent DataHub XSS and CRLF"}],
+"CVE-2012-0327":[{"s":"debian","id":"redmine","u":"https://security-tracker.debian.org/tracker/CVE-2012-0327","f":[["bookworm","1.3.2+dfsg1-1"],["forky","1.3.2+dfsg1-1"],["trixie","1.3.2+dfsg1-1"]]},{"s":"freebsd","id":"0e0385d1-9ed5","u":"https://vuxml.freebsd.org/freebsd/0e0385d1-9ed5-11e5-8f5c-002590263bf5.html","d":"2015-12-10","t":"redmine -- multiple vulnerabilities","f":[["redmine","1.3.2"]]}],
+"CVE-2012-0390":[{"s":"debian","id":"gnutls28","u":"https://security-tracker.debian.org/tracker/CVE-2012-0390","f":[["bookworm","3.0.11-1"],["forky","3.0.11-1"],["trixie","3.0.11-1"]]},{"s":"suse","id":"CVE-2012-0390","u":"https://www.suse.com/security/cve/CVE-2012-0390.html","d":"2026-12-10","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","libgnutls-devel-2.4.1-24.39.55.1"],["SUSE Linux Enterprise Desktop 12 SP1","gnutls-3.2.15-11.1"],["SUSE Linux Enterprise Desktop 12 SP2","gnutls-3.2.15-11.1"],["SUSE Linux Enterprise Desktop 12 SP3","gnutls-3.3.27-1.10"],["SUSE Linux Enterprise Desktop 12 SP4","gnutls-3.3.27-3.3.1"],["SUSE Linux Enterprise Desktop 12","gnutls-3.2.15-1.8"]]}],
+"CVE-2012-0391":[{"s":"suse","id":"CVE-2012-0391","u":"https://www.suse.com/security/cve/CVE-2012-0391.html","d":"2026-12-10","v":"critical","x":{"status":"under review"}}],
+"CVE-2012-0392":[{"s":"suse","id":"CVE-2012-0392","u":"https://www.suse.com/security/cve/CVE-2012-0392.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0393":[{"s":"suse","id":"CVE-2012-0393","u":"https://www.suse.com/security/cve/CVE-2012-0393.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2012-0394":[{"s":"suse","id":"CVE-2012-0394","u":"https://www.suse.com/security/cve/CVE-2012-0394.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}]
+}

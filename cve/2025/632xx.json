@@ -1,0 +1,3 @@
+{
+"CVE-2025-63261":[{"s":"debian","id":"awstats","u":"https://security-tracker.debian.org/tracker/CVE-2025-63261","f":[["bookworm","7.8-3+deb12u2"],["forky","8.0-5"],["trixie","7.9-1+deb13u1"]]},{"s":"mageia","id":"MGASA-2026-0138","u":"https://advisories.mageia.org/MGASA-2026-0138.html","d":"2026-05-15","t":"Updated awstats packages fix security vulnerability","f":[["awstats","7.9-1.1.mga9"]]}]
+}

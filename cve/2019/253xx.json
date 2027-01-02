@@ -1,0 +1,3 @@
+{
+"CVE-2019-25317":[{"s":"packagist","id":"PKSA-2hk7-7wzk-4rts","u":"https://github.com/advisories/GHSA-9278-6hcj-2p4j","d":"2026-02-11","t":"kimai/kimai: Kimai 2 vulnerable to persistent cross-site scripting in the timesheet descriptions"}]
+}

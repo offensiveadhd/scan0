@@ -1,0 +1,10 @@
+{
+"CVE-2017-13992":[{"s":"cisa-ics","id":"ICSA-17-257-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-257-01","d":"2017-09-14","t":"LOYTEC LVIS-3ME"}],
+"CVE-2017-13993":[{"s":"cisa-ics","id":"ICSMA-17-250-01","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-17-250-01","d":"2017-09-07","t":"i-SENS, Inc. SmartLog Diabetes Management Software"}],
+"CVE-2017-13994":[{"s":"cisa-ics","id":"ICSA-17-257-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-257-01","d":"2017-09-14","t":"LOYTEC LVIS-3ME"}],
+"CVE-2017-13995":[{"s":"cisa-ics","id":"ICSA-17-264-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-264-04","d":"2017-09-21","t":"iniNet Solutions GmbH SCADA Webserver"}],
+"CVE-2017-13996":[{"s":"cisa-ics","id":"ICSA-17-257-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-257-01","d":"2017-09-14","t":"LOYTEC LVIS-3ME"}],
+"CVE-2017-13997":[{"s":"cisa-ics","id":"ICSA-17-264-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-264-01","d":"2017-09-21","t":"Schneider Electric InduSoft Web Studio, InTouch Machine Edition"}],
+"CVE-2017-13998":[{"s":"cisa-ics","id":"ICSA-17-257-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-257-01","d":"2017-09-14","t":"LOYTEC LVIS-3ME"}],
+"CVE-2017-13999":[{"s":"cisa-ics","id":"ICSA-17-285-02","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-17-285-02","d":"2017-10-12","t":"WECON Technology Co., Ltd. LeviStudio HMI Editor"}]
+}

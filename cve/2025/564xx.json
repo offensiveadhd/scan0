@@ -1,0 +1,3 @@
+{
+"CVE-2025-56421":[{"s":"packagist","id":"PKSA-g7yy-kkwv-8pkt","u":"https://github.com/advisories/GHSA-rccq-2fxq-7x3h","d":"2026-03-10","t":"limesurvey/limesurvey: LimeSurvey is vulnerable to SQL injection"}]
+}

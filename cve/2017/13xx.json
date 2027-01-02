@@ -1,0 +1,7 @@
+{
+"CVE-2017-1301":[{"s":"suse","id":"CVE-2017-1301","u":"https://www.suse.com/security/cve/CVE-2017-1301.html","d":"2026-12-09","v":"low","x":{"status":"under review"}}],
+"CVE-2017-1304":[{"s":"suse","id":"CVE-2017-1304","u":"https://www.suse.com/security/cve/CVE-2017-1304.html","d":"2026-12-09","v":"moderate","x":{"status":"under review"}}],
+"CVE-2017-1307":[{"s":"freebsd","id":"1f8de723-dab3","u":"https://vuxml.freebsd.org/freebsd/1f8de723-dab3-11e7-b5af-a4badb2f4699.html","d":"2017-12-06","t":"FreeBSD -- WPA2 protocol vulnerability","f":[["FreeBSD","11.1_2"]]}],
+"CVE-2017-1308":[{"s":"freebsd","id":"1f8de723-dab3","u":"https://vuxml.freebsd.org/freebsd/1f8de723-dab3-11e7-b5af-a4badb2f4699.html","d":"2017-12-06","t":"FreeBSD -- WPA2 protocol vulnerability","f":[["FreeBSD","11.1_2"]]}],
+"CVE-2017-1376":[{"s":"suse","id":"CVE-2017-1376","u":"https://www.suse.com/security/cve/CVE-2017-1376.html","d":"2026-12-09","v":"important","x":{"status":"affected"}}]
+}

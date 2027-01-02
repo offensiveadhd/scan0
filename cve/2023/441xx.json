@@ -1,0 +1,4 @@
+{
+"CVE-2023-44120":[{"s":"cisa-ics","id":"ICSA-24-011-07","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-24-011-07","d":"2024-01-09","t":"Siemens Spectrum Power 7"},{"s":"siemens","id":"SSA-786191","u":"https://cert-portal.siemens.com/productcert/html/ssa-786191.html","d":"2024-01-09","t":"SSA-786191: Local Privilege Escalation Vulnerability in Spectrum Power 7"}],
+"CVE-2023-44141":[{"s":"jvn","id":"JVNDB-2023-000108","u":"https://jvndb.jvn.jp/en/contents/2023/JVNDB-2023-000108.html","d":"2024-05-07","v":"high","c":7.8,"t":"Inkdrop vulnerable to code injection"}]
+}

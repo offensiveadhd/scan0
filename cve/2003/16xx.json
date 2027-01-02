@@ -1,0 +1,5 @@
+{
+"CVE-2003-1603":[{"s":"cisa-ics","id":"ICSMA-18-037-02","u":"https://www.cisa.gov/news-events/ics-medical-advisories/icsma-18-037-02","d":"2018-03-13","t":"GE Medical Devices Vulnerability"}],
+"CVE-2003-1604":[{"s":"suse","id":"CVE-2003-1604","u":"https://www.suse.com/security/cve/CVE-2003-1604.html","d":"2026-12-12","v":"moderate","x":{"status":"under review"}}],
+"CVE-2003-1605":[{"s":"debian","id":"curl","u":"https://security-tracker.debian.org/tracker/CVE-2003-1605","f":[["bookworm","7.10.7-1"],["forky","7.10.7-1"],["trixie","7.10.7-1"]]},{"s":"suse","id":"CVE-2003-1605","u":"https://www.suse.com/security/cve/CVE-2003-1605.html","d":"2026-12-12","v":"important","x":{"status":"not affected"}},{"s":"curl","id":"CURL-CVE-2003-1605","u":"https://curl.se/docs/CVE-2003-1605.html","d":"2026-10-24","v":"high","t":"Proxy Authentication Header Information Leakage","f":[["package","7.10.7"]]}]
+}

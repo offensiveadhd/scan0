@@ -1,0 +1,4 @@
+{
+"CVE-2022-37155":[{"s":"debian","id":"spip","u":"https://security-tracker.debian.org/tracker/CVE-2022-37155","f":[["forky","4.1.5+dfsg-1"],["trixie","4.1.5+dfsg-1"]]}],
+"CVE-2022-37186":[{"s":"debian","id":"lemonldap-ng","u":"https://security-tracker.debian.org/tracker/CVE-2022-37186","f":[["bookworm","2.0.15+ds-1"],["forky","2.0.15+ds-1"],["trixie","2.0.15+ds-1"]]}]
+}

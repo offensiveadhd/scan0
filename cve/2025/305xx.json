@@ -1,0 +1,10 @@
+{
+"CVE-2025-30507":[{"s":"cisa-ics","id":"ICSA-25-155-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-155-01","d":"2025-06-05","t":"CyberData 011209 SIP Emergency Intercom"}],
+"CVE-2025-30510":[{"s":"cisa-ics","id":"ICSA-25-105-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-105-04","d":"2025-05-06","t":"Growatt Cloud Applications"}],
+"CVE-2025-30511":[{"s":"cisa-ics","id":"ICSA-25-105-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-105-04","d":"2025-05-06","t":"Growatt Cloud Applications"}],
+"CVE-2025-30512":[{"s":"cisa-ics","id":"ICSA-25-105-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-105-04","d":"2025-05-06","t":"Growatt Cloud Applications"}],
+"CVE-2025-30513":[{"s":"bsi","id":"WID-SEC-2026-0379","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-0379","d":"2026-09-16","v":"high","t":"Intel Prozessoren: Mehrere Schwachstellen"}],
+"CVE-2025-30514":[{"s":"cisa-ics","id":"ICSA-25-105-04","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-105-04","d":"2025-05-06","t":"Growatt Cloud Applications"}],
+"CVE-2025-30515":[{"s":"cisa-ics","id":"ICSA-25-155-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-155-01","d":"2025-06-05","t":"CyberData 011209 SIP Emergency Intercom"}],
+"CVE-2025-30519":[{"s":"cisa-ics","id":"ICSA-25-261-07","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-25-261-07","d":"2025-09-18","t":"Dover Fueling Solutions ProGauge MagLink LX4 Devices"}]
+}

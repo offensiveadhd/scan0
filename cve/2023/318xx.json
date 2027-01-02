@@ -1,0 +1,4 @@
+{
+"CVE-2023-31808":[{"s":"cert-cc","id":"VU#913565","u":"https://kb.cert.org/vuls/id/913565","d":"2023-07-12","t":"Hard-coded credentials in Technicolor TG670 DSL gateway router"}],
+"CVE-2023-31813":[{"s":"cisa-ics","id":"ICSA-23-052-01","u":"https://www.cisa.gov/news-events/ics-advisories/icsa-23-052-01","d":"2023-02-27","t":"Mitsubishi Electric MELSOFT iQ AppPortal"}]
+}

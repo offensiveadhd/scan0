@@ -1,0 +1,12 @@
+{
+"CVE-2006-7108":[{"s":"debian","id":"util-linux","u":"https://security-tracker.debian.org/tracker/CVE-2006-7108","f":[["bookworm","2.17.2-9"],["forky","2.17.2-9"],["trixie","2.17.2-9"]]},{"s":"suse","id":"CVE-2006-7108","u":"https://www.suse.com/security/cve/CVE-2006-7108.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-7139":[{"s":"suse","id":"CVE-2006-7139","u":"https://www.suse.com/security/cve/CVE-2006-7139.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2006-7162":[{"s":"debian","id":"putty","u":"https://security-tracker.debian.org/tracker/CVE-2006-7162","f":[["bookworm","0.59-1"],["forky","0.59-1"],["trixie","0.59-1"]]}],
+"CVE-2006-7177":[{"s":"suse","id":"CVE-2006-7177","u":"https://www.suse.com/security/cve/CVE-2006-7177.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2006-7178":[{"s":"suse","id":"CVE-2006-7178","u":"https://www.suse.com/security/cve/CVE-2006-7178.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2006-7179":[{"s":"suse","id":"CVE-2006-7179","u":"https://www.suse.com/security/cve/CVE-2006-7179.html","d":"2026-12-11","v":"important","x":{"status":"under review"}}],
+"CVE-2006-7180":[{"s":"suse","id":"CVE-2006-7180","u":"https://www.suse.com/security/cve/CVE-2006-7180.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-7191":[{"s":"debian","id":"ldap-account-manager","u":"https://security-tracker.debian.org/tracker/CVE-2006-7191","v":"medium","f":[["bookworm","1.0.0-1"],["forky","1.0.0-1"],["trixie","1.0.0-1"]]}],
+"CVE-2006-7195":[{"s":"suse","id":"CVE-2006-7195","u":"https://www.suse.com/security/cve/CVE-2006-7195.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2006-7196":[{"s":"suse","id":"CVE-2006-7196","u":"https://www.suse.com/security/cve/CVE-2006-7196.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}]
+}

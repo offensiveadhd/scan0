@@ -1,0 +1,6 @@
+{
+"CVE-2024-40400":[{"s":"packagist","id":"PKSA-r1d3-g8t1-txjr","u":"https://github.com/advisories/GHSA-47mc-qmh2-mqj4","d":"2024-07-19","t":"automad/automad: Automad arbitrary file upload vulnerability"}],
+"CVE-2024-40446":[{"s":"debian","id":"mimetex","u":"https://security-tracker.debian.org/tracker/CVE-2024-40446","f":[["bookworm",""],["forky","1.76-6"]]}],
+"CVE-2024-40464":[{"s":"chainguard","id":"harbor-2.11","u":"https://images.chainguard.dev/security/CVE-2024-40464","f":[["chainguard","2.11.1-r4"]]},{"s":"go","id":"GO-2024-3016","u":"https://pkg.go.dev/vuln/GO-2024-3016","d":"2024-08-19","t":"Beego privilege escalation vulnerability via sendMail in github.com/beego/beego/v2","f":[["github.com/beego/beego/v2","2.2.1"]]}],
+"CVE-2024-40465":[{"s":"chainguard","id":"harbor-2.11","u":"https://images.chainguard.dev/security/CVE-2024-40465","f":[["chainguard","2.11.1-r4"]]}]
+}

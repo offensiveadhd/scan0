@@ -1,0 +1,9 @@
+{
+"CVE-2021-40083":[{"s":"debian","id":"knot-resolver","u":"https://security-tracker.debian.org/tracker/CVE-2021-40083","f":[["bookworm","5.4.1-2"],["forky","5.4.1-2"],["trixie","5.4.1-2"]]}],
+"CVE-2021-40084":[{"s":"debian","id":"opensysusers","u":"https://security-tracker.debian.org/tracker/CVE-2021-40084","f":[["bookworm","0.6-3"],["forky","0.6-3"],["trixie","0.6-3"]]}],
+"CVE-2021-40085":[{"s":"debian","id":"neutron","u":"https://security-tracker.debian.org/tracker/CVE-2021-40085","f":[["bookworm","2:18.1.0-3"],["forky","2:18.1.0-3"],["trixie","2:18.1.0-3"]]},{"s":"suse","id":"CVE-2021-40085","u":"https://www.suse.com/security/cve/CVE-2021-40085.html","d":"2026-11-22","v":"important","f":[["HPE Helion OpenStack 8","openstack-neutron-11.0.9~dev69-3.43.1"],["SUSE OpenStack Cloud 8","openstack-neutron-11.0.9~dev69-3.43.1"],["SUSE OpenStack Cloud 9","ardana-barbican-9.0+git.1644879908.8a641c1-3.13.1"],["SUSE OpenStack Cloud Crowbar 8","openstack-neutron-11.0.9~dev69-3.43.1"],["SUSE OpenStack Cloud Crowbar 9","grafana-6.7.4-3.26.1"]]}],
+"CVE-2021-40086":[{"s":"bitnami","id":"BIT-ejbca-2021-40086","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40086.json","d":"2026-09-08","v":"low","f":[["ejbca","7.6.0"]]}],
+"CVE-2021-40087":[{"s":"bitnami","id":"BIT-ejbca-2021-40087","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40087.json","d":"2026-09-08","v":"low","f":[["ejbca","7.6.0"]]}],
+"CVE-2021-40088":[{"s":"bitnami","id":"BIT-ejbca-2021-40088","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40088.json","d":"2026-09-08","v":"medium","f":[["ejbca","7.6.0"]]}],
+"CVE-2021-40089":[{"s":"bitnami","id":"BIT-ejbca-2021-40089","u":"https://github.com/bitnami/vulndb/blob/main/data/ejbca/BIT-ejbca-2021-40089.json","d":"2026-09-08","v":"low","f":[["ejbca","7.6.0"]]}]
+}

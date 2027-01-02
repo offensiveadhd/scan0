@@ -1,0 +1,5 @@
+{
+"CVE-2024-44807":[{"s":"jvn","id":"JVNDB-2024-000109","u":"https://jvndb.jvn.jp/en/contents/2024/JVNDB-2024-000109.html","d":"2024-11-06","v":"medium","c":5.3,"t":"baserCMS plugin \"BurgerEditor\" vulnerable to directory listing"}],
+"CVE-2024-44825":[{"s":"debian","id":"invesalius","u":"https://security-tracker.debian.org/tracker/CVE-2024-44825","f":[["bookworm",""],["forky","3.1.99998-9"],["trixie",""]]}],
+"CVE-2024-44866":[{"s":"debian","id":"musescore2","u":"https://security-tracker.debian.org/tracker/CVE-2024-44866","f":[["bookworm",""],["forky","2.3.2+dfsg4-16"],["trixie","2.3.2+dfsg4-16"]]},{"s":"debian","id":"musescore3","u":"https://security-tracker.debian.org/tracker/CVE-2024-44866","f":[["bookworm",""],["forky","3.2.3+dfsg2-18"],["trixie","3.2.3+dfsg2-18"]]}]
+}

@@ -1,0 +1,15 @@
+{
+"CVE-2026-67855":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67855","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67856":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67856","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67857":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67857","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67858":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67858","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67859":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67859","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67860":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67860","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67861":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67861","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67862":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67862","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67863":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67863","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67864":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67864","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67869":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67869","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67870":[{"s":"debian","id":"open62541","u":"https://security-tracker.debian.org/tracker/CVE-2026-67870","f":[["forky",""],["trixie",""]]}],
+"CVE-2026-67873":[{"s":"debian","id":"lib60870","u":"https://security-tracker.debian.org/tracker/CVE-2026-67873","f":[["forky","2.4.0-1"],["trixie",""]]}]
+}

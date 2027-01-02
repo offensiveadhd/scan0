@@ -1,0 +1,9 @@
+{
+"CVE-2021-21575":[{"s":"oracle-cpu","id":"cpuapr2023","u":"https://www.oracle.com/security-alerts/cpuapr2023.html","d":"2023-04-18","t":"Oracle Critical Patch Update Advisory - April 2023"}],
+"CVE-2021-21576":[{"s":"bsi","id":"WID-SEC-2026-4630","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4630","d":"2026-11-18","v":"medium","t":"Dell integrated Dell Remote Access Controller: Mehrere Schwachstellen"}],
+"CVE-2021-21577":[{"s":"bsi","id":"WID-SEC-2026-4630","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4630","d":"2026-11-18","v":"medium","t":"Dell integrated Dell Remote Access Controller: Mehrere Schwachstellen"}],
+"CVE-2021-21578":[{"s":"bsi","id":"WID-SEC-2026-4630","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4630","d":"2026-11-18","v":"medium","t":"Dell integrated Dell Remote Access Controller: Mehrere Schwachstellen"}],
+"CVE-2021-21579":[{"s":"bsi","id":"WID-SEC-2026-4630","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4630","d":"2026-11-18","v":"medium","t":"Dell integrated Dell Remote Access Controller: Mehrere Schwachstellen"}],
+"CVE-2021-21580":[{"s":"bsi","id":"WID-SEC-2026-4630","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4630","d":"2026-11-18","v":"medium","t":"Dell integrated Dell Remote Access Controller: Mehrere Schwachstellen"}],
+"CVE-2021-21581":[{"s":"bsi","id":"WID-SEC-2026-4630","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-4630","d":"2026-11-18","v":"medium","t":"Dell integrated Dell Remote Access Controller: Mehrere Schwachstellen"}]
+}

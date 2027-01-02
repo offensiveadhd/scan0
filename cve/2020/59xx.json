@@ -1,0 +1,6 @@
+{
+"CVE-2020-5953":[{"s":"bsi","id":"WID-SEC-2022-2136","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2022-2136","d":"2026-10-29","v":"medium","t":"Lenovo BIOS: Mehrere Schwachstellen ermöglichen Privilegieneskalation"},{"s":"cert-cc","id":"VU#796611","u":"https://kb.cert.org/vuls/id/796611","d":"2023-07-17","t":"InsydeH2O UEFI software impacted by multiple vulnerabilities in SMM"},{"s":"siemens","id":"SSA-306654","u":"https://cert-portal.siemens.com/productcert/html/ssa-306654.html","d":"2026-08-11","t":"SSA-306654: Insyde BIOS Vulnerabilities in Siemens Industrial Products"}],
+"CVE-2020-5963":[{"s":"debian","id":"nvidia-graphics-drivers","u":"https://security-tracker.debian.org/tracker/CVE-2020-5963","f":[["bookworm","440.100-1"],["forky","440.100-1"],["trixie","440.100-1"]]}],
+"CVE-2020-5967":[{"s":"debian","id":"nvidia-graphics-drivers","u":"https://security-tracker.debian.org/tracker/CVE-2020-5967","f":[["bookworm","440.100-1"],["forky","440.100-1"],["trixie","440.100-1"]]}],
+"CVE-2020-5991":[{"s":"debian","id":"nvidia-cuda-toolkit","u":"https://security-tracker.debian.org/tracker/CVE-2020-5991","f":[["bookworm","11.1.1-2"],["trixie","11.1.1-2"]]}]
+}

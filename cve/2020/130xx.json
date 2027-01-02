@@ -1,0 +1,5 @@
+{
+"CVE-2020-13091":[{"s":"debian","id":"pandas","u":"https://security-tracker.debian.org/tracker/CVE-2020-13091","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2020-13092":[{"s":"debian","id":"scikit-learn","u":"https://security-tracker.debian.org/tracker/CVE-2020-13092","f":[["bookworm",""],["forky",""],["trixie",""]]}],
+"CVE-2020-13094":[{"s":"packagist","id":"PKSA-jr5s-c522-x3zt","u":"https://github.com/advisories/GHSA-cxvr-r92m-q9hw","d":"2020-05-21","t":"dolibarr/dolibarr: XSS in Dolibarr"}]
+}

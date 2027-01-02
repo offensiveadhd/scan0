@@ -1,0 +1,15 @@
+{
+"CVE-2014-4452":[{"s":"suse","id":"CVE-2014-4452","u":"https://www.suse.com/security/cve/CVE-2014-4452.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4459":[{"s":"suse","id":"CVE-2014-4459","u":"https://www.suse.com/security/cve/CVE-2014-4459.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4462":[{"s":"suse","id":"CVE-2014-4462","u":"https://www.suse.com/security/cve/CVE-2014-4462.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4465":[{"s":"suse","id":"CVE-2014-4465","u":"https://www.suse.com/security/cve/CVE-2014-4465.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4466":[{"s":"suse","id":"CVE-2014-4466","u":"https://www.suse.com/security/cve/CVE-2014-4466.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4468":[{"s":"suse","id":"CVE-2014-4468","u":"https://www.suse.com/security/cve/CVE-2014-4468.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4469":[{"s":"suse","id":"CVE-2014-4469","u":"https://www.suse.com/security/cve/CVE-2014-4469.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4470":[{"s":"suse","id":"CVE-2014-4470","u":"https://www.suse.com/security/cve/CVE-2014-4470.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4471":[{"s":"suse","id":"CVE-2014-4471","u":"https://www.suse.com/security/cve/CVE-2014-4471.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4472":[{"s":"suse","id":"CVE-2014-4472","u":"https://www.suse.com/security/cve/CVE-2014-4472.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4473":[{"s":"suse","id":"CVE-2014-4473","u":"https://www.suse.com/security/cve/CVE-2014-4473.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4474":[{"s":"suse","id":"CVE-2014-4474","u":"https://www.suse.com/security/cve/CVE-2014-4474.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}],
+"CVE-2014-4475":[{"s":"suse","id":"CVE-2014-4475","u":"https://www.suse.com/security/cve/CVE-2014-4475.html","d":"2026-12-10","v":"moderate","x":{"status":"under review"}}]
+}

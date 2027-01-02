@@ -1,0 +1,3 @@
+{
+"CVE-1999-1572":[{"s":"debian","id":"cpio","u":"https://security-tracker.debian.org/tracker/CVE-1999-1572","f":[["bookworm","2.5-1.2"],["forky","2.5-1.2"],["trixie","2.5-1.2"]]}]
+}

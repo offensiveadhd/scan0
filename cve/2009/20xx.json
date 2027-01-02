@@ -1,0 +1,18 @@
+{
+"CVE-2009-2042":[{"s":"suse","id":"CVE-2009-2042","u":"https://www.suse.com/security/cve/CVE-2009-2042.html","d":"2026-12-11","v":"moderate","f":[["SUSE Linux Enterprise Desktop 11 SP4","libpng-devel-1.2.31-5.33.1"],["SUSE Linux Enterprise Server 11 SP1","libpng12-0-1.2.31-5.12.1"],["SUSE Linux Enterprise Server 11 SP2","libpng12-0-1.2.31-5.25.1"],["SUSE Linux Enterprise Server 11 SP3","libpng12-0-1.2.31-5.31.1"],["SUSE Linux Enterprise Server 11 SP4","libpng-devel-1.2.31-5.33.1"],["SUSE Linux Enterprise Server 11","libpng12-0-1.2.31-5.12.1"]]}],
+"CVE-2009-2044":[{"s":"debian","id":"cairo","u":"https://security-tracker.debian.org/tracker/CVE-2009-2044","f":[["bookworm","1.8.8-2"],["forky","1.8.8-2"],["trixie","1.8.8-2"]]}],
+"CVE-2009-2057":[{"s":"suse","id":"CVE-2009-2057","u":"https://www.suse.com/security/cve/CVE-2009-2057.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2058":[{"s":"suse","id":"CVE-2009-2058","u":"https://www.suse.com/security/cve/CVE-2009-2058.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2059":[{"s":"suse","id":"CVE-2009-2059","u":"https://www.suse.com/security/cve/CVE-2009-2059.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2061":[{"s":"suse","id":"CVE-2009-2061","u":"https://www.suse.com/security/cve/CVE-2009-2061.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2063":[{"s":"suse","id":"CVE-2009-2063","u":"https://www.suse.com/security/cve/CVE-2009-2063.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2065":[{"s":"suse","id":"CVE-2009-2065","u":"https://www.suse.com/security/cve/CVE-2009-2065.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2067":[{"s":"suse","id":"CVE-2009-2067","u":"https://www.suse.com/security/cve/CVE-2009-2067.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2070":[{"s":"suse","id":"CVE-2009-2070","u":"https://www.suse.com/security/cve/CVE-2009-2070.html","d":"2026-12-11","v":"moderate","x":{"status":"under review"}}],
+"CVE-2009-2079":[{"s":"suse","id":"CVE-2009-2079","u":"https://www.suse.com/security/cve/CVE-2009-2079.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2009-2085":[{"s":"suse","id":"CVE-2009-2085","u":"https://www.suse.com/security/cve/CVE-2009-2085.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2009-2087":[{"s":"suse","id":"CVE-2009-2087","u":"https://www.suse.com/security/cve/CVE-2009-2087.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2009-2088":[{"s":"suse","id":"CVE-2009-2088","u":"https://www.suse.com/security/cve/CVE-2009-2088.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2009-2089":[{"s":"suse","id":"CVE-2009-2089","u":"https://www.suse.com/security/cve/CVE-2009-2089.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}],
+"CVE-2009-2090":[{"s":"suse","id":"CVE-2009-2090","u":"https://www.suse.com/security/cve/CVE-2009-2090.html","d":"2026-12-11","v":"low","x":{"status":"under review"}}]
+}

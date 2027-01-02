@@ -1,0 +1,3 @@
+{
+"CVE-2021-10039":[{"s":"freebsd","id":"7d7a28cd-7f5a","u":"https://vuxml.freebsd.org/freebsd/7d7a28cd-7f5a-450a-852f-c49aaab3fa7e.html","d":"2024-11-25","t":"keycloak -- Multiple security fixes","f":[["keycloak","26.0.6"]]}]
+}

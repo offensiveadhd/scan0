@@ -1,0 +1,3 @@
+{
+"CVE-2023-44821":[{"s":"debian","id":"gifsicle","u":"https://security-tracker.debian.org/tracker/CVE-2023-44821","f":[["bookworm",""],["forky",""],["trixie",""]]}]
+}

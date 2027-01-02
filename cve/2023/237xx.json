@@ -1,0 +1,7 @@
+{
+"CVE-2023-23750":[{"s":"bitnami","id":"BIT-joomla-2023-23750","u":"https://github.com/bitnami/vulndb/blob/main/data/joomla/BIT-joomla-2023-23750.json","d":"2026-09-08","v":"medium","t":"[20230101] - Core - CSRF within post-installation messages","f":[["joomla",""]]}],
+"CVE-2023-23751":[{"s":"bitnami","id":"BIT-joomla-2023-23751","u":"https://github.com/bitnami/vulndb/blob/main/data/joomla/BIT-joomla-2023-23751.json","d":"2026-09-08","v":"medium","t":"[20230102] - Core - Missing ACL checks for com_actionlogs","f":[["joomla",""]]}],
+"CVE-2023-23752":[{"s":"bitnami","id":"BIT-joomla-2023-23752","u":"https://github.com/bitnami/vulndb/blob/main/data/joomla/BIT-joomla-2023-23752.json","d":"2026-09-08","v":"medium","t":"[20230201] - Core - Improper access check in webservice endpoints","f":[["joomla","4.2.8"]]}],
+"CVE-2023-23754":[{"s":"bitnami","id":"BIT-joomla-2023-23754","u":"https://github.com/bitnami/vulndb/blob/main/data/joomla/BIT-joomla-2023-23754.json","d":"2026-09-08","v":"medium","t":"[20230501] - Core - Open Redirect and XSS within the mfa select","f":[["joomla","4.3.2"]]}],
+"CVE-2023-23755":[{"s":"bitnami","id":"BIT-joomla-2023-23755","u":"https://github.com/bitnami/vulndb/blob/main/data/joomla/BIT-joomla-2023-23755.json","d":"2026-09-08","v":"high","t":"[20230502] - Core - Bruteforce prevention within the mfa screen","f":[["joomla","4.3.2"]]}]
+}

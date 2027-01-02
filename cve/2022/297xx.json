@@ -1,0 +1,6 @@
+{
+"CVE-2022-29711":[{"s":"packagist","id":"PKSA-j3gp-gk9d-13dm","u":"https://github.com/advisories/GHSA-2gqg-2rg7-gh33","d":"2022-06-03","t":"librenms/librenms: Cross site scripting in librenms"}],
+"CVE-2022-29712":[{"s":"packagist","id":"PKSA-67mt-hm2j-y21r","u":"https://github.com/advisories/GHSA-23f2-vgr6-fwv7","d":"2022-06-03","t":"librenms/librenms: Command injection in librenms"}],
+"CVE-2022-29788":[{"s":"debian","id":"libmobi","u":"https://security-tracker.debian.org/tracker/CVE-2022-29788","f":[["bookworm","0.11+dfsg-1"],["forky","0.11+dfsg-1"],["trixie","0.11+dfsg-1"]]}],
+"CVE-2022-29799":[{"s":"debian","id":"networkd-dispatcher","u":"https://security-tracker.debian.org/tracker/CVE-2022-29799","f":[["bookworm","2.2.3-1"],["forky","2.2.3-1"],["trixie","2.2.3-1"]]}]
+}

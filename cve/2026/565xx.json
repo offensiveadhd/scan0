@@ -1,0 +1,10 @@
+{
+"CVE-2026-56589":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-56590":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-56592":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-56595":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-56596":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}],
+"CVE-2026-56597":[{"s":"bsi","id":"WID-SEC-2026-3461","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3461","d":"2026-10-06","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-56598":[{"s":"euvd","id":"EUVD-2026-171029","u":"https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-171029","d":"2026-12-30","c":3.7},{"s":"bsi","id":"WID-SEC-2026-5611","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-5611","d":"2026-12-31","v":"high","t":"HCL BigFix Service Management: Mehrere Schwachstellen"}],
+"CVE-2026-56599":[{"s":"bsi","id":"WID-SEC-2026-3707","u":"https://wid.cert-bund.de/portal/wid/securityadvisory?name=WID-SEC-2026-3707","d":"2026-10-07","v":"medium","t":"HCL BigFix: Mehrere Schwachstellen"}]
+}

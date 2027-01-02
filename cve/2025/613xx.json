@@ -1,0 +1,3 @@
+{
+"CVE-2025-61385":[{"s":"photon","id":"python3-pg8000","u":"https://packages.vmware.com/photon/photon_cve_metadata/","f":[["Photon OS 5.0","1.31.5-1.ph5"]]}]
+}
